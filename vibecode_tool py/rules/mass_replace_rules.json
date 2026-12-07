@@ -46,7 +46,7 @@
       "notes": ""
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "KYOUKO",
       "scope": "",
       "find": "Tôi;tôi",
@@ -57,7 +57,7 @@
       "notes": "Kyouko voice"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "Byakuya",
       "scope": "",
       "find": "Ta;ta;Mày;mày;Tao;tao",
@@ -68,18 +68,18 @@
       "notes": "Byakuya voice"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "TOUKO",
       "scope": "",
-      "find": "Tớ;tớ;Mình;mình;Mày;mày;Tao;tao;Bạch Dạ-sama",
-      "replace": "Tôi;tôi;Tôi;tôi;Cậu;cậu;Tôi;tôi;Chủ Nhân",
+      "find": "Tớ;tớ;Mình;mình;Mày;mày;Tao;tao;Bạch Dạ-sama;Cậu Chủ",
+      "replace": "Tôi;tôi;Tôi;tôi;Cậu;cậu;Tôi;tôi;Chủ Nhân;Chủ Nhân",
       "whole_word": true,
       "case_sensitive": true,
       "stop_after": false,
       "notes": "Touko voice"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "Yasuhiro",
       "scope": "",
       "find": "Mày;mày;Tao;tao;Tôi;tôi;Tui;tui",
@@ -99,17 +99,6 @@
       "case_sensitive": true,
       "stop_after": false,
       "notes": "Alter Ego voice"
-    },
-    {
-      "enabled": false,
-      "speaker": "ASAHINA",
-      "scope": "",
-      "find": "Ông;ông;Mình;mình;Tớ;tớ",
-      "replace": "Cậu;cậu;Tui;tui;Tui;tui",
-      "whole_word": true,
-      "case_sensitive": true,
-      "stop_after": false,
-      "notes": "Asahina voice"
     },
     {
       "enabled": false,
@@ -134,7 +123,7 @@
       "notes": "Sakura voice"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "",
       "scope": "",
       "find": "Tui mình;tui mình;Hông;hông;Anh;anh",
@@ -156,7 +145,7 @@
       "notes": "Makoto alternate (disabled)"
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "MAKOTO",
       "scope": "",
       "find": "Tôi;tôi;Mình;mình",
@@ -222,7 +211,7 @@
       "notes": ""
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "",
       "scope": "",
       "find": "Tôi;tôi",
@@ -231,6 +220,17 @@
       "case_sensitive": true,
       "stop_after": false,
       "notes": ""
+    },
+    {
+      "enabled": true,
+      "speaker": "ASAHINA",
+      "scope": "",
+      "find": "Ông;ông;Mình;mình;Tớ;tớ",
+      "replace": "Cậu;cậu;Tui;tui;Tui;tui",
+      "whole_word": true,
+      "case_sensitive": true,
+      "stop_after": false,
+      "notes": "Asahina voice"
     }
   ]
 }
