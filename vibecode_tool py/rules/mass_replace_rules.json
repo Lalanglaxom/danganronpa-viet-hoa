@@ -2,7 +2,7 @@
   "version": 3,
   "rules": [
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "",
       "scope": "",
       "find": "Genocide Jack;Genocider Jack;Genocide Jill",
@@ -13,7 +13,7 @@
       "notes": "Jack aliases"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "",
       "scope": "",
       "find": "Naegi;Maizono;Kuwata;Ishimaru;Owada;Fujisaki;Yamada;Ludenberg;Ogami;Asahina;Fukawa;Togami;Kirigiri;Hagakure;Yasuhiro;Enoshima;",
@@ -46,7 +46,7 @@
       "notes": ""
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "KYOUKO",
       "scope": "",
       "find": "Tôi;tôi",
@@ -57,7 +57,7 @@
       "notes": "Kyouko voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "Byakuya",
       "scope": "",
       "find": "Ta;ta;Mày;mày;Tao;tao",
@@ -68,7 +68,7 @@
       "notes": "Byakuya voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "TOUKO",
       "scope": "",
       "find": "Tớ;tớ;Mình;mình;Mày;mày;Tao;tao;Bạch Dạ-sama",
@@ -79,7 +79,7 @@
       "notes": "Touko voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "Yasuhiro",
       "scope": "",
       "find": "Mày;mày;Tao;tao;Tôi;tôi;Tui;tui",
@@ -90,7 +90,7 @@
       "notes": "Yasuhiro voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "ALTER EGO",
       "scope": "",
       "find": "Tôi;tôi;Tớ;tớ",
@@ -101,7 +101,7 @@
       "notes": "Alter Ego voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "ASAHINA",
       "scope": "",
       "find": "Ông;ông;Mình;mình;Tớ;tớ",
@@ -112,7 +112,7 @@
       "notes": "Asahina voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "MONOKUMA",
       "scope": "",
       "find": "Tôi;tôi;Ngươi;ngươi",
@@ -123,7 +123,7 @@
       "notes": "Monokuma voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "Sakura",
       "scope": "",
       "find": "Ta;ta",
@@ -134,7 +134,7 @@
       "notes": "Sakura voice"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "",
       "scope": "",
       "find": "Tui mình;tui mình;Hông;hông;Anh;anh",
@@ -156,7 +156,7 @@
       "notes": "Makoto alternate (disabled)"
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "MAKOTO",
       "scope": "",
       "find": "Tôi;tôi;Mình;mình",
@@ -189,7 +189,7 @@
       "notes": ""
     },
     {
-      "enabled": true,
+      "enabled": false,
       "speaker": "MONOKUMA",
       "scope": "",
       "find": "Ngươi;ngươi",
@@ -203,8 +203,30 @@
       "enabled": true,
       "speaker": "",
       "scope": "",
-      "find": "Chúng;chúng;tuyệt vọng siêu cao trung cấp",
-      "replace": "Hắn;hắn;Siêu Học Sinh Tuyệt Vọng",
+      "find": "tuyệt vọng siêu cao trung cấp;Tuyệt Vọng Siêu Cấp;Thảm Kịch",
+      "replace": "Siêu Học Sinh Tuyệt Vọng;Siêu Học Sinh Tuyệt Vọng;Đại Thảm Kịch",
+      "whole_word": false,
+      "case_sensitive": true,
+      "stop_after": false,
+      "notes": ""
+    },
+    {
+      "enabled": false,
+      "speaker": "",
+      "scope": "",
+      "find": "Chúng;chúng;",
+      "replace": "Hắn;hắn;",
+      "whole_word": false,
+      "case_sensitive": true,
+      "stop_after": false,
+      "notes": ""
+    },
+    {
+      "enabled": true,
+      "speaker": "",
+      "scope": "",
+      "find": "Tôi;tôi",
+      "replace": "Ta;ta",
       "whole_word": false,
       "case_sensitive": true,
       "stop_after": false,
