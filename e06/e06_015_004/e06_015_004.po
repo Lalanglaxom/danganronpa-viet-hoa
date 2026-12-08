@@ -43,25 +43,25 @@ msgid ""
 "You heard Monokuma's announcement, right? Are you here\n"
 "to find out what he has to say?"
 msgstr ""
-"Cậu đã nghe thông báo của Monokuma rồi đúng không? Cậu đến đây\n"
-"để xem ông ta định nói gì à?"
+"Cậu đã nghe thông báo của Monokuma rồi đúng\n"
+"không? Cậu đến đây để xem hắn ta định nói gì à?"
 
 #. お、俺は…
 msgctxt "0007 | YASUHIRO HAGAKURE"
 msgid "I...I..."
-msgstr "T-Tôi... Tôi..."
+msgstr "T-Tớ...Tớ..."
 
 #. もう行ってきた…
 #. だから…帰るトコだべ…
 msgctxt "0008 | YASUHIRO HAGAKURE"
 msgid "I just did, actually. I'm on my way out..."
-msgstr "Thực ra tôi vừa mới vào rồi. Tôi đang trên đường về đây..."
+msgstr "Thực ra tớ vừa mới vào rồi. Tớ đang trên đường về đây..."
 
 #. え、もう聞いたの！？
 #. モノクマのヒントってなんだったの？
 msgctxt "0009 | MAKOTO NAEGI"
 msgid "You already talked to him? What'd he say!?"
-msgstr "Cậu đã nói chuyện với ông ta rồi á? Ông ta nói gì vậy!?"
+msgstr "Cậu đã nói chuyện với hắn ta rồi á? Hắn ta nói gì vậy!?"
 
 #. ………………
 msgctxt "0010 | YASUHIRO HAGAKURE"
@@ -71,7 +71,7 @@ msgstr "..."
 #. わ、悪いけど…俺は…！
 msgctxt "0011 | YASUHIRO HAGAKURE"
 msgid "Listen, sorry, b-but I...!"
-msgstr "Nghe này, xin lỗi nhé, n-nhưng tôi...!"
+msgstr "Nghe này, xin lỗi nhé, n-nhưng tớ...!"
 
 #. これで失礼すんべ！！
 msgctxt "0012 | YASUHIRO HAGAKURE"
@@ -92,8 +92,8 @@ msgid ""
 "like a frightened animal.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Cố ngăn cậu ấy lại cũng chẳng ích gì. Cậu ấy bỏ chạy\n"
-"như một con thú hoảng sợ.\n"
+"<CLT 4>Cố ngăn cậu ấy lại cũng chẳng ích gì. Cậu ấy bỏ\n"
+"chạy như một con thú hoảng sợ.\n"
 "<CLT>"
 
 #. は、葉隠…クン…？
@@ -108,9 +108,7 @@ msgctxt "0016 | MAKOTO NAEGI"
 msgid ""
 "<CLT 4>It was like he was trying to avoid me...\n"
 "<CLT>"
-msgstr ""
-"<CLT 4>Cứ như thể cậu ấy đang cố tránh mặt tôi vậy...\n"
-"<CLT>"
+msgstr "<CLT 4>Cứ như thể cậu ấy đang cố tránh mặt mình vậy...<CLT>"
 
 #. <CLT 4>葉隠クンには、<CLT><CLT 3>ロッカールームのノートの件<CLT><CLT 4>も
 #. 確認しておきたかったのに…
@@ -121,14 +119,15 @@ msgid ""
 "found in the locker<CLT><CLT 4>...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi đã hy vọng có thể nói chuyện với cậu ấy về <CLT><CLT 3>cuốn vở tôi\n"
-"tìm thấy trong tủ đồ<CLT><CLT 4>...\n"
-"<CLT>"
+"<CLT 4>Mình đã hy vọng có thể nói chuyện với cậu ấy về\n"
+"<CLT><CLT 3>cuốn vở tìm thấy trong tủ đồ<CLT><CLT 4>...<CLT>"
 
 #. やっぱり…何か隠し事が…？
 msgctxt "0018 | MAKOTO NAEGI"
 msgid "Has he been hiding something this whole time?"
-msgstr "Chẳng lẽ cậu ấy đã giấu giếm chuyện gì suốt bấy lâu nay sao?"
+msgstr ""
+"Chẳng lẽ cậu ấy đã giấu giếm chuyện gì suốt bấy\n"
+"lâu nay sao?"
 
 #. <CLT 4>とにかく、今は体育館に向かおう。
 #. <CLT>
@@ -136,9 +135,7 @@ msgctxt "0019 | MAKOTO NAEGI"
 msgid ""
 "<CLT 4>Anyway, for now I'd better get to the gym...\n"
 "<CLT>"
-msgstr ""
-"<CLT 4>Dù sao thì, trước mắt tôi nên đến nhà thi đấu đã...\n"
-"<CLT>"
+msgstr "<CLT 4>Dù sao thì, trước mắt mình nên đến phòng thể chất đã...<CLT>"
 
 #. <CLT 4>監視カメラなんかより…
 #. とにかく、今は体育館に向かおう！
@@ -149,9 +146,8 @@ msgid ""
 "than some damn surveillance camera...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Lúc này tôi lo chuyện đến nhà thi đấu hơn là\n"
-"cái camera giám sát chết tiệt nào đó...\n"
-"<CLT>"
+"<CLT 4>Lúc này mình lo chuyện đến phòng thể chất hơn là cái\n"
+"camera giám sát chết tiệt nào đó...<CLT>"
 
 #. <CLT 4>とにかく、今は体育館に向かおう。
 #. <CLT>
@@ -159,9 +155,7 @@ msgctxt "0021 | MAKOTO NAEGI"
 msgid ""
 "<CLT 4>Anyway, for now I'd better get to the gym...\n"
 "<CLT>"
-msgstr ""
-"<CLT 4>Dù sao thì, trước mắt tôi nên đến nhà thi đấu đã...\n"
-"<CLT>"
+msgstr "<CLT 4>Dù sao thì, trước mắt mình nên đến phòng thể chất đã...<CLT>"
 
 #. <CLT 4>葉隠クンの様子は気になるけど…
 #. 今は体育館に向かおう。
@@ -172,6 +166,6 @@ msgid ""
 "I need to get to the gym.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi lo lắng về thái độ của Hiro, nhưng... ngay bây giờ\n"
-"tôi cần phải đến nhà thi đấu.\n"
+"<CLT 4>Mình lo lắng về thái độ của Hiro, nhưng...ngay bây giờ\n"
+"mình cần phải đến phòng thể chất.\n"
 "<CLT>"

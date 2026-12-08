@@ -2,7 +2,7 @@
   "version": 3,
   "rules": [
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "",
       "scope": "",
       "find": "Genocide Jack;Genocider Jack;Genocide Jill",
@@ -178,10 +178,10 @@
       "notes": ""
     },
     {
-      "enabled": false,
+      "enabled": true,
       "speaker": "MONOKUMA",
       "scope": "",
-      "find": "Ngươi;ngươi",
+      "find": "Mi;mi",
       "replace": "Cậu;cậu",
       "whole_word": false,
       "case_sensitive": true,
@@ -233,11 +233,22 @@
       "notes": "Asahina voice"
     },
     {
+      "enabled": false,
+      "speaker": "",
+      "scope": "",
+      "find": "Bố;bố;... ;Ông;ông",
+      "replace": "Cha;cha;...;Hắn;hắn",
+      "whole_word": true,
+      "case_sensitive": true,
+      "stop_after": false,
+      "notes": ""
+    },
+    {
       "enabled": true,
       "speaker": "",
       "scope": "",
-      "find": "Bố;bố",
-      "replace": "Cha;cha",
+      "find": "Thầy;thầy",
+      "replace": "Mình;mình",
       "whole_word": false,
       "case_sensitive": true,
       "stop_after": false,

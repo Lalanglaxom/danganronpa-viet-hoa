@@ -24,7 +24,9 @@ msgstr "..."
 #. あのさ、ちょっと話を聞きたいんだけど…
 msgctxt "0003 | MAKOTO NAEGI"
 msgid "Listen, do you think we could talk?"
-msgstr "Nghe này, cậu có nghĩ chúng ta có thể nói chuyện một chút không?"
+msgstr ""
+"Nghe này, cậu có nghĩ chúng ta có thể nói chuyện\n"
+"một chút không?"
 
 #. ………………
 msgctxt "0004 | BYAKUYA TOGAMI"
@@ -39,14 +41,14 @@ msgstr "Byakuya...?"
 #. 今は、お前に話す事など何もない。
 msgctxt "0006 | BYAKUYA TOGAMI"
 msgid "I have nothing to talk to you about."
-msgstr "Ta chẳng có gì để nói với ngươi cả."
+msgstr "Tôi chẳng có gì để nói với cậu cả."
 
 #. 馴れ馴れしく話しかけるな…
 msgctxt "0007 | BYAKUYA TOGAMI"
 msgid "Don't talk to me as if we're friends."
 msgstr ""
-"Đừng có nói chuyện với tôi như thể chúng ta là bạn \n"
-"bè thế."
+"Đừng có nói chuyện với tôi như thể chúng ta là\n"
+"bạn bè thế."
 
 #. あ、十神クン！　待ってよ！！
 msgctxt "0008 | MAKOTO NAEGI"
@@ -61,7 +63,8 @@ msgid ""
 "<CLT 4>But of course he didn't. He just walked away.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nhưng tất nhiên là cậu ta không đợi. Cậu ta chỉ bước đi thẳng.\n"
+"<CLT 4>Nhưng tất nhiên là cậu ta không đợi. Cậu ta chỉ\n"
+"bước đi thẳng.\n"
 "<CLT>"
 
 #. どう…して…？
@@ -77,7 +80,7 @@ msgstr "Tại sao cậu ta lại hành xử như vậy chứ?"
 #. ボクを…避けるみたいな態度で…？
 msgctxt "0012 | MAKOTO NAEGI"
 msgid "Like he was purposely trying to avoid me..."
-msgstr "Như thể cậu ta đang cố tình tránh mặt tôi vậy..."
+msgstr "Như thể cậu ta đang cố tình tránh mặt mình vậy... "
 
 #. <CLT 4>監視カメラ…
 #. こんな物に構ってる場合じゃない！！
@@ -88,8 +91,8 @@ msgid ""
 "surveillance camera...!\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi không có thời gian để lãng phí nhìn chằm chằm vào cái\n"
-"camera giám sát ngớ ngẩn này...!\n"
+"<CLT 4>Mình không có thời gian để lãng phí nhìn chằm chằm vào\n"
+"cái camera giám sát ngớ ngẩn này...!\n"
 "<CLT>"
 
 #. <CLT 4>これがすべて、未解決事件の捜査報告書か…
@@ -100,8 +103,8 @@ msgid ""
 "different cold cases.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Đây là một đống báo cáo điều tra liên quan đến những\n"
-"vụ án chưa có lời giải khác nhau.\n"
+"<CLT 4>Đây là một đống báo cáo điều tra liên quan đến\n"
+"những vụ án chưa có lời giải khác nhau.\n"
 "<CLT>"
 
 #. <CLT 4>でも、今は気にする事じゃない…
@@ -111,8 +114,8 @@ msgid ""
 "<CLT 4>But I don't have time to think about this right now...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nhưng lúc này tôi không có thời gian để nghĩ về chuyện này...\n"
-"<CLT>"
+"<CLT 4>Nhưng lúc này mình không có thời gian để nghĩ về\n"
+"chuyện này... <CLT>"
 
 #. <CLT 4>“真の支配者層”についての資料…
 #. 一般人が触れてはいけない世界の真実…
@@ -123,8 +126,8 @@ msgid ""
 "the kind of truth a commoner shouldn't go near...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Đây là tài liệu về \"hội đồng bí mật\" hé lộ loại sự thật mà\n"
-"một người bình thường không nên đụng vào...\n"
+"<CLT 4>Đây là tài liệu về \"hội đồng bí mật\" hé lộ loại sự thật mà một\n"
+"người bình thường không nên đụng vào...\n"
 "<CLT>"
 
 #. <CLT 4>でも、今は気にする事じゃない…
@@ -134,8 +137,8 @@ msgid ""
 "<CLT 4>But I don't have time to think about this right now...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nhưng lúc này tôi không có thời gian để nghĩ về chuyện này...\n"
-"<CLT>"
+"<CLT 4>Nhưng lúc này mình không có thời gian để nghĩ về\n"
+"chuyện này... <CLT>"
 
 #. ………………
 msgctxt "0018 | MAKOTO NAEGI"
@@ -149,8 +152,8 @@ msgid ""
 "I have better things to do right now than sort through\n"
 "a bunch of old files."
 msgstr ""
-"Lúc này tôi có nhiều việc quan trọng hơn phải làm thay vì lục lọi\n"
-"một đống hồ sơ cũ."
+"Lúc này mình có nhiều việc quan trọng hơn phải làm\n"
+"thay vì lục lọi một đống hồ sơ cũ."
 
 #. <CLT 4>電気スタンドだけど…
 #. こんな物を気にしている場合じゃないな…
@@ -161,9 +164,8 @@ msgid ""
 "right now...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi không thể tưởng tượng nổi cái đèn bàn này có gì quan trọng\n"
-"vào lúc này...\n"
-"<CLT>"
+"<CLT 4>Mình không thể tưởng tượng nổi cái đèn bàn này có\n"
+"gì quan trọng vào lúc này... <CLT>"
 
 #. <CLT 4>木箱の中身は…空のままだ。
 #. <CLT>
