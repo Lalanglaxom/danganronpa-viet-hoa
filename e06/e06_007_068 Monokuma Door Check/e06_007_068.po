@@ -28,14 +28,12 @@ msgctxt "0003 | AOI ASAHINA"
 msgid ""
 "Yeah. I can't help but wonder about that Monokuma\n"
 "door..."
-msgstr ""
-"Ừ. Tớ cứ thấy tò mò về cánh cửa Monokuma\n"
-"kia mãi..."
+msgstr "Ừ. Tui cứ thấy tò mò về cánh cửa Monokuma kia mãi..."
 
 #. 私ね、思ったんだ。
 msgctxt "0004 | AOI ASAHINA"
 msgid "So I figured..."
-msgstr "Nên tớ nghĩ..."
+msgstr "Nên tui nghĩ..."
 
 #. 学園内のロックが解除されたなら、
 #. あそこにも入れるはずだって！
@@ -44,13 +42,13 @@ msgid ""
 "...if all the doors in school had been unlocked, that\n"
 "one should be open too, right!?"
 msgstr ""
-"...nếu tất cả các cánh cửa trong trường đều đã được mở khóa, thì cánh cửa\n"
-"đó cũng phải mở rồi, đúng không!?"
+"...nếu tất cả các cánh cửa trong trường đều đã được mở\n"
+"khóa, thì cánh cửa đó cũng phải mở rồi, đúng không!?"
 
 #. でもね…１人じゃ不安で開けられなかったんだよ…
 msgctxt "0006 | AOI ASAHINA"
 msgid "Although...I couldn't bring myself to open it."
-msgstr "Mặc dù... tớ không đủ can đảm để mở nó."
+msgstr "Mặc dù... tui không đủ can đảm để mở nó."
 
 #. だって、爆発とかしたら困るでしょ！？
 #. だから苗木が開けてよ！
@@ -71,9 +69,8 @@ msgid ""
 "like she was okay with *me* getting blown up...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi chắc chắn cậu ấy không có ý đó, nhưng nghe cậu ấy nói cứ như\n"
-"thể cậu ấy thấy ổn nếu *tôi* bị nổ tung vậy...\n"
-"<CLT>"
+"<CLT 4>Mình chắc chắn cậu ấy không có ý đó, nhưng nghe cậu ấy nói cứ\n"
+"như thể cậu ấy thấy ổn nếu *mình* bị nổ tung vậy...<CLT>"
 
 #. <CLT 4>さっきの音…
 #. ボクの考えが当たってるとすると…
@@ -83,7 +80,8 @@ msgid ""
 "<CLT 4>Did I just hear what I think I heard...?\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi vừa nghe thấy đúng thứ mình nghĩ vừa nghe không...?\n"
+"<CLT 4>Có phải mình vừa nghe thấy thứ mình nghĩ mình\n"
+"vừa nghe không...?\n"
 "<CLT>"
 
 #. ………………
@@ -121,7 +119,7 @@ msgid ""
 "<CLT>"
 msgstr ""
 "<CLT 4>Có lẽ cậu ấy không có ý như vậy, nhưng... cậu ấy không\n"
-"quan tâm chuyện gì sẽ xảy ra với tôi sao?\n"
+"quan tâm chuyện gì sẽ xảy ra với mình sao?\n"
 "<CLT>"
 
 #. お、おい…お前…！
@@ -132,12 +130,12 @@ msgstr "N-Này!"
 #. ガオーッ！！
 msgctxt "0016 | MONOKUMA"
 msgid "Graar!"
-msgstr "Grrrào!"
+msgstr "Grrrà!"
 
 #. ガオーッ！　ドーナツよこせーッ！！
 msgctxt "0017 | MONOKUMA"
 msgid "Groooar! Gimme all yer donuts!"
-msgstr "Grrrào! Đưa hết bánh donut đây!"
+msgstr "Grrrà! Đưa hết bánh donut đây!"
 
 #. ………………
 msgctxt "0018 | MAKOTO NAEGI"
@@ -162,24 +160,28 @@ msgid ""
 "Anyway, what is this? Some kinda remote-control camera\n"
 "kinda setup?"
 msgstr ""
-"Mà thôi, cái này là gì thế? Một kiểu thiết bị gắn camera\n"
-"điều khiển từ xa à?"
+"Mà thôi, cái này là gì thế? Một kiểu thiết bị\n"
+"gắn camera điều khiển từ xa à?"
 
 #. わからないで…操ってるの…？
 msgctxt "0022 | MAKOTO NAEGI"
 msgid "You don't even know what you're controlling...?"
-msgstr "Cậu thậm chí còn không biết mình đang điều khiển cái gì sao...?"
+msgstr ""
+"Cậu thậm chí còn không biết mình đang điều khiển\n"
+"cái gì sao...?"
 
 #. いやぁ、こっちから何を操ってるのか見えなくて…
 msgctxt "0023 | MONOKUMA"
 msgid "Well I mean, I can't really see anything from in here."
-msgstr "Thì ý tớ là, tớ chẳng nhìn thấy gì từ bên trong này cả."
+msgstr ""
+"Thì ý tui là, tui chẳng nhìn thấy gì từ bên\n"
+"trong này cả."
 
 #. あ、なんか発見！！
 #. “自爆”ってボタンがあるよ！
 msgctxt "0024 | MONOKUMA"
 msgid "Ah, guess what I found! A self-destruct button!"
-msgstr "À, đoán xem tớ tìm thấy gì này! Một nút tự hủy!"
+msgstr "À, đoán xem tui tìm thấy gì này! Một nút tự hủy!"
 
 #. 朝日奈さんッ！　絶対に押しちゃダメだよ！
 msgctxt "0025 | MAKOTO NAEGI"
@@ -189,7 +191,7 @@ msgstr "Dù cậu làm gì đi nữa, đừng có bấm nó!"
 #. うーん、残念！！
 msgctxt "0026 | MONOKUMA"
 msgid "Aww maaaan!"
-msgstr "Ôi trờiiiiii!"
+msgstr "Aww chán thế!"
 
 #. …押す気だったの？
 msgctxt "0027 | MAKOTO NAEGI"
@@ -203,7 +205,7 @@ msgid ""
 "<CLT 4>A-Anyway...I guess that settles it.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>D-Dù sao thì... tôi đoán mọi chuyện đã rõ ràng rồi.\n"
+"<CLT 4>D-Dù sao thì... mình đoán mọi chuyện đã rõ ràng rồi.\n"
 "<CLT>"
 
 #. <CLT 4>隣のモノクマ模様の部屋…
@@ -226,7 +228,7 @@ msgid ""
 "<CLT 4>A-Anyway...I guess that settles it.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>D-Dù sao thì... tôi đoán mọi chuyện đã rõ ràng rồi.\n"
+"<CLT 4>D-Dù sao thì... mình đoán mọi chuyện đã rõ ràng rồi.\n"
 "<CLT>"
 
 #. <CLT 4>あのモノクマ模様の部屋…
@@ -251,7 +253,7 @@ msgid ""
 "this right now.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Camera giám sát... Tôi không cần phải bận tâm về\n"
+"<CLT 4>Camera giám sát... Mình không cần phải bận tâm về\n"
 "cái này lúc này.\n"
 "<CLT>"
 
@@ -270,12 +272,12 @@ msgstr ""
 #. ボクらを監視していたんだな…
 msgctxt "0034 | MAKOTO NAEGI"
 msgid "The mastermind has been watching us on these..."
-msgstr "Kẻ chủ mưu đã theo dõi chúng tôi qua những thứ này..."
+msgstr "Kẻ chủ mưu đã theo dõi chúng ta qua những thứ này..."
 
 #. …じゃあ、開けてみるよ？
 msgctxt "0035 | MAKOTO NAEGI"
 msgid "Okay, so...I guess I'll open it."
-msgstr "Được rồi, vậy... tôi đoán mình sẽ mở nó."
+msgstr "Được rồi, vậy... tớ đoán tớ sẽ mở nó."
 
 #. あ、待って！　避難するから！
 #. 爆発したら大変だし！
@@ -284,8 +286,8 @@ msgid ""
 "Ah, wait! Lemme take cover first! I don't wanna get\n"
 "exploded!"
 msgstr ""
-"Á, đợi đã! Để tớ tìm chỗ nấp trước đã! Tớ không muốn bị\n"
-"nổ tung đâu!"
+"Á, đợi đã! Để tui tìm chỗ nấp trước đã! Tui không\n"
+"muốn bị nổ tung đâu!"
 
 #. <CLT 4>そう言いながら、朝日奈さんは全速力で、
 #. 机の下へと滑り込んでいった。
@@ -296,8 +298,8 @@ msgid ""
 "it.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Hina chạy vội đến một cái bàn gần đó và trốn xuống\n"
-"dưới gầm.\n"
+"<CLT 4>Hina chạy vội đến một cái bàn gần đó và trốn\n"
+"xuống dưới gầm.\n"
 "<CLT>"
 
 #. いいよー！　開けてー！！
@@ -334,8 +336,8 @@ msgid ""
 "much easier than I expected.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Tôi dồn hết sức vào, nhưng cánh cửa lại mở ra\n"
-"dễ dàng hơn tôi tưởng rất nhiều.\n"
+"<CLT 4>Mình dồn hết sức vào, nhưng cánh cửa lại mở ra dễ\n"
+"dàng hơn mình tưởng rất nhiều.\n"
 "<CLT>"
 
 #. <CLT 4>モノクマに…話しかけてみよう…
@@ -344,9 +346,7 @@ msgctxt "0043 | MAKOTO NAEGI"
 msgid ""
 "<CLT 4>Maybe I should try and talk to Monokuma...\n"
 "<CLT>"
-msgstr ""
-"<CLT 4>Có lẽ tôi nên thử nói chuyện với Monokuma...\n"
-"<CLT>"
+msgstr "<CLT 4>Có lẽ mình nên thử nói chuyện với Monokuma... <CLT>"
 
 #. モニターとは違う…
 #. 放送を受信してるテレビだ…
@@ -355,8 +355,8 @@ msgid ""
 "It's not like the other monitors. It's a normal TV,\n"
 "set up to receive the live broadcast..."
 msgstr ""
-"Nó không giống những màn hình khác. Đó là một chiếc TV bình thường,\n"
-"được thiết lập để thu sóng phát trực tiếp..."
+"Nó không giống những màn hình khác. Đó là một chiếc TV bình\n"
+"thường, được thiết lập để thu sóng phát trực tiếp..."
 
 #. <CLT 4>この<CLT><CLT 3>“コロシアイ学園生活”<CLT><CLT 4>が…
 #. 完全生中継により全国ネットで放送中だなんて…
@@ -367,8 +367,8 @@ msgid ""
 "live across the world...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Rõ ràng \"<CLT><CLT 3>trò chơi chém giết<CLT><CLT 4>\" này đang được phát sóng\n"
-"trực tiếp trên toàn thế giới...\n"
+"<CLT 4>Rõ ràng \"<CLT><CLT 3>trò chơi chém giết<CLT><CLT 4>\" này đang được phát\n"
+"sóng trực tiếp trên toàn thế giới...\n"
 "<CLT>"
 
 #. <CLT 4>今は考えないようにしよう。
@@ -428,9 +428,8 @@ msgid ""
 "broadcast of the killing game myself...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Dù tôi đang trực tiếp trải qua nó, có lẽ chính tôi cũng đã xem\n"
-"buổi phát sóng của trò chơi chém giết này...\n"
-"<CLT>"
+"<CLT 4>Dù mình đang trực tiếp trải qua nó, có lẽ chính mình cũng đã xem\n"
+"buổi phát sóng của trò chơi chém giết này...<CLT>"
 
 #. 苗木！
 #. そっちは廊下に出るドアだよ！
@@ -444,6 +443,4 @@ msgctxt "0052 | MAKOTO NAEGI"
 msgid ""
 "<CLT 4>There's no point in me leaving now...\n"
 "<CLT>"
-msgstr ""
-"<CLT 4>Giờ tôi rời đi cũng chẳng ích gì...\n"
-"<CLT>"
+msgstr "<CLT 4>Giờ mình rời đi cũng chẳng ích gì... <CLT>"
