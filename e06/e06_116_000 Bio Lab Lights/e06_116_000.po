@@ -18,8 +18,8 @@ msgid ""
 "The inconsistency Kyoko's talking about is...<CLT 3>the\n"
 "lights<CLT>!"
 msgstr ""
-"Điểm mâu thuẫn mà Kyoko đang nói tới chính là... <CLT 3>những\n"
-"ngọn đèn<CLT>!"
+"Điểm mâu thuẫn mà Kyoko đang nói tới chính là...\n"
+"<CLT 3>những cái đèn<CLT>!"
 
 #. ぎくぅっ！！
 msgctxt "0002 | JUNKO ENOSHIMA (REAL)"
@@ -33,14 +33,16 @@ msgid ""
 "Wh-What are you talking about? What about the\n"
 "lights...?"
 msgstr ""
-"N-Ngươi đang nói cái quái gì vậy? Những ngọn đèn thì\n"
-"làm sao chứ...?"
+"N-Ngươi đang nói cái quái gì vậy? Những cái đèn\n"
+"thì làm sao chứ...?"
 
 #. さっきも言ったけど、あの生物室には、
 #. 死体安置所としての役割があったんだ。
 msgctxt "0004 | MAKOTO NAEGI"
 msgid "Like I said before, the bio lab also acts as a morgue."
-msgstr "Như tôi đã nói trước đó, phòng sinh học cũng đóng vai trò như một nhà xác."
+msgstr ""
+"Như ta đã nói trước đó, phòng sinh học cũng đóng\n"
+"vai trò như một nhà xác."
 
 #. あの部屋に設置されてた<CLT 3>冷蔵庫<CLT>…
 msgctxt "0005 | MAKOTO NAEGI"
@@ -48,8 +50,8 @@ msgid ""
 "And as part of that, a giant <CLT 3>refrigerator<CLT> was\n"
 "installed in there."
 msgstr ""
-"Và để phục vụ cho việc đó, một chiếc <CLT 3>tủ lạnh<CLT> khổng lồ đã được\n"
-"lắp đặt ở bên trong."
+"Và để phục vụ cho việc đó, một chiếc <CLT 3>tủ lạnh<CLT>\n"
+"khổng lồ đã được lắp đặt ở bên trong."
 
 #. あの中に、犠牲になったみんなが保存されてるんだ。
 msgctxt "0006 | MAKOTO NAEGI"
@@ -63,8 +65,8 @@ msgid ""
 "And it was set up so that when a slot had a body in\n"
 "it, a <CLT 3>blue light would turn on<CLT>."
 msgstr ""
-"Và nó được thiết lập sao cho khi một ngăn có thi thể bên trong,\n"
-"một <CLT 3>ngọn đèn xanh sẽ bật sáng<CLT>."
+"Và nó được thiết lập sao cho khi một ngăn có thi\n"
+"thể bên trong, một <CLT 3>cái đèn xanh sẽ bật sáng<CLT>."
 
 #. つまり、青いランプが点灯している冷蔵庫には、
 #. 死体が入っているという事か。
@@ -73,8 +75,8 @@ msgid ""
 "In other words, if the blue light is on, that means\n"
 "there's a body in that slot."
 msgstr ""
-"Nói cách khác, nếu đèn xanh sáng, điều đó có nghĩa là\n"
-"có một thi thể bên trong ngăn đó."
+"Nói cách khác, nếu đèn xanh sáng, điều đó có\n"
+"nghĩa là có một thi thể bên trong ngăn đó."
 
 #. だけど、生物室で点灯していたランプの数は、
 #. 戦刃むくろの死体が入れられてる冷蔵庫も含めて…
@@ -83,8 +85,8 @@ msgid ""
 "But I counted up the number of blue lights that were\n"
 "on, including the one Mukuro was in..."
 msgstr ""
-"Nhưng tôi đã đếm số lượng đèn xanh đang\n"
-"bật sáng, bao gồm cả ngăn chứa thi thể của Mukuro..."
+"Nhưng ta đã đếm số lượng đèn xanh đang bật sáng, bao\n"
+"gồm cả ngăn chứa thi thể của Mukuro..."
 
 #. …全部で<CLT 3>９個<CLT>だけだったんだ。
 msgctxt "0010 | MAKOTO NAEGI"
@@ -98,18 +100,18 @@ msgid ""
 "Why does that matter? You gotta give me the bite-size\n"
 "version here, man!"
 msgstr ""
-"Thì sao chứ? Cậu phải giải thích kiểu ngắn gọn dễ hiểu\n"
-"cho tôi nghe mới được!"
+"Thì sao chứ? Cậu phải giải thích phiên bản ngắn\n"
+"gọn thì tớ nghe mới được!"
 
 #. １０個
 msgctxt "0012 | CHOICE/RE:ACT"
 msgid "Ten lights"
-msgstr "Mười ngọn đèn"
+msgstr "Mười cái đèn"
 
 #. ６個
 msgctxt "0013 | CHOICE/RE:ACT"
 msgid "Six lights"
-msgstr "Sáu ngọn đèn"
+msgstr "Sáu cái đèn"
 
 #. 実は死体が入っている冷蔵庫が
 #. 点灯してるんじゃなくて…
@@ -118,8 +120,8 @@ msgid ""
 "You see, any slot that has a body in it doesn't light\n"
 "up."
 msgstr ""
-"Các cậu thấy đấy, bất kỳ ngăn nào có thi thể bên trong thì đèn sẽ không\n"
-"sáng."
+"Các cậu thấy đấy, bất kỳ ngăn nào có thi thể bên\n"
+"trong thì đèn sẽ không sáng."
 
 #. 死体が入っていない冷蔵庫だけが
 #. 点灯しているんだ…！
@@ -128,8 +130,8 @@ msgid ""
 "Only the lights on slots without bodies in them come\n"
 "on!"
 msgstr ""
-"Chỉ những ngọn đèn ở các ngăn không có thi thể mới\n"
-"bật sáng thôi!"
+"Chỉ những cái đèn ở các ngăn không có thi thể\n"
+"mới bật sáng thôi!"
 
 #. つまり…生き残っているボクたち６人分の冷蔵庫が
 #. 点灯していないといけないんだ…！
@@ -138,8 +140,8 @@ msgid ""
 "In other words, only the slots for us six who are\n"
 "still alive should be on...!"
 msgstr ""
-"Nói cách khác, chỉ có các ngăn dành cho sáu người chúng ta còn\n"
-"sống sót mới phải bật đèn...!"
+"Nói cách khác, chỉ có các ngăn dành cho sáu người\n"
+"chúng ta còn sống sót mới phải bật đèn...!"
 
 #. 遺体を入れただけで、
 #. 青いランプが点灯し、自動装置が作動する…
@@ -148,8 +150,8 @@ msgid ""
 "Actually, as soon as you put a body in a slot, the\n"
 "blue light comes on, telling you the system is active."
 msgstr ""
-"Thực tế là, ngay khi bạn đặt một thi thể vào ngăn, ngọn\n"
-"đèn xanh sẽ bật sáng, báo hiệu hệ thống đang hoạt động."
+"Thực tế là, ngay khi đặt một thi thể vào ngăn, cái đèn xanh\n"
+"sẽ bật sáng, báo hiệu hệ thống đang hoạt động."
 
 #. 私が見た取扱説明書には、
 #. はっきりと書いてあったけど…？
@@ -164,7 +166,7 @@ msgstr ""
 #. そういえば…そうだったかも…
 msgctxt "0019 | MAKOTO NAEGI"
 msgid "Well...yeah, I did."
-msgstr "À thì... ừ, tôi có đọc."
+msgstr "À thì... ừ, tớ có đọc."
 
 #. <CLT 4>みんなのボクに対する印象が、
 #. 悪くなったみたいだ…
@@ -182,7 +184,7 @@ msgstr ""
 #. ８個
 msgctxt "0021 | CHOICE/RE:ACT"
 msgid "Eight lights"
-msgstr "Tám ngọn đèn"
+msgstr "Tám cái đèn"
 
 #. ８…！？
 #. はッ、そういう事か…！！
@@ -197,8 +199,8 @@ msgid ""
 "I've heard that eight is an unlucky number in the\n"
 "West. So I say nine's better!"
 msgstr ""
-"Tôi nghe nói số tám là con số xui xẻo ở phương\n"
-"Tây. Nên tôi thấy số chín đẹp hơn!"
+"Tớ nghe nói số tám là con số xui xẻo ở phương\n"
+"Tây. Nên tớ thấy số chín đẹp hơn!"
 
 #. そ、それなら、
 #. そもそも…なんで８個だったのよ…？
@@ -224,7 +226,7 @@ msgstr ""
 #. こりゃうっかりだべ…！！
 msgctxt "0027 | YASUHIRO HAGAKURE"
 msgid "Maybe I was thinking of—!"
-msgstr "Chắc là tôi đang nghĩ tới—!"
+msgstr "Chắc là tớ đang nghĩ tới—!"
 
 #. ハチだけに…うっかり八兵衛…
 #. なんて言うんじゃないでしょうね…？
@@ -233,13 +235,13 @@ msgid ""
 "An o-octopus? Don't tell *that's* why you th-thought\n"
 "of eight..."
 msgstr ""
-"M-Mực tám chân à? Đừng nói với tôi *đó* là lý do anh n-nghĩ\n"
-"tới số tám nhé..."
+"M-Mực tám chân à? Đừng nói với tôi *đó* là lý do\n"
+"cậu n-nghĩ tới số tám nhé... "
 
 #. お見通しッ！？
 msgctxt "0029 | YASUHIRO HAGAKURE"
 msgid "How'd you know!? I'm just hungry, man!"
-msgstr "Sao cô biết hay vậy!? Chỉ là tôi đang đói bụng thôi mà!"
+msgstr "Sao cậu biết hay vậy!? Chỉ là tớ đang đói bụng thôi mà!"
 
 #. <CLT 4>空気が淀んでしまったみたいだ…
 #. <CLT>
@@ -267,7 +269,7 @@ msgstr ""
 #. あーあ、うぷぷ…
 msgctxt "0032 | JUNKO ENOSHIMA (REAL)"
 msgid "Ahh, puhuhu..."
-msgstr "Àà, puhuhu..."
+msgstr "À, puhuhu..."
 
 #. 即答出来る自信がないなら、
 #. 発言しないでもらいたいよ！
@@ -276,8 +278,8 @@ msgid ""
 "If you're not confident enough to follow up, then\n"
 "don't open your mouth in the first place!"
 msgstr ""
-"Nếu ngươi không đủ tự tin để giải thích tiếp, thì\n"
-"ngay từ đầu đừng có mở miệng ra!"
+"Nếu ngươi không đủ tự tin để giải thích tiếp,\n"
+"thì ngay từ đầu đừng có mở miệng ra!"
 
 #. <CLT 4>この前確認したんだから間違いない…！
 #. 死んだ人とランプの数が合わないことに間違いない…！
@@ -288,8 +290,8 @@ msgid ""
 "number of bodies and lights don't match!\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Mình đã kiểm tra rồi, nên không còn nghi ngờ gì nữa về việc\n"
-"số lượng thi thể và số đèn không khớp nhau!\n"
+"<CLT 4>Mình đã kiểm tra rồi, nên không còn nghi ngờ gì nữa về việc số\n"
+"lượng thi thể và số đèn không khớp nhau!\n"
 "<CLT>"
 
 #. <CLT 4>みんなのボクに対する印象が、
@@ -314,6 +316,5 @@ msgid ""
 "that should be on is...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Chín ngọn đèn là vô lý. Số ngọn đèn\n"
-"lẽ ra phải sáng là...\n"
+"<CLT 4>Chín cái đèn là vô lý. Số cái đèn lẽ ra phải sáng là...\n"
 "<CLT>"

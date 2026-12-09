@@ -18,8 +18,8 @@ msgid ""
 "No, the body we found in the garden was <CLT 3>Mukuro<CLT>,\n"
 "that's one thing we can be sure of."
 msgstr ""
-"Không, cái xác chúng ta tìm thấy trong vườn thực vật chính là <CLT 3>Mukuro<CLT>,\n"
-"đó là một điều mà chúng ta có thể chắc chắn."
+"Không, cái xác chúng ta tìm thấy trong vườn thực vật chính là\n"
+"<CLT 3>Mukuro<CLT>, đó là một điều mà chúng ta có thể chắc chắn."
 
 #. だって、あの<CLT 3>死体の特徴<CLT>は、
 #. 戦刃むくろのプロフィールとも一致してたんだ。
@@ -28,8 +28,8 @@ msgid ""
 "The body's <CLT 3>appearance and measurements<CLT> are\n"
 "consistent with her records."
 msgstr ""
-"<CLT 3>Ngoại hình và số đo<CLT> của thi thể đều\n"
-"trùng khớp với hồ sơ của cô ấy."
+"<CLT 3>Ngoại hình và số đo<CLT> của thi thể đều trùng khớp\n"
+"với hồ sơ của cô ấy."
 
 #. …そうだよね、霧切さん？
 msgctxt "0003 | MAKOTO NAEGI"
@@ -43,8 +43,8 @@ msgid ""
 "She was 5 foot 6 inches tall and weighed 97 pounds.\n"
 "Her vitals were 31-21-32."
 msgstr ""
-"Cô ấy cao 5 foot 6 inch và nặng 97 pound.\n"
-"Số đo ba vòng là 31-21-32."
+"Cô ấy cao 1 mét 70 và nặng 44 ký. Số đo\n"
+"ba vòng là 79-56-81."
 
 #. …すべて、あの死体と一致していたわね。
 msgctxt "0005 | KYOUKO KIRIGIRI"
@@ -52,8 +52,8 @@ msgid ""
 "Everything in her profile is consistent with that\n"
 "corpse."
 msgstr ""
-"Mọi thông tin trong hồ sơ của cô ấy đều trùng khớp với thi thể\n"
-"đó."
+"Mọi thông tin trong hồ sơ của cô ấy đều trùng\n"
+"khớp với thi thể đó."
 
 #. それに、フェンリルのタトゥーの件もあるし…
 #. やっぱり、あの死体は戦刃むくろだったんだよ。
@@ -72,8 +72,8 @@ msgid ""
 "B-But...if Mukuro's not the mastermind, then...who's\n"
 "actually still alive...?"
 msgstr ""
-"Nh-Nhưng... nếu Mukuro không phải là kẻ chủ mưu, vậy thì... ai mới là\n"
-"kẻ thực sự vẫn còn sống chứ...?"
+"Nh-Nhưng... nếu Mukuro không phải là kẻ chủ mưu, vậy\n"
+"thì... ai mới là kẻ thực sự vẫn còn sống chứ...?"
 
 #. <CLT 4>死んだと見せかけているけど、
 #. 本当は生きている人物…
@@ -95,7 +95,8 @@ msgid ""
 "<CLT 4>There's only one person it could be...!\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Khả năng duy nhất còn lại... chỉ có thể là người đó thôi...!\n"
+"<CLT 4>Khả năng duy nhất còn lại... chỉ có thể là người\n"
+"đó thôi...!\n"
 "<CLT>"
 
 #. なに…？
@@ -107,7 +108,9 @@ msgstr "Cái gì...?"
 #. 白夜様になんて態度を！？
 msgctxt "0011 | TOUKO FUKAWA"
 msgid "H-H-H-How dare you!? Master is in no mood!"
-msgstr "N-N-N-Ngươi dám sao!? Cậu chủ đang không có tâm trạng đâu!"
+msgstr ""
+"C-C-C-Cậu dám sao!? Chủ Nhân đang không có tâm\n"
+"trạng đâu!"
 
 #. …黒幕は死んだと見せかけて、
 #. 本当は生きている人物だろう…
@@ -116,8 +119,8 @@ msgid ""
 "The mastermind is still alive, yes, but they also made\n"
 "it look like they'd *died*."
 msgstr ""
-"Kẻ chủ mưu vẫn còn sống, đúng thế, nhưng kẻ đó cũng đồng thời\n"
-"ngụy tạo như thể mình đã *chết*."
+"Kẻ chủ mưu vẫn còn sống, đúng thế, nhưng kẻ đó\n"
+"cũng đồng thời ngụy tạo như thể mình đã *chết*."
 
 #. 戯れもいい加減にしろ…
 msgctxt "0013 | BYAKUYA TOGAMI"
@@ -146,7 +149,9 @@ msgstr "Cái gì...?"
 #. 俺は…実は死んでたんだべか…？
 msgctxt "0016 | YASUHIRO HAGAKURE"
 msgid "W-W-W-W-Was I actually dead this whole time!?"
-msgstr "C-C-C-C-Chẳng lẽ suốt thời gian qua tôi thực sự đã chết rồi sao!?"
+msgstr ""
+"C-C-C-C-Chẳng lẽ suốt thời gian qua tớ thực sự\n"
+"đã chết rồi sao!?"
 
 #. そ、そうか…俺はついに肉という器を脱ぎ捨て、
 #. 人の更なる上位へと昇華したんだな…！
@@ -155,20 +160,22 @@ msgid ""
 "I see... I've finally cast off my fleshy vessel and\n"
 "sublimated to a higher plane!"
 msgstr ""
-"Tôi hiểu rồi... Cuối cùng tôi cũng đã trút bỏ lớp vỏ xác thịt và\n"
+"Tớ hiểu rồi... Cuối cùng tớ cũng đã trút bỏ lớp vỏ xác thịt và\n"
 "thăng hoa lên một cảnh giới cao hơn!"
 
 #. さあ、オメーら！
 #. 俺を崇めろ！　奉れ！　敬え！
 msgctxt "0018 | YASUHIRO HAGAKURE"
 msgid "Worship me! All of you! Worship me and bring me gifts!"
-msgstr "Tôn thờ ta đi! Tất cả các ngươi! Tôn thờ ta và dâng lễ vật lên đi!"
+msgstr ""
+"Tôn thờ ta đi! Tất cả các ngươi! Tôn thờ ta và\n"
+"dâng lễ vật lên đi!"
 
 #. 苗木君…
 #. 余計な事をしないで…
 msgctxt "0019 | KYOUKO KIRIGIRI"
 msgid "Makoto...please don't encourage him."
-msgstr "Makoto... làm ơn đừng có hùa theo cậu ta."
+msgstr "Makoto... làm ơn đừng có khuyến khích cậu ta."
 
 #. ご、ごめん…
 msgctxt "0020 | MAKOTO NAEGI"
@@ -206,8 +213,8 @@ msgid ""
 "I don't know what you're playing at, Makoto, but\n"
 "please take this seriously."
 msgstr ""
-"Tôi không biết cậu đang định giở trò gì, Makoto, nhưng\n"
-"làm ơn hãy nghiêm túc đi."
+"Tớ không biết cậu đang định làm trò gì, Makoto,\n"
+"nhưng làm ơn hãy nghiêm túc đi."
 
 #. ご、ごめん…
 msgctxt "0025 | MAKOTO NAEGI"
@@ -236,7 +243,9 @@ msgstr "Cái gìiiii!?"
 #. ちゃんと生きてるし！
 msgctxt "0028 | AOI ASAHINA"
 msgid "It's not me! I've been alive this whole time!"
-msgstr "Không phải tớ đâu nhé! Tớ vẫn sống sờ sờ ra đây suốt từ đầu đến giờ mà!"
+msgstr ""
+"Không phải tui đâu nhé! Tui vẫn sống sờ sờ ra đây\n"
+"suốt từ đầu đến giờ mà!"
 
 #. …黒幕は死んだと見せかけて、
 #. 本当は生きている人物よ。
@@ -251,7 +260,7 @@ msgstr ""
 #. それは、もう間違いないわ…
 msgctxt "0030 | KYOUKO KIRIGIRI"
 msgid "So I don't think there's any question..."
-msgstr "Nên tôi không nghĩ còn gì phải nghi ngờ nữa..."
+msgstr "Nên tớ không nghĩ còn gì phải nghi ngờ nữa... "
 
 #. <CLT 4>みんなのボクに対する印象が、
 #. 悪くなったみたいだ…
@@ -278,8 +287,8 @@ msgid ""
 "I know wh-what you're saying. Someone as ugly as\n"
 "m-me..."
 msgstr ""
-"Tôi biết c-cậu định nói gì mà. Một đứa xấu xí như\n"
-"t-tôi..."
+"Tôi biết c-cậu định nói gì mà. Một đứa xấu xí\n"
+"như t-tôi..."
 
 #. 生きていても死んでるみたいなものよね…
 #. アハハ、アハッ、ヒッ…アヒヒヒ…！
@@ -288,8 +297,8 @@ msgid ""
 "Even though I'm a-alive, I look like a corpse...\n"
 "Ahaha... Ahahihihueheho...!"
 msgstr ""
-"Dù có c-còn sống, trông tôi cũng chẳng khác gì cái xác chết...\n"
-"Ahaha... Ahahihihueheho...!"
+"Dù có c-còn sống, trông tôi cũng chẳng khác gì\n"
+"cái xác chết... Ahaha... Ahahihihueheho...!"
 
 #. 苗木、話をややこしくするな…
 #. お前は、すでにわかっているんだろう…？
@@ -298,8 +307,8 @@ msgid ""
 "Don't make things more complicated than they need to\n"
 "be. You already know that's wrong..."
 msgstr ""
-"Đừng làm mọi chuyện phức tạp hơn mức cần thiết nữa.\n"
-"Ngươi đã biết điều đó là sai rồi mà..."
+"Đừng làm mọi chuyện phức tạp hơn mức cần thiết\n"
+"nữa. Cậu đã biết điều đó là sai rồi mà..."
 
 #. <CLT 4>みんなのボクに対する印象が、
 #. 悪くなったみたいだ…
@@ -318,7 +327,9 @@ msgstr ""
 #. 本当にこの人でいいのか…？
 msgctxt "0037 | MAKOTO NAEGI"
 msgid "Wait, hold on... Am I really sure about this?"
-msgstr "Khoan đã, dừng lại chút... Mình có thực sự chắc chắn về điều này không?"
+msgstr ""
+"Khoan đã, dừng lại chút... Mình có thực sự chắc\n"
+"chắn về điều này không?"
 
 #. もう一度、よく考えてみよう…
 msgctxt "0038 | MAKOTO NAEGI"
@@ -350,8 +361,8 @@ msgid ""
 "We can't afford to waste time now. Hurry up and answer\n"
 "us..."
 msgstr ""
-"Chúng ta không có thời gian để lãng phí lúc này đâu. Mau lên và trả lời\n"
-"chúng tôi đi..."
+"Chúng ta không có thời gian để lãng phí lúc này\n"
+"đâu. Mau lên và trả lời chúng tôi đi..."
 
 #. <CLT 4>みんなのボクに対する印象が、
 #. 悪くなったみたいだ…
@@ -394,8 +405,8 @@ msgid ""
 "I admit, since Mukuro is undoubtedly dead, Junko does\n"
 "seem to be the only other explanation."
 msgstr ""
-"Ta thừa nhận, vì Mukuro chắc chắn đã chết, nên Junko\n"
-"có vẻ là lời giải thích duy nhất còn lại."
+"Tôi thừa nhận, vì Mukuro chắc chắn đã chết, nên\n"
+"Junko có vẻ là lời giải thích duy nhất còn lại."
 
 #. だが、江ノ島盾子は、
 #. 俺達の目の前で、槍に貫かれて死んだはず…
@@ -404,8 +415,8 @@ msgid ""
 "But we saw her get impaled. She died right before our\n"
 "very eyes..."
 msgstr ""
-"Nhưng chúng ta đã thấy ả bị đâm xuyên người. Ả đã chết ngay trước\n"
-"mắt chúng ta..."
+"Nhưng chúng ta đã thấy cô ta bị đâm xuyên người. Ả\n"
+"đã chết ngay trước mắt chúng ta..."
 
 #. 江ノ島盾子が生きているとなると、
 #. あの死は<CLT 3>“演技”<CLT>だったという事になるが…
@@ -414,14 +425,16 @@ msgid ""
 "If Junko were still alive, the death we saw would had\n"
 "to have been some kind of <CLT 3>charade<CLT>."
 msgstr ""
-"Nếu Junko vẫn còn sống, thì cái chết mà chúng ta thấy hẳn\n"
-"đã phải là một màn <CLT 3>kịch giả dối<CLT> nào đó."
+"Nếu Junko vẫn còn sống, thì cái chết mà chúng ta thấy\n"
+"hẳn đã phải là một màn <CLT 3>kịch giả dối<CLT> nào đó."
 
 #. 江ノ島盾子の死は、
 #. お前自身も確認していたはずだぞ？
 msgctxt "0050 | BYAKUYA TOGAMI"
 msgid "But you yourself confirmed she was dead, did you not?"
-msgstr "Nhưng chính ngươi cũng đã xác nhận rằng ả đã chết rồi, chẳng phải sao?"
+msgstr ""
+"Nhưng chính cậu cũng đã xác nhận rằng cô ta đã\n"
+"chết rồi, chẳng phải sao?"
 
 #. <CLT 4>そう言えば…
 #. あの時、ボクは…
@@ -487,14 +500,17 @@ msgid ""
 "<CLT 4>I did check, absolutely. And I can say for sure...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Mình đã kiểm tra rồi, chắc chắn là vậy. Và mình có thể khẳng định...\n"
+"<CLT 4>Mình đã kiểm tra rồi, chắc chắn là vậy. Và mình\n"
+"có thể khẳng định...\n"
 "<CLT>"
 
 #. 江ノ島さんは死んでいたんだ…
 #. 間違いなく…死んでいたんだ…
 msgctxt "0058 | MAKOTO NAEGI"
 msgid "She was dead. There's no question...Junko was dead."
-msgstr "Cô ấy đã chết. Không còn nghi ngờ gì nữa... Junko đã chết."
+msgstr ""
+"Cô ấy đã chết. Không còn nghi ngờ gì nữa...\n"
+"Junko đã chết."
 
 #. じゃあ…江ノ島ちゃんが生きてるって言うのは…？
 msgctxt "0059 | AOI ASAHINA"
@@ -511,9 +527,7 @@ msgctxt "0061 | TOUKO FUKAWA"
 msgid ""
 "Th-Then you're withdrawing your p-previous\n"
 "statement...!?"
-msgstr ""
-"V-Vậy là cậu rút lại lời n-nói trước đó của mình\n"
-"sao...!?"
+msgstr "V-Vậy là cậu rút lại lời n-nói trước đó của mình sao...!?"
 
 #. うぷ…うぷぷぷ…！
 msgctxt "0062 | JUNKO ENOSHIMA (REAL)"
@@ -527,13 +541,13 @@ msgid ""
 "I know you gave it your best shot, but too bad! I\n"
 "guess your conclusion was a dud!"
 msgstr ""
-"Ta biết ngươi đã cố gắng hết sức rồi, nhưng tiếc quá đi! Ta\n"
+"Ta biết ngươi đã cố gắng hết sức rồi, nhưng quá tệ! Ta\n"
 "đoán là suy luận của ngươi tịt ngòi rồi!"
 
 #. アーッハッハッハ！　残念でしたー！！
 msgctxt "0064 | JUNKO ENOSHIMA (REAL)"
 msgid "Ahahaha! Too bad, too bad!"
-msgstr "Ahahaha! Tiếc quá đi, tiếc quá đi mất!"
+msgstr "Ahahaha! Quá tệ, quá tệ!"
 
 #. まだ…そう決まった訳じゃないわよ。
 msgctxt "0065 | KYOUKO KIRIGIRI"
@@ -567,8 +581,8 @@ msgid ""
 "N-No, of course not! There's no way I'd give up that\n"
 "easy!"
 msgstr ""
-"K-Không, dĩ nhiên là chưa rồi! Làm sao mà mình bỏ cuộc dễ dàng\n"
-"như vậy được chứ!"
+"K-Không, dĩ nhiên là chưa rồi! Làm sao mà tớ\n"
+"bỏ cuộc dễ dàng như vậy được chứ!"
 
 #. 諦めないのは結構だが、
 #. この問題には、どう片を付けるつもりだ？
@@ -577,14 +591,16 @@ msgid ""
 "That's all well and good, but how do you intend to\n"
 "solve the problem standing in your way?"
 msgstr ""
-"Nghe thì hay đấy, nhưng ngươi định giải quyết\n"
-"vấn đề đang ngáng đường mình bằng cách nào?"
+"Nghe thì hay đấy, nhưng ngươi định giải quyết vấn đề\n"
+"đang ngáng đường mình bằng cách nào?"
 
 #. 江ノ島は間違いなく死んでいた。
 #. そして、戦刃むくろも間違いなく死んでいたとなると…
 msgctxt "0071 | BYAKUYA TOGAMI"
 msgid "Junko absolutely died. Mukuro absolutely died."
-msgstr "Junko chắc chắn đã chết. Mukuro cũng chắc chắn đã chết."
+msgstr ""
+"Junko chắc chắn đã chết. Mukuro cũng chắc chắn\n"
+"đã chết."
 
 #. つまり、どっちも死んでるって事だべ！？
 #. 生き残りなんていねーって話だべ！
@@ -593,8 +609,8 @@ msgid ""
 "Then both of them are dead, right!? There can't be any\n"
 "kind of survivor story!"
 msgstr ""
-"Vậy là cả hai người họ đều đã chết, đúng không!? Làm gì có chuyện\n"
-"sống sót nào ở đây được chứ!"
+"Vậy là cả hai người họ đều đã chết, đúng không!?\n"
+"Làm gì có chuyện sống sót nào ở đây được chứ!"
 
 #. だったら、逆に考えてみたらどうかしら？
 msgctxt "0073 | KYOUKO KIRIGIRI"
@@ -602,8 +618,8 @@ msgid ""
 "I think we need to look at this from the opposite\n"
 "direction."
 msgstr ""
-"Tôi nghĩ chúng ta cần nhìn nhận chuyện này theo chiều hướng\n"
-"ngược lại."
+"Ta nghĩ chúng ta cần nhìn nhận chuyện này theo\n"
+"chiều hướng ngược lại."
 
 #. え？　逆って？
 msgctxt "0074 | AOI ASAHINA"
@@ -617,8 +633,8 @@ msgid ""
 "Let's assume Junko is still alive. If so, how could\n"
 "she have survived?"
 msgstr ""
-"Hãy giả sử Junko vẫn còn sống. Nếu vậy, làm thế nào mà\n"
-"cô ta có thể sống sót được?"
+"Hãy giả sử Junko vẫn còn sống. Nếu vậy, làm thế\n"
+"nào mà cô ta có thể sống sót được?"
 
 #. <CLT 4>江ノ島盾子は…どうやって生き残ったのか…？
 #. <CLT>
@@ -638,7 +654,8 @@ msgid ""
 "<CLT 4>I checked her. She was dead, I'm sure of it.\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Mình đã kiểm tra cô ấy rồi. Cô ấy đã chết, mình chắc chắn là vậy.\n"
+"<CLT 4>Mình đã kiểm tra cô ấy rồi. Cô ấy đã chết, mình\n"
+"chắc chắn là vậy.\n"
 "<CLT>"
 
 #. <CLT 4>それでも、彼女が生きているとしたら…
@@ -648,5 +665,6 @@ msgid ""
 "<CLT 4>But still...if she *were* alive somehow...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nhưng mà... nếu bằng cách nào đó cô ấy *thực sự* còn sống...\n"
+"<CLT 4>Nhưng mà... nếu bằng cách nào đó cô ấy *thực sự*\n"
+"còn sống...\n"
 "<CLT>"

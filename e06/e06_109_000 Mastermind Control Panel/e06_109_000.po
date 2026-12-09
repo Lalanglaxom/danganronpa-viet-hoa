@@ -28,8 +28,8 @@ msgid ""
 "How do you kn-know? Did you find s-some evidence or\n"
 "something?"
 msgstr ""
-"Làm sao cậu b-biết? Cậu tìm thấy b-bằng chứng gì hay\n"
-"sao?"
+"Làm sao cậu b-biết? Cậu tìm thấy b-bằng chứng gì\n"
+"hay sao?"
 
 #. 情報処理室の奥に、
 #. <CLT 3>モノクマを操作する為のパネル<CLT>があったんだ。
@@ -38,8 +38,8 @@ msgid ""
 "In the back of the data center, I found a <CLT 3>panel\n"
 "that controls Monokuma<CLT>."
 msgstr ""
-"Ở phía sau phòng xử lý dữ liệu, tôi đã tìm thấy một <CLT 3>bảng điều khiển\n"
-"dùng để vận hành Monokuma<CLT>."
+"Ở phía sau trung tâm dữ liệu, tớ đã tìm thấy một <CLT 3>bảng\n"
+"điều khiển dùng để vận hành Monokuma<CLT>."
 
 #. 黒幕は、あの操作パネルで、
 #. モノクマを操ってたんだよ…
@@ -73,7 +73,7 @@ msgid ""
 "In which case, there also can be no doubt that the\n"
 "mastermind is one of us."
 msgstr ""
-"Trong trường hợp đó, cũng không thể nghi ngờ gì việc\n"
+"Trong trường hợp đó, cũng không nghi ngờ gì việc\n"
 "kẻ chủ mưu chính là một trong số chúng ta."
 
 #. え…？　なんで…？
@@ -88,13 +88,13 @@ msgid ""
 "Recall what Makoto told us <CLT 3>Monokuma said to him<CLT>\n"
 "earlier..."
 msgstr ""
-"Hãy nhớ lại những gì Makoto đã kể rằng <CLT 3>Monokuma đã nói với cậu ta<CLT>\n"
-"lúc trước..."
+"Hãy nhớ lại những gì Makoto đã kể về<CLT 3>Monokuma\n"
+"đã nói với cậu ta<CLT> lúc trước..."
 
 #. 確か、前にも言ったと思うクマ…
 msgctxt "0010 | MONOKUMA"
 msgid "I'm sure I told you this already, but..."
-msgstr "Ta chắc là mình đã nói chuyện này với các ngươi rồi, nhưng..."
+msgstr "Ta chắc chắn mình đã nói với các ngươi điều này rồi, nhưng..."
 
 #. この<CLT 3>“コロシアイ学園生活”<CLT>の参加者は、
 #. 全部で１６人の高校生だけだって…
@@ -103,8 +103,8 @@ msgid ""
 "...this <CLT 3>killing game<CLT> began with sixteen\n"
 "participants, all of them high school students."
 msgstr ""
-"...<CLT 3>trò chơi giết chóc<CLT> này bắt đầu với mười sáu\n"
-"người tham gia, tất cả đều là học sinh cao trung."
+"...<CLT 3>trò chơi giết chóc<CLT> này bắt đầu với mười sáu người\n"
+"tham gia, tất cả đều là học sinh trung học."
 
 #. ちなみに、コロシアイ学園生活が始まった後、
 #. 希望ヶ峰学園に生きたまま足を踏み入れた人間も…
@@ -113,13 +113,13 @@ msgid ""
 "And the only people to take a single step in Hope's\n"
 "Peak since the killing game began..."
 msgstr ""
-"Và những người duy nhất đặt chân vào Học viện Đỉnh Cao\n"
-"Hy Vọng kể từ khi trò chơi giết chóc bắt đầu..."
+"Và những người duy nhất từng đặt chân vào Đỉnh Hy Vọng\n"
+"kể từ khi trò chơi chém giết bắt đầu..."
 
 #. その１６人だけだったクマ。
 msgctxt "0013 | MONOKUMA"
 msgid "...are those sixteen students."
-msgstr "...chỉ có mười sáu học sinh đó mà thôi."
+msgstr "...chỉ là mười sáu học sinh đó thôi."
 
 #. つまり、黒幕がこの学園の中にいるなら、
 #. その<CLT 3>１６人の誰か<CLT>だとしか考えられないはずだ。
@@ -135,7 +135,9 @@ msgstr ""
 #. その中で…今も生き残ってるのって…
 msgctxt "0015 | TOUKO FUKAWA"
 msgid "But...how'd they m-manage to survive all of this?"
-msgstr "Nhưng... làm sao hắn x-xoay xở để sống sót qua tất cả chuyện này được?"
+msgstr ""
+"Nhưng... làm sao hắn x-xoay xở để sống sót qua\n"
+"tất cả chuyện này được?"
 
 #. 俺らだけ…？
 msgctxt "0016 | YASUHIRO HAGAKURE"
@@ -145,12 +147,12 @@ msgstr "Vậy chỉ có bọn mình ở đây thôi sao...?"
 #. お、俺は違うぞ！　黒幕じゃねーかんな！
 msgctxt "0017 | YASUHIRO HAGAKURE"
 msgid "I-It's not me! I'm not the mastermind!"
-msgstr "K-Không phải tôi đâu! Tôi không phải kẻ chủ mưu!"
+msgstr "K-Không phải tớ đâu! Tớ không phải kẻ chủ mưu!"
 
 #. 私だって違うよっ！！
 msgctxt "0018 | AOI ASAHINA"
 msgid "Well it's not me!"
-msgstr "Cũng không phải tớ đâu nhé!"
+msgstr "Cũng không phải tui đâu nhé!"
 
 #. あ、怪しいのは苗木よッ！！
 msgctxt "0019 | TOUKO FUKAWA"
@@ -160,7 +162,7 @@ msgstr "T-Tôi nghi ngờ M-Makoto!"
 #. ど、どうしてボクが！？
 msgctxt "0020 | MAKOTO NAEGI"
 msgid "What!? Why me!?"
-msgstr "Gì cơ!? Tại sao lại là tôi!?"
+msgstr "Gì cơ!? Tại sao lại là tớ!?"
 
 #. だ、だって…おかしいじゃない…！
 #. あんただけが…処刑を免れてるなんて…ッ！
@@ -179,7 +181,7 @@ msgid ""
 "Oh, I get it! The only way he coulda survived is if he\n"
 "was actually the mastermind himself, right!?"
 msgstr ""
-"Ồ, tôi hiểu rồi! Cách duy nhất để cậu ta sống sót là do cậu ta\n"
+"Ồ, tớ hiểu rồi! Cách duy nhất để cậu ta sống sót là do cậu ta\n"
 "chính là kẻ chủ mưu, đúng không!?"
 
 #. しまった！　バレた！？
@@ -191,12 +193,14 @@ msgstr "Ối dồi ôi! Bị bắt bài rồi!"
 #. お前…何言ってんだよッ！！
 msgctxt "0024 | MAKOTO NAEGI"
 msgid "W-Wait, what are you trying to say!?"
-msgstr "K-Khoan đã, ngươi đang định nói cái gì thế!?"
+msgstr "K-Khoan đã, mi đang định nói cái gì thế!?"
 
 #. 落ち着いて。慌てる必要はないわ…
 msgctxt "0025 | KYOUKO KIRIGIRI"
 msgid "Everyone, calm down. There's no reason to panic."
-msgstr "Mọi người, bình tĩnh nào. Không có lý do gì phải hoảng loạn cả."
+msgstr ""
+"Mọi người, bình tĩnh nào. Không có lý do gì phải\n"
+"hoảng loạn cả."
 
 #. 黒幕の正体なんて、すぐに明らかになるはずよ。
 #. 戦刃むくろ殺しの謎を解き明かせばね…
@@ -244,8 +248,8 @@ msgid ""
 "If you want something to talk about, I think there\n"
 "might be one thing..."
 msgstr ""
-"Nếu các cậu muốn có thứ để bàn, tôi nghĩ vẫn còn\n"
-"một chuyện đấy..."
+"Nếu các cậu muốn có thứ để bàn, tớ nghĩ vẫn còn\n"
+"một chuyện đấy... "
 
 #. まだハッキリしていない、
 #. 戦刃むくろの<CLT 3>致命傷<CLT>についてよ。
@@ -264,8 +268,8 @@ msgid ""
 "Huh? But...I thought we figured that out. She died\n"
 "when she <CLT 3>got hit in the back of the head<CLT>."
 msgstr ""
-"Hả? Nhưng... tớ tưởng chuyện đó rõ rồi chứ. Cô ấy chết\n"
-"khi bị <CLT 3>đánh vào sau gáy<CLT> mà."
+"Hả? Nhưng... tui tưởng chuyện đó rõ rồi chứ. Cô\n"
+"ấy chết khi bị <CLT 3>đánh vào sau gáy<CLT> mà."
 
 #. いいえ、あれは本当の致命傷じゃないわ。
 #. 本当の致命傷は他にあったはず…
@@ -274,8 +278,8 @@ msgid ""
 "No, that isn't actually what killed her. It was\n"
 "something entirely different."
 msgstr ""
-"Không, đó không phải thứ thực sự giết chết cô ấy. Đó là\n"
-"một thứ hoàn toàn khác."
+"Không, đó không phải thứ thực sự giết chết cô\n"
+"ấy. Đó là một thứ hoàn toàn khác."
 
 #. …そうよね、苗木君？
 msgctxt "0035 | KYOUKO KIRIGIRI"
@@ -342,7 +346,9 @@ msgstr "Không, vết dao đâm chỉ là ngụy trang thêm thôi."
 #. それを証明したのはあなた自身だったわよ。
 msgctxt "0043 | KYOUKO KIRIGIRI"
 msgid "You proved that yourself in the last class trial."
-msgstr "Chính cậu đã chứng minh điều đó ở phiên tòa lớp học trước rồi mà."
+msgstr ""
+"Chính cậu đã chứng minh điều đó ở lớp xét xử\n"
+"trước rồi mà."
 
 #. <CLT 4>そういえばそうだった…
 #. <CLT>
@@ -371,7 +377,9 @@ msgstr ""
 #. 答えられないの？
 msgctxt "0046 | KYOUKO KIRIGIRI"
 msgid "You can't tell us what the fatal injury was?"
-msgstr "Cậu không thể nói cho chúng tôi biết vết thương trí mạng đó là gì sao?"
+msgstr ""
+"Cậu không thể nói cho chúng tớ biết vết thương\n"
+"trí mạng đó là gì sao?"
 
 #. <CLT 4>本当の致命傷…
 #. それは、前回の学級裁判では無関係とされた傷…
@@ -382,8 +390,8 @@ msgid ""
 "didn't come up in the class trial...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nguyên nhân cái chết thực sự... Cô ấy còn những vết thương khác\n"
-"không được nhắc tới trong phiên tòa trước...\n"
+"<CLT 4>Nguyên nhân cái chết thực sự... Cô ấy còn những vết thương\n"
+"khác không được nhắc tới trong phiên tòa trước...\n"
 "<CLT>"
 
 #. <CLT 4>…ダメだ。
@@ -450,8 +458,8 @@ msgid ""
 "It made it pretty clear. Those wounds were made *at\n"
 "least* a few days ago."
 msgstr ""
-"Trong đó ghi rõ ràng rồi còn gì. Những vết thương đó xuất hiện *ít\n"
-"nhất* là vài ngày trước rồi."
+"Trong đó ghi rõ ràng rồi còn gì. Những vết thương đó\n"
+"xuất hiện *ít nhất* là vài ngày trước rồi."
 
 #. つまり、あれは事件とは関係ねーはずだぞ！！
 msgctxt "0054 | YASUHIRO HAGAKURE"
@@ -465,8 +473,8 @@ msgid ""
 "Consider this—what if the murder itself took place at\n"
 "least a few days ago?"
 msgstr ""
-"Thử nghĩ thế này xem—nhỡ đâu chính vụ sát hại đó đã diễn ra từ\n"
-"ít nhất vài ngày trước thì sao?"
+"Thử nghĩ thế này xem—nhỡ đâu chính vụ sát hại đó đã\n"
+"diễn ra từ ít nhất vài ngày trước thì sao?"
 
 #. は…？
 msgctxt "0056 | YASUHIRO HAGAKURE"
@@ -505,8 +513,8 @@ msgid ""
 "Because...because she had all th-those wounds before\n"
 "she ever c-came here!"
 msgstr ""
-"Bởi vì... bởi vì cô ta đã có t-tất cả những vết thương đó từ trước\n"
-"khi đ-đến đây rồi!"
+"Bởi vì... bởi vì cô ta đã có t-tất cả những vết thương\n"
+"đó từ trước khi đ-đến đây rồi!"
 
 #. え？　どうして、そんな事がわかるの？
 msgctxt "0061 | AOI ASAHINA"
@@ -520,7 +528,7 @@ msgid ""
 "Isn't it o-obvious? She was the <CLT 3>Ultimate Soldier<CLT>,\n"
 "right? So that means...y-you know..."
 msgstr ""
-"Không phải quá r-rõ ràng sao? Cô ta là <CLT 3>Quân nhân Siêu cấp<CLT>,\n"
+"Không phải quá r-rõ ràng sao? Cô ta là <CLT 3>Siêu Học SInh Quân Nhân<CLT>,\n"
 "đúng không? Vậy có nghĩa là... c-cậu biết đấy..."
 
 #. それは違うわね。
@@ -535,8 +543,8 @@ msgid ""
 "Ahaha... She d-denied me... Hahahaha... Before I could\n"
 "even s-say anything..."
 msgstr ""
-"Ahaha... Cô ta p-phủ nhận tôi... Hahahaha... Thậm chí trước cả khi tôi\n"
-"kịp n-nói gì..."
+"Ahaha... Cô ta p-phủ nhận tôi... Hahahaha... Thậm chí\n"
+"trước cả khi tôi kịp n-nói gì..."
 
 #. アハハ……ハッ…ヒッ…アヒ…アヒヒヒ！
 #. やめ…ちょッ…本気でおかし…
@@ -545,8 +553,8 @@ msgid ""
 "Hahah...ha...ahe...hehehe...! Come on—I mean—you think\n"
 "I'm—?"
 msgstr ""
-"Hahah... ha... ahe... hehehe...! Thôi nào—ý tôi là—cô nghĩ\n"
-"tôi bị—?"
+"Hahah... ha... ahe... hehehe...! Thôi nào—ý tôi\n"
+"là—cô nghĩ tôi bị—?"
 
 #. …おかしくないわよッ！！
 #. せ、せめて聞いてから否定してよ…ッ！
@@ -555,8 +563,8 @@ msgid ""
 "I'm not weird, okay!? At least l-listen to what I have\n"
 "to say b-before you deny me!"
 msgstr ""
-"Tôi không có kỳ quặc, được chưa!? Ít nhất hãy n-nghe tôi nói gì\n"
-"t-trước khi phủ nhận tôi chứ!"
+"Tôi không có kỳ quặc, được chưa!? Ít nhất hãy n-nghe\n"
+"tôi nói gì t-trước khi phủ nhận tôi chứ!"
 
 #. <CLT 4>否定されるのが前提なら、
 #. 言わなきゃいいのに…
@@ -567,6 +575,6 @@ msgid ""
 "saying it in the first place?\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Nếu cậu chắc mẩm bọn mình sẽ phủ nhận cậu đến thế, thì ngay từ đầu\n"
-"nói ra làm gì cho mệt?\n"
+"<CLT 4>Nếu cậu chắc mẩm bọn mình sẽ phủ nhận cậu đến\n"
+"thế, thì ngay từ đầu nói ra làm gì cho mệt?\n"
 "<CLT>"

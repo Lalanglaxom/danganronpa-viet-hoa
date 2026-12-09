@@ -18,13 +18,13 @@ msgid ""
 "The video wasn't the only thing you tried to cover up.\n"
 "You did the same thing with this <CLT 3>group photo<CLT>!"
 msgstr ""
-"Đoạn băng đó không phải là thứ duy nhất ngươi cố che đậy.\n"
-"Ngươi cũng đã làm điều tương tự với <CLT 3>bức ảnh chụp chung<CLT> này!"
+"Đoạn băng đó không phải là thứ duy nhất ngươi cố che đậy. Ngươi\n"
+"cũng đã làm điều tương tự với <CLT 3>bức ảnh nhóm<CLT> này!"
 
 #. ド、ドキィイイッ！！
 msgctxt "0002 | JUNKO ENOSHIMA (REAL)"
 msgid "Uh—! Uh-ooooohh...!"
-msgstr "Hả—! Hả-ảaaaa...!"
+msgstr "Ư—! Ư-ôôôôôôh...!"
 
 #. さっき…みんなに配られた写真を見比べてる時に、
 #. 気が付いたんだ。
@@ -33,8 +33,8 @@ msgid ""
 "I noticed it just a little while ago, when we were all\n"
 "comparing the photos we'd gotten."
 msgstr ""
-"Tôi vừa mới nhận ra điều đó cách đây một lát, khi tất cả chúng tôi\n"
-"đang đối chiếu những bức ảnh mà mình nhận được."
+"Ta vừa mới nhận ra điều đó cách đây một lát, khi tất cả chúng ta\n"
+"đang đối chiếu những bức ảnh nhận được."
 
 #. これらの集合写真に共通して見られる、
 #. ある<CLT 3>不自然な点<CLT>に…
@@ -43,8 +43,8 @@ msgid ""
 "In all the photos, there's a certain similarity, an\n"
 "<CLT 3>unusual circumstance<CLT>."
 msgstr ""
-"Trong tất cả các bức ảnh, đều có một điểm chung nhất định, một\n"
-"<CLT 3>sự việc bất thường<CLT>."
+"Trong tất cả các bức ảnh, đều có một điểm chung\n"
+"nhất định, một <CLT 3>sự việc bất thường<CLT>."
 
 #. な、何が不自然だってのさ！？
 msgctxt "0005 | JUNKO ENOSHIMA (REAL)"
@@ -68,8 +68,8 @@ msgid ""
 "That really doesn't matter right now. Pull yourself\n"
 "together."
 msgstr ""
-"Chuyện đó thực sự không quan trọng lúc này đâu. Cậu hãy\n"
-"bình tĩnh lại đi."
+"Chuyện đó thực sự không quan trọng lúc này đâu.\n"
+"Cậu hãy bình tĩnh lại đi."
 
 #. <CLT 4>確かに、しっかりしなくちゃ…
 #. <CLT>
@@ -116,12 +116,14 @@ msgstr "Khuôn mặt của Mukuro"
 #. でも、そうじゃなかった…？
 msgctxt "0013 | AOI ASAHINA"
 msgid "Wait, so who we thought was Junko...wasn't?"
-msgstr "Khoan đã, vậy người mà bọn mình tưởng là Junko... lại không phải sao?"
+msgstr ""
+"Khoan đã, vậy người mà bọn mình tưởng là\n"
+"Junko... lại không phải sao?"
 
 #. なんだかもう、訳がわかんないよ…
 msgctxt "0014 | AOI ASAHINA"
 msgid "I'm so confused..."
-msgstr "Tớ rối trí quá đi mất..."
+msgstr "Tui rối quá đi mất... "
 
 #. <CLT 4>今の朝日奈さんの発言って…
 #. <CLT>
@@ -142,8 +144,8 @@ msgid ""
 "people really looks like...\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Ngay cả đến bây giờ, bọn mình vẫn không thực sự biết một trong hai\n"
-"người đó trông thật sự như thế nào...\n"
+"<CLT 4>Ngay cả đến bây giờ, bọn mình vẫn không thực sự biết\n"
+"một trong hai người đó trông thật sự như thế nào...\n"
 "<CLT>"
 
 #. <CLT 4>みんなのボクに対する印象が、
@@ -188,8 +190,8 @@ msgid ""
 "someone who's not here...!\n"
 "<CLT>"
 msgstr ""
-"<CLT 4>Không phải là hù dọa đâu! Trong tất cả những bức ảnh này, có\n"
-"một người không hề xuất hiện ở đây...!\n"
+"<CLT 4>Không phải là hù dọa đâu! Trong tất cả những bức ảnh\n"
+"này, có một người không hề xuất hiện ở đây...!\n"
 "<CLT>"
 
 #. <CLT 4>みんなのボクに対する印象が、
@@ -241,7 +243,7 @@ msgid ""
 "<CLT 3>you can't see her face<CLT>."
 msgstr ""
 "Điểm chung duy nhất của mọi bức ảnh chính là\n"
-"<CLT 3>bạn không thể nhìn thấy mặt cô ấy<CLT>."
+"<CLT 3>không thể nhìn thấy mặt cô ấy<CLT>."
 
 #. １枚も写ってないなんて、
 #. こんなの、どう考えても不自然過ぎる…
@@ -250,8 +252,8 @@ msgid ""
 "It's hard to believe her face would just happen to be\n"
 "hidden in every single picture, don't you think?"
 msgstr ""
-"Thật khó mà tin rằng mặt cô ấy lại tình cờ bị\n"
-"che khuất trong mọi bức ảnh như vậy, chẳng phải sao?"
+"Thật khó mà tin rằng mặt cô ấy lại tình cờ bị che khuất\n"
+"trong mọi bức ảnh như vậy, chẳng phải sao?"
 
 #. それに、この写真には戦刃むくろが写ってる…
 msgctxt "0029 | MAKOTO NAEGI"
@@ -259,8 +261,8 @@ msgid ""
 "And on top of that, in this photo you can see that\n"
 "Mukuro is clearly visible."
 msgstr ""
-"Và trên hết, trong bức ảnh này có thể thấy rõ ràng rằng\n"
-"Mukuro đang hiện diện ở đó."
+"Và trên hết, trong bức ảnh này có thể thấy rõ\n"
+"ràng rằng Mukuro đang hiện diện ở đó."
 
 #. つまり、この時、
 #. ２人はまだ<CLT 3>入れ替わってなかった<CLT>んだ。
@@ -269,8 +271,8 @@ msgid ""
 "So in other words, at that point, the two of them\n"
 "<CLT 3>hadn't switched yet<CLT>."
 msgstr ""
-"Vậy nói cách khác, tại thời điểm đó, hai người họ\n"
-"<CLT 3>vẫn chưa hề tráo đổi cho nhau<CLT>."
+"Vậy nói cách khác, tại thời điểm đó, hai người\n"
+"họ <CLT 3>vẫn chưa hề tráo đổi cho nhau<CLT>."
 
 #. だとすると、ここで顔を隠している江ノ島盾子は、
 #. 間違いなく<CLT 3>本物<CLT>だったはず…
@@ -279,8 +281,8 @@ msgid ""
 "With all that in mind, there's no doubt that the girl\n"
 "whose face is hidden here is the <CLT 3>real Junko<CLT>."
 msgstr ""
-"Xét tất cả những điều đó, không còn nghi ngờ gì nữa rằng cô gái\n"
-"bị che mặt ở đây chính là <CLT 3>Junko thật sự<CLT>."
+"Xét tất cả những điều đó, không còn nghi ngờ gì nữa\n"
+"rằng cô gái bị che mặt ở đây chính là <CLT 3>Junko thật sự<CLT>."
 
 #. だからこそ、お前は江ノ島盾子の顔が写ってない写真を
 #. 選んで渡す必要があったんだ。
@@ -289,8 +291,8 @@ msgid ""
 "Which is why you had to have pictures that didn't show\n"
 "her face."
 msgstr ""
-"Đó là lý do tại sao ngươi buộc phải dùng những bức ảnh không để lộ\n"
-"khuôn mặt của cô ta."
+"Đó là lý do tại sao mi buộc phải dùng những\n"
+"bức ảnh không để lộ khuôn mặt của cô ta."
 
 #. ここで江ノ島盾子の顔が見えていたら、
 #. ボク達にバレてしまうからだ…
@@ -299,8 +301,8 @@ msgid ""
 "Because if we could have seen her face, then it would\n"
 "have clearly revealed..."
 msgstr ""
-"Bởi vì nếu chúng tôi có thể nhìn thấy mặt cô ta, thì điều đó sẽ\n"
-"vạch trần rõ ràng rằng..."
+"Bởi vì nếu chúng ta có thể nhìn thấy mặt cô ta,\n"
+"thì điều đó sẽ vạch trần rõ ràng rằng..."
 
 #. この集合写真に写っている江ノ島盾子が、
 #. ボク達の知っている江ノ島盾子じゃないって事がだ！
@@ -309,8 +311,8 @@ msgid ""
 "...that the Junko in the pictures wasn't the Junko\n"
 "that we knew!"
 msgstr ""
-"...Junko trong những bức ảnh này không phải là Junko\n"
-"mà chúng tôi từng biết!"
+"...Junko trong những bức ảnh này không phải là\n"
+"Junko mà chúng ta từng biết!"
 
 #. …ざなどぅ！
 msgctxt "0035 | JUNKO ENOSHIMA (REAL)"
@@ -320,7 +322,7 @@ msgstr "Xanadu!"
 #. すべて…苗木君の言った通りのはずよ…
 msgctxt "0036 | KYOUKO KIRIGIRI"
 msgid "I believe everything Makoto said is true."
-msgstr "Tôi tin mọi điều Makoto vừa nói đều là sự thật."
+msgstr "Ta tin mọi điều Makoto vừa nói đều là sự thật."
 
 #. …江ノ島盾子と戦刃むくろは、
 #. 私達と会う前から入れ替わっていたのよ。
@@ -329,8 +331,8 @@ msgid ""
 "Junko and Mukuro switched places before we met either\n"
 "of them."
 msgstr ""
-"Junko và Mukuro đã tráo đổi vị trí trước khi chúng ta gặp mặt\n"
-"bất kỳ ai trong hai người họ."
+"Junko và Mukuro đã tráo đổi vị trí trước khi chúng ta\n"
+"gặp mặt bất kỳ ai trong hai người họ."
 
 #. そして、入れ替わった戦刃むくろを殺す事で、
 #. 自分が死んだと見せかけた、<CLT 3>本物の江ノ島盾子<CLT>は…
@@ -339,8 +341,8 @@ msgid ""
 "So she killed Mukuro, who had taken her place, making\n"
 "it look like she'd died. And the <CLT 3>real Junko<CLT>..."
 msgstr ""
-"Vậy nên ả đã giết Mukuro, người đã thế chỗ cho ả, nhằm ngụy tạo\n"
-"như thể mình đã chết. Và <CLT 3>Junko thật sự<CLT>..."
+"Vậy nên ả đã giết Mukuro, người đã thế chỗ cho ả, nhằm\n"
+"ngụy tạo như thể mình đã chết. Và <CLT 3>Junko thật sự<CLT>..."
 
 #. 今も生きている…
 msgctxt "0039 | BYAKUYA TOGAMI"
@@ -353,8 +355,8 @@ msgid ""
 "And she's the one behind this whole murderous\n"
 "situation, this \"killing game\"..."
 msgstr ""
-"Và cô ta chính là kẻ đứng sau toàn bộ tình cảnh đẫm máu này,\n"
-"cái \"trò chơi giết chóc\" này..."
+"Và cô ta chính là kẻ đứng sau toàn bộ tình cảnh\n"
+"đẫm máu này, cái \"trò chơi giết chóc\" này..."
 
 #. <CLT 3>“超高校級の絶望”<CLT>と呼ばれる<CLT 3>黒幕の正体<CLT>なんだ！
 msgctxt "0041 | MAKOTO NAEGI"
@@ -362,13 +364,13 @@ msgid ""
 "She's the <CLT 3>true mastermind<CLT> and the <CLT 3>Ultimate\n"
 "Despair<CLT>!"
 msgstr ""
-"Cô ta chính là <CLT 3>kẻ chủ mưu thực sự<CLT> và là <CLT 3>Tuyệt Vọng\n"
-"Siêu Cấp<CLT>!"
+"Cô ta chính là <CLT 3>kẻ chủ mưu thực sự<CLT> và là <CLT 3>Siêu Học Sinh\n"
+"Tuyệt Vọng<CLT>!"
 
 #. …ふぁざなどぅ！！
 msgctxt "0042 | JUNKO ENOSHIMA (REAL)"
 msgid "Xanadu times two!"
-msgstr "Xanadu nhân đôi!!"
+msgstr "Xanadu nhân đôi!"
 
 #. …これで、黒幕の正体と、
 #. その犯行は明らかになったわね。
@@ -397,10 +399,10 @@ msgid ""
 "There's no more room for debate. You don't have\n"
 "anywhere left to run."
 msgstr ""
-"Không còn chỗ cho sự tranh cãi nữa đâu. Ngươi không còn\n"
+"Không còn chỗ cho sự tranh cãi nữa đâu. Mi không còn\n"
 "đường nào để chạy trốn nữa rồi."
 
 #. 最後に…ボクがそれを証明してみせる！！
 msgctxt "0047 | MAKOTO NAEGI"
 msgid "I'll prove everything...right now!"
-msgstr "Tôi sẽ chứng minh tất cả... ngay bây giờ!"
+msgstr "Ta sẽ chứng minh tất cả... ngay bây giờ!"
