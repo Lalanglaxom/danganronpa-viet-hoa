@@ -243,7 +243,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--no-overwrite", action="store_true", help=argparse.SUPPRESS)
     p.set_defaults(func=cmd_backup)
 
-    p = sub.add_parser("sync", help="sync PO files from source folder to target folder by filename")
+    p = sub.add_parser("sync", help="sync files of any type from source folder to target folder by filename")
     p.add_argument("source")
     p.add_argument("target")
     p.set_defaults(func=cmd_sync)

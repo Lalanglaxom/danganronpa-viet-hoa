@@ -1409,7 +1409,7 @@ class ToolkitGUI(QMainWindow):
             "Run Translation": "Run Gemini translation on selected PO files.",
             "Open Chrome": "Open Chrome with remote debugging for Gemini Web.",
             "Repack": "Sync selected Working folders, repack DRAT LIN/PAK files, update Script, rebuild WAD, and deploy it to the Game Folder.",
-            "Sync by Filename": "Sync PO files by matching filename from source to target.",
+            "Sync by Filename": "Sync files of any type by matching filename from source to target.",
         }
         return tooltips.get(clean, clean or "Button")
 
@@ -8730,8 +8730,8 @@ class ToolkitGUI(QMainWindow):
                 target,
                 progress=lambda done, total, path: progresswrite(done, total, f"Sync {path.name}"),
             )
-            logwrite(f"Source PO files: {result.source_files}")
-            logwrite(f"Target PO files: {result.target_files}")
+            logwrite(f"Source files: {result.source_files}")
+            logwrite(f"Target files: {result.target_files}")
             logwrite(f"Files copied: {result.copied}", "good" if result.copied else "warn")
             logwrite(f"Identical files skipped: {result.skipped_identical}")
             if result.duplicate_source_names:
@@ -8813,6 +8813,7 @@ class ToolkitGUI(QMainWindow):
                     target_index=target_index,
                     target_file_count=target_file_count,
                     collect_target_without_source=False,
+                    po_only=True,
                 )
                 total_synced += result.copied
                 total_identical += result.skipped_identical

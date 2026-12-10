@@ -41,6 +41,15 @@ def index_po_files_by_name(
     return {name: tuple(paths) for name, paths in buckets.items()}, count
 
 
+def _iter_files(path: Path):
+    """Yield regular files recursively, without following directory symlinks."""
+    for current, _dirnames, filenames in os.walk(path):
+        for filename in filenames:
+            file_path = Path(current) / filename
+            if file_path.is_file() and not file_path.is_symlink():
+                yield file_path
+
+
 def make_backups(
     path: str | Path,
     overwrite: bool = False,
@@ -130,6 +139,7 @@ def sync_by_filename_report(
     target_index: Mapping[str, Sequence[Path]] | None = None,
     target_file_count: int | None = None,
     collect_target_without_source: bool = True,
+    po_only: bool = False,
 ) -> SyncByFilenameResult:
     source_folder = Path(source_folder)
     target_folder = Path(target_folder)
@@ -142,11 +152,27 @@ def sync_by_filename_report(
         raise ValueError("source and target folders must be separate, not nested")
 
     result = SyncByFilenameResult()
-    source_files = list(iter_po_files(source_folder))
+    source_files = list(iter_po_files(source_folder)) if po_only else list(_iter_files(source_folder))
     if target_index is None:
-        indexed_targets, indexed_count = index_po_files_by_name(target_folder, progress=progress)
+        if po_only:
+            indexed_targets, indexed_count = index_po_files_by_name(target_folder, progress=progress)
+        else:
+            target_buckets: dict[str, list[Path]] = {}
+            indexed_count = 0
+            for target_path in _iter_files(target_folder):
+                indexed_count += 1
+                target_buckets.setdefault(target_path.name.casefold(), []).append(target_path)
+                if progress is not None and (indexed_count == 1 or indexed_count % 250 == 0):
+                    progress(indexed_count, 0, target_path)
+            if progress is not None:
+                completed_count = indexed_count or 1
+                progress(completed_count, completed_count, target_folder)
+            indexed_targets = {name: tuple(paths) for name, paths in target_buckets.items()}
     else:
-        indexed_targets = target_index
+        indexed_targets = {
+            name.casefold(): tuple(paths)
+            for name, paths in target_index.items()
+        }
         indexed_count = (
             int(target_file_count)
             if target_file_count is not None
@@ -155,7 +181,8 @@ def sync_by_filename_report(
 
     source_name_counts: dict[str, int] = {}
     for source_path in source_files:
-        source_name_counts[source_path.name] = source_name_counts.get(source_path.name, 0) + 1
+        key = source_path.name.casefold()
+        source_name_counts[key] = source_name_counts.get(key, 0) + 1
     matched_target_count = sum(
         len(indexed_targets.get(name, ()))
         for name, count in source_name_counts.items()
@@ -172,18 +199,19 @@ def sync_by_filename_report(
     duplicate_sources: dict[str, list[Path]] = {}
     for p in source_files:
         result.source_files += 1
+        key = p.name.casefold()
         try:
-            if p.name in source_index:
-                duplicate_names.add(p.name)
+            if key in source_index:
+                duplicate_names.add(key)
                 # Ambiguous source filename: do not use either file.
-                first = source_index.pop(p.name, None)
-                bucket = duplicate_sources.setdefault(p.name, [])
+                first = source_index.pop(key, None)
+                bucket = duplicate_sources.setdefault(key, [])
                 if first is not None:
                     bucket.append(first)
                 bucket.append(p)
                 continue
-            if p.name not in duplicate_names:
-                source_index[p.name] = p
+            if key not in duplicate_names:
+                source_index[key] = p
         finally:
             completed += 1
             if progress is not None:

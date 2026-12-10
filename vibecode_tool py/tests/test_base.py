@@ -505,6 +505,29 @@ def test_sync_by_filename_reports_unmatched_and_copied_files():
         assert target_copy.read_text(encoding="utf-8") == source_copy.read_text(encoding="utf-8")
 
 
+def test_sync_by_filename_supports_nested_files_with_any_extension():
+    import tempfile
+    from dr_po_toolkit.backup import sync_by_filename_report
+
+    with tempfile.TemporaryDirectory() as tmp:
+        root = Path(tmp)
+        source = root / "source"
+        target = root / "target"
+        (source / "nested").mkdir(parents=True)
+        (target / "other").mkdir(parents=True)
+        source_file = source / "nested" / "texture.TGA"
+        target_file = target / "other" / "texture.tga"
+        source_file.write_bytes(b"translated image")
+        target_file.write_bytes(b"original image")
+
+        result = sync_by_filename_report(source, target)
+
+        assert result.source_files == 1
+        assert result.target_files == 1
+        assert result.copied_files == [(source_file, target_file)]
+        assert target_file.read_bytes() == source_file.read_bytes()
+
+
 def test_translation_suggestion_preserves_target_clt_wrapper_when_reference_is_plain():
     import tempfile
     from dr_po_toolkit.translafixer import TranslationSuggestionIndex
