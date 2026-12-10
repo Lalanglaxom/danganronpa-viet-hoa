@@ -844,7 +844,10 @@ def repack_all_formats(
                 final_output = _format_output_path(workspace, category_name, source_folder)
                 job_key = _format_job_key(workspace, category_name, source_folder)
                 previous = _job_cache(cache, job_key)
-                previous_files = previous.get("files") if isinstance(previous.get("files"), dict) else {}
+                cached_files = previous.get("files")
+                previous_files: Mapping[str, object] | None = (
+                    cached_files if isinstance(cached_files, dict) else None
+                )
                 salt = (
                     f"format-v2|{category_name}|profile={workspace.profile.name}|"
                     f"padding={workspace.profile.text_padding}|trim=1"
@@ -1133,7 +1136,10 @@ def repack_all_wads(
                 relative = folder.relative_to(source_root).as_posix()
                 job_key = f"wad:{relative.casefold()}"
                 previous = _job_cache(cache, job_key)
-                previous_files = previous.get("files") if isinstance(previous.get("files"), dict) else {}
+                cached_files = previous.get("files")
+                previous_files: Mapping[str, object] | None = (
+                    cached_files if isinstance(cached_files, dict) else None
+                )
                 file_pairs = _wad_file_pairs(folder, overrides)
                 fingerprint, source_records = _snapshot_file_pairs(
                     _wad_job_inputs(folder, file_pairs),
