@@ -1,7 +1,8 @@
 """Remove subfolders from folder 2 that are absent from folder 1.
 
 By default this script only previews the removals. Pass ``--apply`` to delete.
-Subfolders are compared by relative path; files are never deleted.
+Subfolders are compared by folder name anywhere in the reference tree; files
+are never deleted.
 """
 
 from __future__ import annotations
@@ -46,59 +47,38 @@ def validate_folders(folder1: Path, folder2: Path) -> tuple[Path, Path]:
 def prune_target(reference: Path, target: Path, apply: bool = False) -> list[Path]:
 	"""Find target subfolders absent from the reference, optionally deleting them.
 
-	Matching requires a real directory at the same relative path in the
-	reference. If every child subfolder of a matched directory is removed, that
-	directory is removed too. The target root itself is always preserved.
+	Only direct child directories of ``target`` are considered. A direct child
+	is retained when any real directory in the reference tree has the same name,
+	regardless of its relative path. The target root itself is always preserved.
 	"""
 	removed: list[Path] = []
 
-	def visit(reference_dir: Path, target_dir: Path, is_target_root: bool = False) -> bool:
+	reference_names: set[str] = set()
+	to_scan = [reference]
+	while to_scan:
+		reference_dir = to_scan.pop()
 		try:
-			reference_entries = {entry.name: entry for entry in reference_dir.iterdir()}
-			target_entries = sorted(
-				(entry for entry in target_dir.iterdir() if item_kind(entry) == "directory"),
-				key=lambda entry: entry.name.casefold(),
-			)
+			reference_entries = list(reference_dir.iterdir())
 		except OSError as exc:
-			raise OSError(f"Cannot read folder: {exc.filename or target_dir}: {exc.strerror}") from exc
+			raise OSError(f"Cannot read folder: {exc.filename or reference_dir}: {exc.strerror}") from exc
+		for entry in reference_entries:
+			if item_kind(entry) == "directory":
+				reference_names.add(entry.name.casefold())
+				to_scan.append(entry)
 
-		removed_children = 0
-		for target_entry in target_entries:
-			reference_entry = reference_entries.get(target_entry.name)
-			if reference_entry is None or item_kind(reference_entry) != "directory":
-				removed.append(target_entry)
-				if apply:
-					shutil.rmtree(target_entry)
-				removed_children += 1
-			else:
-				if visit(reference_entry, target_entry):
-					removed_children += 1
+	try:
+		target_entries = sorted(
+			(entry for entry in target.iterdir() if item_kind(entry) == "directory"),
+			key=lambda entry: entry.name.casefold(),
+		)
+	except OSError as exc:
+		raise OSError(f"Cannot read folder: {exc.filename or target}: {exc.strerror}") from exc
 
-		# Collapse a fully-pruned matched directory into one removal entry.
-		if not is_target_root and target_entries and removed_children == len(target_entries):
-			removed.append(target_dir)
+	for target_entry in target_entries:
+		if target_entry.name.casefold() not in reference_names:
+			removed.append(target_entry)
 			if apply:
-				shutil.rmtree(target_dir)
-			return True
-		return False
-
-	top_level_subfolders = [entry for entry in target.iterdir() if item_kind(entry) == "directory"]
-	visit(reference, target, is_target_root=True)
-
-	# Do not list descendants separately when their parent is already removed.
-	removed = [
-		path
-		for path in removed
-		if not any(other != path and other in path.parents for other in removed)
-	]
-
-	# Report the root folder as the group name when all of its subfolders go,
-	# while intentionally preserving the user-supplied target root itself.
-	if top_level_subfolders and all(
-		any(path == child or path in child.parents for path in removed)
-		for child in top_level_subfolders
-	):
-		return [target]
+				shutil.rmtree(target_entry)
 	return removed
 
 
@@ -127,12 +107,7 @@ def main() -> int:
 		return 0
 
 	action = "Deleted" if args.apply else "Would delete"
-	if removed == [target]:
-		print(f"{action} all subfolders under {target} (parent folder retained).")
-		if not args.apply:
-			print("Preview only. Add --apply to perform these deletions.")
-		return 0
-	print(f"{action} {len(removed)} subfolder{'s' if len(removed) != 1 else ''}:")
+	print(f"{action} {len(removed)} direct child folder{'s' if len(removed) != 1 else ''}:")
 	for path in removed:
 		print(f"  {path.relative_to(target)}")
 	if not args.apply:
