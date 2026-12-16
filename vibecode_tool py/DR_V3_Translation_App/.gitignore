@@ -1,0 +1,23 @@
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+
+# Common generated files
+.DS_Store
+Thumbs.db
+build/
+dist/
+coverage/
+
+# Python tooling (if selected later)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Node tooling (if selected later)
+node_modules/
