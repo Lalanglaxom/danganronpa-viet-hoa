@@ -1,0 +1,198 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "It looks like a Game Room..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But this is a school, right? Is it normal for\na school to have its own Game Room?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It certainly is strange..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can see roots in this room too...\nI don't think the game machines will work."
+  },
+  {
+    "Id": 4,
+    "Speaker": "???",
+    "Text": "Sheesh...what a strange place."
+  },
+  {
+    "Id": 5,
+    "Speaker": "???",
+    "Text": "When I heard we were trapped here, \nI didn't expect we'd have a Game Room."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Are we really trapped in here?\nThere must be an exit, right?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "???",
+    "Text": "Isn't that what you guys are walking \naround looking for?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "???",
+    "Text": "Then...figure it out yourself."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, o-okay..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "???",
+    "Text": "We may be trapped, but it's pretty \ncool here. Compared to prison anyway..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Prison...? What? But you're an <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> student,\naren't you?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "???",
+    "Text": "Hmph...that's an old story."
+  },
+  {
+    "Id": 13,
+    "Speaker": "???",
+    "Text": "Ryoma Hoshi, the man called the\n<CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltNORMAL>...no longer exists."
+  },
+  {
+    "Id": 14,
+    "Speaker": "???",
+    "Text": "I'm nothing more than his empty shell."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma Hoshi? R-Really?\nI've seen you in the newspaper..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The tennis prodigy who single-handedly\ntook down a mafia..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You took down a mafia by yourself!?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The papers said he shot them through the head\nwith his <CLT=cltSTRONG>tennis skills<CLT=cltNORMAL> and an iron ball."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What the hell!? Really!?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph, so you know that much already..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well? What do you think of the loser \nbefore you who used his talent to kill?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "B-But...why would you throw away your future\nlike that?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph, because I didn't need a <CLT=cltSTRONG>future<CLT=cltNORMAL> anymore..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "No...it's nothing. It's not like me \nto talk so much."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Anyway...I'm warning you. It's dangerous \nto just walk up to a killer like me."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As he said that, he turned his back to us."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Ryoma's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been\nupdated based on your experience with him."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "You should listen when people give \nyou warnings... I won't say it again."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That guy might be an <CLT=cltSTRONG>Ultimate<CLT=cltMIND> student, too.\nMaybe I should go talk to him..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That guy might be an <CLT=cltSTRONG>Ultimate<CLT=cltMIND> student, too.\nMaybe I should go talk to him..."
+  },
+  {
+    "Id": 32,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 33,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 34,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 35,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a monitor in the basement, too..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks like it's locked..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I wonder what's inside this room...\nI hope we can investigate it later."
+  }
+]

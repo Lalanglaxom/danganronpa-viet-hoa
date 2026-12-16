@@ -1,0 +1,93 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Is something bothering you, Kaede?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? No...\nWhy do you ask?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well...you came all the way back here..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ooh, so that's what you meant."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hm, your deductions are pretty sharp. No wonder\nthey call you the <CLT=cltSTRONG>Ultimate Detective<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, not really... I wouldn't call\nthis a deduction."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...There's no point staying here forever.\nWe should go somewhere else."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You're right. It sounds like there are other\nUltimate students. Let's go talk to them."
+  },
+  {
+    "Id": 8,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 9,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 10,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 11,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This blackboard is also an LCD screen.\nThat's something you don't see every day..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why are the school windows covered in\nbarbed wire?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We woke up inside of these lockers..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "Why were we put inside lockers?\nI don't understand..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This monitor is way too high-tech to be\nused in a school..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This blackboard is also an LCD screen.\nThat's something you don't see every day..."
+  }
+]

@@ -1,0 +1,33 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The toilets seem normal... But it's weird that\nthe plants are growing this thick..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This monitor is way too high-tech to be\nused in a school..."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even though it's a hallway, there sure are\na lot of plants growing around here..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And the air here is heavy..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oppressively heavy, as if forcing you\nto recall your fears, smothering you in anxiety..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But this is just a school...right?\nWhat kind of school makes you feel like this?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What's the matter?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I just...felt something in the pocket\nof my uniform. When I looked..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I found this inside.\nIt's some kind of...mini tablet computer?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, maybe I have one too!\nI knew my backpack felt heavier!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The word \"Monopad\" is written on it..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "When did this get in my backpack?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "My name was displayed when it booted up.\nLike a student handbook."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't know what it could be used for,\nbut I don't think we should throw it away."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's just...hold on to them for now."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, I agree."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Congratulations!\nYou can now use the <CLT=cltSTRONG>Monopad<CLT=cltSYSTEM>!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Press the <PAD=【□】> button to open the <CLT=cltSTRONG>Monopad<CLT=cltSYSTEM>.\nIt's got tons of game information in it."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Stuff like the <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> and <CLT=cltSTRONG>Map<CLT=cltSYSTEM>.\nBe sure to check it out!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>And if you've got a sharp eye,\nyou may have already noticed..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>By getting closer to your fellow students,\nyour <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> will be updated with content."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Since you are now acquaintances with \nMr. Saihara, his info has already been added."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>And I bet you've also already noticed you\ncan <CLT=cltSTRONG>level up<CLT=cltSYSTEM> by performing actions."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When you level up, your <CLT=cltSTRONG>skill slots<CLT=cltSYSTEM>\nincrease, so you can equip even more skills."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>There are a lot of skills, so view them\nin the <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM>!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you want skills, make friends!\nStrengthen your bonds!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Be sure to test out all the skills!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Also...there's one more important\nthing to tell you."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You can <CLT=cltSTRONG>save<CLT=cltSYSTEM> and <CLT=cltSTRONG>load<CLT=cltSYSTEM> the game\nfrom the handbook."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Make sure you save all\nthe important stuff."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Well then! Off you go!\nFind your classmates!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "???",
+    "Text": "Umm..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, you're an <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> student, right?\nCan we talk—"
+  },
+  {
+    "Id": 32,
+    "Speaker": "???",
+    "Text": "Ummmm..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hm? Did she not hear me?\nOkay, then..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Heeey! Hellooooo!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "???",
+    "Text": "Ummmmmm..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What? She still can't hear me?\nMaybe she's a really detailed mannequin?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...No, I don't think that's the case..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You never know.\nWe already saw a moving teddy bear."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I said that, I poked her cheek..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...and felt her skin squish beneath\nmy fingertip."
+  },
+  {
+    "Id": 41,
+    "Speaker": "???",
+    "Text": "Umm..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Poking her doesn't work either?\nThen...maybe she is just a doll."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But she looks so real!\nTry it, Shuichi! Poke, poke!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no thanks..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Just do it! It's so fun!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I grabbed his hand to make him poke\nher other cheek..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "???",
+    "Text": "I never thought I'd be poked from \nboth sides. How truly unexpected."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So she wasn't a mannequin.\nWell, I knew that."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If you knew that, why did\nyou make me poke her?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Because she wasn't responding."
+  },
+  {
+    "Id": 52,
+    "Speaker": "???",
+    "Text": "Oh, I didn't mean any harm... \nI was just deep in thought."
+  },
+  {
+    "Id": 53,
+    "Speaker": "???",
+    "Text": "So I thought if I ignored you, \nyou'd go somewhere else."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You were ignoring us?\nIsn't that a bit rude?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "???",
+    "Text": "Umm, well isn't it rude to force someone \nto talk when they don't want to?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "???",
+    "Text": "Oh, but it's fine. I feel like talking now."
+  },
+  {
+    "Id": 57,
+    "Speaker": "???",
+    "Text": "Now, let's talk. What do you want \nto start with?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "???",
+    "Text": "My favorite Doraemon episode is #53. The one\r\nwith security cameras and target practice."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Um, before you talk about that...\nCan you tell us your name?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "???",
+    "Text": "Oh, my name is Tsumugi Shirogane.\nI'm the <CLT=cltSTRONG>Ultimate Cosplayer<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So you're...a cosplayer."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Are you...surprised? I get that a lot,\nsince I'm so plain."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I mean, it sorta makes sense. You have this\nstrange, almost sexy aura about you."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I bet it's because you've got people ogling\nall your curves on a daily basis, huh?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede...you sound like a creepy\nold man..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Normally, I don't really like people looking\nat me like that..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I just like making cosplay. \nI'm fine with others wearing them..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But lately, more cosplayers are putting \nthemselves before their characters."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'd rather wear my outfits myself, with love, \nthan give them to people like that."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Wow...you're pretty intense."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It makes me happy when I get to show \npeople the outfits I've made."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And thanks to my sponsors, I can use\nmaterials that are just plain expensive."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ohhh! Well, of course the <CLT=cltSTRONG>Ultimate Cosplayer<CLT=cltNORMAL>\nwould have sponsors!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's not a big deal. People just crowd around\nlike I'm a panda at the zoo."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's so amazing...\nYou're pretty much a celebrity, you know?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, is it alright if I ask you something too?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Earlier...you looked as if you were thinking\nhard about something. What was it?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, yeah! We needed to ask her that!\nNice job, Shuichi!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah...that <CLT=cltSTRONG>bronze dragon statue<CLT=cltNORMAL> over \nthere. I'm just plain curious about it."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It almost seems like it's floating, right? \nDoesn't it look pretty out of place?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Now that you mention it...you're right.\nIt sorta bothers me, too."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This is a school, right? But everything here\nis so weird, isn't it?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There's trees and grass growing inside,\nI can't find any exits..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And it seems like we're the only\npeople here..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Are we...going to be okay? Are we going\nto be able to get out?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede? What's wrong?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hehe, that frightened look on her face was\nsorta sexy."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...This again?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'm just kidding...\nWell, it's not a big deal."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Our present situation is our main concern.\nOnce it's over, we'll be good and dandy."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're...pretty optimistic, Kaede."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Well, people do say I'm carefree!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Worrying won't get you anywhere, you know.\nIt's better to just be carefree."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah...I guess so. Being all depressed \nwon't help anything."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah. So, let's try to find a way out."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Tsumugi's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been\nupdated based on your experience with her."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, being depressed won't help\nanything..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's plain to see the next con is coming up!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sigh*...That's right. What am I gonna do\nif I don't finish my outfit in time?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Pianist<CLT=cltMIND>'s research lab, huh?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh well. I can play as much piano as I want\nwhen I finally escape this place."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "Kirumi Tojo's Research Lab"
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "Gonta Gokuhara's Research Lab"
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "3rd Floor"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What is this...?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks like...a dragon statue."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But why is there a dragon statue in the\nschool's hallway?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I have no idea..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hmm... Maybe it's part of the school's\nofficial art collection or something?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Still, no idea..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This statue looks really out of place...\nWhat's it even doing here?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh! Wait a minute!\nIs this the music room?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click*"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh... It won't open. But this room does look\nlike it was made for me..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Monokubs",
+    "Text": "Rise and shine, ursine!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ah! They're here again!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Monotaro",
+    "Text": "Whaddaya think this place is?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Monokid",
+    "Text": "Check out all this fancy-shmancy writing!\nSeems like a place for eggheads!"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Monophanie",
+    "Text": "Huh? Isn't this an <CLT=cltSTRONG>Ultimate Research Lab<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Monosuke",
+    "Text": "What the hell? Why would you tell them?\nWe were tryin' to make it all dramatic."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Monophanie",
+    "Text": "Oh, I see... I'm sorry."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? What's an <CLT=cltSTRONG>Ultimate Research Lab<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Monotaro",
+    "Text": "We want you guys to keep honing your <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL>\ntalents, so we set up these rooms for you."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Monotaro",
+    "Text": "This is the <CLT=cltSTRONG>Ultimate Pianist<CLT=cltNORMAL>'s lab, but we set up\nlabs for the other Ultimates too, of course."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Monokid",
+    "Text": "Most of 'em are still hidden, though!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Monotaro",
+    "Text": "By the way...the reason this research lab\nis still locked is..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Is...?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Monophanie",
+    "Text": "Cuz we're still setting up everything...\nSorry, we'll hustle to get it all ready."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Monokid",
+    "Text": "Just wipe your asses and wait!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Monosuke",
+    "Text": "That's good advice and all, but...don't you mean\nto say, \"hold your horses\"?"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Monophanie",
+    "Text": "Puhuhu... Monokid is such a dummy."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Monokid",
+    "Text": "What are you laughin' at!? I'll bully you\nlike I bully Monodam!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "It seems like the music room..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "...but I guess it's an <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> lab."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Do you think...there really are\nother rooms like this? For everyone?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I wonder about that too..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway...I thought this was the music room.\nAw, I really wanted to play the piano..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh well. I can play as much piano as I want\nwhen I finally escape this place."
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Pianist<CLT=cltMIND>'s research lab, huh?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh well. I can play as much piano as I want\nwhen I finally escape this place."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "It won't open.\nLet's look somewhere else."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Okay..."
+  },
+  {
+    "Id": 145,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Congratulations!\nYou can now use the <CLT=cltSTRONG>Monopad<CLT=cltSYSTEM>!"
+  },
+  {
+    "Id": 146,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Press the F key to open the <CLT=cltSTRONG>Monopad<CLT=cltSYSTEM>. \nIt's got tons of game information in it."
+  },
+  {
+    "Id": 147,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Stuff like the <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> and <CLT=cltSTRONG>Map<CLT=cltSYSTEM>.\nBe sure to check it out!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>And if you've got a sharp eye,\nyou may have already noticed..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>By getting closer to your fellow students,\nyour <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> will be updated with content."
+  },
+  {
+    "Id": 150,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Since you are now acquaintances with Mr. Saihara,\nhis information has already been added."
+  },
+  {
+    "Id": 151,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>And I bet you've also already noticed you\ncan <CLT=cltSTRONG>level up<CLT=cltSYSTEM> by performing actions."
+  },
+  {
+    "Id": 152,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When you level up, your <CLT=cltSTRONG>skill slots<CLT=cltSYSTEM>\nincrease, so you can equip even more skills."
+  },
+  {
+    "Id": 153,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>There are a lot of skills, so view them\nin the <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM>!"
+  },
+  {
+    "Id": 154,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you want skills, make friends!\nStrengthen your bonds!"
+  },
+  {
+    "Id": 155,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Be sure to test out all the skills!"
+  },
+  {
+    "Id": 156,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Also...there's one more important\nthing to tell you."
+  },
+  {
+    "Id": 157,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You can <CLT=cltSTRONG>save<CLT=cltSYSTEM> and <CLT=cltSTRONG>load<CLT=cltSYSTEM> the game\nfrom the handbook."
+  },
+  {
+    "Id": 158,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Make sure you save all\nthe important stuff."
+  },
+  {
+    "Id": 159,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Well then! Off you go!\nFind your classmates!"
+  }
+]

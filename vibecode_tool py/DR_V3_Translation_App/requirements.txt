@@ -1,0 +1,11 @@
+# GUI:
+PyQt6>=6.6
+
+# Base toolkit uses only Python standard library.
+# Optional, only for direct Gemini API mode:
+google-genai>=1.53.0,<3.0.0
+# Optional, only for building an .exe:
+pyinstaller>=6.0
+
+# Optional, only for Gemini/ChatGPT Web automation:
+playwright>=1.40
