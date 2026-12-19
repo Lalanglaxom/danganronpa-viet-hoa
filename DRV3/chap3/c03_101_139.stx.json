@@ -1,0 +1,473 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If I remember correctly, the gold leaf\nkatana is from..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "First, we should confirm whether the katana\nused in the murder really came from here."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "Still...there's tons of weird-looking stuff\nin this place."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "I thought it was all a bunch of useless junk\nat first, but I guess it's not..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Sorry, don't mind me."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "First, we should confirm whether the katana\nused in the murder really came from here."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "You can deal with the seance."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "I'll head back to the crime scene to\nre-examine the clues."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to find out more about\nthat katana..."
+  },
+  {
+    "Id": 9,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 10,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 11,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 12,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to find out more about\nthat katana..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to find out more about\nthat katana..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's just the sheath!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Earlier, the katana was inside\nthe sheath..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki, the gold leaf katana definitely came\nfrom here. I'm certain of it."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Maki Harukawa",
+    "Text": "Doesn't that make Kiyo suspicious?\nThis is his research lab, after all."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Not necessarily. Anyone could have\ncome in here and taken it."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Fair enough. Anyone could have done the\nsame with my lab, too."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Gold Leaf Katana<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh? What are you guys doing here?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What are *you* doing here? Shouldn't you\nbe helping with the seance?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... You look so disgusted right now.\nThen again, I guess that is your signature look."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, I forgot to bring something we need\nfor the seance, so I came back to get it."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Maki Harukawa",
+    "Text": "Something for the seance?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yep, that white sheet over there."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kokichi Oma",
+    "Text": "We brought the wooden dog statue and the cage\nalready, but I guess we need that sheet too."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "I don't get it... Why do you guys need a cage,\na wooden dog statue, and a white sheet?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey, don't ask me! I don't know why\nwe need that stuff, either!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's why I figured I'd do a little research\non this seance before I got the sheet."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Study?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kokichi Oma",
+    "Text": "Soooo, let's see..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi took a look around and..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kokichi Oma",
+    "Text": "I heard it was, like, some old handmade book..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, is this it!?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yep, it says <CLT=cltSTRONG>Caged Dog Village<CLT=cltNORMAL> right here\non the cover, so this must be it."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kokichi Oma",
+    "Text": "Let's see... What does it say about <CLT=cltSTRONG>The Caged\nChild<CLT=cltNORMAL> seance...?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi flipped through the old book\nhe picked up."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, is it this page? It's hard to read, but I\ncan see <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL> is mentioned here."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, Kiyo's drawing the same magic circle\nas the one in this picture..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kokichi Oma",
+    "Text": "Okay, let's see...\nIn order to perform <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kokichi Oma",
+    "Text": "...you need five people, including the spirit\nmedium, and a dark place with no light."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Just like Kiyo said..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kokichi Oma",
+    "Text": "First, draw the magic circle, passed down from\nthe <CLT=cltSTRONG>Caged Dog Village<CLT=cltNORMAL>, on the ground..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kokichi Oma",
+    "Text": "In the center of the circle, the spirit medium\nmust kneel, curl like a turtle..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kokichi Oma",
+    "Text": "...and rest their forehead on a stone on the\nground. Afterward, the other four participants..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kokichi Oma",
+    "Text": "...must put the iron cage over the spirit\nmedium, and cover it with a white sheet..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kokichi Oma",
+    "Text": "And finally, the Dog God must be placed \non top of the cage."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kokichi Oma",
+    "Text": "Also, it says we can't step on the\nmagic circle during the preparations..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The \"Dog God\"? Do you mean the\nwooden dog statue?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "When preparations are complete, turn out all\nthe lights to create complete darkness..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "The seance will begin when the four participants\nare each standing at a corner of the room."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kokichi Oma",
+    "Text": "The four participants, not including the spirit\nmedium, will sing <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL> song..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kokichi Oma",
+    "Text": "After the song, ask, \"Is <CLT=cltSTRONG>the caged child<CLT=cltNORMAL>...\" \nthen say the name of the spirit."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kokichi Oma",
+    "Text": "The spirit medium will reply in the voice of\nthe summoned spirit...and that's all it says!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Maki Harukawa",
+    "Text": "That sounds...complicated."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kokichi Oma",
+    "Text": "Complicated plans have a better chance of\nworking out in the end, wouldn't you say?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Whether it works or not...Kiyo has been wanting\nto conduct this seance for a while."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Since I was fortunate enough to obtain one of\nthose copies, I have already memorized it."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... But I never thought I'd be able to lay\neyes on the real one... What a trick of fate."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, yeah. He said he memorized every\nword of it, too."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's probably why he left the book here, cuz\nhe can conduct the seance without it."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But is it even possible?\nContacting Angie's ghost...?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... If you're so curious, why\ndon't you join us, Shuichi?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kokichi Oma",
+    "Text": "You should see how it plays out with your\nown eyes."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kokichi Oma",
+    "Text": "There's still time, y'know. The seance hasn't\neven started yet."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Maki Harukawa",
+    "Text": "Maybe it's better if you join them."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You think so...?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, I'm not going. I don't believe in seances."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "But whether you believe or not, as a detective\nyou should be there to observe what happens."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As a detective, huh..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I think you're right."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... Now you're talking."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, I'll be waiting for you! Of the three\nempty rooms, we're in the middle one."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi spoke as though he was inviting\nme to go play, then left the room."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>The Caged Child<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The katana should be here, but all\nthat's left is the sheath."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The murder weapon was brought\nfrom this room, I'm certain of it."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I believe the katana was on\ndisplay, right here in this case..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's packed with books and scrolls...\nThey're all weathered and old."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No time to read now, though."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This cloth..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, I see. It's the white fabric that\ncovers the cage in <CLT=cltSTRONG>The Caged Child<CLT=cltMIND>."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose they already took the\ncage to the room..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is most likely the white frabric that\ncovers the cage in <CLT=cltSTRONG>The Caged Child<CLT=cltMIND>."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose they already took the\ncage to the room..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND><CLT=cltSTRONG>The Caged Child<CLT=cltMIND> book\nis still here..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo said that he has read it so many\ntimes, he can recite it by memory."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose he doesn't need it\nto perform the seance."
+  }
+]

@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hey, Shuichi. Others gather at dining hall,\nright?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta think about going...but Kokichi say he\nwanna have strategy meeting with Gonta..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Gonta for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, but..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? You want Gonta, Shuichi? I don't mind,\nso go ahead and take him off my hands, okay?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "D-Don't talk like that!\nG-Gonta not property!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "So...what should we do?\nYou can pick, Shuichi."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Gonta..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

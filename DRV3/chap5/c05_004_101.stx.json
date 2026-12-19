@@ -1,0 +1,74 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some time left today..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So...what should I do?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 8,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to rest in bed?\nFree Time will end if you do."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some time left...\nI should get some rest while I still can."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  }
+]

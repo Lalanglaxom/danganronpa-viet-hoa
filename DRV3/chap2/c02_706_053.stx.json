@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I cannot keep myself from going \ninto Kirumi's lab..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That room is just so splendid...\nI wish to show it to Sister..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "You also have interest in the Victorian era,\ndo you not, Shuichi?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "After all, it is the era of detectives and \nphantom thieves...though only in fiction."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ah, but there was also that famous serial\nkiller. Perhaps you've more interest in that?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kiyo..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

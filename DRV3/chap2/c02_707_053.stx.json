@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "I also want to know what is contained in\nmy <CLT=cltSTRONG>motive<CLT=cltNORMAL> video..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "But...if a killing were to happen because of\nthat..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "It would mean that we've betrayed the very\nwish that Kaede entrusted to us."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "You understand what I mean, don't you Shuichi?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Keebo,\nbut it was bittersweet."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

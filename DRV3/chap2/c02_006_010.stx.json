@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Dining Hall Rules\""
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"You may eat any food you\nfind in the dining hall.\""
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Please take responsibility for all utensils and\ndishes used and clean up after yourself.\""
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"The dining hall will be locked\nduring nighttime.\""
+  }
+]

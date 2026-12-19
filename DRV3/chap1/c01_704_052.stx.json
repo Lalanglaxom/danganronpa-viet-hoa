@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Others not gather for morning breakfast.\nThey...really not united?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Gonta?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yes, please...!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "When Gonta alone, can only think about\nwhat failure Gonta is..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time trying to cheer Gonta up..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

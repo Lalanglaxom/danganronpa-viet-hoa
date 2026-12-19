@@ -1,0 +1,573 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah! Over there! It's..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "An Exisal!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "All five of them are here!\nIt's too dangerous! Let's run!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Wait a second."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They aren't moving. They're not reacting\nto us, and the lights are off..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "Oh, now that you mention it...you're right.\nI wonder what's going on."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monokuma",
+    "Text": "Ah-hahaha! Surprised? This is actually\nthe Exisal hangar!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monokuma",
+    "Text": "Yep, this is where the Exisals are stored!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A facility for storing Exisals?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokuma",
+    "Text": "This is where I was guarding the precious\nExisals so no one would mess with them..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monokuma",
+    "Text": "But...*sigh*...it's pointless now."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it because the Monokubs are gone?\nNo one can control the Exisals anymore."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monokuma",
+    "Text": "What!? No one can control them anymore!?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Am I wrong?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monokuma",
+    "Text": "Oh, don't worry about my reaction just now."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Monokuma",
+    "Text": "I thought a somewhat over-the-top reaction\nwould put you guys on the defensive."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "What does that mean!?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Monokuma",
+    "Text": "Now, now! Don't get so worked up! You may\nbe a machine, but you're not a demon model!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The deactivated Exisals..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is this hangar <CLT=cltSTRONG>pointless<CLT=cltMIND> now that\nthe Monokubs are gone?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If that's true...is nothing\nthreatening us anymore?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "This hangar is <CLT=cltSTRONG>pointless<CLT=cltNORMAL>, huh?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "I bet Miu would have found a purpose for\nthis place."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "She would have been excited to dismantle\nthe Exisals and study them further."
+  },
+  {
+    "Id": 25,
+    "Speaker": "K1-B0",
+    "Text": "I can assert that with confidence because her\nactions are documented in my memory bank."
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "When it came to machines and technology,\nMiu was...very genuine."
+  },
+  {
+    "Id": 27,
+    "Speaker": "K1-B0",
+    "Text": "She had a natural innocence that she kept\nhidden deep inside."
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "When it came to machines and technology,\nMiu was...very genuine."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "She had an natural innocence that she kept\nhidden deep inside."
+  },
+  {
+    "Id": 30,
+    "Speaker": "K1-B0",
+    "Text": "I have always suspected that I'm perceived\nas just a machine..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "K1-B0",
+    "Text": "But it is rather harrowing to have that\nsuspicion confirmed before my eyes..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "I may be just a machine to this press...but I'm\nsure other tests will confirm my humanity!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here some more."
+  },
+  {
+    "Id": 34,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 35,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 36,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 37,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This huge machine has several moving\narms. What is this used for?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "...This machine is probably used to paint\nthe Exisals."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, right...\nIt does kind of smell like paint thinner."
+  },
+  {
+    "Id": 41,
+    "Speaker": "K1-B0",
+    "Text": "Which means, I could potentially use this\nmachine to give myself a makeover."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think you need a makeover.\nYou're great just the way you are, Keebo!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "K1-B0",
+    "Text": "Well, of course I am!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Then why bring it up?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This huge machine has several\nmoving arms."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like a machine used to paint Exisals.\nIt smells kinda like paint thinner..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like a car wash.\nIs it for cleaning the Exisals?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "K1-B0",
+    "Text": "...That seems comfortable."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Comfortable, huh?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like a car wash.\nI imagine it's for cleaning the Exisals."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this door...?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a huge, powerful machine..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "K1-B0",
+    "Text": "...This hydraulic press is probably used to\nscrap decommissioned Exisals."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Scrap them?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "K1-B0",
+    "Text": "Yes, even the Exisals could not withstand\nbeing crushed by a giant metal slab."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "K1-B0",
+    "Text": "Also, it seems you can control the hydraulic\npress using that control panel over there."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's an <CLT=cltSTRONG>up and down button<CLT=cltNORMAL>, as well as\nan <CLT=cltSTRONG>emergency stop button<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's a <CLT=cltSTRONG>safety notice<CLT=cltNORMAL> written here."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The hydraulic press has an infrared sensor.\nWhen it detects a living being..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "it automatically stops, for safety reasons."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If someone accidentally ended up in the\npress, the machine would stop."
+  },
+  {
+    "Id": 63,
+    "Speaker": "K1-B0",
+    "Text": "What do you think, Shuichi?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Of the safety function?\nI...don't know—"
+  },
+  {
+    "Id": 65,
+    "Speaker": "K1-B0",
+    "Text": "...Let's give it a try."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Hm? Try what?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I stood there confused,\nKeebo suddenly got under the press."
+  },
+  {
+    "Id": 68,
+    "Speaker": "K1-B0",
+    "Text": "...Shuichi, please!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Please what!?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "K1-B0",
+    "Text": "If the press comes to a stop when it detects\na <CLT=cltSTRONG>person<CLT=cltNORMAL>, what will happen if it detects me?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "K1-B0",
+    "Text": "Let's find out!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Are you sure about that?\nI don't know if the sensor will work..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "K1-B0",
+    "Text": "Don't worry. If I sense any danger, I'll\nmove out of the way."
+  },
+  {
+    "Id": 74,
+    "Speaker": "K1-B0",
+    "Text": "I just really want to try it out. If I don't, \nI'll never be able to rust in peace when I die."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...He's not going to change\nhis mind about this."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Okay, let's do it. But get out of\nthere if it's dangerous, okay?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "K1-B0",
+    "Text": "Certainly! Now, if you would be so kind...\nStart it up!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Convinced by Keebo's enthusiasm,\nI pressed the button."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And then..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "Th-That was a close one!"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yes, it was! Why did you do that!?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "K1-B0",
+    "Text": "Why didn't you press the \"Force Stop\"\nbutton, Shuichi!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not *my* fault!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "K1-B0",
+    "Text": "But...at least we know now."
+  },
+  {
+    "Id": 85,
+    "Speaker": "K1-B0",
+    "Text": "It seems I'm only perceived as a machine,\nnot a human."
+  },
+  {
+    "Id": 86,
+    "Speaker": "K1-B0",
+    "Text": "Well, to this hydraulic press, that is..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...yeah..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a huge, powerful hydraulic press.\nPerhaps for disposing of Exisals."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's an infrared sensor on\nthis hydraulic press..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a safety function that prevents the\npress from crushing living things."
+  },
+  {
+    "Id": 91,
+    "Speaker": "K1-B0",
+    "Text": "It seems I'm only perceived as a machine,\nnot a person."
+  },
+  {
+    "Id": 92,
+    "Speaker": "K1-B0",
+    "Text": "Well, to this hydraulic press, that is..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...yeah..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this?\nDoes this operate the machine here?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, this control panel..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "K1-B0",
+    "Text": "This is most likely the control panel for\nthe alarm system and electric barrier."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, it seems like it."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But there's no reason to turn the barrier\nback on, so we shouldn't touch it."
+  },
+  {
+    "Id": 99,
+    "Speaker": "K1-B0",
+    "Text": "Are you saying that because I don't have the\n59-digit code to deactivate it memorized?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "K1-B0",
+    "Text": "Because all robots can memorize more than\nthree digits, is that what you're implying?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No...?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>All five Exisals are being stored here right now.\nThey aren't moving at all..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Are the Exisals not going to move anymore?\nAre they no longer going to be used against us?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I've investigated everything here."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is definitely a hangar for\nthe Exisals, but they're deactivated."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Monokuma might be right...\nthis place no longer has any purpose."
+  },
+  {
+    "Id": 107,
+    "Speaker": "???",
+    "Text": "Hey, Shuichi! There you are.\nI was looking for you!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hey, come to the dining hall. Tsumugi says\nshe wants everyone to meet there."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Tsumugi?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Himiko Yumeno",
+    "Text": "She told me she found something. It's probably\nthe <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Anyway, come as soon as you can.\nI'm gonna go on ahead."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The next <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>.\nWhat will we remember this time?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I should head to the dining hall."
+  }
+]

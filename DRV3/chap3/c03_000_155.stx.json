@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I...can do this...\nI'll believe in myself and prove I can do this!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaede...\nI'm going to...keep the promise I made to you."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wish I could have heard her play.\nJust once...I wanted to hear it."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\n"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  }
+]

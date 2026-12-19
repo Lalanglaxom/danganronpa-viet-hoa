@@ -1,0 +1,298 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sigh*"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Are you okay, Tsumugi?\nYou look down..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's because there's no internet...or TV...\nor manga here..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cut off from all my sources of moe energy,\nI'm starting to waste away..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There are some anime in the A/V Room, but...\nI need fresh moe energy... *sigh*"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Sh-She's actually depressed!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "H-Hey, Tsumugi.\nDo you have any other hobbies?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I saw a lot of stuff in the warehouse, so maybe\nyou can find some other things to do in there."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Other things...?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Like what? I can't think of anything."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What? Like...nothing?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I just realized! Without cosplay and my otaku\nhobbies...I've got nothing left!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wait, hold on... I'm worried about Tsumugi,\nbut now that I think about it..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Without the piano, I'd have nothing left either!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Tsumugi! L-Let's find another hobby!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, I agree! We both need to have \ninterests outside of our talents!"
+  },
+  {
+    "Id": 23,
+    "Choice": "0",
+    "Text": "How about baking?"
+  },
+  {
+    "Id": 24,
+    "Choice": "1",
+    "Text": "How about reading?"
+  },
+  {
+    "Id": 25,
+    "Choice": "2",
+    "Text": "How about going out to cafes?"
+  },
+  {
+    "Id": 26,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 27,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hm...another hobby..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "How about baking?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I dunno... That seems like something that \nneeds more girl power than I've got..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You can start casually and improve. It might\neven be a little fun making mistakes."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hmm, you're right. If it's just us, indoors,\nthen there's less pressure..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I might be able to make some sweets."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "How about reading?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Reading, huh?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I normally read light novels, so that doesn't\nreally seem like a new hobby."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wait!? Could it be!?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Are you the type that doesn't consider light\nnovels real books!? If so, then that means war!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "No, I don't think that. But maybe you should\ntry reading a different kind of book."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, how about a cookbook?\nThat's pretty standard."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cooking... Yeah, that might be good.\nIt'll be useful in the future."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "How about going out to cafes?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Going to cafes!? Isn't that too high of \na hurdle to jump!?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? Is it too expensive for you? I thought\nit'd be good since we could walk there, too."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm usually indoors all the time, \nso being outdoors is just plain difficult..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then, even more reason to go! You gotta\ntry something new!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...you're right. I won't be alone, \nso it might be a good opportunity!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "After we get out of here, let's do it\ntogether, Tsumugi."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh, what's the matter? You don't sound\ntoo excited."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No, that's not it. I was just thinking \nit's strange..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're a pianist and I'm a cosplayer, right?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We're from completely different worlds, and\nyet...we're talking about sharing a hobby."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But that's not a bad thing. This'll be \nthe start of a new story."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's right..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Of course, I'm not happy with realizing I'd\nbe nothing without the piano..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But now I know there will be new stories I\ncan experience from this encounter!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Tsumugi's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with her."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Tsumugi, I returned\nto my room."
+  }
+]

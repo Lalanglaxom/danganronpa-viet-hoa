@@ -8,17 +8,17 @@ from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Callable, Mapping, Sequence
 
-from .discovery import is_copy_po, iter_po_files
+from .discovery import is_copy_json, iter_json_files
 
 ProgressFn = Callable[[int, int, Path], None]
 
 
-def index_po_files_by_name(
+def index_json_files_by_name(
     path: str | Path,
     *,
     progress: ProgressFn | None = None,
 ) -> tuple[dict[str, tuple[Path, ...]], int]:
-    """Build a reusable filename index for PO files under *path*.
+    """Build a reusable filename index for JSON files under *path*.
 
     Repack can sync several Working folders into the same DRAT EXTRACTED tree.
     Building this index once avoids walking that large target tree again for
@@ -30,11 +30,11 @@ def index_po_files_by_name(
 
     buckets: dict[str, list[Path]] = {}
     count = 0
-    for po_path in iter_po_files(root):
+    for json_path in iter_json_files(root):
         count += 1
-        buckets.setdefault(po_path.name, []).append(po_path)
+        buckets.setdefault(json_path.name, []).append(json_path)
         if progress is not None and (count == 1 or count % 250 == 0):
-            progress(count, 0, po_path)
+            progress(count, 0, json_path)
     if progress is not None:
         completed = count or 1
         progress(completed, completed, root)
@@ -57,26 +57,26 @@ def make_backups(
     progress: ProgressFn | None = None,
 ) -> int:
     count = 0
-    po_files = list(iter_po_files(path))
-    total = len(po_files)
-    if progress is not None and po_files:
-        progress(0, total, po_files[0])
-    for index, po_path in enumerate(po_files, start=1):
+    json_files = list(iter_json_files(path))
+    total = len(json_files)
+    if progress is not None and json_files:
+        progress(0, total, json_files[0])
+    for index, json_path in enumerate(json_files, start=1):
         try:
-            target = po_path.with_name(f"{po_path.stem} - Copy.json")
+            target = json_path.with_name(f"{json_path.stem} - Copy.json")
             if target.exists() and not overwrite:
                 continue
             if target.exists():
                 try:
-                    if po_path.samefile(target):
+                    if json_path.samefile(target):
                         continue
                 except OSError:
                     pass
-            shutil.copy2(po_path, target)
+            shutil.copy2(json_path, target)
             count += 1
         finally:
             if progress is not None:
-                progress(index, total, po_path)
+                progress(index, total, json_path)
     return count
 
 
@@ -139,7 +139,7 @@ def sync_by_filename_report(
     target_index: Mapping[str, Sequence[Path]] | None = None,
     target_file_count: int | None = None,
     collect_target_without_source: bool = True,
-    po_only: bool = False,
+    json_only: bool = False,
 ) -> SyncByFilenameResult:
     source_folder = Path(source_folder)
     target_folder = Path(target_folder)
@@ -152,10 +152,10 @@ def sync_by_filename_report(
         raise ValueError("source and target folders must be separate, not nested")
 
     result = SyncByFilenameResult()
-    source_files = list(iter_po_files(source_folder)) if po_only else list(_iter_files(source_folder))
+    source_files = list(iter_json_files(source_folder)) if json_only else list(_iter_files(source_folder))
     if target_index is None:
-        if po_only:
-            indexed_targets, indexed_count = index_po_files_by_name(target_folder, progress=progress)
+        if json_only:
+            indexed_targets, indexed_count = index_json_files_by_name(target_folder, progress=progress)
         else:
             target_buckets: dict[str, list[Path]] = {}
             indexed_count = 0
@@ -265,8 +265,8 @@ def sync_by_filename(
 
 @dataclass(slots=True)
 class RestoreCopyResult:
-    copy_po: Path
-    work_po: Path
+    copy_json: Path
+    work_json: Path
     action: str
     error: str = ""
 
@@ -275,17 +275,17 @@ class RestoreCopyResult:
         return not self.error
 
 
-def working_path_from_copy(copy_po: str | Path) -> Path | None:
+def working_path_from_copy(copy_json: str | Path) -> Path | None:
     """Return the working .json path for a Copy.json backup path.
 
     Examples:
-    - e03_001_000 - Copy.json -> e03_001_000.po
-    - e03_001_000-Copy.json  -> e03_001_000.po
+    - e03_001_000 - Copy.json -> e03_001_000.JSON
+    - e03_001_000-Copy.json  -> e03_001_000.JSON
 
     Copy.json itself is never modified.
     """
-    copy = Path(copy_po)
-    if copy.suffix.lower() != ".json" or not is_copy_po(copy):
+    copy = Path(copy_json)
+    if copy.suffix.lower() != ".json" or not is_copy_json(copy):
         return None
     stem = re.sub(r"\s*-\s*copy(?:\s*\(\d+\))?$", "", copy.stem, flags=re.IGNORECASE)
     if not stem or stem == copy.stem:
@@ -293,20 +293,20 @@ def working_path_from_copy(copy_po: str | Path) -> Path | None:
     return copy.with_name(stem + copy.suffix)
 
 
-def iter_copy_po_files(path: str | Path):
+def iter_copy_json_files(path: str | Path):
     p = Path(path)
     if p.is_file():
-        if p.suffix.lower() == ".json" and is_copy_po(p):
+        if p.suffix.lower() == ".json" and is_copy_json(p):
             yield p
         return
     if not p.exists():
         return
-    for f in iter_po_files(p, include_copy=True):
-        if is_copy_po(f):
+    for f in iter_json_files(p, include_copy=True):
+        if is_copy_json(f):
             yield f
 
 
-def restore_working_po_from_copies(
+def restore_working_json_from_copies(
     paths: list[str | Path] | tuple[str | Path, ...] | str | Path,
     dry_run: bool = False,
     *,
@@ -325,7 +325,7 @@ def restore_working_po_from_copies(
 
     copy_files: list[Path] = []
     for root in path_list:
-        copy_files.extend(iter_copy_po_files(root))
+        copy_files.extend(iter_copy_json_files(root))
 
     results: list[RestoreCopyResult] = []
     seen_targets: set[Path] = set()
@@ -333,41 +333,41 @@ def restore_working_po_from_copies(
     if progress is not None and copy_files:
         progress(0, total, copy_files[0])
 
-    for index, copy_po in enumerate(copy_files, start=1):
+    for index, copy_json in enumerate(copy_files, start=1):
         try:
-            work_po = working_path_from_copy(copy_po)
-            if work_po is None:
-                results.append(RestoreCopyResult(copy_po, copy_po, "skipped", "cannot derive working path"))
+            work_json = working_path_from_copy(copy_json)
+            if work_json is None:
+                results.append(RestoreCopyResult(copy_json, copy_json, "skipped", "cannot derive working path"))
                 continue
 
-            resolved_target = work_po.resolve()
+            resolved_target = work_json.resolve()
             if resolved_target in seen_targets:
-                results.append(RestoreCopyResult(copy_po, work_po, "skipped", "duplicate target"))
+                results.append(RestoreCopyResult(copy_json, work_json, "skipped", "duplicate target"))
                 continue
             seen_targets.add(resolved_target)
 
-            action = "replace" if work_po.exists() else "create"
+            action = "replace" if work_json.exists() else "create"
             if dry_run:
-                results.append(RestoreCopyResult(copy_po, work_po, action))
+                results.append(RestoreCopyResult(copy_json, work_json, action))
                 continue
 
             try:
-                work_po.parent.mkdir(parents=True, exist_ok=True)
-                tmp = work_po.with_name(work_po.name + ".restore_tmp")
-                shutil.copy2(copy_po, tmp)
-                os.replace(tmp, work_po)
-                results.append(RestoreCopyResult(copy_po, work_po, action))
+                work_json.parent.mkdir(parents=True, exist_ok=True)
+                tmp = work_json.with_name(work_json.name + ".restore_tmp")
+                shutil.copy2(copy_json, tmp)
+                os.replace(tmp, work_json)
+                results.append(RestoreCopyResult(copy_json, work_json, action))
             except Exception as exc:
                 try:
-                    tmp = work_po.with_name(work_po.name + ".restore_tmp")
+                    tmp = work_json.with_name(work_json.name + ".restore_tmp")
                     if tmp.exists():
                         tmp.unlink()
                 except Exception:
                     pass
-                results.append(RestoreCopyResult(copy_po, work_po, action, str(exc)))
+                results.append(RestoreCopyResult(copy_json, work_json, action, str(exc)))
         finally:
             if progress is not None:
-                progress(index, total, copy_po)
+                progress(index, total, copy_json)
 
     return results
 
@@ -472,17 +472,17 @@ def sync_option_from_working_folder(
     result = SyncOptionResult(option_key=option_key, source_root=source_root, target_root=target_root)
     
     # 1. Map all existing .json files in the sync folder by their filename
-    target_po_map = {}
+    target_json_map = {}
     for p in target_root.rglob("*.json"):
         if p.is_file():
-            target_po_map[p.name] = p
+            target_json_map[p.name] = p
 
     # 2. Iterate over source .json files
     source_files = [
         src
         for src in sorted(source_root.rglob("*.json"), key=lambda item: str(item).lower())
         if src.is_file()
-        and not is_copy_po(src)
+        and not is_copy_json(src)
         and (not filter_by_option or _matches_dr_option(src, source_root, option_key))
     ]
     total = len(source_files)
@@ -495,7 +495,7 @@ def sync_option_from_working_folder(
 
             # 3. Reuse an existing filename match. Otherwise preserve the
             # source path relative to its configured Working folder.
-            dest = target_po_map.get(src.name)
+            dest = target_json_map.get(src.name)
             if dest is None:
                 try:
                     relative = src.relative_to(source_root)

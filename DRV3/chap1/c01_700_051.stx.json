@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The time limit is nighttime, two days from now.\nHonestly...I think it will come all too soon."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Shuichi?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, that would really help...\nI feel like I'd overthink things by myself..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time talking with Shuichi..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Shuichi and I grew a little closer today."
+  }
+]

@@ -30,8 +30,8 @@ class SegmentFiles:
     root: Path
     folder: Path
     segment_id: str
-    work_po: Path
-    copy_po: Path | None
+    work_json: Path
+    copy_json: Path | None
 
     @property
     def chapter(self) -> str:
@@ -41,12 +41,12 @@ class SegmentFiles:
         return str(parent.relative_to(self.root))
 
 
-def is_copy_po(path: str | Path) -> bool:
+def is_copy_json(path: str | Path) -> bool:
     name = Path(path).name.lower()
     return name.endswith(".json") and ("- copy" in name or "-copy" in name)
 
 
-def _iter_po_files_fast(
+def _iter_json_files_fast(
     folder: Path,
     *,
     include_copy: bool,
@@ -76,17 +76,17 @@ def _iter_po_files_fast(
                 if not name.lower().endswith(".json"):
                     continue
                 path = Path(entry.path)
-                if not include_copy and is_copy_po(path):
+                if not include_copy and is_copy_json(path):
                     continue
                 yield path
     except OSError:
         return
 
     for entry in dirs:
-        yield from _iter_po_files_fast(Path(entry.path), include_copy=include_copy, skipped_dirs=skipped_dirs)
+        yield from _iter_json_files_fast(Path(entry.path), include_copy=include_copy, skipped_dirs=skipped_dirs)
 
 
-def iter_po_files(
+def iter_json_files(
     path: str | Path,
     include_copy: bool = False,
     *,
@@ -94,14 +94,14 @@ def iter_po_files(
 ) -> Iterator[Path]:
     p = Path(path)
     if p.is_file():
-        if p.suffix.lower() == ".json" and (include_copy or not is_copy_po(p)):
+        if p.suffix.lower() == ".json" and (include_copy or not is_copy_json(p)):
             yield p
         return
     if not p.exists():
         return
 
     skipped_dirs = set(DEFAULT_SKIPPED_DIRS) if skip_common_dirs else set()
-    yield from _iter_po_files_fast(p, include_copy=include_copy, skipped_dirs=skipped_dirs)
+    yield from _iter_json_files_fast(p, include_copy=include_copy, skipped_dirs=skipped_dirs)
 
 
 def segment_id_from_folder(folder: Path) -> str:
@@ -128,13 +128,13 @@ def find_segments(root: str | Path) -> Iterator[SegmentFiles]:
             root=base,
             folder=folder,
             segment_id=segment_id,
-            work_po=work,
-            copy_po=copy if copy.exists() else None,
+            work_json=work,
+            copy_json=copy if copy.exists() else None,
         )
 
 
-def find_backup_for_file(work_po: str | Path) -> Path | None:
-    p = Path(work_po)
+def find_backup_for_file(work_json: str | Path) -> Path | None:
+    p = Path(work_json)
     stem = p.stem
     copy = p.with_name(f"{stem} - Copy.json")
     return copy if copy.exists() else None

@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Atua will decide everything from now on...\nThat's why we don't have to worry..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Himiko for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Sure..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "The student council isn't busy right now,\nso I guess I can hang out..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko spent some time teaching me about\nbecoming one with Atua or something..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko and I grew a little closer today."
+  }
+]

@@ -1,0 +1,620 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The pool could not have been the scene of\nthe murder. Ryoma was killed at <CLT=cltSTRONG>nighttime<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltSTRONG>No swimming is allowed at nighttime<CLT=cltNORMAL>,\nso a living person could not have gone in."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monotaro",
+    "Text": "Yep! A dead body is fine cuz it's just an object.\nBut if a living person entered the pool..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monotaro",
+    "Text": "I think I might cry!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monophanie",
+    "Text": "Cry as loud as you want. I'll cry with you.\nWe can spend the night together, crying..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monophanie",
+    "Text": "And the morning after, I'll write \"goodbye\" on\nyour mirror in lipstick before I quietly leave."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monotaro",
+    "Text": "Only after you leave do I realize how\nmuch you really mean to me..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monosuke",
+    "Text": "Quit bein' so gloomy! This is the year of\nthe Jets! Fuck the Patriots!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Anyway...we can conclude it's impossible \nfor him to have drowned in the pool."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Where was Ryoma killed if not pool? Is there\nother place where water can be stored?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Where was Ryoma killed?\nI know there's some kind of clue..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The handcuffs found in the tank...\nThey were from Ryoma's lab."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "Handcuffs can be taken anywhere. I think we need\nstronger evidence to determine the crime scene..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was that piece of black fabric found\nin the pool. Possibly Ryoma's clothing..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You just said he wasn't killed\nin the pool."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I won't let you take back \nyour words that easily!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The cable from the tennis net in\nRyoma's lab was pulled out..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Miu Iruma",
+    "Text": "What's that gotta do with Ryoma's drowned body!?\nSit down, shut up, and pull your own cable!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Why are you so quiet? Were you just pretending \nto know this whole time?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I've no clue what you mean. Such confusing \narguments will only bring about your doom."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "What clue shows where\nRyoma was killed?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The sink in Ryoma's lab. There were\ndistinct scratch marks on it."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Scratch marks on the sink?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And I believe those scratches\nwere caused by..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The square glass pane.\nIt was scratched as well, correct?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But that was from my lab.\nWhy would it be in Ryoma's sink?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The window frame scraping\nagainst the sink."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The window frame...? In the sink?\nHow would that even work...?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If I got a closer look at the scratches, I can\ndetermine the material that caused them..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't think there's anything special about\nthe scratches. What if we look elsewhere?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The tennis net cable was removed.\nPerhaps that was involved..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Miu Iruma",
+    "Text": "You can't scratch up a sink with a cable!\nNow, whips and chains on the other hand..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kirumi Tojo",
+    "Text": "There must be a reason.\nJust hurry up and tell us."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Maki Harukawa",
+    "Text": "You think that caused the scratch marks on the\nsink? I have no idea what you're trying to say."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 45,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Ryoma was drowned in the sink,\nwhat made the scratches?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...the <CLT=cltSTRONG>handcuffs<CLT=cltNORMAL>.\nThey were scratched as well, correct?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh yeah. It sorta looked like they'd\nbeen scraped against something."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's also the fact that the handcuffs\nwere from Ryoma's lab."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The marks on the sink came from the\nhandcuffs in the same room."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The size and shape of the scratches are\nconsistent with the handcuffs. I'm sure."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmm... How did those handcuffs get from the\nlab to the water tank?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because Ryoma was wearing them, right?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "K1-B0",
+    "Text": "Yes, though they were only visible for a brief\nmoment when Ryoma appeared in the tank..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "K1-B0",
+    "Text": "I am certain he was wearing the handcuffs\nat the time."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The handcuffs were left after the\npiranhas devoured Ryoma."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So the culprit handcuffed Ryoma and\ndrowned him in his lab's sink."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ryoma must've been pretty yummy. They chomped\nup his entire body—arms, legs, brain..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Stop saying disgusting things,\nI don't wanna hear it!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kokichi Oma",
+    "Text": "That crunchy texture with the fatty parts just \nright. Then, when they bite down, it gushes—"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Tenko Chabashira",
+    "Text": "STOP, PLEASE STOP!!!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...how did culprit handcuff Ryoma?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "He coulda used Shukuchi Method to get\naway. Unless someone ambush him?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It's possible they knocked him out\nbefore handcuffing him..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Though there's no way we can \nbe sure, now that he's naught but bones."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "I doubt he was ambushed.\nI'm pretty sure the culprit got Ryoma by..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh whoops, don't pay attention to little ol' me.\nI'm just talking to myself."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When you talk to yourself, pretend you're\neating and chew with your mouth closed."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Otherwise, you'll get a mouthful of peanut\nbutter squid. It's so disgusting, you'll laugh!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaito Momota",
+    "Text": "So we all agree Ryoma was drowned in\nthe sink in his lab, right?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kaito Momota",
+    "Text": "That sink coulda held enough\nwater to do it, for sure."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Miu Iruma",
+    "Text": "Alright, I'm calling it! The crime scene is\nRyoma's fuckin' research lab!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Angie Yonaga",
+    "Text": "But how did the culprit carry his body\nto the gym from there?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Angie Yonaga",
+    "Text": "Isn't Ryoma's lab on the 3rd floor of\nthe academy?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's actually not far at all."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Although, perhaps it's more accurate\nto say...there's a <CLT=cltSTRONG>shortcut<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Angie Yonaga",
+    "Text": "Was there a shortcut...?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What shortcut between Ryoma's lab\nand the gym did the culprit use?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...there?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Miu Iruma",
+    "Text": "Eh...? What are you saying...\nall of a sudden?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Miu Iruma",
+    "Text": "Are you bein' vague on purpose? When you say\n\"there,\" do you mean...*there*?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Miu Iruma",
+    "Text": "Are you flirtin' with me, virgin?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The monitor was connected to the gym."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Angie Yonaga",
+    "Text": "Entering and leaving through the monitor\nwould be a mysterious miracle, indeed!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Angie Yonaga",
+    "Text": "But that goes against the laws of science,\nso it's impossible!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was some trick to the handcuffs."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Angie Yonaga",
+    "Text": "Whaaaat? Even Atua doesn't know\nwhat you're talking about."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a hidden passage\nin the shower."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kaito Momota",
+    "Text": "The showers there were pretty normal. \nWe checked them, remember?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a hidden passage\nin the sink."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kaito Momota",
+    "Text": "C'mon, man! You can't just say whatever \nyou want just cuz it's a crime scene."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a hidden passage\nunder the pile of clothes."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That'd be interesting, but I've never \nheard of a prison break plan like that."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hey, hey... Where's the shortcut?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 103,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "What shortcut connected Ryoma's lab\nand the gym?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The shortcut is the <CLT=cltSTRONG>window<CLT=cltNORMAL> in Ryoma's lab."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The window?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. None of the windows\nin this school open..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "except the one in Ryoma's lab."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And on top of that, the window faced the\npool. You could see the gym straight across."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Do you think the culprit dropped Ryoma's body\ninto the pool area from the lab window!?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Then they could've thrown the body into the\npiranha tank through the gym window..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Tenko Chabashira",
+    "Text": "How's that!? Mission complete!"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Your explanation contradicts some things we \ndiscussed earlier."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The gym window was too high to reach from the\npool side, even if one used the ladder."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Tenko Chabashira",
+    "Text": "That's right! I apologize! I must go\non a journey to reflect on this!"
+  },
+  {
+    "Id": 115,
+    "Speaker": "K1-B0",
+    "Text": "We keep hitting dead ends, since we don't\nknow how the body was thrown into the gym..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... Well, that didn't really give us \nany info about the crime."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Not necessarily...\nWe learned a lot of important information."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Now that I'm sure the scene of the crime\nwas Ryoma's lab, the case is becoming clearer."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>To determine how the body got from the\ncrime scene to where it was found..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I have to figure out how to get from the\nthird floor window to the gym."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Alright then. I have to analyze the\npossible methods and find the most likely!"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ancient Egypt, Babylon, Greece, Rome...\nMany cultures have ways to speak with the dead."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Many seances have been created all around the \nworld. <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL> is but one of them."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Do you wish to speak \nwith the dead as well?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I listened to Kiyo talk endlessly\nabout seances..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

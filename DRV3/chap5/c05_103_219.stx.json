@@ -1,0 +1,498 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo, what are you looking at?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "Take a look at this."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "These are...Kokichi's clothes?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's soaked and wrinkled, but there's\nno doubt these are Kokichi's."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Where did you find this? I didn't see it\nwhen I was investigating the bathroom."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And why are they soaked?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Well...the toilet seemed clogged, so I reached\nmy hand down the drain..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "...and pulled out these clothes. It looks like\nthey couldn't be flushed all the way."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Couldn't be flushed all the way..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why were these clothes in\nthe toilet in the first place?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "Yes, it was very brave of me. And thanks to\nthat, I managed to find an important clue."
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "Now, Shuichi...please investigate as much\nas you want!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...yeah..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Clogging the toilet, huh...?\nBut this isn't the time to hesitate."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "Because I was so brave, I managed to find\nan important clue."
+  },
+  {
+    "Id": 15,
+    "Speaker": "K1-B0",
+    "Text": "Now, Shuichi...please investigate as much\nas you want!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some things I\nshould investigate here."
+  },
+  {
+    "Id": 17,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 18,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 19,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 20,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a small window for ventilation."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the window from before."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's about eight inches wide,\nand it won't open all the way."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not possible for a person to\nfit through there..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But perhaps an <CLT=cltSTRONG>object<CLT=cltMIND> could."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's nothing particularly off here,\nbut I want to investigate one more time."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This crossbow is one from Maki's lab."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Meaning...someone brought it here."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This large black case..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is one from Maki's lab."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are arrows on the floor\nof the bathroom..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Three in total.\nAnd...blood on all of them."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...What does this mean?\nI should investigate this again."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small bottle here.\nIt looks empty."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The label has blood all over it,\nI can't read it completely..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>but I can see the word \"<CLT=cltSTRONG>poison<CLT=cltMIND>.\""
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It might not have necessarily come\nfrom the <CLT=cltSTRONG>Ultimate Detective<CLT=cltMIND>'s lab..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But with the <CLT=cltSTRONG>Strike-9 Poison<CLT=cltMIND> having less\nin the bottle and the <CLT=cltSTRONG>antidotes<CLT=cltMIND> on the desk..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It certainly can't be unrelated."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi's clothes, found in the bathroom."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If they were found in the toilet, someone\nmust have tried to flush them."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But who would do that?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "K1-B0",
+    "Text": "Is something the matter?\nPlease, investigate."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! O-Okay!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Detective<CLT=cltMIND>\ncan't stop here!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This *has* to be an important clue..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Alright!"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I made up my mind, grabbed\nKokichi's soaked clothes..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>and spread them open."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small hole in the back."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And another small hole on the sleeve."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is about the same size\nas the one on Kaito's sleeve."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are traces of blood\naround the holes, too."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What does this mean?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It could mean that he was attacked."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In that case..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a chance...Kokichi was the one\ncrushed in the hydraulic press!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Keebo, thank you! Thank you!\nThis is a very important clue!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "K1-B0",
+    "Text": "Oh, I'm happy I was able to help, but I must\ndecline shaking that hand of yours."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...your hands aren't clean either, though."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Kokichi's Clothes<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if Kokichi was the one crushed\nin the hydraulic press..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Where did Kaito go?\nWhy not show himself?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And why is this game still going,\neven though the mastermind is dead?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "K1-B0",
+    "Text": "Um... If this is awkward, Shuichi, I can leave\nand give you some privacy..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're...concerned about that?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I washed our\nhands in the sink..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...and left the bathroom."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi's clothes, found in the bathroom."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I believe Keebo is correct. Someone\ntried to flush these clothes down the toilet."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In that case, who did it?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small hole in the\nback of these clothes..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And another small hole on the sleeve."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is about the same size\nas the one on Kaito's sleeve."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are traces of blood\naround the holes, too."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What does this mean?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It could mean that he was attacked."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then, there's a chance that\nKokichi was crushed by the press."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if Kokichi was the one crushed\nin the hydraulic press..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Where did Kaito go?\nWhy not show himself?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And why is this game still going,\neven though the mastermind is dead?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a pool of blood in the middle\nof the bathroom, and a trail to the door."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What can I deduce from this bloodstain?\nI should investigate again."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "What can we each do to make sure that\nwe all survive...?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "We all possess <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> talents.\nThere *must* be something we can do."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Of course! Let's think about what each one\nof us can do!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I spent some time discussing\nwhat each one of us could do."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was difficult to avoid being robophobic,\nbut time passed quickly enough..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

@@ -1,0 +1,378 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I wonder if Kaito's okay...\nI hope he's feeling a little better."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Right as I was about to ring the bell..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click*"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The door to Kaito's room opened,\nand out came..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...Maki."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is she...mad?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "O-Oh, hey bro...\nPerfect timing."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "I gotta apologize to you, too..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "...He told me he was going to skip today's\ntraining, too."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So...he still doesn't feel well."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "It's pathetic, but...I haven't been able to \neat or sleep much since yesterday."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "I think I'll get better if...I just rest \na little longer, y'know?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...sure, Kaito.\nDo what you have to do."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "We'd have to reschedule our training \nsessions either way, come to think of it..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaito Momota",
+    "Text": "The student council said being out after \nnighttime was prohibited, right?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Maki Harukawa",
+    "Text": "If you're feeling sick, that's one thing. But I\ndon't want you to change the training schedule."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Maki Harukawa",
+    "Text": "You don't...need to do that."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaito Momota",
+    "Text": "R-Really? But—"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Maki Harukawa",
+    "Text": "I don't want to skip it, so it'll just be\nthe two of us training today."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? Really?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You don't want to?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you want to die?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "D-Die!?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Maki Harukawa",
+    "Text": "Oh, sorry... That's an old habit.\nJust pretend you didn't hear that. "
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't know such a \"habit\" existed..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Maki Harukawa",
+    "Text": "Anyway...I don't want to give up now."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "I've finally started to think about...how\nI can confront it..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "So...if I have to train alone, so be it."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Maybe it's just because you're not feeling well,\nbut this is really unlike you, Kaito."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I never imagined that you would obey Angie.\nI thought you did whatever you wanted."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaito Momota",
+    "Text": "Shuichi, I'm sorry, but...can I leave the \ntraining to you until I'm feeling better?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course, Kaito."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I nodded firmly, then chased after\nMaki and headed to the courtyard."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had...no one."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You found out that awful truth\nand gave up your life for Kirumi."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...I..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma, you wanted to fight with us,\ndidn't you?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was that not enough reason to live?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You could've fought with us, we could've\nfought together...then you could have lived."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We...couldn't have been your reason to live?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Maybe I'm just being arrogant."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi's final moments... I can't get the image\nof her running for her life out of my head."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can still hear her...\nHer scream of defiance."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps running isn't so bad...\nPerhaps we aren't strong enough to face it."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In order to live until the <CLT=cltSTRONG>end<CLT=cltMIND>..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  }
+]

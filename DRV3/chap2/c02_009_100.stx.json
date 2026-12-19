@@ -1,0 +1,88 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should try Kaito's room first!"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With shaky hands, I pressed the doorbell..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*ding dong*"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No answer.\nDid he already leave?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In that case, he must be at\nthe dining hall. I'll try there."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should try Kaito's room first!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This isn't Kaito's room!\nCome on, calm down, get a hold of yourself..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito doesn't seem to be in his room.\nI should try going to the dining hall!"
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Maki Harukawa",
+    "Text": "Did you forget what I told you? For a\ndetective, your memory is awful."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Don't come here again."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, s-sorry..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Maki?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "Spend time with Maki Harukawa Event 1"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Maki..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I grew a little closer today."
+  }
+]

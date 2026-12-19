@@ -1,0 +1,80 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Process giving Himiko a present."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Definitely!"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "Not really..."
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to give Himiko a present?"
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "10"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "-10"
+  },
+  {
+    "Id": 7,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 8,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Present selection dummy"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Himiko Yumeno's affection level UP"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Himiko Yumeno's affection level DOWN"
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Okay, I won't give her a present."
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No, I want to give her a present."
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Are you sure you don't want\nto give Himiko a present?"
+  }
+]

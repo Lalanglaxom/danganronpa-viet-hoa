@@ -1,0 +1,83 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway...I suppose it's nighttime."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie established a curfew at nighttime.\nI wonder what will happen to training."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I should go see what Kaito has to say\nabout this. I'm worried about him..."
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 8,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a normal bed.\nIt was pretty comfortable."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Do they plan for us to wear this forever?\nIt makes it easier to tell us apart, I suppose..."
+  }
+]

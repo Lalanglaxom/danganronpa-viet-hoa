@@ -1,0 +1,198 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monotaro",
+    "Text": "This is an official announcement from the\nUltimate Academy... It is now 10 p.m."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monophanie",
+    "Text": "The late-night special at the exclusive\n<CLT=cltSTRONG>Monokub Kitchen<CLT=cltNORMAL> inside the dining hall iiiiis..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monosuke",
+    "Text": "I'm whippin' up a rice bowl with chicken, egg,\nan' spicy kimchi! It's only 1,000 calories!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monotaro",
+    "Text": "It's easy to make! Just cook fried chicken\nand eggs with rice, top it with kimchi..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monotaro",
+    "Text": "Oh! And don't forget the mayo..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monodam",
+    "Text": "VOILA. BON-APPETIT."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monosuke",
+    "Text": "By the way..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monosuke",
+    "Text": "This here's for Monokubs only!\nWe ain't sharin' any wit' youse!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monosuke",
+    "Text": "Bam! How ya like my culinary chaos!?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokubs",
+    "Text": "So long, bear-well!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I wouldn't eat that greasy food\neven if they threatened to kill me."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Anyway...nighttime already, huh?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When it gets to be nighttime...\nI start thinking about things..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was there really no way to save Kaede?\nI ask myself questions like that..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Because no matter how I think about\nit...what happened to her is my fault—"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Is someone here?\nThe doorbell's ringing..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is someone here?"
+  },
+  {
+    "Id": 17,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 18,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 19,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 20,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, come hang out with me a sec."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Now...? But...it's nighttime..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaito Momota",
+    "Text": "There's no rule about walking around \nat nighttime, right?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaito Momota",
+    "Text": "I'll be waiting at the courtyard."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, w-wait!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But Kaito wasn't listening.\nHe turned and quickly walked away."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The courtyard at this time of night?\nWhat does he want...?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Could it be about the <CLT=cltSTRONG>motive video<CLT=cltMIND>\nI have? But how does he know...?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Wait. Should I even go at all?\nSomething...might happen..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The video and sound are both overbearing.\nWhat a nuisance..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I usually slept on a futon at home.\nI don't really like sleeping on beds..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Why do I have Kaito's <CLT=cltSTRONG>motive video<CLT=cltMIND>?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If he wants me to come with him...\ndoes he know about the <CLT=cltSTRONG>motive video<CLT=cltMIND>?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if he does...how did he find out?"
+  }
+]

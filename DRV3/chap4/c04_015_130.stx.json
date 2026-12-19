@@ -1,0 +1,73 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us,\nbut why is it so...gaudy?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's not just the monitor,\nit's this entire academy."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is going on here...?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Bottles of poison line the shelves\nbehind the glass door."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some that will kill you instantly,\nsome that have other effects..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Case files, lined up for me to read."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They contain photographs of murder\nscenes and the <CLT=cltSTRONG>tricks the culprits used <CLT=cltMIND>."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't know if these are real cases,\nbut they all seem plausible."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The first few files have only illustrations,\nbut the others have photographs..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is there a reason for that?\nAre the old ones <CLT=cltSTRONG>just fictional<CLT=cltMIND>?"
+  }
+]

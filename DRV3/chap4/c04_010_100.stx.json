@@ -1,0 +1,343 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "Shuichi, what's the matter?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "I recommend that you return to your room,\nas the nighttime announcement just played."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yes. After I'm done,\nI'll head straight back."
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "Yes, please do. Another murder could occur\nif you're out of your room at night."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's right...I don't want to think about\nthe killing game starting up again..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kokichi said all those unsettling things \nearlier..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Kaito may have silenced him at the time, but\nI can't imagine Kokichi being so easily swayed."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Kokichi's never serious..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That was probably all his idea \nof a joke, right?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "He may have been joking.\nHe may have been serious, too."
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "It is very difficult to determine the sincerity\nof his statements."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I never have any idea what he's thinking...\nThat's what makes him dangerous."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "Either way, we should not let our guard\ndown."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "Another murder should not occur as long\nas we all stay vigilant."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah...let's do our best."
+  },
+  {
+    "Id": 15,
+    "Speaker": "K1-B0",
+    "Text": "Either way, we should not let our guard\ndown."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "Another murder should not occur as long\nas we all stay vigilant."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you doing, Tsumugi?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, Shuichi... Nothing really. That announcement\nplayed when I was going back to my room."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It would've been fine if they just told us the\ntime, but why'd it have to be so melodramatic?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know, but it's definitely too much..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "K1-B0",
+    "Text": "I'm more concerned about the moral\nimplications. Aren't the Monokubs siblings?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "But then..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "H-How could they have such an inappropriate\nrelationship with each other!?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm, the Monokubs are bears, right?\nI don't know if human morals apply to them..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Or, actually...I guess they're robots, \nnot bears."
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "...So you're also a robophobe, Tsumugi."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You were the one who brought it up, Keebo.\nYour persecution complex is a bit over the top."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He does have strong beliefs..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I've been thinking about it, and...Keebo's \npersecution complex is a bit over the top."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "On the other hand, that might be the most human\nthing about him. It's actually kind of amazing."
+  },
+  {
+    "Id": 31,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 32,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 33,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 34,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito's not here.\nPerhaps he's in the courtyard already."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo, you said..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How you come to terms with death\ndetermines how you live."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps...I understand what you mean."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>By facing Kaede's death...I was able to\nembrace my own talent and move forward."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I don't know if I'll ever truly\nunderstand your <CLT=cltSTRONG>answer<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki's not here.\nPerhaps she's in the courtyard already."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Tenko..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not embarrassing to express your\nfeelings, it's only human..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko has changed,\njust like you wanted."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's not so lazy anymore...\nShe's working hard, trying to live well."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...you exchanged your life\nfor that. It's not fair..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Angie..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had strange methods, but you rejected the\nkilling game and wanted us to live in harmony."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But all that was taken away for\nsome stupid reason."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I never knew your <CLT=cltSTRONG>Atua<CLT=cltMIND>,\nbut I will never forget you."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These monitors are everywhere,\nbut I don't see any cameras."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How is the mastermind behind this\nkilling game monitoring us?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Or...are we not really\nbeing watched at all?"
+  }
+]

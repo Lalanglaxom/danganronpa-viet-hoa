@@ -1,0 +1,478 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi's not here.\nWell, if he was, it'd be complete chaos..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "What are you thinking of?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're worried about Kokichi, right?\nWe're all worried, too..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "I searched everywhere for him, but I couldn't\nfind him at all."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Sure enough, he's a master of hide and seek."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "He couldn't have...escaped by himself, right?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "No. As long as Monokuma is here, I do not\nthink that is possible—"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "Like I said, just forget about him.\nAnyway..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "Listen up, everyone. I gotta tell you \nguys something."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito has an idea...?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a little awkward with Kaito\nright now, but I should listen..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What's your idea, Kaito?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm? O-Oh, yeah..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Lacking subtlety, Kaito averted his\neyes from me and looked around."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "Looks like Monokuma isn't here.\nWell, I wouldn't care even if he was."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito turned to us, his\nexpression suddenly serious."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaito Momota",
+    "Text": "Didn't I tell you guys yesterday?\nI'm gonna get you guys outta here."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "But to do that, I need your guys' help."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "So please! Help me out here!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "In order to help you guys, I need you \nall to work with me."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "H-Hold on... What are you talking about?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "Work with you? What do you mean?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaito Momota",
+    "Text": "Fight Monokuma with me."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fight...Monokuma?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaito Momota",
+    "Text": "Now's our best chance..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaito Momota",
+    "Text": "Since the Monokubs are gone, the Exisals \nthat were protecting him can't move..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaito Momota",
+    "Text": "Now's our chance to get together \nand kick Monokuma's ass!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Fight Monokuma...?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I see... That must be why Kaito\nwas looking for weapons."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But...Monokuma's probably got more spares. Won't\nit be pointless, no matter how many we beat?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaito Momota",
+    "Text": "Then all we need to do is destroy them \none by one till there aren't any left!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "B-But...we don't know what Monokuma's \ngot up his sleeve..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Even without the Exisals, this academy \nis still under his control..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaito Momota",
+    "Text": "Then...you're fine with the way things are now?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaito Momota",
+    "Text": "Do you guys really want to continue this \nkilling game!? Are you okay with that!?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaito Momota",
+    "Text": "The only way to change things now...\nis to fight."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaito Momota",
+    "Text": "If you want to put an end to this killing game,\nthen we gotta fight."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaito Momota",
+    "Text": "If we don't stand up now, then when!?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But we don't have anyone who can fight...\nLike Gonta or Tenko—"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then I'll just have to fight on their behalf."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What...?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "I know an assassin wouldn't say this, but I'm\nsick of all this killing."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "Let's do it."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Keebo, you too?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "K1-B0",
+    "Text": "My inner voice that guides me when I\nfeel lost spoke to me again..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "K1-B0",
+    "Text": "It said, \"Now is the time to stand and fight.\""
+  },
+  {
+    "Id": 51,
+    "Speaker": "K1-B0",
+    "Text": "It may be a dangerous course of action, but\nif it will prevent future victims..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "K1-B0",
+    "Text": "Then I've decided that I will fight Monokuma!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I've been waiting for those words.\nVery well...I'll lend you my power."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Were you really waiting for that?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I...don't want to lose any more friends.\nIt's even more painful than losing yourself..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's why I'll fight!\nI'm not afraid of Monokuma!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Okay then...me too. We can't let \nthe killing game go on like this."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're going to join as well, right, Shuichi?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Y-Yeah. Right."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaito Momota",
+    "Text": "So we all agree... Then it's decided."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "Let's do it! We're gonna beat Monokuma \nto a pulp!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "K1-B0",
+    "Text": "Yes! Let's show him what we're made of!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I won't even need to use my magic!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No...I think that if you can use magic,\nnow's the time for it..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Maki Harukawa",
+    "Text": "And when did you guys want to start?\nI'm fine with starting right away..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, don't get ahead of yourself.\nBecause...this'll be the final battle."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kaito Momota",
+    "Text": "We should make sure we're prepared."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Prepared for what...?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kaito Momota",
+    "Text": "Prepared for battle, of course!\nWell, I'll take care of that for you guys."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Maki Harukawa",
+    "Text": "So you can make preparations, but you\ncan't clean up after yourself?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, since I was the one who brought this \nup, I gotta get things prepared at least..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaito Momota",
+    "Text": "So you guys just gotta prepare \nyourselves mentally."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaito Momota",
+    "Text": "The battle's gonna be tonight! Once it's\nnighttime, let's meet up at the gym!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After that, we ate breakfast and\nprepared for our final battle."
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We separated for now and\nreturned to our rooms."
+  },
+  {
+    "Id": 78,
+    "Speaker": "K1-B0",
+    "Text": "Though I do not know what crazy thing Kaito\nwill say, we should hear him out."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Kokichi, too...\nBut what is Kaito planning...?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Let's listen to him and find out."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Maki Harukawa",
+    "Text": "Make sure you talk to Kaito."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I wonder where Kokichi went..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If he's off by himself...who knows\nwhat he's up to..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a little awkward with Kaito\nright now, but I should listen..."
+  },
+  {
+    "Id": 86,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 87,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 88,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 89,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Dining Hall Rules\""
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"You may eat any food you\nfind in the dining hall.\""
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Please take responsibility for all utensils and\ndishes used and clean up after yourself.\""
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"The dining hall will be locked\nduring nighttime.\""
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a little awkward with Kaito\nright now, but I should listen..."
+  }
+]

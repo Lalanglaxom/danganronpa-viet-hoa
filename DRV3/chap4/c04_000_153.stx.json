@@ -1,0 +1,78 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everything's back to normal...\nEven the wax effigies are gone."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But Angie, Tenko...and Kiyo...\nare still dead."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us,\nbut why is it so...gaudy?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's not just the monitor,\nit's this entire academy."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is going on here...?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a big pile of wax..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie used this to make effigies."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But they didn't have <CLT=cltSTRONG>traces of a soul<CLT=cltMIND>."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSTRONG>A soul<CLT=cltNORMAL> desperate to live,\nstruggling, fighting for life..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's something that can never be replicated."
+  }
+]

@@ -1,0 +1,153 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You were so kind..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You always tried to help us\nin your own, strange way."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I...sacrificed you..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>secret of the outside world<CLT=cltMIND>\nyou discovered..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A horrible truth.\nTo save us from that, you were willing to kill..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't imagine Kokichi would let this go.\nHe must be planning something..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I should be cautious."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Miu..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You were so troublesome,\neven at the very end."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But still...you didn't have to die.\nYou didn't deserve to die like that, Miu..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  }
+]

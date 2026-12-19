@@ -1,0 +1,188 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some time left—"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*ding dong...*"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh? I guess that's Kaito, but...\nis he here to train already?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Weren't we supposed to train at night?\nIt's a little early..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel like it's too early for\nKaito to be here..."
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 7,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 8,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then, the moment I opened the door..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaito Momota",
+    "Text": "Sh-Shuichi, run!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh!? What happened!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't just stand there, run!\nHurry! <CLT=cltSTRONG>He's<CLT=cltNORMAL> coming!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Who's coming?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "Gh!?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito risked a glance down the hallway\nand immediately stiffened up in fear."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kaito Momota",
+    "Text": "Damn it...he's already here!\nHurry, Shuichi! Run!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaito Momota",
+    "Text": "If we both make it out of this alive...\nLet's train again."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! Kaito!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito gave his ominous warning,\nthen ran away at lightning speed."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What!? <CLT=cltSTRONG>Who<CLT=cltNORMAL> are you talking about?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "I peeked through the gap in the doorway\nto discover what Kaito was so terrified by."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's...Gonta, isn't it?\nHe looks...different..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What's going on...?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like he's checking each room.\nHe'll be at my door soon..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know what he's up to, but it's\nprobably better not to be here..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Careful to avoid alerting Gonta,\nI quietly tiptoed down the hall."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I stealthily made my way to the courtyard."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I usually slept on a futon at home.\nI don't really like sleeping on beds..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Who prepared all of this? And how?\nWhy give us so many spare uniforms?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito's <CLT=cltSTRONG>motive video<CLT=cltMIND> is on here..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We promised not to tell each other\nwho has whose <CLT=cltSTRONG>motive<CLT=cltMIND>."
+  }
+]

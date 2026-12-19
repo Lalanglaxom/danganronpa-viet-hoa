@@ -18,7 +18,7 @@ def _clean_name(name: str) -> str:
     return name.replace(" (1)", "")
 
 
-def _is_copy_po_name(name: str) -> bool:
+def _is_copy_json_name(name: str) -> bool:
     low = name.lower()
     return low.endswith(".json") and ("- copy" in low or "-copy" in low)
 
@@ -44,7 +44,7 @@ def normalize_duplicate_names(root_dir: str | Path) -> list[RenameChange]:
                 continue
             old = base / fname
             new = base / new_name
-            if _is_copy_po_name(fname) or _is_copy_po_name(new_name):
+            if _is_copy_json_name(fname) or _is_copy_json_name(new_name):
                 changes.append(RenameChange("file", old, new, skipped=True, reason="Copy.json protected"))
                 continue
             if new.exists():

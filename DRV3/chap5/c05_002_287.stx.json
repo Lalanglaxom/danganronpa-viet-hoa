@@ -1,0 +1,312 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this place...?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "I feel like I'm on the set of a sci-fi movie.\nA mecha could pop out at any moment..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It took every ounce of my strength\nto hold in what I wanted to say."
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "This is...different from the other places we've\nseen so far."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "And this maze-like hallway... Perhaps it's to\ndefend the building that it leads to?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Let's go, Shuichi. We have no other direction\nto move but forward."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "My inner voice is telling me...\n\"Hope moves forward.\""
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate this area carefully."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Electrohammer"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a panel that controls the alarm system\nand electric barrier."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't see any reason to turn\nthem back on, though..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this?\nThis shutter is huge..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "...It seems to be well fortified."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "That is...an electric barrier. We can't raise the\nshutter while it's active."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If they're protecting it this strongly,\nthere must be some secret in there."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "That's a possibility. Let's investigate to see\nif we can get in."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "W-Wait, it's dangerous! Don't—"
+  },
+  {
+    "Id": 18,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>Before I could finish my warning,\nKeebo approached the shutter, and..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "Wh-What is this!?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo, get away from—"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Monokuma",
+    "Text": "Oh my! Tsk, tsk, tsk! Don't you go setting off\nthe alarm now!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Monokuma",
+    "Text": "C'mon, c'mon, outta the way so I can turn\noff that alarm."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Monokuma",
+    "Text": "Geez! You guys gotta be more careful!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Be careful? What was that alarm for?\nIt was so loud..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Monokuma",
+    "Text": "Oh, that's the alarm system."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Monokuma",
+    "Text": "You see that <CLT=cltSTRONG>motion sensor alarm<CLT=cltNORMAL> above\nthe shutter?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monokuma",
+    "Text": "In order to turn it off, you need to use an\n<CLT=cltSTRONG>alarm remote<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Monokuma",
+    "Text": "A super-loud alarm will blare if you approach\nthe shutter without turning off the system."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Why is there an alarm system here\nof all places?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... This place is so important that it\nneeds beefed up security."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Monokuma",
+    "Text": "I guess while I'm here, I'll also explain that\nelectric barrier..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monokuma",
+    "Text": "To turn it off, you gotta enter a 59-digit code\nin the control panel next to the shutter."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Monokuma",
+    "Text": "I'll tell you what the code is, but only once.\nSo make sure you memorize it."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Monokuma",
+    "Text": "5039348578573629405692858\n11037959390029298778848—"
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "Wait... Slow down, please!\n503... What was the rest?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Monokuma",
+    "Text": "Only three numbers!? C'mon, robot!\nI know you can do better than that!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>An electric barrier and an alarm system.\nThat's pretty tight security..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What are they guarding so closely?\nWhat could be in there...?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monokuma",
+    "Text": "Like I said, this is a very important place."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "Well...it used to be important, but that was\na long time ago. Now it's just pointless."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Pointless?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Monokuma",
+    "Text": "Yep, it's pointless. So I may as well give you\nguys the alarm remote."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monokuma",
+    "Text": "You can use it to turn off the <CLT=cltSTRONG>motion sensor\nalarm<CLT=cltNORMAL> above the shutter..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*beep beep*"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Monokuma",
+    "Text": "See? It turned off the alarm system, didn't it?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monokuma",
+    "Text": "Now just use the control panel to deactivate\nthe electric barrier, and you can go inside."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "Um... Can you repeat that code you mentioned\nearlier?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monokuma",
+    "Text": "Huh? How annoying. But since it's your first\nvisit, I'll let you inside just this once."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Monokuma walked up to the control panel,\nquickly punched in the numbers, and..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*beeeeep!*"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Monokuma",
+    "Text": "Okay, now you just gotta manually raise the\nshutter and you can go inside."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Monokuma",
+    "Text": "You can either use the control panel inside to\nrestore the alarm system and electric barrier..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Monokuma",
+    "Text": "...or just use the control panel out here. Or do\nnothing, and the barrier and alarm will stay off."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Monokuma",
+    "Text": "Well then, safe travels!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...He just let us in to this highly-\nsecured area. What's his game?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "K1-B0",
+    "Text": "Let's go, Shuichi. We have no other direction\nto move but forward."
+  },
+  {
+    "Id": 57,
+    "Speaker": "K1-B0",
+    "Text": "My inner voice is telling me...\n\"Hope moves forward.\""
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...you're right."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Bathroom Window"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nPerhaps I'll never get used to these after all."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The emergency lights are on.\nIt's part of the alarm system."
+  }
+]

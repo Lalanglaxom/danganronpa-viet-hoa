@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Seances often bring the dead into the living. In\nJapan, it's known as kuchiyose, or channeling."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "You've heard of spirit mediums before, yes? \nFemale psychics host spirits within them."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe, well then, I shall tell you of \nthe time I met a spirit medium..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I listened to Kiyo talk endlessly\nabout seances..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This monitor has to be custom made..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why go out of their way to make this?\nWhere is this budget coming from?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh, the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>'s lab\ndoesn't have bars on the windows..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Is this Monokuma's idea\nof a joke?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "These handcuffs..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So Ryoma's lab isn't just for the <CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltMIND>,\nbut also for the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Here...Ryoma was..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh, the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>'s lab\ndoesn't have bars on the windows..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Is this Monokuma's idea\nof a joke?"
+  }
+]

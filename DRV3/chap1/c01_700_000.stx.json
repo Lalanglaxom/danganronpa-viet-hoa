@@ -1,0 +1,209 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Definitely!"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "Not really..."
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to give Shuichi a present?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I-I'm sorry...\nEven if it's a gift from you, I can't accept it."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm really sorry...\nI know you're just trying to make me happy..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But for you to give me something at a\ntime like this, I... I can't believe you'd do that."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't believe you'd be the kind of person\nwho would do something so tasteless..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I-I'm sorry...\nEven if it's a gift from you, I can't accept it."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm really sorry...\nI know you're just trying to make me happy..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But for you to give me something at a\ntime like this, I... I can't believe you'd do that."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't believe you'd be the kind of person\nwho would do something so tasteless..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...I don't know...\nwhy you'd give me this..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! Is this a joke?\nS-Sorry, I don't get it!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, um, I don't think I can accept this..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I do appreciate the thought, but...\nI'm sorry."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're...giving this to me?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you... I'll cherish it."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I didn't know the academy had things like\nthis... I wonder if this was prepared for us."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If it was, they must have quite the budget...\nThey can afford to have aesthetic items like this."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, do you like this kind of stuff, Kaede?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't really get it...but maybe I'll\nlearn to love it?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're...giving this to me?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you... I'll cherish it."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I didn't know the academy had things like\nthis... I wonder if this was prepared for us."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If it was, they must have quite the budget...\nThey can afford to have aesthetic items like this."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, do you like this kind of stuff, Kaede?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't really get it...but maybe I'll\nlearn to love it?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can tell that you put a lot of time and\nthought into this... Thank you."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You giving me something this wonderful...\nI wish I could give you something in return."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Can I...really have this?\nThank you, I'll take good care of it."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It'll help soothe my anxiety\nat dark times like this."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah? For me?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede...you're amazing!\nHow did you know I wanted this?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede...thank you."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I've never received something like this before.\nI'm so happy I... I don't know what to say!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You cannot give that as a present.\nIt's a <CLT=cltSTRONG>key item<CLT=cltSYSTEM>..."
+  },
+  {
+    "Id": 37,
+    "Choice": "0",
+    "Text": "Okay, I won't give him a present."
+  },
+  {
+    "Id": 38,
+    "Choice": "1",
+    "Text": "No, I want to give him a present."
+  },
+  {
+    "Id": 39,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 40,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Are you sure you don't want\nto give Shuichi a present?"
+  }
+]

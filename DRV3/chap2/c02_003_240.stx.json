@@ -1,0 +1,133 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this place...?\nIs this like...a casino?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokubs",
+    "Text": "Why, hello bear!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monodam",
+    "Text": "THIS-PLACE-IS-NOT-*LIKE*-A-CASINO.\nIT-*IS*-A-CASINO."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monotaro",
+    "Text": "Yeah, yeah! This place is a casino!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monodam",
+    "Text": "YOU-CAN-EARN-LOTS-OF-MONOCOINS-AND-\nEXCHANGE-THEM-FOR-FABULOUS-PRIZES..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monophanie",
+    "Text": "Yep, yep! You sure can!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monotaro",
+    "Text": "That was wonderfully amateurish, Monodam!\nIt had a flavor not even Father could match!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monophanie",
+    "Text": "In a sense, you've surpassed Daddy."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monotaro",
+    "Text": "Which makes you a grampa, Monodam!\nGrampa Monodam!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A casino...?\nWhy is a casino in a place like this...?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Welcome, welcome!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>At the casino, you can use special\n<CLT=cltSTRONG>casino coins<CLT=cltSYSTEM> to play various games."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You can exchange Monocoins for\ncoins at the <CLT=cltSTRONG>cashier<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Once you exchange them, they can't be\nexchanged back! So know what you're doing!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>By now you should be able to see\nhow many coins you have..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The coins you've saved up can be exchanged for\n<CLT=cltSTRONG>fabulous prizes<CLT=cltSYSTEM> at the <CLT=cltSTRONG>prize exchange counter<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>We're always getting new prizes in,\nso look forward to that!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>There are games for you to try in the\nbasement! Go ahead!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Let's play!"
+  },
+  {
+    "Id": 20,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 21,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 22,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 23,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Kaede, you don't look so good!\nYou're thinking way too much!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tenko Chabashira",
+    "Text": "This is the perfect time to take a break!\nWanna exercise with me?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Tenko?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Okay! Then let's go to the gym!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time stretching at the gym\nwith Tenko as my coach..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

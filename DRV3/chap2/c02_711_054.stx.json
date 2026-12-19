@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Arghhhhh! Himiko...Himiko...Himiko...Himiko...\nHimiko...Himiko...Himiko...Himiko...Himiko..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tenko for a while?\n...Even though she's staring at the gym intensely."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tenko Chabashira",
+    "Text": "..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I've been trying to send her thoughts\ntelepathically, but they're not reaching her..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I thought she'd be able to get them through\nmagic, but it seems like it's not working..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time trying to\ncheer up Tenko..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

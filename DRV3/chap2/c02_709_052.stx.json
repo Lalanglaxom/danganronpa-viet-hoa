@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Videos of the <CLT=cltSTRONG>most important\npeople in our lives<CLT=cltNORMAL>, huh?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, it's nothing...\nDon't worry about it..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Himiko for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...\nDo whatever you want.."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Himiko,\nthough she was being particularly lazy."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko and I grew a little closer today."
+  }
+]

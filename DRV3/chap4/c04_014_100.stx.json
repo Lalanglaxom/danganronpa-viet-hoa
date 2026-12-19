@@ -1,0 +1,203 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Kaito's room.\nI don't have any business here right now."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is...Gonta's room, huh?\nI don't have any business here right now."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Kokichi's room, but...\nI don't have any business here right now."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo, you said..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How you come to terms with death\ndetermines how you live."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps...I understand what you mean."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>By facing Kaede's death...I was able to\nembrace my own talent and move forward."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I don't know if I'll ever truly\nunderstand your <CLT=cltSTRONG>answer<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click*"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Himiko's room.\nI don't have any business here right now."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So this is Maki's room...\nI don't have any business here right now."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Tenko..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not embarrassing to express your\nfeelings, it's only human..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko has changed,\njust like you wanted."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's not so lazy anymore...\nShe's working hard, trying to live well."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...you exchanged your life\nfor that. It's not fair..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is...Tsumugi's room.\nI don't have any business here right now."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Angie..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had strange methods, but you rejected the\nkilling game and wanted us to live in harmony."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But all that was taken away for\nsome stupid reason."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I never knew your <CLT=cltSTRONG>Atua<CLT=cltMIND>,\nbut I will never forget you."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Miu's room,\nbut I don't have any business here right now."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's usually for when something bad\nhappens... I hope it stays off."
+  }
+]

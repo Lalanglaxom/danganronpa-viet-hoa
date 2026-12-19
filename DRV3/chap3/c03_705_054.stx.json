@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw maaan, stupid student council! Maybe we\nshould just get Maki to \"clean\" them up!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, you mad? It was just a joke."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kokichi..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today,\ndespite my misgivings..."
+  }
+]

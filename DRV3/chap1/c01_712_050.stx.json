@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I thought about it a lot, but...the only answer\nI came up with is that nothing can be done..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Tsumugi?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah... Being by myself makes me feel \njust plain lonely..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time walking in the courtyard\nwith Tsumugi..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi and I grew a little closer today."
+  }
+]

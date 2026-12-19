@@ -1,0 +1,228 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, Himiko.\nI have something I need to tell you."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...?\nNo, I'm not listening..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You answered me, so you must be listening\nalready."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Geez..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's been like this from the start...\nextremely lazy to the point of being troubling."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, if you keep being this lazy, you'll\nmiss out on all the fun stuff in life."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I don't need fun stuff...\nI just want to not do anything my whole life."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You can't call that living! I'm not saying you\nshould go overboard..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "but at least try to hide your laziness\nin public."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... That's a pain..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Choice": "0",
+    "Text": "Let's read a book in the library!"
+  },
+  {
+    "Id": 13,
+    "Choice": "1",
+    "Text": "Let's go for a walk!"
+  },
+  {
+    "Id": 14,
+    "Choice": "2",
+    "Text": "Let's play a game in the Game Room!"
+  },
+  {
+    "Id": 15,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 16,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use... I need to suggest something\nor else she won't move."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then, let's read a book in the library!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Library...?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh! She sounds interested!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Going down stairs is a pain...\nBring the books to me."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What!?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "B-But I don't know what kind of books you\nlike, so let's go together."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Any book is fine... Reading's a pain, \nso I'm just gonna eat them."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What are you, a goat!?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then, let's go for a walk!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Taking a walk is the biggest pain in the world... \nJust...walking around for no reason..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's the fun part, though. You can find\nmeaning in pointless things."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'm a mage, not a philosopher,\nso leave me alone..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Geez, it's not like I'm gonna force you to\nthink!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Let's play a game in the Game Room!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? A game...?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah! I think I saw a billiard table in there,\nso let's try that."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I've never done that..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "It's okay, don't worry!\nI'll teach you the rules!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Memorizing rules is a pain..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Geez, she would say that."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... Even talking's a pain..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "*sigh* How have you lived your life up\ntill now?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "With magic, of course.\nAll problems can be solved with magic."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then, can you use your magic to get us\nout of here?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Well the tides still aren't right. It's such a\nshame, but my magic can't help us for a while."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What does the tide have to do with magic?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Himiko's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with her."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Himiko, who was too\nlazy to move, I returned to my room."
+  }
+]

@@ -1,0 +1,628 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was Miu who planted the poison\non Kokichi's chair."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She had plenty of time to do it.\nHere, take a look at this."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Is this...a record of who went in\nand out of the Virtual World?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. It says that Miu was the\nlast of us to log in."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah. What about it?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "If she logged in last..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "She would've had time to move around in the\nreal world after the previous person logged in."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "That right! She coulda placed poison\nbottle on Kokichi's seat!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "This was all part of Miu's plan."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kokichi Oma",
+    "Text": "She tried to kill me in the Virtual World,\nmake us think it happened in the real world..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kokichi Oma",
+    "Text": "...then pin the crime on Kaito."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaito Momota",
+    "Text": "W-Well that's not my fault!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which is why she manually logged you out,\njust for that purpose."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "So she did that to me?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I'm positive of that."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Miu used a method only she could use\nto log Kaito out manually."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>How did Miu log Kaito out?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaito Momota",
+    "Text": "What did Miu do to me?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kokichi Oma",
+    "Text": "Non, non. Not that."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kokichi Oma",
+    "Text": "She planned to kill me, frame Kaito, and\nthen win the class trial."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kokichi Oma",
+    "Text": "She would've hid any evidence that could indict\nher, right? There was a method only she knew."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 23,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "How did Miu make Kaito log out?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was the <CLT=cltSTRONG>cell phone<CLT=cltNORMAL> found\nby Miu's avatar."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That cell phone worked the same way as the\nphone in the salon. It logs users in and out."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I verified this myself when I spoke\nKaito's name into it."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito Momota..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He logged out. Just as I thought."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "I see... With that cell phone, she could force\nanyone to log out at any time."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Maki Harukawa",
+    "Text": "But Miu never mentioned a cell phone, right?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's what Shuichi referred to when he\nmentioned a method only she could use."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "She kept the cell phone a secret on purpose,\nso she could use it for the murder."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So...she really was planning a murder."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaito Momota",
+    "Text": "And...she tried to set me up..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, I knew that from the start."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaito Momota",
+    "Text": "Then why did you say I was the culprit!?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kokichi Oma",
+    "Text": "Because I wanted to get it through your\nthick skull..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kokichi Oma",
+    "Text": "People you trust and defend will ultimately\nbetray you. This is a game of suspicion."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kokichi Oma",
+    "Text": "Welp, I think your ideals should \nstay the same."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kokichi Oma",
+    "Text": "Because phonies like you are what \nmake the game more interesting."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kokichi Oma",
+    "Text": "Don't you agree, Monokuma?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monokuma",
+    "Text": "Hmmm... Do I?\nI dunno about that..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Monokuma",
+    "Text": "...Huh? Wait, what were we talking about?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Monophanie",
+    "Text": "I wonder when Daddy's gonna get his\nmotivation back..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monotaro",
+    "Text": "Yeah! If Father keeps slacking off, all the\nwork is gonna get forced onto Mommy—"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Monotaro",
+    "Text": "...Huh? Mommy?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monotaro",
+    "Text": "Gh! M-My head! I feel like I'm about to\nremember something...but I can't!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Monophanie",
+    "Text": "What's wrong, Monotaro!?\nPull yourself together!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anywhoooo, it's a blessing in disguise \nthat Miu died and not me."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Wh-Whachu mean...?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kokichi Oma",
+    "Text": "Cuz she wouldn't have said anything about\nwhat really happened in the Virtual World."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kokichi Oma",
+    "Text": "You guys would've had a way harder \ntime finding the culprit, y'know."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "She would've been able to lie about the Virtual \nWorld's settings as much as she wanted..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "And you'd never know that the murder actually\ntook place in the Virtual World."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "So that's why she decided to attempt a murder.\nBecause she had total control."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then the reason Miu was so insistent\nwe go into the Virtual World was..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Miu Iruma",
+    "Text": "You guys are only bitchin' cuz you haven't\nbeen to the Virtual World yet..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Miu Iruma",
+    "Text": "But once you go, you'll understand..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Miu Iruma",
+    "Text": "Seriously, it's so fuckin' awesome!\nI know you guys will love it!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Miu Iruma",
+    "Text": "And then...you're gonna fall in love with me\nfor showing it to you guys!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Miu Iruma",
+    "Text": "So...let's just dive right in, okay?\nWe'll do it together."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Himiko Yumeno",
+    "Text": "She was insistent we go there so she \ncould kill us! What a shady person!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I was sad that she was gone, but\nnow I don't know what to think..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heeheehee! Niiiiice!\nBackstabbed by a trusted friend..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "See? That's an ideal fun situation! \nNow we can start a *real* class trial!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hey, Kokichi sorta sound like...Monokuma."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm, really? I don't sound anything like him."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kaito Momota",
+    "Text": "No... You're just like Monokuma."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaito Momota",
+    "Text": "Both of you are cowards. You never speak\nthe truth or show your true face."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wait, coward? You say some interesting things\nsometimes, Kaito."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kaito Momota",
+    "Text": "Smiling, putting on a mask,\nnever saying what you really think..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaito Momota",
+    "Text": "That kind of cowardice is just like Monokuma!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Monophanie",
+    "Text": "Daddy, they're calling you a coward!\nAren't you gonna do something?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Monokuma",
+    "Text": "Yeah, yeah... I just gotta do my\nsignature laugh, right?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Monokuma",
+    "Text": "Poohoohoooo... There, I did it."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Monophanie",
+    "Text": "He's completely lost his drive... Like a one-\nhit wonder who clings to their former fame..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Monotaro",
+    "Text": "Ghhh...! M-My head...!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kaito Momota",
+    "Text": "Listen up, Kokichi!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kaito Momota",
+    "Text": "To hell with this \"game of suspicion\" crap!\nI will never be okay with it!"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm just gonna believe in everyone!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kaito Momota",
+    "Text": "Instead of suspecting my friends, I'm\ngonna find the truth by believing in them!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, if you think you can win this game like\nthat...then sure, be my guest."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kaito Momota",
+    "Text": "Of course I can.\nI don't need your permission."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Maki Harukawa",
+    "Text": "How long are you guys going to argue?\nLet's hurry this up and continue."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Maki Harukawa",
+    "Text": "If we don't find the culprit, then we'll\nall die. You know that?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, you're right. I'm sorry."
+  },
+  {
+    "Id": 88,
+    "Speaker": "K1-B0",
+    "Text": "If we are going to begin searching for the\nculprit, let's start with Kokichi's story."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huh? My story?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Maki Harukawa",
+    "Text": "You were meeting with Miu, but she ended up\nas the victim..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Maki Harukawa",
+    "Text": "So it's only natural for us to think \nyou're the killer, right?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kokichi Oma",
+    "Text": "Here's my answer—I never met up with Miu."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hm? You didn't?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kokichi Oma",
+    "Text": "I tried to go to the roof to meet up with her,\nbut the door was locked."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But isn't <CLT=cltSTRONG>lock picking<CLT=cltNORMAL> your specialty?\nYou should've been able to open it, easy."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kokichi Oma",
+    "Text": "I couldn't pick locks with my avatar body. \nI didn't have the tools for it either."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kokichi Oma",
+    "Text": "Also, I never went to the roof, not even\nfor the meeting."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I remember...you and Gonta went off\ntogether when we first started looking."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Maki Harukawa",
+    "Text": "But, was the door to the roof actually\nlocked?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Maki Harukawa",
+    "Text": "When I was on the roof before logging out,\nthe door wasn't locked."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huuuh? How should I know?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "K1-B0",
+    "Text": "Then who locked the door to the roof?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Kokichi Oma",
+    "Text": "I already toooold you, how should I know?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kaito Momota",
+    "Text": "When I went to the roof, it wasn't\nlocked, so you gotta be lying."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kokichi Oma",
+    "Text": "What good would it be if I lied?\nI don't wanna die either, y'know!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Lying would do you a lot of\ngood if you're the culprit."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh! Mm-hm, I see! I didn't realize that!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kaito Momota",
+    "Text": "What kinda response is that!?\nThat's suspicious as hell!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wait, there's no point in arguing about that\nnow. The truth will come out eventually."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Before we get to that, we need to\ndiscover the truth behind Miu's death."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Truth?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There were mysterious circumstances\nsurrounding her death."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We need to make sense of those first."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wow, Shuichi! You know your way\naround this game!"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yes, keep up the hard work!\nThe fate of our lives rests in your hands!"
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "So...what is this strange circumstance?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi claims it was Miu who\nchose the meeting place..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I'm wondering how she got from the\nchapel to the mansion's roof."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I see. Miu sent the bridge connecting the\nmansion and chapel into the river herself."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Miu Iruma",
+    "Text": "Whoops, my hand slipped."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaito Momota",
+    "Text": "If that's the case, then Miu might\nnot have even gone to the roof..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huuuh? So she stood me up?\nIt's very rude to break a promise! Hmph!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's true, first we need to determine if\nMiu was actually there or not."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Did she go?\nOr was she never on the roof at all?"
+  }
+]

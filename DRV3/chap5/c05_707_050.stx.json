@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "There was no <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>...\nUnless we missed it somehow?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "Then please help me look for the <CLT=cltSTRONG>Flashback\nLight<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "The way things are now, this situation will\nnever change..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time looking for\n<CLT=cltSTRONG>Flashback Lights<CLT=cltMIND> with Keebo..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

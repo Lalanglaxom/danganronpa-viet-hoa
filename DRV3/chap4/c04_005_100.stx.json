@@ -1,0 +1,298 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? Gonta?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, Shuichi? You should go back to room.\nIt's nighttime."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it's just that...I promised to\nmeet up with Kaito and Maki..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "O-Oh..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Um, Angie's gone, and student council not\naround anymore..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But Gonta still think it best to not go out\nat nighttime."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Cuz Ryoma got killed at nighttime.\nAnd Angie, too."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's true..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But the promise I made to Kaito is really\nimportant to me. I can't break it."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I promise, I'll go right back afterwards.\nAnd I'll make sure we stick together."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Gonta careless just now. Gonta not know\nyou make such important promise to Kaito."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta...so useless."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, no! Not at all, Gonta. Don't worry about it."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We all know how much you care about us."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi, Gonta come to decision!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? What have you decided...?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Um...well..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hmm, actually...Gonta will tell everyone\ntomorrow, when everyone together."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta will sleep good tonight and prepare\nfor tomorrow! Good night!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yeah... Good night, Gonta."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wonder what he decided...\nWell, we'll find out tomorrow."
+  },
+  {
+    "Id": 23,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 24,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 25,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 26,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito's not here.\nPerhaps he's in the courtyard already."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo, you said..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How you come to terms with death\ndetermines how you live."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps...I understand what you mean."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>By facing Kaede's death...I was able to\nembrace my own talent and move forward."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I don't know if I'll ever truly\nunderstand your <CLT=cltSTRONG>answer<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki's not here.\nPerhaps she's in the courtyard already."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Tenko..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not embarrassing to express your\nfeelings, it's only human..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko has changed,\njust like you wanted."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's not so lazy anymore...\nShe's working hard, trying to live well."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...you exchanged your life\nfor that. It's not fair..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Angie..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had strange methods, but you rejected the\nkilling game and wanted us to live in harmony."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But all that was taken away for\nsome stupid reason."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I never knew your <CLT=cltSTRONG>Atua<CLT=cltMIND>,\nbut I will never forget you."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's usually for when something bad\nhappens... I hope it stays off."
+  }
+]

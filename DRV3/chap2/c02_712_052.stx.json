@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ugh... F-For some reason, my stomach \nfeels heavy..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I guess eating tripe hot pot for breakfast\nwas a bad idea..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tsumugi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Tenko seemed okay. I guess she's the type\nto eat stuff like ramen in the morning anyway."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time taking care of\nTsumugi, who didn't look so good..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi and I grew a little closer today."
+  }
+]

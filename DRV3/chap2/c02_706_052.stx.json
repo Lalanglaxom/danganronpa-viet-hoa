@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Since we've come here, my curiosity \nhas been constantly stimulated..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "You have shown me beauty as well..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Your suffering and determination...\nhave been etched into my heart..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It's gotten to the point where I have so many\nnotes, I cannot organize them on my own..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Will you assist me?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I spent some time\norganizing his research notes."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

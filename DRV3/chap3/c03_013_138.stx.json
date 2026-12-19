@@ -1,0 +1,118 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a large wooden dog statue on the\npedestal. It looks pretty old."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Apparently, it's used in <CLT=cltSTRONG>The Caged Child<CLT=cltMIND>\nseance..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "Window"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "Cloth"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "Cage"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are many items on display in the\nglass case. I can't identify many of them, though."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What a beautiful katana..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks about a yard long,\nand there's gold leaf on the handle."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's probably valuable...\nI shouldn't touch it."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's packed with books and scrolls...\nThey're all weathered and old."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I don't think I could read all of these\neven if I had a million years..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a book in the display case."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bookcases were full of books,\nbut I imagine this one is special."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo was particularly interested in this one..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A handwritten book, the only copy\nin the whole world..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A history of the <CLT=cltSTRONG>Caged Dog Village<CLT=cltMIND>,\nwhich fell 200 years ago."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't want to get too close...\nI can feel the <CLT=cltSTRONG>dark aura<CLT=cltMIND> around it from here."
+  }
+]

@@ -1,0 +1,783 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...? Is this...?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "This looks like your research lab."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It is, right?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "Let's see what's in here.\nBut...I'm getting a bad feeling from this place."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A bad feeling?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How did you know that this was\nthe <CLT=cltSTRONG>Ultimate Detective<CLT=cltNORMAL>'s lab?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "I could tell...just from looking."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "But this place doesn't match you at all. I think\nthis lab is too good for someone like you."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ahaha, you might be right...\nFirst I need a cloak and a deerstalker."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "What...? The clothes wouldn't even look\ngood on you."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "It won't suit you at all, so don't even try it."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Maki Harukawa",
+    "Text": "This definitely looks like a lab for\na detective..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "This place doesn't match you at all. I think\nthis lab is too good for someone like you."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "You never complain about Kaito's attitude..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "I guess you're really taken in to being\nhis sidekick."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 16,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 17,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 18,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 19,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us,\nbut why is it so...gaudy?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's not just the monitor,\nit's this entire academy."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is going on here...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Bottles line the shelves behind the\nglass door. Are these...?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Maki Harukawa",
+    "Text": "It looks like...poison."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So you think so too, huh?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Maki Harukawa",
+    "Text": "There's no way that can be normal medicine in\nthe <CLT=cltSTRONG>Ultimate Detective<CLT=cltNORMAL>'s lab..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She opened the cabinet's glass door\nand peered inside."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yeah, I know what some of these are.\nThey're definitely poison."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case...we should try to dispose of them.\nWe don't want anyone accidentally—"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Maki Harukawa",
+    "Text": "Even if we got rid of them, Monokuma would\njust replace them."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "So it's useless doing that. It would only be\na temporary solution."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A temporary solution..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She wants to make *sure* no one\nwill ever use them."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Maki Harukawa",
+    "Text": "Even so...I'm surprised they have so many\nin here."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "There's poison for instantaneous death, as well\nas ones that can inflict various symptoms..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "Depending on how you use them, you can\nset up different gimmicks."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This doesn't feel like an <CLT=cltSTRONG>Ultimate Detective<CLT=cltNORMAL>'s lab.\nMore like a criminal's lab."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's a fine line when it comes to knowing\neverything about crimes."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose that's right... There's a fine\nline between criminal and detective."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a fine line between\ncriminal and detective."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are a bunch of files lined up.\nIt looks like about 50 of them."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are these files for?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I picked one up at random and\nflipped through it."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It contained photographs of murder\nscenes and the <CLT=cltSTRONG>tricks the culprits used<CLT=cltMIND>."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this...?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I hurriedly looked through the other\nfiles and found that they were all similar."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Maki Harukawa",
+    "Text": "...It's a file containing all the tricks used\nfor murders."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It appears so."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Maki Harukawa",
+    "Text": "Did this incident really happen?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't be sure, but there are\npictures of the scene."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And all of these cases seem feasible."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Maki Harukawa",
+    "Text": "Feasible, huh?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then this would make a good guideline for\nanyone who wants to commit murder."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, I doubt anyone's that stupid to use a\nfile that's accessible to everyone..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki picked up a file at random\nand started flipping through it."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Maki Harukawa",
+    "Text": "Huh? This file doesn't have any photographs.\nIt's all just drawn illustrations, but..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Illustrations?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki began pulling files one after\nthe other off of the shelf."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Maki Harukawa",
+    "Text": "The newer files have photographs, but the\nolder ones have illustrations?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But why? Are the old ones <CLT=cltSTRONG>just fictional<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The first few files have only illustrations,\nbut the others have photographs..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is there a reason for that?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The first few files have only illustrations,\nbut the others have photographs..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is there a reason for that?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway, I've investigated all the\nplaces that concerned me."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Everything here has to do with death."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, that is your job as a detective,\nespecially in this killing game."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I know."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The only time I can use my detective talent\nis after someone dies..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A detective...can't save anyone. I'm only\nuseful after it's already too late."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why are you so upset all of a sudden?\nDo you want to die?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You'd kill me just for that!?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaito Momota",
+    "Text": "Nah, I understand why Maki Roll would\nsay that. Your face looked pretty gloomy."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "With a face as gloomy as that, I can't \nbelieve you're my sidekick."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kaito Momota",
+    "Text": "Be more proud of yourself, Shuichi!\nEverything you've done up till now is amazing!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...thanks."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's why you should be careful."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? What do you mean?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because of how well you did in the class trials,\n<CLT=cltSTRONG>future culprits<CLT=cltNORMAL> have their eyes on you..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Maki Harukawa",
+    "Text": "The next culprit might come after you."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Come after me?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kaito Momota",
+    "Text": "Heh, you don't need to worry about that!\nI won't let anyone mess with my sidekick!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm gonna protect both of you!\nIt's a hero's job to protect his sidekicks!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What if I end up as a <CLT=cltSTRONG>future culprit<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaito Momota",
+    "Text": "Are you stupid? That's impossible."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Maki Harukawa",
+    "Text": "How...can you believe in people so easily?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? Didn't I tell you before?\nI believe in people I wanna believe in."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaito Momota",
+    "Text": "And if they betray me, it just means I \nmade a bad call believing in them."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kaito Momota",
+    "Text": "Of course, you're one of the people I \nwant to believe in, Maki Roll!"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why are you even here? Did you finish\nplaying tag with Kokichi?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kaito Momota",
+    "Text": "I lost track of him. I can't find \nthat guy anywhere."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Couldn't find him?\nBut he still has the <CLT=cltSTRONG>motive card key<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, he should still have it."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a chance that Kokichi could have\nused the card key and gone somewhere..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, he ended up getting away, \nbut look what I found!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kaito Momota",
+    "Text": "It's the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, you found one!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kaito Momota",
+    "Text": "I am worried about Kokichi, but I think \nwe should deal with this first."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Kaito Momota",
+    "Text": "So let's all gather in the dining hall!"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Huh? I'm coming, too?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait a minute!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are other places I want to check first!\nCan I meet up with you later?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh yeah?\nThen I'll go on ahead to the dining hall."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You're not going to check this place?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kaito Momota",
+    "Text": "I'll let Shuichi handle it!\nYou got this. Right, Shuichi!?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah...right."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kaito Momota",
+    "Text": "Then once you're done, come to \nthe dining hall."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You didn't even complain. You seriously\n*are* his sidekick now."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I can't even argue with that."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway, I've investigated all the\nplaces that concerned me."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Everything here has to do with death."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, that's your job as a detective,\nespecially in this killing game."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I know."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The only time I can use my detective talent\nis after someone dies..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A detective...can't save anyone. I'm only\nuseful after it's already too late."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why are you so upset all of a sudden?\nDo you want to die?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You'd kill me just for that!?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Kaito Momota",
+    "Text": "Nah, I understand why Maki Roll would\nsay that. Your face looked pretty gloomy."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Kaito Momota",
+    "Text": "With a face as gloomy as that, I can't \nbelieve you're my sidekick."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Kaito Momota",
+    "Text": "Be more proud of yourself, Shuichi!\nEverything you've done up till now is amazing!"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...thanks."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's why you should be careful."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? What do you mean?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because of how well you did in the class trials,\npeople are keeping their eyes on you, Shuichi..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Maki Harukawa",
+    "Text": "The next culprit might come after you."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Come after me?"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Kaito Momota",
+    "Text": "Heh, you don't need to worry about that!\nI won't let anyone mess with my sidekick!"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm gonna protect both of you!\nIt's a hero's job to protect his sidekicks!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What if I end up as a <CLT=cltSTRONG>future culprit<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Kaito Momota",
+    "Text": "Are you stupid? That's impossible."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Maki Harukawa",
+    "Text": "How...can you believe in people so easily?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? Didn't I tell you before?\nI believe in people I wanna believe in."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Kaito Momota",
+    "Text": "And if they betray me, it just means I \nmade a bad call believing in them."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kaito Momota",
+    "Text": "Of course, you're one of the people I \nwant to believe in, Maki Roll!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why are you even here? Did you finish\nplaying tag with Kokichi?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Kaito Momota",
+    "Text": "I lost track of him. I can't find \nthat guy anywhere."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Couldn't find him?\nBut he still has the <CLT=cltSTRONG>motive card key<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 144,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, he should still have it."
+  },
+  {
+    "Id": 145,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a chance that Kokichi could have\nused the card key and gone somewhere..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, he ended up getting away, \nbut look what I found!"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Kaito Momota",
+    "Text": "It's the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, you found one!"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kaito Momota",
+    "Text": "I am worried about Kokichi, but I think \nwe should deal with this first."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Kaito Momota",
+    "Text": "So let's all gather in the dining hall!"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Huh? Me too?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Shuichi Saihara",
+    "Text": "W-Well, if we split it among the three of us,\nit shouldn't take too much time."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Let's go!"
+  },
+  {
+    "Id": 154,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After splitting up, the three of us\nwent to gather the others."
+  },
+  {
+    "Id": 155,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After a time, everyone had\ngathered in the dining hall."
+  }
+]

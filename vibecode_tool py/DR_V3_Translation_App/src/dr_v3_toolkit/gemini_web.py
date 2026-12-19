@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import html
+import json
 import os
 import platform
 import re
@@ -13,9 +14,9 @@ from typing import Callable, Iterable
 
 from .cancel import OperationCancelled, StopFn, check_stop, sleep_with_stop
 from .cleanup import RenameChange, normalize_duplicate_names
-from .discovery import find_backup_for_file, iter_po_files
-from .models import POEntry
-from .po_io import format_field, load_po, patch_msgstr_by_uid, po_unescape_quoted, save_po
+from .discovery import find_backup_for_file, iter_json_files
+from .models import JsonEntry
+from .json_io import load_json, patch_translated_text_by_uid, save_json
 from .translator import TranslationError, validate_translations
 
 STOP_BTN_SEL = (
@@ -45,35 +46,40 @@ MIN_POST_SAVE_DELAY_SECONDS = 2.5
 DEFAULT_NO_PROGRESS_TIMEOUT_SECONDS = 60
 
 
-TRANSLATE_PROMPT_TEMPLATE = """Translate ONLY the .json entries included below for the Danganronpa project into Vietnamese.
-Use my Saved Information for character-specific tones and terminology if available.
-Ignore all earlier chat context and earlier files. Use ONLY the INPUT ENTRIES in this prompt.
+_TRANSLATE_BODY = """Translate Danganronpa V3: Killing Harmony dialogue from English into natural Vietnamese.
 
-OUTPUT FORMAT — follow exactly:
-- Return one single code block only.
-- For each input entry, output exactly two fields: msgctxt and msgstr.
-- Do not output msgid.
-- Return every requested msgctxt exactly once, in the same order.
-- Do not add explanations, markdown text, summaries, or comments outside the code block.
+CONTEXT
+- Each input line is one JSON object: "key" (unique id, keep it), "speaker" and "text" (English).
+- Speaker "[EMPTY]" is narration / the protagonist's inner thoughts, written in first person. The protagonist is Kaede in the prologue and early chapters, and Shuichi later; judge from the surrounding lines.
+- Keep each character's voice and pronouns consistent. Recreate jokes, puns and deliberately garbled speech (for example Monokid mixing up his lines) so they work in Vietnamese.
+- Ignore all earlier chat context and files. Use ONLY the INPUT ENTRIES below.
+
+OUTPUT FORMAT - follow exactly:
+- Return ONE JSON code block containing ONE array, nothing outside the code block.
+- One object per input line, same order, same count: {{"key": "<same key>", "text": "<Vietnamese>"}}
+- Do not output the speaker or the English text.
+- Valid JSON: write line breaks as \\n, escape straight double quotes as \\" (or use curly quotes).
 
 EXAMPLE OUTPUT:
-```po
-msgctxt "0003 | MAKOTO NAEGI"
-msgstr "Tôi hy vọng chúng ta có thể hòa thuận!"
+```json
+[
+  {{"key": "0003 | Kaede Akamatsu", "text": "Tớ hy vọng chúng ta có thể hòa thuận!"}}
+]
 ```
 
-TRANSLATION RULES:
-* Translate into Vietnamese only.
-* Tags are protected in the input as tokens like ⟦CLT X⟧ and ⟦CLT⟧. Preserve those tokens exactly.
-* The English msgid is the source of truth. Translate by following the English meaning, wording, order, and intent as closely as natural Vietnamese allows.
-* Use Japanese #. comment lines only as secondary context for speaker tone, ambiguity, or terminology. Never let Japanese context override, expand, shorten, or change the English source.
-* Preserve placeholders and all other symbols exactly.
-* Never leave msgstr empty.
-* Do not translate speaker names or msgctxt IDs.
+TRANSLATION RULES
+- English is the source of truth. Follow its meaning, order and intent as closely as natural Vietnamese allows. Do not add, drop or soften anything.
+- Tags appear as tokens such as ⟦CLT=cltSTRONG⟧, ⟦CLT=cltMIND⟧, ⟦CLT=cltSYSTEM⟧ and ⟦CLT=cltNORMAL⟧. Keep every token exactly as written, in the same order, around the matching Vietnamese words. ⟦CLT=cltNORMAL⟧ ends a highlight.
+- Keep \\n line breaks at natural phrase boundaries; the app re-wraps lines later.
+- Sound effects such as *bam!* stay as they are unless they have a natural Vietnamese equivalent.
+- Keep placeholders and symbols exactly. Do not translate speaker names or keys.
+- Never leave "text" empty.
 
 INPUT ENTRIES:
 
 {entries}"""
+
+TRANSLATE_PROMPT_TEMPLATE = "Use my Saved Information for character voices, pronouns and terminology if available.\n\n" + _TRANSLATE_BODY
 
 SUMMARY_PROMPT = """Based on these Danganronpa dialogue lines, give me a 2-3 word English label suitable for a folder name.
 Examples: Sayaka Door Scare, Class Trial Vote, Dining Hall Talk.
@@ -149,7 +155,7 @@ def encode_angle_tags_for_prompt(text: str) -> str:
     """Protect angle-bracket game tags before pasting into Gemini Web.
 
     Gemini's rich text editor can treat strings like <CLT 4> as HTML when
-    content is inserted programmatically. That can blank out the pasted PO body.
+    content is inserted programmatically. That can blank out the pasted JSON body.
     The prompt therefore uses visible safe tokens and the parser decodes them
     back before validation/writing.
     """
@@ -160,43 +166,31 @@ def decode_angle_tags_from_response(text: str) -> str:
     return SAFE_TAG_RE.sub(lambda m: f"<{m.group(1)}>", text)
 
 
-def _po_raw_to_text(raw_block: str) -> str:
-    parts = re.findall(r'"((?:[^"\\]|\\.)*)"', raw_block)
-    text = "".join(parts)
-    # Reuse the safer PO unescaper line by line when possible.
-    try:
-        decoded = []
-        for quoted in re.findall(r'"(?:[^"\\]|\\.)*"', raw_block):
-            decoded.append(po_unescape_quoted(quoted))
-        return "".join(decoded)
-    except Exception:
-        return text.replace("\\n", "\n").replace('\\"', '"').replace("\\\\", "\\")
-
-
-def entry_to_po_prompt_block(entry: POEntry) -> str:
-    comments = [line for line in entry.comments if line.startswith("#.")]
-    parts: list[str] = []
-    parts.extend(comments)
-    if entry.msgctxt is not None:
-        parts.append(format_field("msgctxt", entry.msgctxt))
-    parts.append(format_field("msgid", entry.msgid))
-    parts.append('msgstr ""')
-    return encode_angle_tags_for_prompt("\n".join(parts) + "\n")
+def entry_to_json_prompt_block(entry: JsonEntry) -> str:
+    """One compact JSON object per line; angle tags are protected as visible tokens."""
+    return json.dumps(
+        {
+            "key": entry.entry_key or "",
+            "speaker": entry.speaker or "",
+            "text": encode_angle_tags_for_prompt(entry.source_text),
+        },
+        ensure_ascii=False,
+    )
 
 
 def batch_entries_by_lines(
-    entries: Iterable[POEntry],
+    entries: Iterable[JsonEntry],
     max_lines_per_batch: int = 600,
     max_entries_per_batch: int = DEFAULT_MAX_ENTRIES_PER_BATCH,
-) -> list[list[POEntry]]:
-    batches: list[list[POEntry]] = []
-    current: list[POEntry] = []
+) -> list[list[JsonEntry]]:
+    batches: list[list[JsonEntry]] = []
+    current: list[JsonEntry] = []
     current_lines = 0
     line_limit = max(20, int(max_lines_per_batch))
     entry_limit = max(1, int(max_entries_per_batch))
 
     for entry in entries:
-        line_estimate = max(3, entry.msgid.count("\n") + len(entry.comments) + 3)
+        line_estimate = max(3, entry.source_text.count("\n") + len(entry.comments) + 3)
         if current and (current_lines + line_estimate > line_limit or len(current) >= entry_limit):
             batches.append(current)
             current = []
@@ -209,48 +203,60 @@ def batch_entries_by_lines(
     return batches
 
 
-def parse_translated_po_response(response_text: str) -> dict[str, str]:
-    """Parse Gemini Web PO-style output.
+def _items_from_json(value) -> list[tuple[str, str]]:
+    if isinstance(value, dict):
+        for name in ("translations", "entries", "items", "t"):
+            if isinstance(value.get(name), list):
+                return _items_from_json(value[name])
+        return []
+    items: list[tuple[str, str]] = []
+    if isinstance(value, list):
+        for row in value:
+            if isinstance(row, dict) and "key" in row:
+                text = row.get("text", row.get("translation", ""))
+                if isinstance(text, str):
+                    items.append((str(row["key"]), text))
+    return items
 
-    Supported Gemini outputs:
-    - preferred: msgctxt + msgstr only
-    - legacy full entry: msgctxt + msgid + msgstr
-    - inverted mistake: msgctxt + translated msgid + empty msgstr
-    - HTML-escaped tags from Gemini code DOM, e.g. &lt;CLT 4&gt;
+
+def parse_translated_json_response(response_text: str) -> dict[str, str]:
+    """Parse the JSON array Gemini/ChatGPT return: [{"key": ..., "text": ...}, ...].
+
+    Every code block is tried; if the JSON is broken (for example an unescaped
+    quote), the intact {"key", "text"} pairs are still recovered one by one.
     """
     text = html.unescape(response_text).replace("\r\n", "\n").replace("\r", "\n")
     text = re.sub(r"</?(?:code|pre)[^>]*>", "", text, flags=re.IGNORECASE)
+    blocks = re.findall(r"```[a-zA-Z0-9_-]*\s*(.*?)\s*```", text, re.DOTALL) or [text]
 
-    fenced = re.findall(r"```[a-zA-Z0-9_-]*\s*(.*?)\s*```", text, re.DOTALL)
-    content = "\n\n".join(fenced) if fenced else text
-
-    q = r'"(?:[^"\\]|\\.)*"'
-    quoted_lines = q + r'(?:\s*\n\s*' + q + r')*'
-    entry_pat = re.compile(
-        r'^\s*msgctxt\s+(?P<ctx>' + q + r')\s*\n'
-        r'(?:\s*msgid\s+(?P<msgid>' + quoted_lines + r')\s*\n)?'
-        r'\s*msgstr\s+(?P<msgstr>' + quoted_lines + r')',
-        re.MULTILINE,
-    )
+    pairs: list[tuple[str, str]] = []
+    for block in blocks:
+        parsed: list[tuple[str, str]] = []
+        for candidate in (block, block[block.find("["):block.rfind("]") + 1] if "[" in block else ""):
+            if not candidate:
+                continue
+            try:
+                parsed = _items_from_json(json.loads(candidate))
+            except ValueError:
+                continue
+            if parsed:
+                break
+        if not parsed:
+            q = r'"((?:[^"\\\n]|\\.)*)"'
+            for m in re.finditer(r'"key"\s*:\s*' + q + r'\s*,\s*"text"\s*:\s*' + q + r'\s*\}', block):
+                try:
+                    parsed.append((json.loads(f'"{m.group(1)}"'), json.loads(f'"{m.group(2)}"')))
+                except ValueError:
+                    continue
+        pairs.extend(parsed)
 
     translations: dict[str, str] = {}
-    for match in entry_pat.finditer(content):
-        try:
-            ctx = po_unescape_quoted(match.group("ctx"))
-        except Exception:
-            continue
-
-        msgstr_raw = match.group("msgstr") or '""'
-        msgid_raw = match.group("msgid") or '""'
-        msgstr = decode_angle_tags_from_response(html.unescape(_po_raw_to_text(msgstr_raw)))
-        msgid = decode_angle_tags_from_response(html.unescape(_po_raw_to_text(msgid_raw)))
-
-        if msgstr.strip():
-            translations[ctx] = msgstr
-        elif msgid.strip():
-            translations[ctx] = msgid
-
+    for key, value in pairs:
+        value = decode_angle_tags_from_response(html.unescape(value))
+        if value.strip():
+            translations[key] = value
     return translations
+
 
 def _response_locator(page):
     """Return Gemini response containers for both old and current Gemini DOMs."""
@@ -620,7 +626,7 @@ def open_chrome_debug(
 ) -> list[str]:
     """Open a separate Chrome profile with remote debugging enabled.
 
-    This does not touch PO files and does not close any existing browser.
+    This does not touch JSON files and does not close any existing browser.
     The caller can then log in to the selected web provider manually.
     """
     chrome = find_chrome_executable()
@@ -658,7 +664,7 @@ class GeminiWebSession:
         self._last_entries_saved_at: float | None = None
 
     def note_entries_saved(self) -> None:
-        """Mark when accepted PO entries were written to disk."""
+        """Mark when accepted JSON entries were written to disk."""
         self._last_entries_saved_at = time.monotonic()
 
     def _wait_after_saved_entries(self, stop_requested: StopFn | None = None) -> None:
@@ -801,14 +807,14 @@ def _prompt_looks_placed(expected: str, actual: str) -> bool:
     actual = actual or ""
     if not actual.strip():
         return False
-    if "msgctxt" in expected:
-        expected_count = expected.count("msgctxt")
-        actual_count = actual.count("msgctxt")
+    if "entry_key" in expected:
+        expected_count = expected.count("entry_key")
+        actual_count = actual.count("entry_key")
         if actual_count < min(3, expected_count):
             return False
-        if "msgid" in expected and "msgid" not in actual:
+        if "source_text" in expected and "source_text" not in actual:
             return False
-        if "msgstr" in expected and "msgstr" not in actual:
+        if "translated_text" in expected and "translated_text" not in actual:
             return False
     return True
 
@@ -1038,7 +1044,7 @@ def send_to_gemini(page, text: str, max_wait_seconds: int = 180, stop_requested:
     check_stop(stop_requested)
     if not _prompt_looks_placed(text, placed):
         sample = (placed or "").replace("\n", " ")[:180]
-        raise RuntimeError(f"Gemini textbox did not receive the PO entries. Prompt placement failed before send. Got: {sample!r}")
+        raise RuntimeError(f"Gemini textbox did not receive the JSON entries. Prompt placement failed before send. Got: {sample!r}")
 
     response_index = _count_responses(page)
     sleep_with_stop(0.8, stop_requested)
@@ -1074,19 +1080,19 @@ def _skip_path(path: Path) -> bool:
     return any("SKIP" in part for part in path.parts)
 
 
-def discover_untranslated_po_files(root: str | Path, max_files: int | None = None) -> list[Path]:
+def discover_untranslated_json_files(root: str | Path, max_files: int | None = None) -> list[Path]:
     base = Path(root)
-    po_paths = [base] if base.is_file() else list(iter_po_files(base))
+    json_paths = [base] if base.is_file() else list(iter_json_files(base))
     found: list[Path] = []
-    for po_path in po_paths:
-        if _skip_path(po_path):
+    for json_path in json_paths:
+        if _skip_path(json_path):
             continue
         try:
-            po = load_po(po_path)
+            jdoc = load_json(json_path)
         except Exception:
             continue
-        if any(not entry.msgstr.strip() for entry in po.entries):
-            found.append(po_path)
+        if any(not entry.translated_text.strip() for entry in jdoc.entries):
+            found.append(json_path)
             if max_files is not None and len(found) >= max_files:
                 break
     return found
@@ -1132,9 +1138,9 @@ def _folder_already_has_label(folder: Path, segment_id: str) -> bool:
     return folder.name != segment_id and folder.name.startswith(segment_id + " ")
 
 
-def translate_po_file_via_web(
+def translate_json_file_via_web(
     session,
-    po_path: str | Path,
+    json_path: str | Path,
     max_lines_per_batch: int = 600,
     wait_between_batches: float = MIN_POST_SAVE_DELAY_SECONDS,
     allow_invalid: AllowInvalid = False,
@@ -1151,11 +1157,11 @@ def translate_po_file_via_web(
             log(message)
 
     check_stop(stop_requested)
-    po_path = Path(po_path)
-    po = load_po(po_path)
-    total_entries = len(po.entries)
-    missing_before = sum(1 for entry in po.entries if not entry.msgstr.strip())
-    result = WebTranslateFileResult(file=po_path, missing_before=missing_before, total_entries=total_entries, translated=0)
+    json_path = Path(json_path)
+    jdoc = load_json(json_path)
+    total_entries = len(jdoc.entries)
+    missing_before = sum(1 for entry in jdoc.entries if not entry.translated_text.strip())
+    result = WebTranslateFileResult(file=json_path, missing_before=missing_before, total_entries=total_entries, translated=0)
 
     if missing_before <= 0:
         return result
@@ -1164,13 +1170,13 @@ def translate_po_file_via_web(
     allow_page_refresh_retry = bool(getattr(session, "allow_page_refresh_retry", True))
     allow_retry_after_response = bool(getattr(session, "allow_retry_after_response", True))
 
-    # Use the working PO file as the source for web translation.
+    # Use the working JSON file as the source for web translation.
     # Copy.json is backup/reference only and must never drive translation input,
-    # because stale or mismatched Copy.json files can share the same msgctxt IDs.
-    source_entries = [entry for entry in po.entries if not entry.msgstr.strip()]
-    debug_path = po_path.with_name(f"{po_path.stem}_translated.txt")
+    # because stale or mismatched Copy.json files can share the same entry_key IDs.
+    source_entries = [entry for entry in jdoc.entries if not entry.translated_text.strip()]
+    debug_path = json_path.with_name(f"{json_path.stem}_translated.txt")
     result.debug_log = debug_path
-    debug_path.write_text(f"--- {provider_name} Translation Raw Output for {po_path.name} ---\n\n", encoding="utf-8")
+    debug_path.write_text(f"--- {provider_name} Translation Raw Output for {json_path.name} ---\n\n", encoding="utf-8")
 
     batches = batch_entries_by_lines(
         source_entries,
@@ -1180,11 +1186,11 @@ def translate_po_file_via_web(
     pending_invalid_translations: dict[str, str] = {}
     effective_wait = max(MIN_POST_SAVE_DELAY_SECONDS, float(wait_between_batches or 0.0))
 
-    say(f"File: {po_path.name} | missing {missing_before}/{total_entries}")
+    say(f"File: {json_path.name} | missing {missing_before}/{total_entries}")
     for idx, batch in enumerate(batches, start=1):
         check_stop(stop_requested)
         say(f"Batch {idx}/{len(batches)} | {len(batch)} entries")
-        entries_text = "\n".join(entry_to_po_prompt_block(entry) for entry in batch)
+        entries_text = "\n".join(entry_to_json_prompt_block(entry) for entry in batch)
         prompt = prompt_template.format(entries=entries_text)
         response = ""
         parsed_by_ctx: dict[str, str] = {}
@@ -1213,8 +1219,8 @@ def translate_po_file_via_web(
                 sleep_with_stop(2, stop_requested)
             try:
                 response = session.send(prompt, max_wait_seconds=response_timeout_seconds, stop_requested=stop_requested)
-                parsed_by_ctx = parse_translated_po_response(response)
-                batch_by_ctx = {entry.msgctxt or "": entry for entry in batch}
+                parsed_by_ctx = parse_translated_json_response(response)
+                batch_by_ctx = {entry.entry_key or "": entry for entry in batch}
                 translations_by_uid = {}
                 for ctx, translation in parsed_by_ctx.items():
                     entry = batch_by_ctx.get(ctx)
@@ -1222,7 +1228,7 @@ def translate_po_file_via_web(
                         translations_by_uid[entry.uid] = translation
                 if translations_by_uid:
                     break
-                last_exc = RuntimeError(f"{provider_name} response had no parseable msgctxt/msgstr entries")
+                last_exc = RuntimeError(f"{provider_name} response had no parseable entry_key/translated_text entries")
                 with debug_path.open("a", encoding="utf-8") as f:
                     f.write(f"==================== BATCH {idx} ATTEMPT {attempt} EMPTY/PARSE FAIL ====================\n")
                     f.write(response)
@@ -1301,10 +1307,10 @@ def translate_po_file_via_web(
             say(f"  Parsed {len(translations_by_uid)}/{len(batch)}, accepted {accepted}, errors {len(errors)}")
 
         if translations_to_save:
-            fresh_po = load_po(po_path)
-            changed = patch_msgstr_by_uid(fresh_po, translations_to_save)
+            fresh_json = load_json(json_path)
+            changed = patch_translated_text_by_uid(fresh_json, translations_to_save)
             if changed:
-                save_po(fresh_po, po_path)
+                save_json(fresh_json, json_path)
                 session.note_entries_saved()
                 result.translated += changed
             say(f"  Saved {changed} accepted entries from batch {idx}/{len(batches)}")
@@ -1323,23 +1329,23 @@ def translate_po_file_via_web(
             f"invalid translations {'included' if allow_invalid_at_save else 'skipped'}: {len(pending_invalid_translations)}"
         )
         if allow_invalid_at_save:
-            fresh_po = load_po(po_path)
-            changed = patch_msgstr_by_uid(fresh_po, pending_invalid_translations)
+            fresh_json = load_json(json_path)
+            changed = patch_translated_text_by_uid(fresh_json, pending_invalid_translations)
             if changed:
-                save_po(fresh_po, po_path)
+                save_json(fresh_json, json_path)
                 session.note_entries_saved()
                 result.translated += changed
 
     if result.translated:
-        say(f"Saved {result.translated} translations to {po_path.name}")
+        say(f"Saved {result.translated} translations to {json_path.name}")
     else:
-        say("No translations accepted; PO file not changed")
+        say("No translations accepted; JSON file not changed")
 
     if rename_folder and result.translated > 0:
-        folder = po_path.parent
-        # Prefer the working PO stem as segment id. Fall back to the first folder token
-        # for older layouts where the PO/folder names may differ.
-        stem_segment_id = po_path.stem.strip()
+        folder = json_path.parent
+        # Prefer the working JSON stem as segment id. Fall back to the first folder token
+        # for older layouts where the JSON/folder names may differ.
+        stem_segment_id = json_path.stem.strip()
         folder_segment_id = folder.name.split()[0] if " " in folder.name else folder.name
         segment_id = stem_segment_id if folder.name == stem_segment_id or folder.name.startswith(stem_segment_id + " ") else folder_segment_id
 
@@ -1348,7 +1354,7 @@ def translate_po_file_via_web(
             say("Folder rename skipped: folder already has a label")
         else:
             context_entries = source_entries[:6]
-            samples = "\n".join(f"- {entry.msgid}" for entry in context_entries)
+            samples = "\n".join(f"- {entry.source_text}" for entry in context_entries)
             summary_prompt = SUMMARY_PROMPT.format(samples=samples)
             say("Requesting folder summary")
             check_stop(stop_requested)
@@ -1410,32 +1416,32 @@ def run_gemini_web_path(
                 say(f"Renamed: {change.old} -> {change.new}")
 
     check_stop(stop_requested)
-    po_files = discover_untranslated_po_files(base, max_files=max_files)
-    if not po_files:
+    json_files = discover_untranslated_json_files(base, max_files=max_files)
+    if not json_files:
         return WebTranslateRunResult(renamed_duplicates=renamed_duplicates, files=[])
 
     results: list[WebTranslateFileResult] = []
-    total_files = len(po_files)
+    total_files = len(json_files)
     if progress is not None:
-        progress(0, total_files, po_files[0])
+        progress(0, total_files, json_files[0])
     with GeminiWebSession(cdp_url=cdp_url) as session:
-        for file_index, po_path in enumerate(po_files, start=1):
+        for file_index, json_path in enumerate(json_files, start=1):
             check_stop(stop_requested)
             backup_created = False
-            if create_missing_backups and not find_backup_for_file(po_path):
+            if create_missing_backups and not find_backup_for_file(json_path):
                 # Safe backup creation only. Existing Copy.json files are never overwritten.
-                backup_path = po_path.with_name(f"{po_path.stem} - Copy.json")
+                backup_path = json_path.with_name(f"{json_path.stem} - Copy.json")
                 if backup_path.exists():
                     say(f"Copy.json exists, not touched: {backup_path.name}")
                 else:
                     check_stop(stop_requested)
-                    shutil.copy2(po_path, backup_path)
+                    shutil.copy2(json_path, backup_path)
                     backup_created = True
                     say(f"Created missing backup: {backup_path.name}")
 
-            file_result = translate_po_file_via_web(
+            file_result = translate_json_file_via_web(
                 session,
-                po_path,
+                json_path,
                 max_lines_per_batch=max_lines_per_batch,
                 wait_between_batches=wait_between_batches,
                 allow_invalid=allow_invalid,
@@ -1449,6 +1455,6 @@ def run_gemini_web_path(
             file_result.backup_created = backup_created
             results.append(file_result)
             if progress is not None:
-                progress(file_index, total_files, po_path)
+                progress(file_index, total_files, json_path)
 
     return WebTranslateRunResult(renamed_duplicates=renamed_duplicates, files=results)

@@ -1,0 +1,343 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a giant machine... I've never seen\nthis before. What could this—"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monodam",
+    "Text": "IF-YOU'VE-COME-THIS-FAR...THAT-MEANS-\nYOU-SOLVED-THE-PAINTING-PUZZLE..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monodam",
+    "Text": "EXCELLENT...TEAMWORK."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monotaro",
+    "Text": "Huh? What teamwork? It's just Shuichi."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monodam",
+    "Text": "THAT-PUZZLE-WAS-TOO-DIFFICULT-FOR-\nONE-PERSON-TO-SOLVE."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monodam",
+    "Text": "I'M-SURE...THEY-GOT-ALONG-AND-SOLVED-\nIT-TOGETHER."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monophanie",
+    "Text": "L-Let's just play along... We'll put ourselves\nin danger if we defy him."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monotaro",
+    "Text": "It's true what they say—the serious ones\nare the scariest when they finally snap."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monodam",
+    "Text": "I'M-CERTAIN-IT'S-NOT-POSSIBLE..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monodam",
+    "Text": "BUT-DID-THAT-OUTDATED-PIECE-OF-JUNK-\nHELP-YOU-AT-ALL?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monophanie",
+    "Text": "Oh, yes... We should explain this room."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monophanie",
+    "Text": "So this is the <CLT=cltSTRONG>computer room<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Computer room?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monotaro",
+    "Text": "But this computer isn't just some ordinary\ncomputer."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Monotaro",
+    "Text": "This computer you're lookin' at is, like...\nsuper amazing."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Monotaro",
+    "Text": "If I remember correctly...it's so amazing, you\ncan even use it to create a <CLT=cltSTRONG>new world<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A \"new world\"?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Monotaro",
+    "Text": "Yeah, a new world! You can use this to\ncreate a new world!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Monotaro",
+    "Text": "...Wait, were we supposed to tell him that?\nI've already forgotten the plan."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monophanie",
+    "Text": "You totally said way too much."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Monotaro",
+    "Text": "Wahhhh! I knew it!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Monophanie",
+    "Text": "You're so forgetful, Monotaro! You gotta try\nto remember what you can and can't say!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Monotaro",
+    "Text": "S-Sorry..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Monodam",
+    "Text": "...WHY-DIDN'T-YOU-HELP-HIM, MONOPHANIE?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Monophanie",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Monodam",
+    "Text": "WHEN-YOU-REALIZED-HE-WAS-SAYING-TOO-\nMUCH, YOU-COULD'VE-HELPED-HIM, RIGHT?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monodam",
+    "Text": "SO-WHY-DIDN'T-YOU?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Monodam",
+    "Text": "YOU'RE-FRIENDS, RIGHT?\nSO-WHY-DIDN'T-YOU-HELP-HIM?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Monophanie",
+    "Text": "Uh, um...well...um..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Monodam",
+    "Text": "IF-YOU-CAN'T-GET-ALONG...\nYOU-WILL-BE-PUNISHED."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Monodam",
+    "Text": "YOU-TOO, MONOTARO. FRIENDS-SHARE-\nEVERYTHING...EVEN-PUNISHMENTS."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monotaro",
+    "Text": "What!? Backfire!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This machine can make a new world...\nWhat are they talking about?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm not good with computers...I don't think I'd\nunderstand it no matter how much I investigate."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 36,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 37,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 38,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 39,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a giant green computer\nin the middle of the room."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This machine can make a new world...\nWhat could that mean?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With how little I know about computers,\nI don't think I stand a chance."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I guess...I have no choice but to leave\nit be for now."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a giant green computer\nin the middle of the room."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This machine can make a new world...\nWhat could that mean?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With the little I know about computers,\nI don't think I stand a chance."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I guess...I have no choice but to leave\nit be for now."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah! A treasure chest!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I opened the chest eagerly, and..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I found one...\nA <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With this...I can find out what this place\nis, why we're here..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, before that..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the treasure chest that had\nthe <CLT=cltSTRONG>Flashback Light<CLT=cltMIND> inside."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With this...I can find out what this place\nis, why we're here..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, before that..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the treasure chest that had\nthe <CLT=cltSTRONG>Flashback Light<CLT=cltMIND> inside."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With this...I can find out what this place\nis, why we're here..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, before that..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh! You found the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wooow! You're pretty dependable, despite\nthat lame face of yours! I respect that."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'll get the others. You just bring that to the\ndining hall, Shuichi."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "Welp, off I go! See yaaaaaaa!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He chatted away, and I couldn't get a\nword in edgewise. He left, waving goodbye."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, before that..."
+  }
+]

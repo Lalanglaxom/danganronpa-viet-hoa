@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I just remembered..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The phone game I was playing is having a collab\nwith an anime I like...and I'm missing it..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tsumugi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Collabs in phone games have been done to death,\nso I don't like them that much, but..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I get happy when my favorite work gets one...\nThat's how they get whales to spend so much!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time carefully listening\nto Tsumugi discuss her favorite anime."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi and I grew a little closer today."
+  }
+]

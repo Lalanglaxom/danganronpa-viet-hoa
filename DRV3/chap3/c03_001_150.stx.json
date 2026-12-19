@@ -1,0 +1,853 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What you're seeing now is live footage of\nthe sky from our camera at the scene!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You can clearly see the meteors\nraining down!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>We are witnessing what looks like\nthe end of the world!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>This is not a movie! I repeat, this is NOT\na movie! This is live, unedited footage!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>This is real! The sky is falling before\nour very eyes!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>We've just been notified that the government\nhas officially declared a state of emergency!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Subway stations have been opened as shelters!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The government is instructing citizens to remain\ncalm and evacuate to their nearest shelter!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Children and invalids are to be given\nfirst priori—"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was the day after the second class trial."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We all headed to Maki's lab on the\n3rd floor of the school building."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And awaiting us there...\nwas an unexpected sight."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What the heck is this?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "It's like...weapon warehouse."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kokichi Oma",
+    "Text": "See, I told you she's not the <CLT=cltSTRONG>Ultimate\nChild Caregiver<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kokichi Oma",
+    "Text": "She's the <CLT=cltSTRONG>Ultimate Assassin<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki...is the <CLT=cltSTRONG>Ultimate Assassin<CLT=cltMIND>?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi...you learned that from the\n<CLT=cltSTRONG>motive video<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma said everyone's <CLT=cltSTRONG>Ultimate talent<CLT=cltNORMAL>\nat the beginning of their <CLT=cltSTRONG>video<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma knew Maki's true identity because he had\nher <CLT=cltSTRONG>motive video<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And, because you saw that—"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? I knew the whole time. Given my position,\nI'd obviously know before any of you, right?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Your \"position\"?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh...don't worry about it. That was a lie."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, her reaction yesterday pretty much\ngave away that she's the <CLT=cltSTRONG>Ultimate Assassin<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kokichi Oma",
+    "Text": "Y-Yeah...you can probably...snap my \nneck like a twig right now..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kokichi Oma",
+    "Text": "But that's...not your style...\nY-You would rather...kill from the shadows..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kokichi Oma",
+    "Text": "Right...Miss <CLT=cltSTRONG>Ultimate Assassin<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But whyever did she lie about being \nthe <CLT=cltSTRONG>Ultimate Child Caregiver<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Miu Iruma",
+    "Text": "Cuz assassins hide to do all their killing!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Miu Iruma",
+    "Text": "If people find out they're assassins, they\nget all cautious and they can't kill anyone!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Did she hide her real identity because...\nshe was planning to kill us?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "But then, why hasn't she killed anyone yet?\nShe has had many opportunities to do so."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kokichi Oma",
+    "Text": "Geez, robots can't even understand human\nfeelings, let alone a girl's heart."
+  },
+  {
+    "Id": 34,
+    "Speaker": "K1-B0",
+    "Text": "Please take back what you just said.\nI can too understand human feelings."
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "But I'm still in the process of collecting data.\nPlease, give me data! Please!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you're so worried, why don't you ask her?\nShe's been holed up in her room all day."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kokichi Oma",
+    "Text": "But I can't promise that she won't try to\nkill you like she tried to do to me."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... Good thing everyone was there\nto stop her, but what about next time?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Angie Yonaga",
+    "Text": "Best let sleeping gods lie."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The talent of a killer... That is the biggest\nthreat to all of us who wish to survive."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Miu Iruma",
+    "Text": "Let's just lock her up somewhere so she\ncan't kill anyone."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'll leave that to you, Gonta..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? B-But..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I'll help, too! I don't want another killing\nto happen."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait, you don't have to take it that far...\nIt's not like she's trying to kill us—"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Tenko Chabashira",
+    "Text": "A <CLT=cltSTRONG>sneak attack<CLT=cltNORMAL> is the way to go! We have to\nstrike before she does! Hit her from behind!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Sneak attack...? Strike before she does?\nShould an Aikido master be saying those things?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Angie Yonaga",
+    "Text": "If that's the case, then Atua and I will work\nwith everyone to uphold the peace."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If so, then I'll cheer you on. I'll use my magic\nto pull pom poms out of my mouth."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wooow! That kinda peppy cheer magic\nwould make anyone excited!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaito Momota",
+    "Text": "Hold on guys. Leave Maki to me...\nI'll take down that mask of hers."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch, <CLT=cltSTRONG>Ultimate Assassin<CLT=cltNORMAL> my ass...\nAlways messing around..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Kaito?\nDon't do anything stupid—"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "O-kay! Let's leave everything to Kaito!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta, you should stand back. Nothing good\never happens when you try to help."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hm? Oh yeah...sorry."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, Gonta. Like I told you, a man \nshouldn't apologize so eas—"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Monokuma",
+    "Text": "Oh! I don't need everyone's usual reactions!\nTime's a bit of a factor here!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "M-Monokuma!?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Everyone! Get behind Gonta!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himiko, get behind me! I'll surround you\nwith my body to keep you safe!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monokuma",
+    "Text": "I just said I don't need your usual reactions!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Monokuma",
+    "Text": "It's almost halftime, so the stats should be\nout soon for everyone to obsess over..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monokuma",
+    "Text": "And since you guys overcame the class trial,\nI figured I'd give you all a wonderful <CLT=cltSTRONG>prize<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Monokuma",
+    "Text": "I said, I figured I'd give you all a wonderful\n<CLT=cltSTRONG>prize<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monokuma",
+    "Text": "...Huh? My adorable little cubs aren't coming?\nThat's strange."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Monodam",
+    "Text": "RISE-AND-SHINE, URSINE!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Monokuma",
+    "Text": "They're finally here! Yay! You're so cute\ntoday, it's practically obscene!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Monokuma",
+    "Text": "Just...wow. You guys are seriously cute.\nH-Have you always been this cute?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Monokuma",
+    "Text": "Ahhhh! The shock of my super-cute kids...\nseems to be making me...go bald..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Monokuma",
+    "Text": "...Like, in patches."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "He's actually balding!?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Miu Iruma",
+    "Text": "Ugh! Gross!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Monokuma",
+    "Text": "Ahhhh... I-I'm cold... V-Very cold..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Monokuma",
+    "Text": "Hey, my cute little cubs... Could you hurry\nup and give them the <CLT=cltSTRONG>prize<CLT=cltNORMAL>...?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Monokuma",
+    "Text": "I-It's too cold...I can't s-stand it... Hurry...\nI wanna go somewhere warm..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Monokubs",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Monokuma",
+    "Text": "Huh? What's wrong? Why aren't you backing\nme up?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Monodam",
+    "Text": "FATHER...WE-ARE-NOT-YOUR-SLAVES."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Monodam",
+    "Text": "WE-WILL-NOT-LET-YOU-USE-US-ANYMORE."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monokuma",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monodam",
+    "Text": "FROM-NOW-ON...I-WILL-BE-CALLING-THE-\nSHOTS."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Monokuma",
+    "Text": "...Hah! Good one, kids. Very funny. You can\nshow me where the hidden cameras are now."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monotaro",
+    "Text": "F-Father...you're too old for this! You've been\ndoing this so long, you've become predictable!"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Monophanie",
+    "Text": "It's the age of the Monokubs now!\nOut with the old, in with the new!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Monokuma",
+    "Text": "Wh-What!? But what about all the long-time\nfans who—"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Monotaro",
+    "Text": "Anyway, you're just a has-been! Why don'tcha\njust retire somewhere and work on your tan!?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Monokuma",
+    "Text": "H-Has-been!?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Monodam",
+    "Text": "GOOD-JOB, YOU-TWO... YOU-MEMORIZED-\nMY-SCRIPT-PERFECTLY."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Monokuma",
+    "Text": "D-Do you really think you can defy your dad!?\nDo you think I'd forgive such—"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Monodam",
+    "Text": "...YOU-WERE-SAYING?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Monokuma",
+    "Text": "EEEEEEEEEEEEEEEEEK!!!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Monodam",
+    "Text": "DID-YOU-FORGET, FATHER?\nONLY-WE-CAN-PILOT-THE-EXISALS."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Monotaro",
+    "Text": "...What!? Really!?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monophanie",
+    "Text": "How could you forget that!?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Monodam",
+    "Text": "THANK-YOU, FATHER, BUT-THE-ACADEMY-IS-\nUNDER-OUR-HARMONIOUS-CONTROL-NOW."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Monodam",
+    "Text": "...STEP-ASIDE, FATHER."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Monokuma",
+    "Text": "N-No way! Are you saying that treating you\nkids like my property was...wrong!?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Tenko Chabashira",
+    "Text": "It's completely and utterly wrong!"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Monokuma",
+    "Text": "N-No...no...no—"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Monokuma",
+    "Text": "No no no no no wayyyyyyyyyyyyyyyyy!!!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh...he's bald again."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It seems the shock made him bald...\nThis time...for good."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Monodam",
+    "Text": "NOW-THEN, AS-THE-NEW-HEADMASTERS,\nWE-HAVE-FOR-YOU-BASTARDS..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Monodam",
+    "Text": "A-WONDERFUL-PRIZE!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Monophanie",
+    "Text": "U-Um... Let's see what the prize is this\ntime..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Monophanie",
+    "Text": "We're giving away a <CLT=cltSTRONG>Golden Hammer<CLT=cltNORMAL>, a <CLT=cltSTRONG>Magic\nKey<CLT=cltNORMAL>, and a <CLT=cltSTRONG>Ninja Scroll<CLT=cltNORMAL> as a prize bundle!"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Monotaro",
+    "Text": "Wow...what a buncha random junk.\nI-I mean, bravo, bravo!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Monodam",
+    "Text": "WE-LOOK-FORWARD-TO-WORKING-WITH-YOU.\nI-HOPE-WE-CAN-ALL...GET-ALONG."
+  },
+  {
+    "Id": 114,
+    "Speaker": "K1-B0",
+    "Text": "I had a feeling it was more junk..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw maaan... We didn't need more junk. We had\nway too much anyway. And its name is Keebo."
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "Now you've gone too far! Everyone, we can't\nallow this kind of intolerant language!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Monodam",
+    "Text": "NO-FIGHTING.\nEVERYONE-HAS-TO-GET-ALONG."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Monodam",
+    "Text": "USE-THIS-PRIZE-TO-EXPLORE-THE-NEW-\nAREAS-TOGETHER."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Monophanie",
+    "Text": "Also, we've hidden another <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>\nsomewhere, too."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Monophanie",
+    "Text": "I hope you all grow even closer now that\nyou've regained more of your memories."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kokichi Oma",
+    "Text": "Geez, those cubs suck.\nMonokuma was waaay better."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Kokichi Oma",
+    "Text": "Damn it... I've got too much pride as a human\nto let those robots push me around!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Kokichi Oma",
+    "Text": "The world would be a better place if robots\ndidn't exist! They should all be destroyed!"
+  },
+  {
+    "Id": 124,
+    "Speaker": "K1-B0",
+    "Text": "I've recorded your intolerant remarks, and\nwill report them to the proper authorities."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Kaito Momota",
+    "Text": "So what are we going to do? If we use this junk,\nwe can open up new places, but..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Angie Yonaga",
+    "Text": "Yayyy! A new area means we can all have\nlots more fun."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know if we'll have that much fun..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I find myself more interested in the <CLT=cltSTRONG>Flashback\nLight<CLT=cltNORMAL>. Perhaps we'll recall the school's secret."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Kokichi Oma",
+    "Text": "If that's the case, then we'll deal with\nmurder girl later."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, bro. I'll leave this to you again.\nDo a good job, alright?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "O-Okay... Got it."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "If you find dangerous place, come get Gonta.\nGonta will protect you."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...all that aside, what are we \ngonna do with that thing?"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...let's just leave him here."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, I suppose I should go try out these\nitems around the school like last time."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kaito Momota",
+    "Text": "I'll leave this to you again.\nDo a good job, alright?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, well, I don't mind, but..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm? You don't mind, but...what?"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, it's just that...when we were talking about\nMaki, you looked...really upset."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, yeah...\nI can't believe she's an <CLT=cltSTRONG>assassin<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't believe it either... She doesn't seem\nlike she could be some terrifying assassin..."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kaito Momota",
+    "Text": "Hah! Terrifying, huh?"
+  },
+  {
+    "Id": 144,
+    "Speaker": "Kaito Momota",
+    "Text": "Either way, leave Maki to me.\nI'll take down that mask of hers."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Kaito Momota",
+    "Text": "Either way, leave Maki to me.\nI'll take down that mask of hers."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 147,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I'm not going to bother."
+  },
+  {
+    "Id": 148,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 149,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 150,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 151,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 153,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this...?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are three black cases lined up.\nDo they all have weapons inside?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a lot of different\nweapons here..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki knows how to handle all of these...?"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Whoa..."
+  },
+  {
+    "Id": 159,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I exclaimed in awe at the sheer number of\nguns lined up. They can't be real..."
+  },
+  {
+    "Id": 160,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No...of course they aren't real.\nThey're airsoft guns."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, of course...\nMonokuma wouldn't give us *real* weapons."
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Exisals may be strong, but if we were\nto revolt with real guns..."
+  },
+  {
+    "Id": 163,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Monokuma would never allow that."
+  },
+  {
+    "Id": 164,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If these weapons were real...\nAnd if Kirumi were here..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She might have taken us all out in\norder to escape."
+  },
+  {
+    "Id": 167,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>For her people..."
+  },
+  {
+    "Id": 168,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a lot of different\nweapons here..."
+  },
+  {
+    "Id": 169,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki knows how to handle all of these...?"
+  }
+]

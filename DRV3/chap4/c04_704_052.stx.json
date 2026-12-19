@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hmm..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta know he see tiny bug other day...\nWhy it not come out today...?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Gonta for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh! Gonta should set up bug bait!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi, can you come help Gonta make bait?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time hunting bugs\nwith Gonta..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We no catch any...\nMaybe Gonta just seeing things?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That big wall... What if it's keeping us safe\nfrom the titans...?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Tsumugi?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, I guess that wouldn't happen."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'll stop fantasizing now. I need to think of\nways to survive the time limit instead."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But...I don't think I can come up \nwith anything, though..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time thinking of ideas\nwith Tsumugi..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi and I grew a little closer today."
+  }
+]

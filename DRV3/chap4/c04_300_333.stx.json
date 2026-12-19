@@ -1,0 +1,1207 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Well, look at that! You voted correctly!\nCongratulations, you guys!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "Give yourselves a hand!\nLet me hear your joyful voices!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sob* *sob*"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "I said, let me hear your joyful voices!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "Dammit...why!?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monokuma",
+    "Text": "Geez, they're all just moping around!\nThey should be happy for themselves!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monotaro",
+    "Text": "I know I'm super happy!\nHey, what should we name the kid?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monophanie",
+    "Text": "Good question.\nWe should prepare...six names."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monotaro",
+    "Text": "What!? We're having sextuplets!?\nI'm so happy I might go crazy!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokuma",
+    "Text": "Hey, Kokichi... You said this would liven\nthings up. What gives, huh?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monokuma",
+    "Text": "You said you were gonna liven up the killing\ngame and the class trial..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monokuma",
+    "Text": "And I said I'd put the motive—<CLT=cltSTRONG>the secret of the\noutside world<CLT=cltNORMAL>—into the killing game simulator."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha, that was juuust a lie."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monokuma",
+    "Text": "Oh, so it was just a lie."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "He just laughed it off!?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Are you satisfied, Kokichi?\nI want you to tell us."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is the \"<CLT=cltSTRONG>outside world<CLT=cltNORMAL>\"?\nIs it the <CLT=cltSTRONG>motive<CLT=cltNORMAL> you gave Gonta?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kokichi Oma",
+    "Text": "I plan to explain all of that...\nbut it's more like, how do I say it...?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kokichi Oma",
+    "Text": "You guys are just gonna assume it's a lie\nif you hear it from my cute lips..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, yeah!\nThen let's have Gonta explain!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh? Gonta?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "Gonta doesn't remember anything; how can\nyou expect him to—"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kokichi Oma",
+    "Text": "Then, we should all go back into the killing\ngame simulator!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kokichi Oma",
+    "Text": "Why don't we ask the Gonta in \nthe Virtual World?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "B-But...going back to the Virtual World is—"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... There's a much easier way than\nthat pain-in-the-ass method."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Monokuma",
+    "Text": "Gonta's memories didn't transfer over, so\nthey're still in the Virtual World as data..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Monokuma",
+    "Text": "I can combine Gonta's consciousness from his\nlast log-in with that leftover memory data!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Monokuma",
+    "Text": "Ta-da! <CLT=cltSTRONG>Alter Ego Gonta<CLT=cltNORMAL> is now complete!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Alter Ego?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monokuma",
+    "Text": "Basically, it's a <CLT=cltSTRONG>separate Gonta<CLT=cltNORMAL> that\nonly exists in virtual space."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Monokuma",
+    "Text": "If we listen to what he says, we should be able\nto find out what happened in that world."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Huh? What this? What happening?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Is this...Gonta?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Is that...Gonta?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-What sort of phenomenon is this?\nWhat did you do?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monokuma",
+    "Text": "Relax, Himiko. It's not magic and it's not\na trick."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "Alter Ego Gonta is just a computer\nsimulation."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Monokuma",
+    "Text": "It's just imitating Gonta's thought patterns.\nIt's actually different from the real Gonta..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "G-Gonta not understand...\nWho this \"<CLT=cltSTRONG>Alter Ego<CLT=cltNORMAL>\" person?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monokuma",
+    "Text": "See? It's even stupid like the real Gonta!\nYou can hardly tell the difference!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Monokuma",
+    "Text": "Plus, he's got Gonta's memories of the Virtual\nWorld, so he should remember what happened."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Th-Then, other Gonta...tell Gonta."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Why!? Why did Gonta kill Miu!?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Kill Miu...? Why does other Gonta know\nabout—"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kokichi Oma",
+    "Text": "Unfortunately, our plan failed. \nYou can tell them the truth now..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "...Oh."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Then...Gonta no could save everyone?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Save everyone?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hey! Answer Gonta!\nWhy did Gonta kill Miu!?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta just...want to...save everyone."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He wanted to save everyone...?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta...what do you mean?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta think for long time... How can Gonta\nbe useful for everyone?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta not smart enough to help with trials...\nGonta strong, but no can fight Exisals..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta feel frustrated...cuz Gonta no could do\nanything."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta understand...how this Gonta feels."
+  },
+  {
+    "Id": 61,
+    "Speaker": "K1-B0",
+    "Text": "Technically, they are the same person."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "So that's why...Gonta think he have to do\n<CLT=cltSTRONG>it<CLT=cltNORMAL>, for everyone's sake."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta think he gotta do it, cuz everyone\nelse not want to."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "So...Gonta kill Miu."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kaito Momota",
+    "Text": "What do you mean by that?\nI... I don't get it at all!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Geez, Gonta is bad at explaining as always.\nI guess I'll have to help."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "So, if you remember what happened\nat that time."
+  },
+  {
+    "Id": 68,
+    "Speaker": "K1-B0",
+    "Text": "No, we shouldn't. If we want to prevent\nanother murder from happening—"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yoink! I'll take that card key then!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi used his lithe body to his advantage\nand took the card key from Monokuma."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The card key...\nSo you used it?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kokichi Oma",
+    "Text": "After working tirelessly, I finally found the\ndoor for the card key. After opening it..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kokichi Oma",
+    "Text": "...I saw the <CLT=cltSTRONG>outside world<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "...The outside world?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That was Monokuma's <CLT=cltSTRONG>motive<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But why would seeing the outside\nworld be a <CLT=cltSTRONG>motive<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'll tell you guys in a second, but...\nthat was when I found out about Miu's plan."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "And it hit me... If I combined the two,\nthen I'd be able to save everyone."
+  },
+  {
+    "Id": 79,
+    "Speaker": "K1-B0",
+    "Text": "Save everyone...? What do you mean?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey now, you gotta listen to everything\nI say first."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, that's when I made a deal with\nMonokuma. If I livened up the killing game..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kokichi Oma",
+    "Text": "...then he would let me use the <CLT=cltSTRONG>outside \nworld<CLT=cltNORMAL> as a <CLT=cltSTRONG>motive<CLT=cltNORMAL> again."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Again...?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monokuma",
+    "Text": "Lemme chime in!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monokuma",
+    "Text": "The <CLT=cltSTRONG>motive key card<CLT=cltNORMAL> that Kokichi nabbed was\n<CLT=cltSTRONG>the right to view the outside world<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Monokuma",
+    "Text": "But even though he saw the outside world,\nhe didn't try to use it for the killing game..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monokuma",
+    "Text": "That disappointed me, but then Kokichi\nsuggested that we reuse the <CLT=cltSTRONG>motive<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Monokuma",
+    "Text": "He said we should bring back <CLT=cltSTRONG>the right to\nview the outside world<CLT=cltNORMAL> one more time."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Monokuma",
+    "Text": "And I decided to run with that idea..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Monokuma",
+    "Text": "So I loaded a <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL> with <CLT=cltSTRONG>memories of\nthe outside world<CLT=cltNORMAL> and put it in the simulation."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Memories of the outside world...\nin the Flashback Light?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Maki Harukawa",
+    "Text": "The <CLT=cltSTRONG>secret of the outside world<CLT=cltNORMAL> in the Virtual\nWorld was about the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Kokichi Oma",
+    "Text": "And, if it was the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kokichi Oma",
+    "Text": "it would mean the <CLT=cltSTRONG>secret of the outside\nworld<CLT=cltNORMAL> is part of our forgotten memories."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you saying...?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But why would anything about the outside \nworld be a <CLT=cltSTRONG>motive<CLT=cltNORMAL> in the first place?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "K1-B0",
+    "Text": "What's...going on here?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huuuh, you can't remember?\nO-kay, fiiine."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kokichi Oma",
+    "Text": "Let's talk about the motive later.\nWe have to finish up this case first."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kokichi Oma",
+    "Text": "Monokuma hid the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL> in the \nsimulator, but I knew where it was hidden..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kokichi Oma",
+    "Text": "...and I showed it to Gonta in the\nVirtual World."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hey! You even knew where it was\nhidden!? That's not fair!"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Monokuma",
+    "Text": "Whoa, I just placed it.\nI never actually said I \"hid\" it."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Monokuma",
+    "Text": "If anyone had asked, I would've gladly\ntold you where it was."
+  },
+  {
+    "Id": 105,
+    "Speaker": "K1-B0",
+    "Text": "I-It's a little late for that!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Kaito Momota",
+    "Text": "So Gonta was exposed to the\n<CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Yeah, when Kokichi and Gonta leave together..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Was Kokichi...trying to lure Gonta\noff by himself?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kokichi Oma",
+    "Text": "The only person I entrusted with the <CLT=cltSTRONG>secret of\nthe outside world<CLT=cltNORMAL> was Gonta."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "After that, Gonta...got taken to forest near\nmansion."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "And there...Gonta remember <CLT=cltSTRONG>secret of\noutside world<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "But that...just confuse Gonta more\nabout what to do..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "What can Gonta do to save everyone...?\nGonta no could think of anything..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kokichi Oma",
+    "Text": "So I told him."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "If he wants to save everyone, he should\nput everyone out of their misery."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "In other words...a mercy kill."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What!?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Was Gonta...tricked!?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "No, you not tricked."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Cuz, when Gonta remember <CLT=cltSTRONG>secret\nof outside world<CLT=cltNORMAL>, Gonta think..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "...it would be easier...to die."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Remember what everyone said at the\nbeginning? That this academy is hell?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta...agree."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Academy that force students to be part of\nkilling game is hell."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "So everyone think they wanna escape this\nplace, right?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "But...if it's still hell outside, what do we do?"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean, Gonta?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Inside is hell! Outside is hell! What should\nGonta and friends live for!?"
+  },
+  {
+    "Id": 130,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "And everyone who died...\nWhat did they die for!?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's hell outside...and hell inside..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "And then, Kokichi tell me..."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Best way to save everyone from hell, is to put\nthem out of misery while they still not know."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "And only one who could do such dirty work...\nis Gonta."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's right... The only way you can save\neveryone is to free them from this hell."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta took on the dirty work for us."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kokichi Oma",
+    "Text": "If he had survived the class trial,\nhe would've lived in this hell alone..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta took on that role for us!\nShouldn't we appreciate him more!?"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kaito Momota",
+    "Text": "Wait a minute!\nI still don't get what's happening!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What <CLT=cltSTRONG>outside world<CLT=cltNORMAL> are you talking\nabout? It's hell out there? What do you mean?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What did Kokichi and Gonta see?\nWhat did...we forget...?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "..."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hurry up and tell us. Or else we won't\nbe able to understand it."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Gonta, what pushed you to\ndo such a thing!?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Answer, Gonta!"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Sorry! Gonta no can tell you!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Can't tell us!? Why!?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "B-Because...if Gonta tell you, then...\neveryone will end up like Gonta..."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Everyone...despair."
+  },
+  {
+    "Id": 151,
+    "Speaker": "K1-B0",
+    "Text": "Despair!?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Kokichi Oma",
+    "Text": "I...know it...\nA despair that makes you want to die..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Kokichi Oma",
+    "Text": "A despair that makes you want to put \neveryone out of their misery..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Kokichi Oma",
+    "Text": "Did you think the kind Gonta would tell you\nabout such despair from his own mouth?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But now we don't know any\nmore than when we started..."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Kokichi Oma",
+    "Text": "Now you know how Gonta and I formed the\nKilling Game Busters, right?"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Kokichi Oma",
+    "Text": "Then...can't you accept everything about\nthis case? You can imagine the rest, right?"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Kokichi Oma",
+    "Text": "I...used Miu's plan and turned \nit against her..."
+  },
+  {
+    "Id": 159,
+    "Speaker": "Kokichi Oma",
+    "Text": "I hid Gonta away from sight...\nwhere Miu and I were supposed to meet."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I-It can't be...\nGonta...would never..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Kokichi Oma",
+    "Text": "You should know that it was Gonta's idea\nto slide the body to the chapel wall."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What? Gonta's idea?"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Before Gonta went to the roof, he happened\nto see..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "...Miu walk through the wall."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta tell Kokichi, and he think of everything\nelse..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta gave me that chance.\nI like to think...we make a pretty good team."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Good!? What's good about that!?\nYou're the worst!"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "...That's whole story.\nThat's...everything that happen."
+  },
+  {
+    "Id": 169,
+    "Speaker": "Maki Harukawa",
+    "Text": "So in the end...you don't plan to tell us \nthe <CLT=cltSTRONG>secret of the outside world<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "..."
+  },
+  {
+    "Id": 171,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Sorry! Gonta no can tell you that!"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, I mean, hearing that story, it \nsounds like you were tricked by Kokichi."
+  },
+  {
+    "Id": 173,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...Gonta did kill Miu...\nGonta really did it..."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Sorry! Everyone...Gonta is so sorry!"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Shuichi Saihara",
+    "Text": "G-Gonta!"
+  },
+  {
+    "Id": 176,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "But...Gonta's plan to save everyone fail..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta not save anyone...\nGonta just make everyone suffer more..."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta...is stupid! So stupid!\nHow can Gonta call himself gentleman!?"
+  },
+  {
+    "Id": 179,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sob*... *sob*..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Kokichi Oma",
+    "Text": "Everyone...please forgive him."
+  },
+  {
+    "Id": 181,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta tried to save us all from despair\nby taking on the sin of killing us."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Kokichi Oma",
+    "Text": "But...you reached for the truth.\nAnd Gonta's plan failed."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Kokichi Oma",
+    "Text": "All of you could've been saved if you\ndied without knowing anything..."
+  },
+  {
+    "Id": 184,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So you're saying it was wrong to\nfight for the truth!?"
+  },
+  {
+    "Id": 185,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yes, it was.\nAt least, Gonta and I think so."
+  },
+  {
+    "Id": 186,
+    "Speaker": "Kokichi Oma",
+    "Text": "You should have all died ignorant..."
+  },
+  {
+    "Id": 187,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta even killed Miu for that sake, y'know?"
+  },
+  {
+    "Id": 188,
+    "Speaker": "Kaito Momota",
+    "Text": "Enough of your shit!\nYou made him kill her!"
+  },
+  {
+    "Id": 189,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "No! Gonta is bad!"
+  },
+  {
+    "Id": 190,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Cuz Gonta kill someone!\nGonta is murderer! It's true!"
+  },
+  {
+    "Id": 191,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Yes...Gonta make everyone suffer.\nThat is true..."
+  },
+  {
+    "Id": 192,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Sorry! Gonta is sorry he fail everyone..."
+  },
+  {
+    "Id": 193,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta is sorry for being stupid! Gonta is sorry\nhe make everyone suffer! Gonta so sorry!"
+  },
+  {
+    "Id": 194,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "W-We get it... You don't need...\nto apologize anymore..."
+  },
+  {
+    "Id": 195,
+    "Speaker": "Kokichi Oma",
+    "Text": "You're probably all thinking that I should've\ntaken on the dirty work and not Gonta, right?"
+  },
+  {
+    "Id": 196,
+    "Speaker": "Kokichi Oma",
+    "Text": "Everyone...hates me...\nso the role of villain is perfect for me..."
+  },
+  {
+    "Id": 197,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, I know already!\nIt should've been my responsibility!"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Kokichi Oma",
+    "Text": "But...when I realized Miu was targeting me...\nI thought to myself..."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Kokichi Oma",
+    "Text": "...she must already have a way to prevent \nme from fighting back in the Virtual World."
+  },
+  {
+    "Id": 200,
+    "Speaker": "K1-B0",
+    "Text": "And in fact, you were right. She set it up so\nshe could paralyze you with just a touch."
+  },
+  {
+    "Id": 201,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's why I had to ask Gonta!\nI would've done it myself if I could!"
+  },
+  {
+    "Id": 202,
+    "Speaker": "Kaito Momota",
+    "Text": "Okay, but... You didn't need to\npush everything onto Gonta to-"
+  },
+  {
+    "Id": 203,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Stop! It's okay!"
+  },
+  {
+    "Id": 204,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Everyone, please...\nDon't...blame Kokichi anymore..."
+  },
+  {
+    "Id": 205,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Please..."
+  },
+  {
+    "Id": 206,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta...you...!"
+  },
+  {
+    "Id": 207,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "H-How nice can you be, Gonta?\nYou really are...stupid sometimes..."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y-You're right... Someone as stupid as\nGonta could never be a gentleman—"
+  },
+  {
+    "Id": 209,
+    "Speaker": "Monokuma",
+    "Text": "Hey, so...are we done yet?"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 211,
+    "Speaker": "Monokuma",
+    "Text": "You guys are starting to talk in circles, so\nlet's just move on to the exciting stuff."
+  },
+  {
+    "Id": 212,
+    "Speaker": "Monokuma",
+    "Text": "Yes! The eagerly anticipated Punishment Time!"
+  },
+  {
+    "Id": 213,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wait! If you're gonna punish him,\nthen please...punish me too."
+  },
+  {
+    "Id": 214,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi...?"
+  },
+  {
+    "Id": 215,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'm prepared for it!\nIf you're gonna execute Gonta, then I—"
+  },
+  {
+    "Id": 216,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "It's okay, Kokichi. Please let Gonta sacrifice\nhimself...for everyone's sake."
+  },
+  {
+    "Id": 217,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "That's all...Gonta can do anymore..."
+  },
+  {
+    "Id": 218,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Just promise Gonta...that everyone forgive\neach other and be friends. Okay?"
+  },
+  {
+    "Id": 219,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 220,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Alright, I promise."
+  },
+  {
+    "Id": 221,
+    "Speaker": "Monokuma",
+    "Text": "Alright! It's time to punish the <CLT=cltSTRONG>Ultimate\nEntomologist<CLT=cltNORMAL>, Gonta Gokuhara—"
+  },
+  {
+    "Id": 222,
+    "Speaker": "Monotaro",
+    "Text": "Oh, man... I bet his punishment's gonna have\na lot of gross, nasty bugs."
+  },
+  {
+    "Id": 223,
+    "Speaker": "Monophanie",
+    "Text": "Ugh...gh...!"
+  },
+  {
+    "Id": 224,
+    "Speaker": "Monotaro",
+    "Text": "That's right! You don't like nasty stuff!"
+  },
+  {
+    "Id": 225,
+    "Speaker": "Monophanie",
+    "Text": "N-No...it's not that..."
+  },
+  {
+    "Id": 226,
+    "Speaker": "Monophanie",
+    "Text": "I-It's...coming..."
+  },
+  {
+    "Id": 227,
+    "Speaker": "Monotaro",
+    "Text": "What!? Already!?"
+  },
+  {
+    "Id": 228,
+    "Speaker": "Monophanie",
+    "Text": "The contractions...are speeding up...\nA-Any minute now..."
+  },
+  {
+    "Id": 229,
+    "Speaker": "Monotaro",
+    "Text": "Quick, hold my hand!"
+  },
+  {
+    "Id": 230,
+    "Speaker": "Monokuma",
+    "Text": "I've prepared a special punishment for him!"
+  },
+  {
+    "Id": 231,
+    "Speaker": "Kokichi Oma",
+    "Text": "U-Ugh...!"
+  },
+  {
+    "Id": 232,
+    "Speaker": "Kokichi Oma",
+    "Text": "W-Wait, please! I don't want this!\nDon't go, Gonta!"
+  },
+  {
+    "Id": 233,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Don't cry, Kokichi...\nGonta...is okay..."
+  },
+  {
+    "Id": 234,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah...Gonta not cry...\nGonta's...really not scared..."
+  },
+  {
+    "Id": 235,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "B-But..."
+  },
+  {
+    "Id": 236,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta upset! Gonta upset...he no could\nprotect everyone!"
+  },
+  {
+    "Id": 237,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta, you...!\nYou...can't cry either!"
+  },
+  {
+    "Id": 238,
+    "Speaker": "Monokuma",
+    "Text": "Well then, let's give it everything we've got!\nIt's...PUNISHMENT TIIIME!"
+  },
+  {
+    "Id": 239,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta love you all...!"
+  },
+  {
+    "Id": 240,
+    "Speaker": "Gonta Alter Ego",
+    "Text": "Gonta is so sorry...for being stupid!"
+  }
+]

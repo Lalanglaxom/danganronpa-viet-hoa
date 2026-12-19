@@ -1,0 +1,475 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It would be a mistake to vote before\nwe've completely solved Angie's murder."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And there's still the mystery\nof Tenko's murder..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Miu Iruma",
+    "Text": "Mystery? What kinda mystery?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, Kiyo's confession derailed our\nconversation a bit..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "but we still have to go over one of the\nclues found at Tenko's crime scene."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I believe it might even have something\nto do with Angie's murder."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Yes, the outlying piece of evidence\nat Tenko's murder scene..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a cut on Angie's forehead\nwe haven't explained yet."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's right. I wondered about that..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "I think we need a closer look at the whole\nsituation, so we can find out what happened."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a bloody piece of tape\nunderneath Angie's body."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's right. I wondered about that..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "I think we need a closer look at the whole \nsituation, so we can find out what happened."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The wooden statue from the seance—"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kokichi Oma",
+    "Text": "That was used as a weight to keep the murder\nweapon in place. Got nothin' to do with Angie."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kokichi Oma",
+    "Text": "C'moooon, tell us the answer to this\nmystery already!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Maki Harukawa",
+    "Text": "Was there something strange about that?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Maki Harukawa",
+    "Text": "I saw something under the floorboards\nthat bothered me when we investigated."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 23,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "What clue was found at the crime scene\nthat hasn't been explained yet?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>bloodstain found under the floor<CLT=cltNORMAL>.\nMaki and I found it during the investigation."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was beneath the floorboard\nthat the culprit stomped on."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Is that...Tenko's blood?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Maki Harukawa",
+    "Text": "That bloodstain was too far from Tenko's\ncorpse to have been hers."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Also, the bloodstain was already\ndry when we found it."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But the blood from Tenko's body\nhadn't even begun to dry yet."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, that's weird. Why was that \nbloodstain the only dry one?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The bloodstain under the floorboard\nwas dry because..."
+  },
+  {
+    "Id": 32,
+    "Choice": "0",
+    "Text": "It happened before the seance"
+  },
+  {
+    "Id": 33,
+    "Choice": "1",
+    "Text": "It was there before Tenko was killed"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The blood was spilled before the\nseance when Tenko was killed."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It dried faster because\nthe stain was smaller."
+  },
+  {
+    "Id": 36,
+    "Speaker": "K1-B0",
+    "Text": "But that bloodstain was rather far from\nTenko's body, wasn't it?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 38,
+    "Choice": "2",
+    "Text": "It was from the investigation"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "During the investigation, Kokichi hurt\nhimself on one of the floorboards..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kokichi Oma",
+    "Text": "I tripped through the floorboard in a different \nroom, not in the room with the murder scene..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 42,
+    "Choice": "3",
+    "Text": "The air was dry"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was very dry in the room,\nso the blood dried quickly."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "Not possible. Tenko's blood on top of the\nfloorboards wasn't dry yet, remember?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "You don't understand? But you found it, Shuichi.\nGonta might not be able to help you..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 49,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The bloodstain under the floorboard\nwas dry because..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The bloodstain wasn't from Tenko's\nmurder..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was there <CLT=cltSTRONG>before we started the seance<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Before the seance...?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That should make it clear\nwhose blood it was..."
+  },
+  {
+    "Id": 54,
+    "Choice": "0",
+    "Text": "Tenko Chabashira"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The bloodstain came from Tenko."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Tenko wasn't injured before the \nseance, so that's probably wrong."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 58,
+    "Choice": "1",
+    "Text": "Angie Yonaga"
+  },
+  {
+    "Id": 59,
+    "Choice": "2",
+    "Text": "Korekiyo Shinguji"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The bloodstain came from Kiyo\nfrom before the seance."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When he was setting up the seesaw,\nhe might have injured himself."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kokichi Oma",
+    "Text": "That wouldn't *not* be a possibility,\nbut that would be a super boring answer."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kokichi Oma",
+    "Text": "Give us an answer after you deducted better!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 65,
+    "Choice": "3",
+    "Text": "Kokichi Oma"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi, you were injured during\nthe investigation, weren't you?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "Uhhh...you serious? We even walked around\ntogether before the seance began, remember?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? If it was from before the seance, \nthen whose blood is it already?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 72,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The bloodstain from before the\nseance... It has to be them."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That bloodstain wasn't Tenko's.\nIt was <CLT=cltSTRONG>Angie's<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!? Why was blood from Angie\nat the scene of Tenko's murder!?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, wasn't Angie killed in her research lab?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Maki Harukawa",
+    "Text": "Just because we found her body there, \ndoesn't mean she was killed there."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "Ah...I guess that's possible!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "If Angie wasn't killed in her lab, then\nthat opens up a lot more possibilities."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kokichi Oma",
+    "Text": "We assumed that only council members could've \nkilled Angie, since her body was in her lab..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "But if she died somewhere else, then we can't\nsuspect just the council members anymore."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Miu Iruma",
+    "Text": "So the culprit didn't enter her lab, but\nwaited for her to come out of it?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'm not sure if the culprit waited for her, but\nthey probably killed her when she came out."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, I thought that was more likely from\nthe start."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kokichi Oma",
+    "Text": "So I went to <CLT=cltSTRONG>places Angie might've gone<CLT=cltNORMAL>,\nand checked all three empty rooms."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Places she might've gone? Why did you\ncheck the empty rooms, then?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? The empty rooms were the only places\nI could think of that Angie would go."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Did...Angie have business in rooms?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... It seems Kokichi's up to\nhis usual misleading nonsense again..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... I do lie a lot,\nand I could be lying right now too..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kokichi Oma",
+    "Text": "But, I'm pretty sure *someone's* panicking\nright now because of my lie."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Angie left her lab on her own and\nheaded to the room where she was killed."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Is Kokichi's statement true?\nOr..."
+  }
+]

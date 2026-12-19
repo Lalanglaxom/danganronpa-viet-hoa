@@ -1,23 +1,23 @@
-# DR PO Toolkit — Refactored Base
+# DR JSON Toolkit — Refactored Base
 
 This is a safer base refactor of the original loose-script toolkit.
 
-Main change: every tool now uses one shared PO reader/writer: `src/dr_v3_toolkit/po_io.py`.
-That removes the old problem where each script parsed PO files differently.
+Main change: every tool now uses one shared JSON reader/writer: `src/dr_v3_toolkit/json_io.py`.
+That removes the old problem where each script parsed JSON files differently.
 
 ## What changed
 
 - One package: `dr_v3_toolkit`
-- One PO parser/writer: `po_io.py`
-- Safer translation flow: Gemini returns JSON, not PO text
+- One JSON parser/writer: `json_io.py`
+- Safer translation flow: Gemini returns JSON, not JSON text
 - Replacement rules and Mass Replace are combined in the GUI `Rules & Replace` tab
 - Rule list order is weak-to-strong from top to bottom, with drag-and-drop reordering and no stored ID/priority fields
 - One rule supports multiple ordered find/replace pairs separated by `;` (`\;` inserts a literal semicolon)
 - Validator checks source drift, missing entries, duplicate contexts, CLT tags, placeholders, Unicode, whitespace
-- Line wrapper only touches `msgstr`
-- New GUI `Translafixer` tab copies known-good translations by matching original `msgid` text
-- New GUI `PO Viewer` tab opens one `.po` file with compact English/Vietnamese editing
-- `po_empty_entry_remover.py` is not part of the new workflow; it is kept only in `legacy/`
+- Line wrapper only touches `translated_text`
+- New GUI `Translafixer` tab copies known-good translations by matching original `source_text` text
+- New GUI `JSON Viewer` tab opens one `.JSON` file with compact English/Vietnamese editing
+- `json_empty_entry_remover.py` is not part of the new workflow; it is kept only in `legacy/`
 
 ## Run GUI
 
@@ -43,26 +43,26 @@ python run_cli.py replace "path/to/folder" --rules rules/mass_replace_rules.json
 python run_cli.py linewrap "path/to/folder" --dry-run
 python run_cli.py search "path/to/folder" "Taka"
 python run_cli.py search "path/to/folder" "Taka | Kyoko & goodbye" --raw
-python run_cli.py backup "path/to/folder"  # creates missing Copy.po only
+python run_cli.py backup "path/to/folder"  # creates missing Copy.JSON only
 ```
 
-Search syntax uses `|` for OR and `&` for AND; AND is evaluated first. Use `\|` or `\&` for literal operator characters. The GUI and CLI `Raw`/`--raw` option searches original parsed PO text without removing CLT tags, brackets, quotes, or line breaks. Semicolons are ordinary searchable text.
+Search syntax uses `|` for OR and `&` for AND; AND is evaluated first. Use `\|` or `\&` for literal operator characters. The GUI and CLI `Raw`/`--raw` option searches original parsed JSON text without removing CLT tags, brackets, quotes, or line breaks. Semicolons are ordinary searchable text.
 
 After editable install:
 
 ```bash
-dr-po validate "path/to/folder"
-dr-po replace "path/to/folder" --rules rules/mass_replace_rules.json --dry-run
+dr-JSON validate "path/to/folder"
+dr-JSON replace "path/to/folder" --rules rules/mass_replace_rules.json --dry-run
 ```
 
 
 ## Task progress
 
-The GUI shows shared progress text in the top toolbar for every long-running action: Validate, Mass Replace, Line Wrap, Search, Translafixer, PO Viewer load/save/wrap/fill/replace/AI tasks, duplicate scans and batch edits, Gemini/ChatGPT Web, Gemini API, manual filename sync, and the complete Repack pipeline. File- or entry-based work shows current/total counts and percentages without a filled bar or animated texture. Search keeps its detailed local progress text and mirrors the same state in the shared indicator.
+The GUI shows shared progress text in the top toolbar for every long-running action: Validate, Mass Replace, Line Wrap, Search, Translafixer, JSON Viewer load/save/wrap/fill/replace/AI tasks, duplicate scans and batch edits, Gemini/ChatGPT Web, Gemini API, manual filename sync, and the complete Repack pipeline. File- or entry-based work shows current/total counts and percentages without a filled bar or animated texture. Search keeps its detailed local progress text and mirrors the same state in the shared indicator.
 
 ## Search / Sync / Repack performance
 
-Large folders are faster in this build because scanners prune common cache/vendor folders such as `.git`, `node_modules`, `__pycache__`, and `.venv`. Search, duplicate/diff review, Translafixer maps, and PO Viewer suggestions now share one bounded incremental text/PO index. Decoded fields, parsed entries, visible/folded search forms, suggestion corpora, and duplicate results are reused across screens. Larger searches run in parallel and reject impossible files before entry parsing. Cache entries invalidate automatically after toolkit saves and whenever file time, change time, or size changes. The GUI now warms every configured Working folder automatically in a background thread immediately after the app opens; later searches, diff dialogs, and suggestion rebuilds over unchanged files are normally immediate.
+Large folders are faster in this build because scanners prune common cache/vendor folders such as `.git`, `node_modules`, `__pycache__`, and `.venv`. Search, duplicate/diff review, Translafixer maps, and JSON Viewer suggestions now share one bounded incremental text/JSON index. Decoded fields, parsed entries, visible/folded search forms, suggestion corpora, and duplicate results are reused across screens. Larger searches run in parallel and reject impossible files before entry parsing. Cache entries invalidate automatically after toolkit saves and whenever file time, change time, or size changes. The GUI now warms every configured Working folder automatically in a background thread immediately after the app opens; later searches, diff dialogs, and suggestion rebuilds over unchanged files are normally immediate.
 
 `Sync by Filename` now refuses nested source/target folders, skips self-copy, skips duplicate source filenames, and avoids rewriting target files that are already identical. This reduces disk writes a lot when syncing the same folder repeatedly.
 
@@ -70,7 +70,7 @@ In GUI Settings, set each Danganronpa file group's `Working` folder, plus `DRAT 
 
 The `Repack` button runs one complete build:
 
-1. sync selected Working `.po` files into DRAT `EXTRACTED` by filename
+1. sync selected Working `.JSON` files into DRAT `EXTRACTED` by filename
 2. fingerprint LIN/PAK source folders and rebuild only changed jobs
 3. resolve generated files to matching `Script` filenames without copying them yet
 4. rebuild only changed WADs, reading generated LIN/PAK bytes through a virtual overlay
@@ -80,36 +80,36 @@ Incremental state is stored in `REPACKED/.drat_repack_cache.json`. Existing outp
 
 ## Translafixer GUI tab
 
-Use `Translafixer` when you have known-good `.po` translations and another folder needs to be fixed.
+Use `Translafixer` when you have known-good `.JSON` translations and another folder needs to be fixed.
 
-1. Drag multiple correct source `.po` files or folders into the source list, or click `Add .po files` / `Add folder`. Dropped folders are expanded recursively into `.po` files.
+1. Drag multiple correct source `.JSON` files or folders into the source list, or click `Add .JSON files` / `Add folder`. Dropped folders are expanded recursively into `.JSON` files.
 2. Choose the `Target folder` to fix.
 3. Run with `Dry run` checked to preview.
-4. Uncheck `Dry run` to rewrite target `msgstr` values.
+4. Uncheck `Dry run` to rewrite target `translated_text` values.
 
-Matching uses original text / `msgid`; CLT tags such as `<CLT 4>` and `<CLT>` are ignored while comparing, so tagged and untagged originals can match. `Copy.po` target files are skipped. Dropped source folders skip their own `Copy.po` files, while explicitly selected `Copy.po` files are allowed. Selected source files are also skipped during the target scan, so they are not rewritten even if they live inside the target folder. If source files contain the same `msgid` with different translations, that source text is treated as ambiguous and skipped instead of writing a possibly wrong translation. When writing, the tab can create `*.po.translafixer.bak` backups before changing files.
+Matching uses original text / `source_text`; CLT tags such as `<CLT 4>` and `<CLT>` are ignored while comparing, so tagged and untagged originals can match. `Copy.JSON` target files are skipped. Dropped source folders skip their own `Copy.JSON` files, while explicitly selected `Copy.JSON` files are allowed. Selected source files are also skipped during the target scan, so they are not rewritten even if they live inside the target folder. If source files contain the same `source_text` with different translations, that source text is treated as ambiguous and skipped instead of writing a possibly wrong translation. When writing, the tab can create `*.JSON.translafixer.bak` backups before changing files.
 
 
 
 ## Validator report links
 
-Validator HTML reports include an **Open in app** link on every issue. On Windows, the toolkit registers the per-user `drpo://` protocol automatically. Clicking a report link opens the matching `.po` file and selects the entry by context and line. When the toolkit is already running, the link is forwarded to that window instead of leaving the entry in a separate app instance.
+Validator HTML reports include an **Open in app** link on every issue. On Windows, the toolkit registers the per-user `drpo://` protocol automatically. Clicking a report link opens the matching `.JSON` file and selects the entry by context and line. When the toolkit is already running, the link is forwarded to that window instead of leaving the entry in a separate app instance.
 
-## PO Viewer GUI tab
+## JSON Viewer GUI tab
 
-Use `PO Viewer` for quick manual edits in one `.po` file.
+Use `JSON Viewer` for quick manual edits in one `.JSON` file.
 
-1. Choose a `.po` file and click `Load`.
-2. The table shows every entry with English `msgid` and Vietnamese `msgstr`.
+1. Choose a `.JSON` file and click `Load`.
+2. The table shows every entry with English `source_text` and Vietnamese `translated_text`.
 3. English/original text is read-only. Edit only the Vietnamese side, either in the table or in the bottom Vietnamese editor.
 4. `Visual wrap` toggles display wrapping without changing the file.
-5. Four compact, editable wrap presets are available in Search, PO Viewer, and duplicate/diff views. Each Wrap button shows only its soft-cut value. Preset 1 starts at the base-64 values (`58/64`, 2 cuts), and all four presets can be edited in the Line Wrap tab. `All` wraps the whole current file with the active preset.
-6. `Preset Replace` applies every enabled rule from `Rules & Replace` to the selected rows, or the current row when nothing is selected. Search saves immediately; PO Viewer and duplicate/diff views keep their normal undo/save flow.
+5. Four compact, editable wrap presets are available in Search, JSON Viewer, and duplicate/diff views. Each Wrap button shows only its soft-cut value. Preset 1 starts at the base-64 values (`58/64`, 2 cuts), and all four presets can be edited in the Line Wrap tab. `All` wraps the whole current file with the active preset.
+6. `Preset Replace` applies every enabled rule from `Rules & Replace` to the selected rows, or the current row when nothing is selected. Search saves immediately; JSON Viewer and duplicate/diff views keep their normal undo/save flow.
    In `Rules & Replace`, named rules show a compact purpose + pair-count label for easier scanning. `Create Rule` inserts a new rule directly below the current rule (or at the end when nothing is selected).
 7. `Translafix from sources` uses the source list from the `Translafixer` tab. Selected rows are overwritten from matching source translations; if no rows are selected, empty translations are filled only.
 8. Red numbered `\n[1]`, `\n[2]` markers and the EN/VI line-count label show real line breaks. Search also shows live visible-character counts for each English and Vietnamese line. CLT color view preserves repeated spaces around hidden tags so double spaces remain visible.
-9. Click `Save` or press `Ctrl+S` to write the edited `.po` file. Search also supports `Ctrl+S` for the current result's file.
-10. Click `Shortcuts` beside Settings to assign wrap and previous/next-file actions. Assignments may be a three-key chord such as `Ctrl+Shift+1`, or a sequence of up to three chords. Direct one-chord wrap keys remain repeatable while their modifier is held. Reset restores `Shift+1/2/3/4`, `Shift+Return`, `Alt+Up`, and `Alt+Down`. Hold `Ctrl` and press `1/2/3` repeatedly to apply PO Viewer suggestions; `Alt+0` refreshes them. `Ctrl+R` applies preset replacements, and `Ctrl+G` runs Gemini translation. Parsed files and the suggestion index are cached, and suggestion indexing runs in the background.
+9. Click `Save` or press `Ctrl+S` to write the edited `.JSON` file. Search also supports `Ctrl+S` for the current result's file.
+10. Click `Shortcuts` beside Settings to assign wrap and previous/next-file actions. Assignments may be a three-key chord such as `Ctrl+Shift+1`, or a sequence of up to three chords. Direct one-chord wrap keys remain repeatable while their modifier is held. Reset restores `Shift+1/2/3/4`, `Shift+Return`, `Alt+Up`, and `Alt+Down`. Hold `Ctrl` and press `1/2/3` repeatedly to apply JSON Viewer suggestions; `Alt+0` refreshes them. `Ctrl+R` applies preset replacements, and `Ctrl+G` runs Gemini translation. Parsed files and the suggestion index are cached, and suggestion indexing runs in the background.
 
 ## Automatic Gemini or ChatGPT Web workflow
 
@@ -117,18 +117,18 @@ The `AI Translation` tab keeps the existing Gemini Web workflow and adds a `Use 
 
 It will automatically:
 
-1. scan the selected folder for `.po` files
-2. skip `Copy.po` files and `SKIP` folders
-3. find entries with empty `msgstr`
-4. use the working `.po` as web-model input while leaving any `Copy.po` untouched
-5. protect angle-bracket tags like `<CLT 4>` as safe tokens before pasting, so the web editor does not strip the PO body
+1. scan the selected folder for `.JSON` files
+2. skip `Copy.JSON` files and `SKIP` folders
+3. find entries with empty `translated_text`
+4. use the working `.JSON` as web-model input while leaving any `Copy.JSON` untouched
+5. protect angle-bracket tags like `<CLT 4>` as safe tokens before pasting, so the web editor does not strip the JSON body
 6. split into smaller batches using both max lines and max entries
 7. paste batches into your current Gemini or ChatGPT tab
-8. verify the textbox really contains `msgctxt` / `msgid` / `msgstr` before pressing Send
+8. verify the textbox really contains `entry_key` / `source_text` / `translated_text` before pressing Send
 9. wait with a real timeout and retry stuck/empty batches
-10. parse the PO-code-block response and decode safe tokens back to real tags
+10. parse the JSON-code-block response and decode safe tokens back to real tags
 11. validate CLT tags/placeholders
-12. write safe translations back into the working `.po` file
+12. write safe translations back into the working `.JSON` file
 13. save raw Gemini output to `*_translated.txt`
 14. ask the selected web provider for a 2-3 word folder label and rename the folder only if it is not already renamed
 15. optionally remove duplicate ` (1)` suffixes from files/folders
@@ -188,13 +188,13 @@ ChatGPT Web uses the reference ProseMirror/CDP automation path. It never navigat
 ### Gemini Web prompt safety
 
 Gemini Web can treat raw angle tags like `<CLT 4>` as HTML when pasted through automation.
-To avoid blank prompts, this build sends tags as safe visible tokens like `⟦CLT 4⟧`, then decodes Gemini's response back to `<CLT 4>` before writing the `.po`.
-If the textbox does not contain real PO fields (`msgctxt`, `msgid`, `msgstr`) after paste, the app stops before sending instead of submitting an empty prompt.
+To avoid blank prompts, this build sends tags as safe visible tokens like `⟦CLT 4⟧`, then decodes Gemini's response back to `<CLT 4>` before writing the `.JSON`.
+If the textbox does not contain real JSON fields (`entry_key`, `source_text`, `translated_text`) after paste, the app stops before sending instead of submitting an empty prompt.
 
 The run action only connects to an already-open matching provider tab. `Open Chrome` is a separate explicit setup action, so translation itself does not navigate a random tab or open a provider page.
 
 
-Backup safety: `backup` now creates missing `Copy.po` files only. Existing `Copy.po` files are not overwritten unless you explicitly run:
+Backup safety: `backup` now creates missing `Copy.JSON` files only. Existing `Copy.JSON` files are not overwritten unless you explicitly run:
 
 ```bash
 python run_cli.py backup "path/to/folder" --overwrite
@@ -202,7 +202,7 @@ python run_cli.py backup "path/to/folder" --overwrite
 
 ## Gemini JSON workflow
 
-Do **not** ask Gemini to write PO files.
+Do **not** ask Gemini to write JSON files.
 
 Use manual job mode:
 
@@ -231,7 +231,7 @@ Gemini should return:
 Apply response:
 
 ```bash
-python run_cli.py apply-response "path/to/file.po" "path/to/response.json"
+python run_cli.py apply-response "path/to/file.JSON" "path/to/response.json"
 ```
 
 The toolkit refuses to write translations if validation fails, unless you pass:
@@ -267,7 +267,7 @@ Use semicolons for multiple ordered pairs in one rule. Missing replacement piece
 ## Recommended workflow
 
 ```text
-1. backup: create missing Copy.po only
+1. backup: create missing Copy.JSON only
 2. make-jobs: export untranslated entries to JSON prompts
 3. translate with Gemini JSON
 4. apply-response
@@ -293,7 +293,7 @@ pip install google-genai
 
 The AI Translation tab has two independent Gemini API profiles:
 
-- **Single-entry API** is used by AI buttons in PO Viewer, Search, and
+- **Single-entry API** is used by AI buttons in JSON Viewer, Search, and
   duplicate/diff views. Each selected entry is one request. Its default context
   is 3 previous English/Vietnamese entries and its default inter-request delay
   is 0 seconds.
@@ -306,7 +306,7 @@ thinking, and maximum-output settings. The API key is shared. Set previous
 context to 0 to disable continuity. `Include previous files` is opt-in for each
 profile.
 
-Interactive Gemini API requests run on background workers, so Search, PO Viewer,
+Interactive Gemini API requests run on background workers, so Search, JSON Viewer,
 and duplicate/diff views remain responsive while an entry is translating. Each
 request timeout defaults to 90 seconds. A stalled request ends with a
 visible error instead of blocking the interface; Stop is checked between
@@ -325,19 +325,19 @@ safety cap. The GUI reports request, input, output, thinking, cached, and total
 token usage returned by the API. Legacy UID-based JSON remains supported for
 exported manual jobs.
 
-Search, PO Viewer, and duplicate/diff views keep up to 500 unified undo actions.
+Search, JSON Viewer, and duplicate/diff views keep up to 500 unified undo actions.
 `Ctrl+Z` is routed through that history before the focused editor consumes it, so
 normal typing undo still works and saved actions such as line wrapping, suggestion
 apply, find/replace, preset replacement, Translafixer fill, and Gemini translation
 can also be reversed. Toolbar Undo controls use the same history.
 
-### Copy.po safety
+### Copy.JSON safety
 
-Gemini and ChatGPT Web modes never translate, overwrite, edit, or rename existing `- Copy.po` files.
-The `Create Copy.po if missing` option only creates a new backup when no backup exists yet.
-If a `- Copy.po` already exists, it is left untouched. Web translation uses the working `.po` as its input source.
+Gemini and ChatGPT Web modes never translate, overwrite, edit, or rename existing `- Copy.JSON` files.
+The `Create Copy.JSON if missing` option only creates a new backup when no backup exists yet.
+If a `- Copy.JSON` already exists, it is left untouched. Web translation uses the working `.JSON` as its input source.
 
-`Rename (1)` skips all Copy.po files, including names like `chapter - Copy (1).po`.
+`Rename (1)` skips all Copy.JSON files, including names like `chapter - Copy (1).JSON`.
 
 `Rename segment folders` can rename the containing segment folder, but it does not edit the files inside it.
 `Open Chrome` starts a separate Chrome debug profile and opens the selected web provider. The run button connects only to an already-open matching tab. Gemini recovery may refresh a stuck Gemini page; ChatGPT recovery never navigates or reloads the active ChatGPT page.
@@ -348,9 +348,9 @@ If a `- Copy.po` already exists, it is left untouched. Web translation uses the 
 The GUI has a global `Stop Current Action` button above all tabs. It requests a safe cooperative stop for the active task.
 Web translation checks the stop request between files, between batches, during wait timers, and while waiting for the selected provider to finish. If generation is active, the tool tries to click the provider's Stop button before exiting.
 
-### Restore working PO from Copy.po
+### Restore working JSON from Copy.JSON
 
-The restore command scans every selected folder recursively and overwrites each working `.po` with clean content copied from its matching `- Copy.po` file. It never modifies, deletes, renames, or overwrites the `- Copy.po` files.
+The restore command scans every selected folder recursively and overwrites each working `.JSON` with clean content copied from its matching `- Copy.JSON` file. It never modifies, deletes, renames, or overwrites the `- Copy.JSON` files.
 
 CLI:
 

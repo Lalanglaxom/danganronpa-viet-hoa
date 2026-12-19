@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use...\nI wouldn't even know what to say to him."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Kaito?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Spend time with Kaito Momota Event 1"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kaito..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I grew a little closer today."
+  }
+]

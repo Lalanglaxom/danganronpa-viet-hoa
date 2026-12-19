@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "What's up? Your face says you got \nsomething to say to me."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Ryoma for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph...did you come to lecture me \nabout not having the will to live?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I'll sit and listen if it'll make you \nfeel better..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time talking\nwith Ryoma..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma and I grew a little closer today."
+  }
+]

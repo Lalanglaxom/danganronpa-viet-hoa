@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Is Kaito alright?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "He complains about others, but he can't even\ntake care of himself... Irresponsible idiot..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Maki for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I was about to go on a walk. You can tag\nalong if you want..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time strolling around\nthe courtyard with Maki."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I grew a little closer today."
+  }
+]

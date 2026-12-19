@@ -1,0 +1,128 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I saw Miu heading to the dining hall.\nI think she'll still be there..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Morning, Kaito."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Heya, good morning.\nWhere are you two off to?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, ah..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "Is it that thing from yesterday you're \nkeeping secret?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, I won't stick my nose in it!\nI decided to believe in you guys."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "But don't do anything too rash, okay?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "After all, you said we were all going \nto get out of here together."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "After I heard you say that, I had no choice but\nto put all my money on you and Shuichi!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, everything will be fine!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And if I do try to do something crazy,\nShuichi will stop me."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yeah... Of course."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "Haha! You guys make a good duo!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "I already decided to believe in you guys.\nI won't butt in, so don't worry."
+  },
+  {
+    "Id": 16,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 17,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 18,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 19,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*knock, knock*"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Doesn't look like she's in her room. She's\nprobably in the dining hall like Shuichi said."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us...\nBut there's nothing displayed right now."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede, let's go to the dining hall.\nI think Miu is there."
+  }
+]

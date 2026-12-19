@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I voted..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I didn't care who it was.\nI don't care what happens."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>After all the talk, I...\nI guess I was a coward."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But Maki and Himiko feel\nthe same way, it seems."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Is this really how it ends?"
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 8,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would you like to retry?"
+  }
+]

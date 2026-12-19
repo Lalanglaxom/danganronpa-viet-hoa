@@ -1,0 +1,278 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That bottle of poison in the hangar...\nI need to confirm that it came from here."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some things I\nshould investigate here."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are several bottles of poison\nlined up here..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I haven't seen any poison outside\nof this lab, so..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The small bottle of poison I found\nmust have come from here."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Hm?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's...a little less liquid inside\nthis bottle than the others..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The label says \"<CLT=cltSTRONG>Strike-9<CLT=cltMIND>\" poison."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This poison takes some time to spread,\nbut even a small amount of it..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Can be lethal."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't imagine that there's a smaller\namount in this bottle for no reason."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This must be a clue."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Poison<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are several bottles of poison\nlined up here..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I haven't seen any poison outside\nof this lab, so..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bottle of poison found in the\nhangar must have come from here."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This bottle has a little less liquid in it..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The label says \"<CLT=cltSTRONG>Strike-9<CLT=cltMIND>\" poison."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This poison takes some time to spread,\nbut even a small amount of it..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Can be lethal."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't imagine that there's a smaller\namount in this bottle for no reason."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This must be a clue."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Case files, lined up for me to read."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing off about them.\nThey don't seem to be related."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a bunch of bottles on top\nof the desk..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Did someone take them out?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These bottles say \"<CLT=cltSTRONG>antidote<CLT=cltMIND>.\""
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Antidotes, huh? I didn't know\nthese were here..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>According to the labels, each\nbottle is only one dose."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And each one only works on a specific poison."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, I suppose that makes sense."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are plenty different kinds of poison,\nso that must be true for antidotes."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a bunch of bottles on top\nof the desk. Did someone take them out?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These bottles say \"<CLT=cltSTRONG>antidote<CLT=cltMIND>.\""
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>According to the labels, each\nbottle is only one dose."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And each one only works on a specific poison."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, I suppose that makes sense."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are plenty different kinds of poison,\nso that must be true for antidotes."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltSTRONG>Strike-9 Poison<CLT=cltMIND> and <CLT=cltSTRONG>antidotes<CLT=cltMIND>.\nThat is disconcerting..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...None of these antidotes are for\nthe Strike-9 poison."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're all for different poisons."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could that mean?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright...I've investigated this room thoroughly."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't find any evidence to\nsuggest Kaito isn't dead..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>On the contrary, there's plenty of\nevidence to suggest *Kokichi* isn't dead."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Monokuma is still moving around,\nand the killing game hasn't ended."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And...Kaito's clothes were in\nthe hydraulic press..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Which means...the victim must be..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, it's too soon to be thinking like that.\nIf I investigate a little more, I'll find something."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still time...\nI should head back to the hangar."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps I missed something...\nI should check again."
+  }
+]

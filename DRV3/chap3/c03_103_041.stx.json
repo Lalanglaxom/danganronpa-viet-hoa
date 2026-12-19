@@ -1,0 +1,528 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a lot more spacious than I thought.\nYou can move pretty easily on all fours."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's look around for clues."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "It'd look pretty stupid if we found no clues\nafter crawling around in this dusty place."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 7,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 8,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Blood dripping from the gaps\nin the floorboards..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Fresh blood.\nThis is definitely Tenko's."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a bloodstain on the ground\nunderneath the loose floorboard."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But that's pretty far from where\nTenko's blood is dripping down..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's under the same floorboard...\njust at different ends."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is there blood here?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey, the back of this floorboard has blood\non it, too."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're right...there's a little bit of blood\non the underside of this floorboard."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "Did Tenko's blood spatter here when she\ngot killed?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I wonder... I can't really be sure yet."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But these bloodstains here are\ncompletely dry."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There must be some reason these\nparticular stains are dry..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Dried Blood Under the Floor<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Loose Floorboard<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a bloodstain on the ground\nunderneath the loose floorboard."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a good distance from the spot\nwhere Tenko's blood pooled."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is there a bloodstain here?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's also blood on the underside\nof this floorboard."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was this also from when Tenko\nwas killed? I don't know..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But these bloodstains are\ncompletely dry."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could that mean...?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some of the wood has corroded and is broken\noff, so you can see into the next room..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "This is...the wall of the empty room, right?\nLooks like there's wood along the wall..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Maki Harukawa",
+    "Text": "This part has rotted away."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks like natural rot...\nThis hole wasn't made intentionally."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I can get into the next room through\nhere."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "If I remember correctly, the room next door\nis also empty, right?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then the culprit could've gone from room to room\nby moving under here instead of using the hallway."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True, but it would have been difficult\nmoving around under the floor."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We did alright because we had a light.\nWithout that, it'd be pitch-black."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That might make it impossible\nto move around in there."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then they could've used a light, like we're doing\nright now."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They used a light to move around\nunder the floor? Is that possible?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Part of the wood has rotted away."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like natural rot.\nThis hole wasn't made intentionally."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is near the wall to the room next door.\nYou could get there through this space."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So, you could go from room to room\nunder the floor..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it would be completely dark."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Without some kind of light to guide you,\nit wouldn't be possible to move around."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Could the culprit have brought a light\nwith them under the floor?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a sickle here!\nAnd there's blood all over it!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The blood on this sickle is fresh...\nThis is it. This is the murder weapon!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Maki Harukawa",
+    "Text": "This...came from my research lab."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It did?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "A sickle can be used to assassinate a target."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "It can be thrown without losing any lethality,\nand you can hide it under your clothes, too."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If she was attacked with this, she wouldn't\nstand a chance. The blade is about six inches..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "And since Tenko was in the cage, she wouldn't\nhave been able to defend herself."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But even if this *is* our murder weapon..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How did the culprit attack Tenko in the cage?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The blade could fit through the gaps in\nthe cage, but could it reach her neck?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Maki Harukawa",
+    "Text": "The cage is three feet high... If you were to\nstab into it with a six-inch blade..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, it would depend on Tenko's posture...\nbut I don't think it's impossible."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then her posture is the question..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey... If the weapon is down here, the culprit\nmust've thrown it away, right?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps after killing Tenko, the culprit threw\nthe sickle under the floor in the dark."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Or, they could have been under the floor the\nentire time. Either of those is possible."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Sickle Under the Floor<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A bloody sickle has been dropped here."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The blood is still wet. It must be the\nweapon used to kill Tenko."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This weapon was from Maki's lab."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The blade is about six inches,\ndeadly in a fight."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But how did the culprit attack Tenko\nin the cage with the sickle?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The blade might fit through the gaps in\nthe cage, but could it reach Tenko's neck?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The cage is about three feet tall, so\nsticking a six-inch blade in that..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It would all depend on her body position\ninside the cage."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In addition to all that..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If we assume the weapon is down here\nbecause the culprit threw it here..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then either the culprit threw the sickle\ndown here in the dark after the murder..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>or the culprit was under the\nfloor the whole time."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Which could it be...?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, look! Part of the crosspiece that supports\nthe floorboard is cut off."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's near the loose floorboard, and the portion\nmissing is about the same width, too."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And from what I can see of it..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It wasn't broken off naturally.\nThis was cut by someone."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There should be saws in the warehouse,\nso they could have used that..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The question is, why?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "Another crosspiece is supporting the floorboard,\nso it might not fall if this portion is missing..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Maki Harukawa",
+    "Text": "So what purpose did this serve?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The floorboard underneath Tenko's body is loose,\nand the crosspiece supporting it has been cut..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If the culprit did all of this...then why?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Crosspiece Under the Floor<CLT=cltSYSTEM>\" has been added\nto the Truth Bullets section of your Monopad."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A piece has been cut out of the crosspiece\nthat is supporting the loose floorboard..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And from what I can see of it..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It wasn't broken off naturally.\nIt must have been cut by someone."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There should be saws in the warehouse,\nso assuming they used that..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why would they do all this?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The floorboard Tenko's body is on is loose,\nand the crosspiece under it is cut off..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If the culprit did all of this...then why?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The fact that Tenko's body is on top of\nthe loose floorboard can't be coincidence."
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think we've finished investigating here."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki, you want to head back up?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Maki Harukawa",
+    "Text": "Glad you asked... I was starting to get fed up\nwith all this dust."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After Maki and I crawled out from under\nthe floor, we put the floorboards back..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And returned to our investigation."
+  }
+]

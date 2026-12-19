@@ -1,0 +1,103 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's...back to normal?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Did Monokuma...clean everything up?"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These monitors are everywhere...\nI'm tired of seeing them."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The books are packed\ntogether tightly..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some of these books have nice bindings.\nIt would be a shame to leave them here..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are books in various languages..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even some languages I've never seen\nbefore. What country are these from?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These are some expert-level textbooks...\nI wonder if someone was using them?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wonder when Kaede came up with her\nplan. How long was she carrying that burden?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Rantaro noticed the trick to this bookcase.\nJust like me..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The only difference between me and him...\nis that I had someone I could trust."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wonder what I would've done...\nif Kaede hadn't been there..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What an unusual globe..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If only I had realized that\nKaede was acting strangely..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe things wouldn't...\nhave ended up this way..."
+  }
+]

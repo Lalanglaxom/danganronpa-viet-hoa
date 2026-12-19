@@ -7,7 +7,7 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Callable, Iterable, TypeAlias
 
-from .discovery import iter_po_files
+from .discovery import iter_json_files
 from .text_index import (
     TextDocument,
     TextVariants,
@@ -23,12 +23,12 @@ from .text_utils import linebreak_insensitive_visible_text, user_multiline_text,
 class SearchResult:
     file: Path
     uid: str
-    msgctxt: str
-    msgid: str
-    msgstr: str
+    entry_key: str
+    source_text: str
+    translated_text: str
     line: int
-    hit_msgid: bool
-    hit_msgstr: bool
+    hit_source_text: bool
+    hit_translated_text: bool
     hit_speaker: bool = False
 
 
@@ -261,8 +261,8 @@ def _search_one_file(
     *,
     phrase_expression: PreparedExpression,
     speaker_expression: PreparedExpression,
-    search_msgid: bool,
-    search_msgstr: bool,
+    search_source_text: bool,
+    search_translated_text: bool,
     case_sensitive: bool,
     raw: bool,
 ) -> tuple[int, list[SearchResult]]:
@@ -300,12 +300,12 @@ def _search_one_file(
             if phrase_expression:
                 selected_texts: list[TextVariants] = []
                 selected_fields: list[str] = []
-                if search_msgid:
-                    selected_texts.append(indexed_entry.msgid)
-                    selected_fields.append("msgid")
-                if search_msgstr:
-                    selected_texts.append(indexed_entry.msgstr)
-                    selected_fields.append("msgstr")
+                if search_source_text:
+                    selected_texts.append(indexed_entry.source_text)
+                    selected_fields.append("source_text")
+                if search_translated_text:
+                    selected_texts.append(indexed_entry.translated_text)
+                    selected_fields.append("translated_text")
                 phrase_matches, field_hits = _matches_expression_across_texts(
                     selected_texts,
                     phrase_expression,
@@ -314,8 +314,8 @@ def _search_one_file(
                 )
                 if not phrase_matches:
                     continue
-                hit_id = any(field == "msgid" and hit for field, hit in zip(selected_fields, field_hits))
-                hit_str = any(field == "msgstr" and hit for field, hit in zip(selected_fields, field_hits))
+                hit_id = any(field == "source_text" and hit for field, hit in zip(selected_fields, field_hits))
+                hit_str = any(field == "translated_text" and hit for field, hit in zip(selected_fields, field_hits))
             else:
                 hit_id = False
                 hit_str = False
@@ -324,12 +324,12 @@ def _search_one_file(
                 SearchResult(
                     file=path,
                     uid=entry.uid,
-                    msgctxt=entry.msgctxt or "",
-                    msgid=entry.msgid,
-                    msgstr=entry.msgstr,
+                    entry_key=entry.entry_key or "",
+                    source_text=entry.source_text,
+                    translated_text=entry.translated_text,
                     line=entry.line,
-                    hit_msgid=hit_id,
-                    hit_msgstr=hit_str,
+                    hit_source_text=hit_id,
+                    hit_translated_text=hit_str,
                     hit_speaker=hit_speaker,
                 )
             )
@@ -341,8 +341,8 @@ def _search_one_file(
 def search_files(
     files: Iterable[str | Path],
     phrase: str,
-    search_msgid: bool = True,
-    search_msgstr: bool = True,
+    search_source_text: bool = True,
+    search_translated_text: bool = True,
     case_sensitive: bool = False,
     whole_word: bool = False,
     speaker: str = "",
@@ -365,15 +365,15 @@ def search_files(
     )
     if not phrase_expression and not speaker_expression:
         return results
-    if phrase_expression and not (search_msgid or search_msgstr):
+    if phrase_expression and not (search_source_text or search_translated_text):
         return results
 
     total = len(paths)
     worker_kwargs = {
         "phrase_expression": phrase_expression,
         "speaker_expression": speaker_expression,
-        "search_msgid": search_msgid,
-        "search_msgstr": search_msgstr,
+        "search_source_text": search_source_text,
+        "search_translated_text": search_translated_text,
         "case_sensitive": case_sensitive,
         "raw": raw,
     }
@@ -388,7 +388,7 @@ def search_files(
 
     buckets: dict[int, list[SearchResult]] = {}
     max_workers = min(_SEARCH_MAX_WORKERS, total, max(2, os.cpu_count() or 2))
-    with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="po-search") as executor:
+    with ThreadPoolExecutor(max_workers=max_workers, thread_name_prefix="JSON-search") as executor:
         future_to_item = {
             executor.submit(_search_one_file, index, path, **worker_kwargs): (index, path)
             for index, path in enumerate(paths)
@@ -411,8 +411,8 @@ def search_files(
 def search_path(
     root: str | Path,
     phrase: str,
-    search_msgid: bool = True,
-    search_msgstr: bool = True,
+    search_source_text: bool = True,
+    search_translated_text: bool = True,
     case_sensitive: bool = False,
     whole_word: bool = False,
     speaker: str = "",
@@ -420,10 +420,10 @@ def search_path(
     progress: SearchProgressCallback | None = None,
 ) -> list[SearchResult]:
     return search_files(
-        iter_po_files(Path(root)),
+        iter_json_files(Path(root)),
         phrase,
-        search_msgid=search_msgid,
-        search_msgstr=search_msgstr,
+        search_source_text=search_source_text,
+        search_translated_text=search_translated_text,
         case_sensitive=case_sensitive,
         whole_word=whole_word,
         speaker=speaker,

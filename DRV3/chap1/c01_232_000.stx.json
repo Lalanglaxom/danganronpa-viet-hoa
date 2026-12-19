@@ -1,0 +1,378 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The murder occurred while the killing game\n<CLT=cltSTRONG>promotional video<CLT=cltNORMAL> was being broadcast."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So the library would not have been\ncompletely quiet at the time."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ohhhhhh... So that ghastly video drowned out\nthe sound of the shot rolling."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "Wha—!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "Kaito, are you done now?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "D-Damn it...!\nSo it's...true then...?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "You're saying...Kaede really is\nthe culprit!?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So that means most of Kaede's sins were \ncommitted right before Shuichi's eyes."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's correct. I was with her in the\nclassroom..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And when she moved the vent grate aside..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And when she lined up the books on top of\nthe bookcase."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Hm... There are way more books here than\nI expected..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>The top of the bookcase is covered end\nto end with cluttered stacks of books."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "This is nothing!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>As I moved the ladder, I reorganized the\nbooks, bit by bit..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Geez...there are too many books... It might\nbe too hard to set up a camera here..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm, I thought so..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Wait! I just gotta try a little harder!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede, I know you don't like to admit\ndefeat, but really, it's alright..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>I continued moving the ladder as I\nkept reorganizing the books..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And it was the same when you took the murder\nweapon, wasn't it?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You took the shot put ball when you\ngot the cameras for Miu, right, Kaede?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede? Is something wrong...?\nWe need to go, before Miu changes her mind."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Shuichi was already at the door of the\nwarehouse, waiting for me."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "...Oh, sorry!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>I shoved the things I was holding \ninto my backpack, and ran after him."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tenko Chabashira",
+    "Text": "So you were hiding it the entire time!?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Where would she have even hidden it?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Where did Kaede keep it...?\nIt could only be one place."
+  },
+  {
+    "Id": 31,
+    "Choice": "0",
+    "Text": "Backpack"
+  },
+  {
+    "Id": 32,
+    "Choice": "1",
+    "Text": "Shirt"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>She would barely be able to move\nwith it in her shirt, it couldn't be there..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tenko Chabashira",
+    "Text": "There's no way a girl could carry\nsuch a heavy object!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Your logic is wrong, Shuichi!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up; they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 37,
+    "Choice": "2",
+    "Text": "Skirt"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...N-No, I don't even\nwant to think about that..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Miu Iruma",
+    "Text": "Why are you blushin'! Are you thinkin'\npervy thoughts, you fuckin' beta virgin!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up; they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Miu Iruma",
+    "Text": "Say somethin' already!\nYou're givin' me the creeps!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up; they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 44,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Kaede must have hidden\nit in there... It's the only explanation."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede's <CLT=cltSTRONG>backpack<CLT=cltNORMAL>. She was carrying\nthe shot put ball in there."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Despite its weight, it would have been\neasy to carry in a backpack."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I noticed you also had a spare vest,\nwhich you could have wrapped it in."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would prevent the cameras you\nwere carrying from being damaged."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then that means, all of this happened right\nin front of Shuichi..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kirumi Tojo",
+    "Text": "But we should not blame him for that."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kirumi Tojo",
+    "Text": "None of those actions warranted suspicion at\nthe time, so he might not have noticed."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "That clears it all up, then.\nEvery part of the crime Kaede plotted."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "That can't be...\nIt's gotta be mistake, right?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kokichi Oma",
+    "Text": "But if all of that is true, then that's pretty\nunfortunate..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kokichi Oma",
+    "Text": "I mean...it's Kaede, y'know?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kokichi Oma",
+    "Text": "She kept preaching about working together...\nand then she goes and kills in cold blood!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, something still doesn't fit."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? What doesn't fit?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede...wouldn't do something like that."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You mean she's not the type? But you\nwere the one that said she did it, right?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I did say that. But murder in\ncold blood is just not in her character..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I truly believe that!\nI believe in her!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But...why?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why do you still believe in me, Shuichi?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Tell me why!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why are you doing this!?\nAre you still looking away from the truth!?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Not at all. My belief in you..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "is gonna lead me to the truth!\nI'll show you what's behind all this!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll show you <CLT=cltSTRONG>your truth<CLT=cltNORMAL>!"
+  }
+]

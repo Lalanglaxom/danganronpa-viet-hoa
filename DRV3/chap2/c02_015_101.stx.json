@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and Gonta..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie and Himiko..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And...Ryoma.\nAnd Maki, too."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everyone's all over the place...\nBut I shouldn't just leave them be."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There has to be something I can do...\nYes, I'm going to do something about this!"
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 7,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 8,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "Dormitory"
+  }
+]

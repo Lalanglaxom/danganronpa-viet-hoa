@@ -1,0 +1,89 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie told us to give up,\nbut I have no intention of doing so."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My goal is the same as Kaede's.\nGet out of here, with everyone."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And that means...I need to do something."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 9,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 10,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 11,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 12,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to rest in bed?\nFree Time will end if you do."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still time... I need to rest..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Do they plan for us to wear this forever?\nIt makes it easier to tell us apart, I suppose..."
+  }
+]

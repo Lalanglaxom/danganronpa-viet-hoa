@@ -1,0 +1,233 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, hey bro!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Good morning!\nDid you hear the announcement?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah. We gotta meet up in the gym, right?\nWhat's going on so early in the morning?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, I guess we got no choice but to go.\nYou go on ahead, bro."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? You're not going?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "Nah, I'm going. I just gotta take care of\nsomething first, then I'll meet you there."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito pointed at the door to Maki's room.\nI suppose he's going to take her."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "They said everybody's gotta be there, right?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "Who knows what'll happen if some \nof us don't show up."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...you're right."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Last night's training session, and now this.\nKaito is really concerned about Maki."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It would be nice if he could help\nher get along with everybody."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Go on ahead, bro.\nI gotta take care of something."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Good morning, Kiyo.\nAre you going to the gym?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ah, yes...I was about to head over just now.\nI overslept a bit today, you see."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Of course, the one time I do that,\nwe are summoned, so I panicked a bit."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I am normally ready to leave my room\nby 7:30 a.m."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That early? I usually wake up\nat the Monokubs' announcement."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I usually wake up at 6:00 a.m., since it takes\nme so long to get ready each morning."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why does it take so long?\nIsn't that even longer than what a girl takes?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well, Kiyo does have a pretty elaborate\nuniform. Perhaps that's why."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In any event, we've no time for idle chats.\nI shall go on ahead to the gym."
+  },
+  {
+    "Id": 22,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 23,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 24,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 25,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had...no one."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You found out that awful truth \nand gave up your life for Kirumi."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...I think..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma...\nYou wanted to fight with us right?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was that not enough to be your reason to live?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You could fight with us...we could fight together...then you could live."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We couldn't be...your reason to live...?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Maybe that's arrogant."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nIt seems to be locked."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi's final moments... I can't get the image\nof her running for her life out of my head."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can still hear her...\nHer scream of defiance."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps running isn't so bad...\nPerhaps we aren't strong enough to face it."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In order to live until the <CLT=cltSTRONG>end<CLT=cltMIND>..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nIt seems to be locked."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  }
+]

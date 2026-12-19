@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Damn, I made\ntoo many mistakes!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Do they...\nthink I did it?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Hm? Done debating already?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "Well, this next part's mandatory so let's\nget it over with. It's...Voting Time!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhu...!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it...really over?"
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 8,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 10,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 11,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would you like to retry?"
+  }
+]

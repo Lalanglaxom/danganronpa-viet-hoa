@@ -1,0 +1,408 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When we left the hidden room..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>we saw Keebo and the Exisal\nin a fierce battle!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! Ugh..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "Are you alright!? Are either of you injured!?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I'm okay..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What!?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hidden door has been\nblocked by rubble!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "H-Himiko!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "I'm sorry! I'm relieved that you two are not\nhurt."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "H-Hold on... Himiko is...!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I have an idea...\nI know how to find the mastermind!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't get through the rubble!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>H-Himiko!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hidden door has been blocked\nby rubble! We can't get in or out!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I-Is...Himiko trapped?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I think so..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo, can you do something!?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "I can destroy the debris, but without knowing\nHimiko's status..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "K1-B0",
+    "Text": "It could be dangerous for me to just\nrecklessly attack it."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Th-Then...are you saying we should \njust leave her there?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I couldn't do such a thing! We're friends!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "K1-B0",
+    "Text": "But I'm not strong enough to lift the\ndebris..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Let's use the Exisal."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "What?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Use the Exisal...? How?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We don't have any more of Miu's inventions,\nand the Monokubs are in the Exisals—"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Exactly. We're going to get Monokuma\nand the Monokubs to do it."
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "...Monokuma and the Monokubs?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They don't want this either. Their objective\nis to continue the killing game..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "K1-B0",
+    "Text": "Are you suggesting that we surrender to\nthem, and continue the killing game!?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Himiko is in danger! Rescuing her \nshould be our first—"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No. We're going to *end* this\nkilling game."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "...What do you mean? Do you have a plan\nof some sort?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I do. It just requires a little bit\nof detective work..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We need to investigate some more."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What about Himiko?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I'm worried about her, but we have to\ntrust that she's okay right now."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We trusted her when she said to\nleave everything to her."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If we just stand around here,\nwe're not respecting her wishes."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "O-Okay... Himiko is the <CLT=cltSTRONG>Ultimate Magician<CLT=typeNORMAL>..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I bet she'll use her magic to find a clue\nin that room that's just plain amazing."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, I'm sure Himiko is okay."
+  },
+  {
+    "Id": 58,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "K1-B0",
+    "Text": "If you're in search of clues, I would\ninvestigate the classroom on the 2nd floor..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "K1-B0",
+    "Text": "I caught a glimpse of something odd there\nwhile battling the Exisals in the courtyard."
+  },
+  {
+    "Id": 62,
+    "Speaker": "K1-B0",
+    "Text": "Whatever clue you're looking for may be\nthere."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Something odd..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "K1-B0",
+    "Text": "Just hurry! You don't have much time!\nIt's nearly dawn."
+  },
+  {
+    "Id": 65,
+    "Speaker": "K1-B0",
+    "Text": "And...I'm worried about Himiko."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But you won't change the time limit...will you?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "K1-B0",
+    "Text": "I can't keep evading the Exisals' attacks\nbeyond that time limit."
+  },
+  {
+    "Id": 69,
+    "Speaker": "K1-B0",
+    "Text": "If we don't settle this soon, I'll be destroyed."
+  },
+  {
+    "Id": 70,
+    "Speaker": "K1-B0",
+    "Text": "And if that happens, we'll lose the chance\nto destroy the Ultimate Academy..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "K1-B0",
+    "Text": "That would be the worst ending...\nNo..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "K1-B0",
+    "Text": "...It would be an ending of pure despair."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Tsumugi, I'm going to the second floor."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know if I can get to all of them,\nbut I'll do what I can!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'll see you later!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With confident steps, Tsumugi\nran out of the library."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko...just a little longer..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have increased your <CLT=cltSTRONG>bond<CLT=cltSYSTEM>!\nYou can move more debris than before."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko...just a little longer..."
+  }
+]

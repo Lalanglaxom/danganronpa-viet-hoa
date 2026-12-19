@@ -1,0 +1,428 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's just a monitor. Even if I investigate,\nI don't think I'll find anything suspicious..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe there's a camera in here,\nwatching us... Maybe not."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This doesn't look like a normal school pool...\nmore like a pool at a resort."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is deep, but it isn't filled\nup all the way. Still, plenty of water to swim in."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a storage room.\nThere's a bunch of pool equipment inside..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This building is the gym.\nThat's the same window I saw in there."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This building...is the school building."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Most of the windows are blocked off,\nbut one looks like it's usable."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a large diving board."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is also something you would\nfind at a resort..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some pool rules are posted here.\nThere's one that I find peculiar..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Swimming is prohibited during nighttime.\nWell, I don't really want to swim anyway."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are also some specifications\nwritten here..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is 82 feet in length\nand is 39 feet wide..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The poolside is 13 feet on each end,\nand the left and right sides are 8 feet each..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh. Guess that's just\nuseless information..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What's this...?\nThere's something at the pool..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A beach chair and a table?\nWere these in the warehouse?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "With a parasol, this would definitely\nlook like a celebrity's private pool..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But who prepared all this?\nDid Tenko do it herself...?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kirumi Tojo",
+    "Text": "You are late, Shuichi."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kirumi?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Did you bring the parasol?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I did, but...\nWait, how do you know about that, Kirumi?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Tenko informed me of her desire to feel\nlike a celebrity at the pool."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kirumi Tojo",
+    "Text": "So I made some preparations."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I see..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I have placed tropical beverages and fruits\nin the refrigerator."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If you start to feel cold, I have prepared warm\nmeals which I can reheat over the stove."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kirumi Tojo",
+    "Text": "On the poolside, I have prepared oil massages."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kirumi Tojo",
+    "Text": "In the changing room, I have prepared a variety\nof swimsuits to choose from..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Once the parasol is set, everything will be\ncomplete. Whenever you are ready."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, th-thanks..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She did all that work...?\nI feel kinda bad..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I did as Kirumi asked and set up the\nparasol, and people started to arrive at the pool."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Kirumi! Thank you so much for preparing\neverything!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh, thanks for doing everything."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Angie Yonaga",
+    "Text": "Thank you, Kirumi."
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "I am grateful for your care, Kirumi."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kirumi Tojo",
+    "Text": "This is more people than I had been told."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I'm sorry... I just wanted Himiko to feel like\na celebrity, too!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Angie Yonaga",
+    "Text": "Can I join? Atua says He wants to feel like\na celebrity too!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If Atua wants to be a celebrity, \nthen we might as well invite him too."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Tenko Chabashira",
+    "Text": "S-Sure... If that's what you want, Himiko."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Grrrgghhh...I just wanted to vacation like a\ncelebrity with Himiko!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Would a god want to be\na celebrity?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Then I shall begin preparing for everyone\nelse. Will that include you, as well?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Me too?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, Shuichi can't join. As a degenerate male,\nhis only job was to help set this up."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What about Keebo?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Keebo's a robot, so he's neither male nor\nfemale! He barely passes!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "K1-B0",
+    "Text": "...I cannot tell if that remark is robophobic\nor not."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well at the very least, you're better\noff than I am..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kirumi Tojo",
+    "Text": "By the way, Keebo..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "K1-B0",
+    "Text": "Yes?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kirumi Tojo",
+    "Text": "In your case, would you prefer oil over\ntropical juice?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "K1-B0",
+    "Text": "...That won't be necessary. The offer alone\nis more than enough."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Keebo, Tenko requested I help her feel like\na celebrity."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kirumi Tojo",
+    "Text": "And she has included you as one of\nher guests..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I will do my utmost to fulfill her request, for\nthat is how a maid must conduct herself."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kirumi Tojo",
+    "Text": "So please tell me what food or beverages I\ncan prepare so you feel like a celebrity."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Such pride and dedication...\nKirumi's prowess as a maid is showing!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "K1-B0",
+    "Text": "Um...I do not require food. And I would not\nbe able to taste it in the first place..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Let's go change into our swimsuits. Shuichi,\nyou know what'll happen if you peep, right?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-You don't have to tell me!\nI'm not gonna peep..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, but you're welcome to peep! I'd love an\nexcuse to exterminate a degenerate!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Miss Tenko, how is the oil massage?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Aaahhhh... My whole body feels like it's\nmelting away..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Angie Yonaga",
+    "Text": "Kirumi! More tropical punch please!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Understood. I will also provide a fruit platter."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Aaahhh, I'm so happy, Kirumi! You're making\nme feel like a pampered celebrity!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tenko Chabashira",
+    "Text": "My life-long dream has finally come true!\nThank you so much!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kirumi Tojo",
+    "Text": "There is no need to thank me.\nYour happiness is the reason I serve."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Himiko Yumeno",
+    "Text": "*sigh*... What a pain..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You're relaxing right now,\nwhat exactly is a pain?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "Out of curiosity, do you really need that\nparasol even though we're indoors?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Of course! If you wanna feel like a celebrity,\nyou absolutely need a parasol!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tenko Chabashira",
+    "Text": "A robot like you wouldn't understand what it\nmeans to feel like a celebrity, huh Keebo?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "K1-B0",
+    "Text": "Ghhhh...\nTh-This is a difficult feeling to understand!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After attending to the \"celebrities,\"\nI returned to my room."
+  }
+]

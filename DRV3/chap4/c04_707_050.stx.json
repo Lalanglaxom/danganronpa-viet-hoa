@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "Meteorites bombarding the Earth...\nThis \"<CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL>\"..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "I can't believe we forgot about such\nimportant events..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Would you like to go to the library?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps there are documents that explain\nthe state of the world..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Keebo searching\nfor a book that might give us a clue."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

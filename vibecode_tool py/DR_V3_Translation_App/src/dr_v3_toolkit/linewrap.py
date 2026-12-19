@@ -3,8 +3,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
-from .discovery import iter_po_files
-from .po_io import load_po, save_po
+from .discovery import iter_json_files
+from .json_io import load_json, save_json
 from .text_utils import visible_len
 
 CLT_SPACE_RE = re.compile(r"<CLT\s+(\d+)>")
@@ -88,7 +88,7 @@ def normalize_wrap_presets(
     return presets
 
 
-def wrap_msgstr(text: str, soft: int = 58, hard: int = 64, max_cuts: int = 2) -> tuple[str, bool]:
+def wrap_translated_text(text: str, soft: int = 58, hard: int = 64, max_cuts: int = 2) -> tuple[str, bool]:
     original = text
     if not text.strip():
         return text, False
@@ -146,24 +146,24 @@ def wrap_msgstr(text: str, soft: int = 58, hard: int = 64, max_cuts: int = 2) ->
     return fixed, fixed != original
 
 
-def wrap_po_file(path: str | Path, soft: int = 58, hard: int = 64, max_cuts: int = 2, dry_run: bool = False) -> int:
-    po = load_po(path)
+def wrap_json_file(path: str | Path, soft: int = 58, hard: int = 64, max_cuts: int = 2, dry_run: bool = False) -> int:
+    jdoc = load_json(path)
     changed = 0
-    for entry in po.entries:
-        if not entry.msgstr.strip():
+    for entry in jdoc.entries:
+        if not entry.translated_text.strip():
             continue
-        fixed, did_change = wrap_msgstr(entry.msgstr, soft=soft, hard=hard, max_cuts=max_cuts)
+        fixed, did_change = wrap_translated_text(entry.translated_text, soft=soft, hard=hard, max_cuts=max_cuts)
         if did_change:
-            entry.msgstr = fixed
+            entry.translated_text = fixed
             changed += 1
     if changed and not dry_run:
-        save_po(po, path)
+        save_json(jdoc, path)
     return changed
 
 
 def wrap_path(path: str | Path, soft: int = 58, hard: int = 64, max_cuts: int = 2, dry_run: bool = False) -> dict[Path, int]:
     results: dict[Path, int] = {}
-    for po_path in iter_po_files(path):
-        count = wrap_po_file(po_path, soft=soft, hard=hard, max_cuts=max_cuts, dry_run=dry_run)
-        results[po_path] = count
+    for json_path in iter_json_files(path):
+        count = wrap_json_file(json_path, soft=soft, hard=hard, max_cuts=max_cuts, dry_run=dry_run)
+        results[json_path] = count
     return results

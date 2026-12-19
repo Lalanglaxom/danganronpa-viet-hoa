@@ -1,0 +1,198 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I have evidence that points to Kokichi\nbeing the victim! I found *this* in the hangar!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh! Is that <CLT=cltSTRONG>Kokichi's coat<CLT=cltNORMAL>!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes. And look here—there\nare bloodstains on the sleeve."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would indicate that Kokichi\n<CLT=cltSTRONG>suffered an external injury<CLT=cltNORMAL>, correct?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kokichi was injured?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The fact that these were flushed down the\ntoilet implies they're evidence of a crime."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What about it? Kaito's clothes were\nin the hydraulic press."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "As long as we have that evidence, there's\nno doubt that Kaito was the one murdered."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Y-Yeah, that's right... It's one of those\nirrefutable evidence thingies."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Ever since she found the body in the\nhangar, Maki's insisted that it's Kaito's..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But why is that? I thought\nwe had an understanding..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I thought...she'd want to\nbelieve Kaito is still alive."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Either way, it seems Maki is\nhung up on Kaito's clothes."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>In that case, I need to demonstrate\nthe flaw in relying on that evidence."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If I do that...I think she'll realize.\nThere's a chance that Kaito is alive."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Actually, there's something bothering me about\nthe clothes found in the hydraulic press."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? What about them?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's something peculiar\nabout those clothes..."
+  },
+  {
+    "Id": 19,
+    "Choice": "0",
+    "Text": "The owner of the clothing"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Did those clothes really\nbelong to Kaito?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Maki Harukawa",
+    "Text": "We can tell from the sleeve that it's Kaito's\nclothes. No one else wore that color."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 23,
+    "Choice": "1",
+    "Text": "The sleeve of the jacket"
+  },
+  {
+    "Id": 24,
+    "Choice": "2",
+    "Text": "The bloodstain on the clothing"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "About the bloodstain..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Maki Harukawa",
+    "Text": "Since Kaito's the victim, that has to be\nhis blood. What other possibility is there?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh?\nWhat's the matter?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 31,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's something peculiar\nabout those clothes..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why was <CLT=cltSTRONG>only the sleeve<CLT=cltNORMAL> sticking\nout of the hydraulic press?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Kaito had been crushed by the press,\nthe sleeve shouldn't have been empty..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There should have been an arm\ninside the sleeve as well."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So the fact that we found an empty sleeve\nshould—"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Huh!?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're dumber than I thought if I have to \ngo out of my way to explain it to you."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Maki Harukawa",
+    "Text": "If you can't even see that, then be quiet.\nOtherwise, you're just annoying me."
+  }
+]

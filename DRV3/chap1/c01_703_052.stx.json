@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Rantaro Amami",
+    "Text": "Oh yeah, your lab opened up, right?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Rantaro Amami",
+    "Text": "I wonder if I'll ever find my lab...\nIf that happens, I'll know my talent..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Rantaro?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Rantaro Amami",
+    "Text": "...I want to try finding my lab.\nEven though I know I probably won't find it."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Rantaro Amami",
+    "Text": "If it's not too much trouble,\nwould you help me?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time searching around the\nschool with Rantaro..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Rantaro and I grew a little closer today."
+  }
+]

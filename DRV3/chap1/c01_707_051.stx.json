@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "I'm tired of everyone's prejudices!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "Yes, I'm a robot. But I'm also a high school\nstudent like everyone else, you know!?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Keebo?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "I never imagined the world could be so\nrobophobic..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time trying to cheer up\na depressed Keebo..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

@@ -1,0 +1,602 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, looks like everyone's here.\nLet's get started."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, what about Kokichi?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Forget about him!\nIt's his fault for messing around like that!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I guess...he must be a real pro at\nhide-and-seek."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I magically looked all over the school,\nbut he was nowhere to be found."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "M-Magically?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No one can find him, huh?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "He might've used the <CLT=cltSTRONG>motive's card key<CLT=cltNORMAL>\nto enter a place we're unaware of."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "Do you think that's where the real <CLT=cltSTRONG>motive<CLT=cltNORMAL>\nis being kept? Either way, it's worrisome."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "Heh, next time I see him, I just gotta\ncatch him and ask."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaito Momota",
+    "Text": "Anyway, let's try out this <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But...I'm still uneasy about these <CLT=cltSTRONG>Flashback \nLights<CLT=cltNORMAL>... Are they really okay to use?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well, if we don't use them, our memories\nwill never come back, y'know?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So we've got no choice but to use it! The \nmemory we'll get from this is our only clue!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Miu Iruma",
+    "Text": "I agree with fish dicks over here!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Who are you calling a chunk of breaded fish!?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha, for someone who looks like canned\ntuna, you make some pretty good comebacks."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Who are you calling a wad of shredded fish!?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wait...Kokichi!?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Maki Harukawa",
+    "Text": "I knew you'd find us here...but only because\nit's you."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kokichi Oma",
+    "Text": "Thanks for the compliment! So, why are all\nmy merry friends gathered here?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "First things first...\nWhat did you do with that <CLT=cltSTRONG>card key<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ooh, so you're worried about that.\nWell, relax."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kokichi Oma",
+    "Text": "Unfortunately, I couldn't use the card key."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You couldn't use it?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, I had no idea where to use it, so\nI just gave up instead."
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "You don't seem too disappointed about\nnot being able to use it."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kokichi Oma",
+    "Text": "I *am* disappointed, dammit!\nI wanted to use the card key!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Miu Iruma",
+    "Text": "I smell another fuckin' lie!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaito Momota",
+    "Text": "Whatever... Talking to him's a waste of time."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "We've got more important things to do."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh hey, the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>.\nLemme see that."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "Kaito doesn't have the balls to turn on\nthe switch—"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaito Momota",
+    "Text": "Of course I do!!!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Egged on by Kokichi, Kaito\nthumbed the switch hard."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And once again,\nthe world warped—"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The scenes that flew by inside\nmy consciousness..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And what it all means..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>All at once, I..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remembered."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! The meteorites!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What happened with the meteorites!?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "I remember...TV news and the Internet\ntalkin' non-stop about those meteorites!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There was a bunch of damage where I lived...\nPeople said it was only a matter of time..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "A researcher said that, too. Similar meteorite\nimpacts happened millions of years ago..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Maki Harukawa",
+    "Text": "All living organisms on Earth were\nannihilated..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaito Momota",
+    "Text": "There were also a bunch of weird groups \nthat started to show up in the streets."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "As the meteorites got worse, more people \nstarted saying it was the end of the world..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta hear that, too! Unless someone\ndoes something, world will end!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-Those people were...always handing \nout flyers on street corners..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "K1-B0",
+    "Text": "I saw flyers all over the city, too.\nThey said, \"<CLT=cltSTRONG>Mankind deserves damnation<CLT=cltNORMAL>.\""
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Mankind deserves damnation..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remember seeing those\nposters, but..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "And...the meteorites! What ended up \nhappening with the meteorites!?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "K1-B0",
+    "Text": "We haven't seen any since we got here.\nMaybe they died down..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaito Momota",
+    "Text": "Then what happened to that plan? The one \nto save the world from the meteorites?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh right...I just remembered that..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It was called the <CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It was the plan that all the countries of the\nworld came up with to save humanity..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kokichi Oma",
+    "Text": "I remember that, too...\nBut the <CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kokichi Oma",
+    "Text": "Didn't it fail?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Is that true?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's what I heard too, but I can't\nremember why."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Himiko Yumeno",
+    "Text": "S-So...we can't remember anything \npast that again."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't either...\nI don't remember anything about the Gofer—"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh...hehehehe...\nMankind deserves damnation..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Miu...?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh...hehehehe...\nMankind deserves damnation... Fuck that!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Miu Iruma",
+    "Text": "We're already damned here!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Miu Iruma",
+    "Text": "Being stuck here with you losers is the\nworst hell there is!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "The \"you losers\" part...wasn't necessary."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Miu Iruma",
+    "Text": "Sh-Shut up! I'm tired of this!\nLet us outta here! Let us out!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Miu Iruma",
+    "Text": "C'mon, don't leave us in here!\nPull us out!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "She seems really upset!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Miu, calm down! It's okay!\nGonta will protect you!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In the end, the <CLT=cltSTRONG>Flashback Light<CLT=cltMIND> didn't help.\nIt didn't connect to the other memories."
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND> that was\nafter us..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The joint funeral..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The meteorites, the cult organization,\nthe Gofer Project..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How are they all connected...?\nHow do they relate to the Ultimate Academy...?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And what happened with all those\nmeteorites? Did they just stop?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kokichi Oma",
+    "Text": "It'll be okay, Shuichi.\nJust a little more..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kokichi Oma",
+    "Text": "We probably need one more..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kokichi Oma",
+    "Text": "Everything will start to connect after we\nremember one more thing..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>One more thing?\nWhat is Kokichi—"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kokichi Oma",
+    "Text": "But I don't think I'd be surprised by the\noutcome of this situation."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kokichi Oma",
+    "Text": "Like...if we were actually all dead,\nand this was the afterlife."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The afterlife?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-Why you... \nQuit saying stupid crap like that!"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's not stupid. If meteorites can happen,\nthen anything else can happen, too."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kokichi Oma",
+    "Text": "C'mon, you're an astronaut, aren't ya? Space\nis full of mysteries that we can't even fathom."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's why, if the meteorites really did fall on\nus, anything could've happened."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kokichi Oma",
+    "Text": "A mysterious virus could've spread, or some\nweird technology..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kokichi Oma",
+    "Text": "Or even an <CLT=cltSTRONG>unknown substance<CLT=cltNORMAL> brought to Earth\nthat could've bent time and space—"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's like science fiction!\nI thought our theme was magic!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's just your theme, Himiko..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch, that's just stupid! It's like the setting \nfor some third-rate anime or game!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kokichi Oma",
+    "Text": "Do you think I'm making this up?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kokichi Oma",
+    "Text": "But then how would you explain the <CLT=cltSTRONG>Flashback\nLights<CLT=cltNORMAL>, Exisals, and even Monokuma?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kokichi Oma",
+    "Text": "We may be used to it *now*, but that kind of\nstuff goes against common sense, y'know?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which means...it wouldn't be too farfetched if\nany of the things I mentioned actually happened."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Kaito Momota",
+    "Text": "Shut up! First off, I'm the only one here\nwho gets to talk about space!"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, you're right. Sorry, my bad."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Miu Iruma",
+    "Text": "Ughhhh... Wh-Whatever... Just hurry up\nso I can get out of here..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "S-Stop... You shouldn't think like that...\nAbout getting out of here..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "K1-B0",
+    "Text": "Everyone seems...very tired. We should\nprobably disperse for the time being."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh! You've finally learned to read the air!\nNice job, robot!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "K1-B0",
+    "Text": "I'm...learning every day."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, before we go, Gonta put manhole cover\nback how it was."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "If we wanna challenge underground again,\nthis time Gonta definitely—"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha, no one's dumb enough to challenge\nthat dump again!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't look down on hard work!"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Himiko, you've really changed..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Himiko Yumeno",
+    "Text": "...Is what I'd like to say, but working hard \nat escaping from there is pointless."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well...no matter how much you've changed,\nof course you'd think that..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We can't keep going like this...\nWe need to find a way out."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to solve all of\nthese mysteries."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After our conversation,\nwe returned to our rooms."
+  }
+]

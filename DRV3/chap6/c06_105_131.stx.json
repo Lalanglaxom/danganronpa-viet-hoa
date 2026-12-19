@@ -1,0 +1,118 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A new room...\nIt must be that."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Right? This room's really weird, isn't it?\nI can't figure it out."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll try looking around..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know what kind of room is \non the other side of that hole, but..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's definitely a weird room."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That room...was where we were \nin cold sleep together..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But now's not the time to be sad!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "In order to fulfill the promise we made,\nlet's go to the hidden room in the library!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should check the room on the\nother side of the hole."
+  },
+  {
+    "Id": 9,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 10,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 11,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 12,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like the cockpit of a spaceship...\nOf course, it's just a simulator."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a document about the\nGofer Project Maki found."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>\"boys and girls of exceptional talent\"<CLT=cltMIND>...\nis us."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The Ultimate Academy itself is the\nark headed to a <CLT=cltSTRONG>new world<CLT=cltMIND>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like the device is about to\nbreak. You can't see the stars..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's still dark outside..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there's not that much\ntime until dawn. I need to hurry."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's still dark outside..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there's not that much\ntime until dawn. I need to hurry."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I went through the large hole in the wall\nand stepped into the next room."
+  }
+]

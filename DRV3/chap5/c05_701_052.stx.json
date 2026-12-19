@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use...\nI wouldn't even know what to say to him."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki...I'm sorry..."
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "Nevermind"
+  },
+  {
+    "Id": 7,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 8,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Kaito?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "Spend time with Kaito Momota Event 3"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kaito..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I grew a little closer today."
+  }
+]

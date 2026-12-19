@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huh? What're you doing, Shuichi?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, are you switching to my side? You wanna\nsee the <CLT=cltSTRONG>motive videos<CLT=cltNORMAL> too, right?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kokichi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "You wanna hang out with me? Hm, but I'm\nhaving a strategy meeting with Gonta right now."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, then...Gonta can have strategy meeting\nlater."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, really? Okay, I'll hang out with Shuichi\nthen!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kokichi..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today."
+  }
+]

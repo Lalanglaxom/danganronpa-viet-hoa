@@ -1,0 +1,138 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Ahem! This is an announcement from the\nUltimate Academy."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "The time is now 10:00 p.m.\n<CLT=cltSTRONG>Nighttime<CLT=cltNORMAL> has officially begun."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Killers, this is your chance to strike!\nVictims, you have my condolences!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "Will you sleep like a baby tonight?\nOr sleep with the fishes?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monokuma",
+    "Text": "Either way, sweet dreams!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It's nighttime."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I *would* have been training..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*ding dong...ding dong...*"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Who could it be at this hour?"
+  },
+  {
+    "Id": 10,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 11,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 12,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 13,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you have a minute?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki? What's wrong?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kaito asked me earlier...to show him my\nresearch lab."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Your lab?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "I might as well show him, since I know he\nwon't take no for an answer..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Maki Harukawa",
+    "Text": "...So you have to come, too."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She wants me to go?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki invited me, so...I should go."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How many more nights do I have to\nsleep in this bed? I'm so...sick of it!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  }
+]

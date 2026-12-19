@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Tripe hot pot is my favorite out of all the\nhot pot dishes!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Tripe is the best! I can feel it turning into\nenergy the moment I eat it!"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tenko for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "By the way, what's your favorite hot pot dish,\nShuichi? It better not be the same as me!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I can't bear the thought of liking the same\nthing as a degenerate!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I spent some time\ndiscussing the perfect hot pot."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

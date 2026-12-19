@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The time limit will expire soon..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Who will make the first move...?\nAnything can happen now..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Kirumi?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...I am here to serve everyone."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "So if someone wishes to survive, I will\nfulfill that request."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kirumi..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I grew a little closer today."
+  }
+]

@@ -1,0 +1,73 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Everyone's waiting for you, y'know?\nLet's hurry up and get to the dining hall!"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Rantaro...\nIn the end, we never discovered your talent."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What did you learn, Rantaro?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You wanted to end the game...\nWhat was your plan?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaede, I...\nI will keep your wish."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, c'mon. What are you doing?\nEveryone else is at the dining hall."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Let's get going."
+  }
+]

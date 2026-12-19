@@ -1,0 +1,1383 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The moment I entered the dining hall,\nI heard an angry shout fill the room."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "Q-Quit messing around!\nDon't just do whatever you want!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmm? But I have Atua's blessing."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Yeah! We have Atua's blessing! And I'll throw\nany degenerate who won't shut up about it!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Hm...I know you claim to be the student council\nor somesuch, but this is going too far, yes?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "As we've said before, this is all to end the\nkilling game and keep the peace."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What? What is going on?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito, what's wrong?\nWhat are you fighting about?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "These guys did something unbelievable."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "They blocked the manhole that leads \nto the underground!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The manhole?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta put heavy rocks on top of manhole,\nso no one can use it anymore."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I could've made it disappear with my magic, \nbut I decided to let Gonta handle it this time."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why...would you do that?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Angie Yonaga",
+    "Text": "Cuz the manhole is a reminder of our\ndesire to leave this place."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Angie Yonaga",
+    "Text": "We don't want another tragedy to happen\nagain, like what happened to Kaede."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You said it, Angie! We need to forget all about\nthat underground tunnel and start fresh!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "Dammit! She just does whatever she wants\nwithout even asking our opinion!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It certainly is important to hear everyone's \nopinion, but if we did, nothing would get done."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why we just decided to obey \nthe student council president!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If it's Angie, then she'll make the right \ndecision! She can hear Atua, after all!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Miu Iruma",
+    "Text": "Man, she's a lost cause. Plain Janes like her\nare total rubes when it comes to cults."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Angie Yonaga",
+    "Text": "Tsumugi, thank you for your fantastic speech.\nI was truly moved by it."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmmmmm..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Angie Yonaga",
+    "Text": "Thank you for always supporting me. Atua smiles\non you for your plain and simple service."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I've been wondering...does Atua have \nred eyes and hair as black as night?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua has whatever features you desire."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A red-eyed, black-haired god... Ah, \nwhat a cool god I have watching me!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When can I meet him!? I want to \nmeet him as soon as possible!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua exists beyond time itself, but I'm certain\nyou will feel His presence very soon."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So cool! Atua's just so cool!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Cults like these can be reaaally\nannoying if you get on their bad side."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Angie Yonaga",
+    "Text": "But, but why are you guys so mad over\nthe manhole being covered?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Angie Yonaga",
+    "Text": "Is it cuz you guys wanna use it to escape?\nYou still haven't given up on leaving here?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You haven't given up?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You haven't given up?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What the hell's wrong with you guys!?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "The student council cannot ignore that.\nIt seems we must tighten our control."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Miu Iruma",
+    "Text": "Tighten...? Are you callin' me loose!?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You were in the computer room past \nnighttime yesterday, weren't you, Miu?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Miu Iruma",
+    "Text": "Eh? S-So what if I was!?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tenko Chabashira",
+    "Text": "So was Maki. She didn't go back to her room\nuntil way past nighttime."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi...you too, right?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Angie Yonaga",
+    "Text": "Geez! This isn't good! If your life is in\ndisarray, your mind and body will be, too."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua is right... We must forbid everyone but\nthe student council from walking at nighttime."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-What!? What I do and where I do it is\nnone of your fuckin' business!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Angie Yonaga",
+    "Text": "No, as long as everyone still wants to\nleave, that is not acceptable."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Why is the student council exempt from \nyour rules? That is blatantly unfair, yes?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahaha! I'm not worried about the student\ncouncil. They don't want to leave anymore."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's right.\nWhy would we need to go outside anyway?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Here, we have food, clothing, shelter, \nwonderful friends, and best of all, Atua."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What else do you need?\nIt's not good to be greedy, you know?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahaha! Everyone in the student council\nis so divine!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "D-Don't be stupid! Are you telling me \nto just stay here and do nothing!?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "Like hell I will!\nI haven't even gone to space yet!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Monodam",
+    "Text": "...ARE-YOU-ALL-FIGHTING?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monotaro",
+    "Text": "I-I don't think so! I think that maybe they're\nnot actually fighting!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monophanie",
+    "Text": "Y-Yeah! And even if they were fighting, it\nlooks like a friendly one!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...What are you here for? We're busy right now."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monodam",
+    "Text": "WE...WANT-YOU-TO-GET-EVEN-CLOSER-\nWITH-EACH-OTHER..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monodam",
+    "Text": "SO, WE-BROUGHT-THIS..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A Flashback Light!?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monophanie",
+    "Text": "It's part of our \"Use the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL> to\nrestore a new memory..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monophanie",
+    "Text": "...and become better friends by talking\nabout it with each other\" plan!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Monotaro",
+    "Text": "Wow, I've suffered way too many blows to the\nhead to remember a plan name *that* long."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ah, let me see that."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Monodam",
+    "Text": "AH—!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Suddenly, Angie grabbed the <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>\nfrom his hands and..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*crash!*"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She threw it on the ground and\nstomped on it relentlessly!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Monodam",
+    "Text": "AH...AHHHHHHHHHH!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyaha! The student council has decided that\nwe will not use <CLT=cltSTRONG>Flashback Lights<CLT=cltNORMAL> anymore."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Monotaro",
+    "Text": "What!? Wh-Why!?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Angie Yonaga",
+    "Text": "Because the Flashback Lights only restore\nour memories of the <CLT=cltSTRONG>outside world<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Angie Yonaga",
+    "Text": "But we don't need those memories anymore."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Angie Yonaga",
+    "Text": "We realize now that we don't belong in the\n<CLT=cltSTRONG>outside world<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Angie Yonaga",
+    "Text": "We belong here, at the Ultimate Academy..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Monophanie",
+    "Text": "O-Oh no...if you don't use the <CLT=cltSTRONG>Flashback\nLight<CLT=cltNORMAL>, our plan is a bust..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Monotaro",
+    "Text": "Wh-What are we gonna do, Monodam!?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monotaro",
+    "Text": "Hey! He ran away!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Monophanie",
+    "Text": "Heyyyyyy Monodaaaaam!\nWaaaaait!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! Bye-onara!"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Angie...what are you doing!?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "We could've remembered something\nabout the funeral or the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Angie Yonaga",
+    "Text": "There's no reason to remember all that.\nWe're not returning to the outside world."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Yeah. It pointless now."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-Why you... You've gone way too far!"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Kaito Momota",
+    "Text": "Even if you want to stop the killing game, \nyou're going way too far."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Angie Yonaga",
+    "Text": "Sorry, but you should take that up with Atua."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kokichi Oma",
+    "Text": "Geez, I don't think you're sorry at all. So, do\nyou have a plan for the \"<CLT=cltSTRONG>you-know-what<CLT=cltNORMAL>\"?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Angie Yonaga",
+    "Text": "You mean the <CLT=cltSTRONG>resurrection ritual<CLT=cltNORMAL>?\nOh, we have a plan for that!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What!?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...are you planning?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Angie Yonaga",
+    "Text": "Just a necessary precaution. The more friends\nwe have, the more fulfilling our lives will be."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Angie Yonaga",
+    "Text": "A necessary precaution?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ummm... What if we get another time limit <CLT=cltSTRONG>motive<CLT=cltNORMAL>,\nlike the one that got Rantaro killed?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Angie Yonaga",
+    "Text": "...Shouldn't we have a sacrifice prepared, just\nin case?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You mean...if someone has to die, we should\nvolunteer someone we resurrected?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're going to resurrect someone...just to\nkill them all over again?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... You have some cruel plans for someone\nwho wants to stop the killing game."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Angie Yonaga",
+    "Text": "Life cannot always be fun and smiles... Atua\nmust make difficult, even cruel, decisions."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Angie Yonaga",
+    "Text": "But, but! We must submit to Atua's will if\nwe're to live a peaceful school life."
+  },
+  {
+    "Id": 108,
+    "Speaker": "K1-B0",
+    "Text": "Atua's will is absolute."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If Atua says so, then there's nothing \nwe can do about it."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...it's just like Atua says."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Tenko Chabashira",
+    "Text": "..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Kaito Momota",
+    "Text": "A-Are you serious about this? Did you forget\nthat thing's a motive for the killing game?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito...what's going on with you?\nYou're looking worse and worse..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Angie Yonaga",
+    "Text": "That <CLT=cltSTRONG>motive<CLT=cltNORMAL> is of no concern to us, as long\nas you cast aside your desire to escape."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "By the way...who are you going to resurrect?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What kind of stupid question is that!?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmm... After discussing the matter with Atua,\nthe <CLT=cltSTRONG>transfer student<CLT=cltNORMAL> we will revive is..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Angie Yonaga",
+    "Text": "...Rantaro Amami!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Angie Yonaga",
+    "Text": "Well...we simply cannot resurrect convicted\nmurderers, such as Kaede and Kirumi..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nor criminals like Ryoma, who violated the\nrule against sharing one's motive video..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Angie Yonaga",
+    "Text": "Which leaves Rantaro as the only one who'd\nbe of use to the student council..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>True, Rantaro was the only one\nwho knew about the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're going to bring him back?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Rantaro Amami",
+    "Text": "Hey, I have a question.\nThis might sound a little weird, but..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Rantaro Amami",
+    "Text": "Does the term <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>\nring a bell for anyone?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No... No, this is impossible!\nIt's not going to happen..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...He's dead."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaede...killed him."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Angie Yonaga",
+    "Text": "Oh my, it's already so late.\nI need to get going now."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Angie Yonaga",
+    "Text": "I must pray to Atua and begin preparations\nfor the ritual."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...you're right.\nIt's time to pray to handsome Atua."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Well then, let's go."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! Bye-onara!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With Angie leading them, the student\ncouncil strolled out of the room."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Maki Harukawa",
+    "Text": "She acts like she's carrying out Atua's will,\nbut this is her will, isn't it?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Even so, we cannot defy her right now.\nExtreme faith is frightening, indeed."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Kokichi Oma",
+    "Text": "Then, it's an all-out war against the student\ncouncil! Six versus six! We can win this!"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kokichi Oma",
+    "Text": "Also, we have the assassin on our side!\nLet's have her kill them nice and quick!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no... We have to resolve this peacefully."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Kokichi Oma",
+    "Text": "Sure, that'd be great, but I don't hear anyone\ncoming up with a plan to end this peacefully."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Kokichi Oma",
+    "Text": "...What about you, Kaito? You've been quiet this\nwhole time. I bet you have some great ideas."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? You say something?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Kokichi Oma",
+    "Text": "Uh-oh... *Someone* was zoning out."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 147,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito...\nSomething doesn't seem right."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito...what's wrong?\nAre you feeling okay?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kaito Momota",
+    "Text": "O-Oh, it's nothing.\nI just feel a chill is all..."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Kaito Momota",
+    "Text": "If I rub some spit on it, it'll feel better."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Rub spit on what, exactly?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Kaito Momota",
+    "Text": "A-Anyway...there's no such thing \nas <CLT=cltSTRONG>resurrecting the dead<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Kaito Momota",
+    "Text": "Th-There's no way...\nIt's just not possib—"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Kaito Momota",
+    "Text": "Dammit...no.\nI can't stop these chills!"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "Kaito Momota",
+    "Text": "Sorry guys. My bad.\nI-I'm gonna go back to my room."
+  },
+  {
+    "Id": 157,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito left on unsteady feet to\ngo back to his room."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What was that about? Is he getting sick?"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Kokichi Oma",
+    "Text": "We were just talking about all that\noccult stuff. Maybe he's possessed..."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hahaha! I'm starting to worry about that guy!"
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You seem to be enjoying this..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The rest of us left the dining hall\nand went back to our rooms."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Student council has spoken! This decision\nfor everyone's sake!"
+  },
+  {
+    "Id": 164,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The decision of the student council...\nWhat does that mean? Is Kaito upset about it?"
+  },
+  {
+    "Id": 165,
+    "Speaker": "Kokichi Oma",
+    "Text": "Uh-ooohh! Trouble already!\nWell, I knew this was gonna happen."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, yeah. If we wanna start a war against\nthe student council..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Kokichi Oma",
+    "Text": "...we should wait until after the <CLT=cltSTRONG>resurrection\nritual<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi...you want to go along\nwith this motive?"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Kokichi Oma",
+    "Text": "Because it sounds fun! Don't you wanna\nsee the <CLT=cltSTRONG>resurrection ritual<CLT=cltNORMAL>, too!?"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, but Angie wants to make Rantaro the\n<CLT=cltSTRONG>transfer student<CLT=cltNORMAL>, huh?"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't want him to come back to life."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why?"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's cuz...I love you most, Shuichi.\nI'm always thinking about you..."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Kokichi Oma",
+    "Text": "And you'd rather see Kaede brought\nback to life, huh?"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Th-That's..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Kokichi Oma",
+    "Text": "You're so admirable! \nThat's why I wanna support you!"
+  },
+  {
+    "Id": 177,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh wait, that's a lie!"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Kokichi Oma",
+    "Text": "Come to think of it, I once saw this anime that\nwas also about a death game..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Kokichi Oma",
+    "Text": "The mastermind sacrificed a family member as\nthe first victim to get the killing started."
+  },
+  {
+    "Id": 181,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Sacrificed a family member?\nAs in...killed them?"
+  },
+  {
+    "Id": 182,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, as a show of force. Maybe that's\nwhat happened to Rantaro..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Kokichi Oma",
+    "Text": "What if Rantaro was working for the mastermind?\nBringing him back might be a bad idea."
+  },
+  {
+    "Id": 184,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No, that's idiotic! Rantaro couldn't have been\nworking for the mastermind..."
+  },
+  {
+    "Id": 185,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...is it really impossible?"
+  },
+  {
+    "Id": 186,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We only knew Rantaro for a\nshort time."
+  },
+  {
+    "Id": 187,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He did seem as though he was kind\nof <CLT=cltSTRONG>used to<CLT=cltMIND> the killing game."
+  },
+  {
+    "Id": 188,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... Looks like you're starting to\nunderstand what I'm getting at, Shuichi."
+  },
+  {
+    "Id": 189,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, no matter what we say, Angie's probably\ndead set on who the <CLT=cltSTRONG>transfer student<CLT=cltNORMAL> will be..."
+  },
+  {
+    "Id": 190,
+    "Speaker": "Kokichi Oma",
+    "Text": "If he comes back to life, then that's that!\nNothing we can do except look forward to it!"
+  },
+  {
+    "Id": 191,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 192,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, no matter what we say, Angie's probably\ndead set on who the <CLT=cltSTRONG>transfer student<CLT=cltNORMAL> will be..."
+  },
+  {
+    "Id": 193,
+    "Speaker": "Kokichi Oma",
+    "Text": "If he comes back to life, then that's that!\nNothing we can do except look forward to it!"
+  },
+  {
+    "Id": 194,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Reliance on a god is unavoidable...\nBut dependance is problematic."
+  },
+  {
+    "Id": 195,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Dependance is a trait of one with a corrupted \nmind. The only thing we can truly depend on..."
+  },
+  {
+    "Id": 196,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...is love!"
+  },
+  {
+    "Id": 197,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Men who say creepy things like that are worse\nthan co-workers who won't stop talking to you."
+  },
+  {
+    "Id": 198,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What was that fight all about?\nI should hear it from Kaito..."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "They may call themselves the student council,\nbut it seems \"<CLT=cltSTRONG>Atua<CLT=cltNORMAL>\" makes all their decisions."
+  },
+  {
+    "Id": 200,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Meaning they care little for the wishes \nof the students to begin with."
+  },
+  {
+    "Id": 201,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "No one can go against Angie at the moment.\nBut what's even more worrying..."
+  },
+  {
+    "Id": 202,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Her followers may begin acting on their\nown, using her name as an excuse."
+  },
+  {
+    "Id": 203,
+    "Speaker": "Maki Harukawa",
+    "Text": "...That's one way of looking at it."
+  },
+  {
+    "Id": 204,
+    "Speaker": "Miu Iruma",
+    "Text": "Huh? Are Resting Bitch Face and Creepshow\nstartin' to feel sympathetic now!?"
+  },
+  {
+    "Id": 205,
+    "Speaker": "Miu Iruma",
+    "Text": "Er, uh, I mean...I understand what you're\ntryin' to say..."
+  },
+  {
+    "Id": 206,
+    "Speaker": "Miu Iruma",
+    "Text": "But that numbnuts, Kaito, isn't following \nalong at all! Explain it for him!"
+  },
+  {
+    "Id": 207,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito...?"
+  },
+  {
+    "Id": 209,
+    "Speaker": "Kokichi Oma",
+    "Text": "He's still zoning out."
+  },
+  {
+    "Id": 210,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Seems like it... He didn't even respond\nto Miu teasing him."
+  },
+  {
+    "Id": 211,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, let's just put aside that pathetic mess\nfor now..."
+  },
+  {
+    "Id": 212,
+    "Speaker": "Kokichi Oma",
+    "Text": "Just explain everything for this stupid bitchlet\nand her cow tits."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Miu Iruma",
+    "Text": "Ergh... He insulted me!"
+  },
+  {
+    "Id": 214,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...Such a situation is common among groups\nwith absolute leaders."
+  },
+  {
+    "Id": 215,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "To gain the favor of their leader...\nOr to sacrifice themselves to their faith..."
+  },
+  {
+    "Id": 216,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The followers begin to take more\nradical actions."
+  },
+  {
+    "Id": 217,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which means...they might crack down on us\nto make Angie's rule more comfortable."
+  },
+  {
+    "Id": 218,
+    "Speaker": "Miu Iruma",
+    "Text": "Eh? Rule over us?"
+  },
+  {
+    "Id": 219,
+    "Speaker": "Miu Iruma",
+    "Text": "Th-That might become a problem down\nthe line..."
+  },
+  {
+    "Id": 220,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Well, I doubt they'd start with that...\nBut it's only a matter of time."
+  },
+  {
+    "Id": 221,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "No one can go against Angie at the moment,\nbut even more worrying..."
+  },
+  {
+    "Id": 222,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Is if her followers begin to act on her will."
+  },
+  {
+    "Id": 223,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Well, I doubt they'd start with that...\nBut it's only a matter of time."
+  },
+  {
+    "Id": 224,
+    "Speaker": "K1-B0",
+    "Text": "We're doing this to eradicate the killing game\nand bring peace to this school."
+  },
+  {
+    "Id": 225,
+    "Speaker": "K1-B0",
+    "Text": "You want that too, don't you, Shuichi?"
+  },
+  {
+    "Id": 226,
+    "Speaker": "Himiko Yumeno",
+    "Text": "The most important thing is peace in the\nacademy. That's what we're working towards."
+  },
+  {
+    "Id": 227,
+    "Speaker": "Himiko Yumeno",
+    "Text": "This is for your guys' sakes, too, y'know?"
+  },
+  {
+    "Id": 228,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Go and stop Kaito. Yelling at each\nother won't get anything done."
+  },
+  {
+    "Id": 229,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do you think there's a way to get both sides\nto understand each other?"
+  },
+  {
+    "Id": 230,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 231,
+    "Speaker": "Maki Harukawa",
+    "Text": "You said it earlier, right?"
+  },
+  {
+    "Id": 232,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't know right now. But I know that nothing\nwill be resolved talking like this."
+  },
+  {
+    "Id": 233,
+    "Speaker": "Maki Harukawa",
+    "Text": "I don't think the student council members\nwill change their minds."
+  },
+  {
+    "Id": 234,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True, but..."
+  },
+  {
+    "Id": 235,
+    "Speaker": "Maki Harukawa",
+    "Text": "There are two sides to this... Why don't we\njust \"remove\" one of them?"
+  },
+  {
+    "Id": 236,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 237,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 238,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki... Angie..."
+  },
+  {
+    "Id": 239,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No! We can't do that!\n\"Removing\" them won't resolve anything!"
+  },
+  {
+    "Id": 240,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I know that already. It's just an option\nin the world I'm from."
+  },
+  {
+    "Id": 241,
+    "Speaker": "Maki Harukawa",
+    "Text": "Just...think about it. That's all."
+  },
+  {
+    "Id": 242,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki..."
+  },
+  {
+    "Id": 243,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 244,
+    "Speaker": "Maki Harukawa",
+    "Text": "Resurrecting the dead is impossible."
+  },
+  {
+    "Id": 245,
+    "Speaker": "Maki Harukawa",
+    "Text": "And even if it wasn't, would they really\nwant to come back?"
+  },
+  {
+    "Id": 246,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do you think they'd want to come back\nand live through this situation again?"
+  },
+  {
+    "Id": 247,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I wonder."
+  },
+  {
+    "Id": 248,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even if they came back,\nthe killing game would continue."
+  },
+  {
+    "Id": 249,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Just because they've died once\ndoesn't mean they won't try anything..."
+  },
+  {
+    "Id": 250,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What!? Are you defying the student council!?\nDon't make me throw you, Shuichi!"
+  },
+  {
+    "Id": 251,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't understand why everyone's \ngetting so mad..."
+  },
+  {
+    "Id": 252,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This is so the killing game won't happen \nand we'll have a peaceful life here..."
+  },
+  {
+    "Id": 253,
+    "Speaker": "Angie Yonaga",
+    "Text": "Why is everyone so upset? I've already been\ngranted permission by Atua!"
+  },
+  {
+    "Id": 254,
+    "Speaker": "Miu Iruma",
+    "Text": "Fuck your Atua! Don't just act on your own\nwithout hearing our opinions! Mainly mine!"
+  },
+  {
+    "Id": 255,
+    "Speaker": "Miu Iruma",
+    "Text": "I'm down to <CLT=cltSTRONG>resurrect the dead<CLT=cltNORMAL> if they're just\ngonna be sacrificed after comin' back anyway!"
+  },
+  {
+    "Id": 256,
+    "Speaker": "Miu Iruma",
+    "Text": "Doesn't matter if they die once, twice,\nor a hundred times..."
+  },
+  {
+    "Id": 257,
+    "Speaker": "Miu Iruma",
+    "Text": "As long as they're dyin' instead of me, their\ndeath isn't goin' to waste!"
+  },
+  {
+    "Id": 258,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 259,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-What...? Why are you glaring at me?"
+  },
+  {
+    "Id": 260,
+    "Speaker": "Miu Iruma",
+    "Text": "Y-Y-You should wait for your balls to drop\nbefore you try to side-eye me!"
+  },
+  {
+    "Id": 261,
+    "Speaker": "Miu Iruma",
+    "Text": "Y-Y-You should wait for your balls to drop\nbefore you try to side-eye me!"
+  },
+  {
+    "Id": 262,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What's going on here?\nIs Kaito fighting with the student council?"
+  },
+  {
+    "Id": 263,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito...\nSomething doesn't seem right."
+  },
+  {
+    "Id": 264,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 265,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 266,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 267,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 268,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 269,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 270,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Dining Hall Rules\""
+  },
+  {
+    "Id": 271,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"You may eat any food you\nfind in the dining hall.\""
+  },
+  {
+    "Id": 272,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Please take responsibility for all utensils and\ndishes used and clean up after yourself.\""
+  },
+  {
+    "Id": 273,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"The dining hall will be locked\nduring nighttime.\""
+  },
+  {
+    "Id": 274,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What's going on here?\nIs Kaito fighting with the student council?"
+  },
+  {
+    "Id": 275,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito...\nSomething doesn't seem right."
+  }
+]

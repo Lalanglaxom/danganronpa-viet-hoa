@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "The time limit's gonna expire soon...\nWhich means..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tenko Chabashira",
+    "Text": "In their desperation, these degenerate males\nwill snap and go on a rampage!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tenko Chabashira",
+    "Text": "It's my time to shine! I'll keep a close eye\non these degenerates!"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel like Tenko would be the one to go on a\nrampage... Should I spend time with her?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Yes! Let's take 'em all on together!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In the end, I spent time with Tenko trying\nto stop her from rampaging..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

@@ -1,0 +1,678 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's almost like a museum or library...\nIt's huge...and a little eerie..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are various objects stored in shelves\nand cases. Some of them seem very rare."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It would appear this is my lab.\nThe <CLT=cltSTRONG>Ultimate Anthropologist<CLT=cltNORMAL>'s lab."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It's so wonderful, my face contorts with glee.\nNot even university labs are so well-stocked."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...who brought all this stuff here?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose there's no point thinking about\nit. Nothing in this place makes sense."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... This is the first time I've seen\nKiyo get so mad."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "He's scary when he's mad. If he tore out\nmy nerves, I think I might cry!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This is truly amazing...\nNot even university labs are so well-stocked."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Having all this to myself gives me some \ncomplicated feelings, as I am a researcher."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Calling on the dead out of curiosity\nwould only be a blasphemy."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "One must call on them...\nonly at the appropriate time."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 14,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 15,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 16,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 17,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a large wooden dog statue on the\npedestal. It looks pretty old."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It has some kind of strange power to it...\nIt makes me shiver just looking at it."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Th-That's...!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ooh! Can it be!? I never could've dreamed \nthat <CLT=cltSTRONG>this<CLT=cltNORMAL> truly existed!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo, quivering with excitement, reached out\nto that peculiar dog statue..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>and slowly removed the white fabric\non the pedestal."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ooh! There's even a cage!\nThis is perfect!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perfect? For what?\nWhat are the statue and cage for?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I never thought I would be able\nto touch the real thing in all my life."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Today is a momentous day, indeed..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He's so focused that\nhe's not even listening."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a large wooden dog statue on the\npedestal. It looks pretty old."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It has some kind of strange power to it...\nIt makes me shiver just looking at it."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I never thought I would be able\nto touch the real thing in all my life."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo seems pretty focused..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "Window"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "Cloth"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "Cage"
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something in this case..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a golden katana...\nHow beautiful."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's rusted in places but looks about a\nyard long and still sharp."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is that real gold...?\nIt's probably valuable...\n"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... You were drawn to that katana, I see.\nHowever, it is merely coated with gold leaf."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, so it's not made of gold."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That said...that katana has immense \nanthropological value."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In certain rural areas, katanas used to defeat\ngenerals in wars are worshipped as gods..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That is one such katana. It is an extremely \nprecious relic necessary to spread—"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kokichi Oma",
+    "Text": "Whoa! That's a super rad katana!\nI wanna take a look-see!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi suddenly popped up between us\nand grabbed the katana from the case."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Wait, you mustn't touch it without—"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kokichi Oma",
+    "Text": "Don't worry, I'll be super careful with it!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Would I lie to you!?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi completely ignored Kiyo's warning\nand unsheathed the sword."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "Now this katana is the real deal. It's even\ngold-plated for that authentic look!"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hmm, I see... It could also be used\nas a murder weapon."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kokichi...that is an extremely precious relic.\nPlease do not treat it so lightly, or..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...I will tear out your nerves."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kokichi Oma",
+    "Text": "O-Okay, I get it... Please don't make such\nscary threats..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi slid the sword back into its\nsheath and handed it back to Kiyo."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ew! My hands are all sticky!\nThat gold plating flakes off so easily!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kokichi Oma",
+    "Text": "But I guess that's what makes it an\nauthentic katana!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes...it is very old, so the gold leaf \ncomes off easily."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In any event, please do not touch things without\npermission. These are all precious relics."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If you do so again, I will tear out your nerves."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "I-I get it... The scary threats really\naren't necessary..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...So that's what Kiyo sounds like\nwhen he gets angry."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something in this case..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A beautiful golden katana...\nIt looks about a yard long and still sharp."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That katana has immense \nanthropological value."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That's why I would prefer it be treated with \nrespect. If something *does* happen to it..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...I will tear out your nerves."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...So that's what Kiyo sounds like\nwhen he gets angry."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's packed with books and scrolls...\nThey're all weathered and old."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think I could read all of these\nif I had a million years..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a book in the display case."
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bookcases were full of books,\nbut I imagine this one is special."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This one...looks like it was bound by hand."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Can it truly be!?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Unlike his usual quiet self, Kiyo shouted\nand ran over to me with an alarmed expression."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With steady, careful hands, he took\nthe book from its showcase."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It *is*... H-How amazing!\nIt's actually real!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is that book, Kiyo?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It is...an extremely precious document."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This book is a history of the fabled <CLT=cltSTRONG>Caged Dog\nVillage<CLT=cltNORMAL>, said to have been destroyed long ago."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The \"Caged Dog Village\"?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The <CLT=cltSTRONG>Caged Dog Village<CLT=cltNORMAL> had a reputation\nfor using many dark arts and spells..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The village was destroyed at the hands of a\nfeudal lord who feared their power..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But one girl—the lone survivor—risked \nher life to write this book."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Which means...this is all her handwriting."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This book is an extremely precious one-of-a-kind\nrelic that has been soaked in her bitter grudge."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "One of a kind?\nThat *is* valuable..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "On top of that, since this book has such\na <CLT=cltSTRONG>reputation<CLT=cltNORMAL>, there are few copies."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Since I was fortunate enough to obtain one of\nthose copies, I have already memorized it."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... But I never thought I'd be able to lay\neyes on the real one... What a trick of fate."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Kiyo...what did you mean by <CLT=cltSTRONG>reputation<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The rumor goes that the spells and dark arts \ninscribed in this book are extremely potent..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "They surpass the comprehension of people\nwho live in a world of science and technology."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That is why...it was buried in the darkness.\nAlong with the entire Caged Dog Village."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But it seems those were no mere rumors.\nI can feel power seeping out from this book."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The deep-seated grudge of a girl whose village\nwas destroyed...permeates every letter..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...This is getting weird.\nI think I should just...end the conversation."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a book in the display case."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bookcases were full of books,\nbut I imagine this one is special."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I never imagined I'd find it here."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This book is a history of the fabled <CLT=cltSTRONG>Caged Dog\nVillage<CLT=cltNORMAL>, said to have been destroyed long ago."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I never thought I'd be able to lay eyes on\nthe real one... What a trick of fate."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I can feel power seeping out \nfrom this book."
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...This is getting weird.\nI think I should just...end the conversation."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel as though the only thing I've learned\nis that I've learned nothing about this lab."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "By the way, Shuichi... Would you like to \nlend your ear to the voices of the dead?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...The what?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The <CLT=cltSTRONG>Caged Dog Village documents<CLT=cltNORMAL> contain \nmany dark arts unique to that village."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Of all of them, the one I find most interesting\nis a seance called \"<CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>\"..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In fact, the wooden dog statue and iron cage\nover there are to be used in this very seance."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... To discover it exists is surprising \nenough, but to actually have it before me..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So...would you like to try? Let us converse\nwith the dead using <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>, shall we?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...no thanks.\nI don't have any interest in the occult..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Now, now... You mustn't dismiss it as\nsimply the occult..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Some matters you refer to as the occult are of\nthe utmost importance to anthropology."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Dismissing things you don't understand as the\noccult is a defilement to all cultures, yes?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yes, but <CLT=cltSTRONG>talking to the dead<CLT=cltNORMAL>—"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Haven't you ever wanted to speak \nwith the dead?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Speak...with the dead..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If it were possible, I suppose...\nI'd like to talk to <CLT=cltSTRONG>her<CLT=cltMIND> one more—"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "No. No, I decline."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "Even if it were possible to speak with the dead...\nI don't have anything to say. Not yet."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "The only thing I'd want to say is...\nWe escaped. We finally got out of here..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe...that determination is beautiful.\nPerhaps you are correct."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Calling on the dead out of curiosity\nwould only be a blasphemy."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "One must call on them...\nonly at the appropriate time."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I felt a shiver up my spine."
+  }
+]

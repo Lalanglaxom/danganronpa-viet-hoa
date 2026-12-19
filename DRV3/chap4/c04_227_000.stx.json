@@ -1,0 +1,538 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What a colossal death flag. I'll be \nsurprised if he *doesn't* die after that."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "More importantly...let's continue the\nconversation where we left off."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "We understand Miu plotted the murder,\nbut we need to find out <CLT=cltSTRONG>who killed her<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kokichi Oma",
+    "Text": "And in order to figure that out, we need to\nunderstand Miu's actions..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "So, let's discuss her murder scheme\nstep-by-step!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "I know that's important, but hearing you \nlead the conversation really pisses me off."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "Let's see, Miu manipulated the Virtual World\nto use it as part of her murder plan..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't just ignore me and start anyway..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "If she had succeeded, she would've gone past\nthe wall between the chapel and mansion..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kokichi Oma",
+    "Text": "and then—WHAM!—murdered me on the\nroof with the hammer."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "She would make the murder seem like it happened\nin the real world, and then pin it on Kaito."
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "As for Miu's alibi in the real world, she could\nsay she was logged into the Virtual World..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "And in the Virtual World, she could say\nshe was near the chapel the entire time."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kokichi Oma",
+    "Text": "She'd make an excuse about how she couldn't\nreach the mansion cuz of the fallen bridge."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "Problem is, because of her murder plans,\nwe don't even know where she was killed."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "She was killed on the <CLT=cltSTRONG>roof<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kokichi told us the roof door was locked,\nand that he couldn't get through."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Maybe...that when culprit kill her?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's probably what happened.\nThe culprit killed her on the locked roof."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Did the culprit lock the door to the roof?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps. I don't think Miu did it."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Miu did lock it, she would have done it\nwhen she called Kokichi to the roof."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Even if someone came up, I don't believe\nshe would change the target of her plan."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She knew that Kokichi would come up later.\nLocking the door would be suspicious."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, it's possible she didn't \neven think that far ahead..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "She was smart... \nBut she was also really, really dumb."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "N-No say such mean things."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Killing game bad, not Miu."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Miu not bad person. Gonta think we\ncoulda been friends, if things different."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That...might've been difficult.\nEven without this killing game."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Maki Harukawa",
+    "Text": "That wouldn't happen."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nuh-uh. No way, Jose."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "K1-B0",
+    "Text": "Anyway...let's continue the discussion.\nIf Miu was killed on the roof of the mansion..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "K1-B0",
+    "Text": "The culprit must have moved Miu's avatar\nto the chapel after killing her, right?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaito Momota",
+    "Text": "So the next thing we should talk about\nis how they moved her avatar."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Now we know that the mansion and \nchapel were actually next to each other."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But the problem is the wall between them."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "Only Miu was able to go through that wall.\nThe culprit wouldn't have been able to..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then you're saying the culprit sent\nMiu's avatar through that wall?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, that's the only way, right?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaito Momota",
+    "Text": "But how did the culprit send Miu's\navatar through the wall?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaito Momota",
+    "Text": "I mean, it's not like they coulda thrown her."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta not throw her!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We know. You couldn't because the avatars'\n<CLT=cltSTRONG>physical strength was equalized<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Physical strength...equalized?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "That problem! Gonta no can protect\neveryone if that happens!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Geez, keep up with us. We're already \nin the second half of the class trial."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hmmm... How did they send Miu's avatar\nto the other side of the wall?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kokichi Oma",
+    "Text": "Maybe that thing has something to do with it?\nY'know...the <CLT=cltSTRONG>loud sound<CLT=cltNORMAL> you heard?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>BANG!!!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wh-What!? What was that sound!?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kokichi Oma",
+    "Text": "Because of that sound, you guys went to\nthe side of the chapel. Right, Kee-boy?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's when you found the dead Miu there,\nriiiiight?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "If so, then I think that sound and her avatar\nbeing by the chapel are related..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Yes, there's no doubt in my mind\nthat the noise is related to this case."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>We need to figure out what\nthat sound could have been..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It might be the clue we need\nto solve this case."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>So what was it? It sounded like something\nslamming hard into something else..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>So what were those two things?\nIt could be..."
+  },
+  {
+    "Id": 61,
+    "Choice": "0",
+    "Text": "The hammer hitting the wall"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The sound we heard was the hammer\nhitting against the wall."
+  },
+  {
+    "Id": 63,
+    "Speaker": "K1-B0",
+    "Text": "Would a hammer make that much noise?\nIt sounded like something bigger..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 65,
+    "Choice": "1",
+    "Text": "The cell phone hitting the wall"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps Miu threw her\ncell phone against the wall?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hmm... I don't think it would make\nsuch a loud noise, though."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 69,
+    "Choice": "2",
+    "Text": "The lattice hitting the wall"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the lattice work next to Miu's\navatar struck the wall..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "K1-B0",
+    "Text": "Do you think a lattice would make such\na loud noise?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "K1-B0",
+    "Text": "I don't think the impact would be loud enough\nto startle everyone into going outside..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 74,
+    "Choice": "3",
+    "Text": "Miu hitting the wall"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I wonder what that sound really was..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 78,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That sound we heard, like\ntwo objects colliding..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I think the sound came from\n<CLT=cltSTRONG>Miu's avatar<CLT=cltNORMAL> hitting the chapel wall..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The hammer, cell phone, and lattice were there,\nbut they were too small to make that noise."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ruling those out, the only other explanation is\nthat the sound was Miu colliding with the wall."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If that's the case, Miu's avatar must\nhave hit the chapel wall really hard."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We felt the impact all the way from\nthe inside of the chapel."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, that's the real question."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kokichi Oma",
+    "Text": "Miu's avatar probably hit the chapel's wall\nwith pretty considerable force..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kokichi Oma",
+    "Text": "But why did it hit the wall with such\nforce? Can you guys figure it out?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kaito Momota",
+    "Text": "Hold on, Kokichi. What's up with the way\nyou're talkin'?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaito Momota",
+    "Text": "Why are you talking like you know everything!?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Let's not worry about that right now."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kokichi Oma",
+    "Text": "More importantly, we gotta solve the mystery!\nFighting among friends is a waste of time."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaito Momota",
+    "Text": "\"Friends\"? Us?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Anyway...can we talk about that after\nwe figure this problem out?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "K1-B0",
+    "Text": "A way of transporting Miu's avatar that would\ncause it to crash into the chapel..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Getting Miu's avatar to crash into\nthe chapel from the mansion's roof..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's only one way I can think\nof how to do that."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey, Shuichi... As your partner, I'll give you\na little hint."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...You'll what?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kokichi Oma",
+    "Text": "Since the mansion was on top of a hill, the\nroof was pretty high up, right?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kokichi Oma",
+    "Text": "Past the brick handrail, the roof\nwas at a pretty steep slope..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kokichi Oma",
+    "Text": "And the slope faced the chapel wall.\nOn top of that, there was snow on the roof."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kokichi Oma",
+    "Text": "If the culprit needed force to move the\nbody, I wonder how they did it?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Kokichi is talking as if he's got\nthe whole thing figured out already..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But I can't let him distract me.\nI need to solve the case."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>How to make Miu hit the chapel wall\nfrom the roof of the mansion..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I'm going to find the answer!"
+  }
+]

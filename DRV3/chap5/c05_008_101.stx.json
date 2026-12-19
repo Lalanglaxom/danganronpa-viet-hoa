@@ -1,0 +1,94 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A fight with Monokuma...\nIt's true that this is our chance, but..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this sense of unease...?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It's because Monokuma is\nprobably two steps ahead of us."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...And Kokichi, too."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't imagine he'd just ignore this.\nHe must be planning something."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We have to be cautious..."
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 8,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 10,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 11,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 12,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 13,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to rest in bed?\nFree Time will end if you do."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some time left...\nI should get some rest while I still can."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  }
+]

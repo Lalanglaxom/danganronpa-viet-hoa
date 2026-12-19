@@ -1,0 +1,233 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>An entire indoor tennis court...\nThis is impressive..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is your lab, right, Ryoma?\nMust be nice, having a whole tennis court here."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph, I don't care. I have nothing\nto do with tennis anymore."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Nothing to do with tennis?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma...are you really not\ngoing to play tennis anymore?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Miu Iruma",
+    "Text": "Tennis? Who the hell plays a hoity-toity sport\nlike tennis?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "Ohhhh, that's right. I totally forgot.\nYou're a tennis player, aren'tcha?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "It's fine if you forget. That was a long\ntime ago."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Miu Iruma",
+    "Text": "So when you killed a mafia with your badass\ntennis skills, was that a long time ago too!?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "H-Hey! Come on, Miu..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Miu Iruma",
+    "Text": "What? It really happened, yeah?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Yeah...it's true."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Thanks to that...even if I escape from here, \nI'll just go straight to a different prison."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph...so it'd be meaningless for someone\nlike me to play tennis now..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Then why are you staring at that\ntennis court with such sad eyes, Ryoma?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Miu Iruma",
+    "Text": "Are you a little bitch!? Cuz you're actin'\nlike a little bitch right now!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-What's with the staredown?\nYou're...scaring me..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "The only thing waiting for me \nwhen I get out of here...is prison."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "So it'd be meaningless for someone \nlike me to play tennis now..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Miu Iruma",
+    "Text": "Ooooh! Now *this* is an interesting machine!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "An interesting machine...?\nYou mean the one swinging the racquet?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Miu Iruma",
+    "Text": "With a few mods, this bad boy'll look real\ngood! Yeah, my creative juices are flowin'!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh, heh heh heh...\nBig metal arm... Heh...heh heh heh..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Coming from her, it *has* to be\ninappropriate. I have a bad feeling about this..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh heh heh heh...\nBig metal arm... Heh heh heh heh..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I'm just gonna leave her alone."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 29,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 30,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 31,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 32,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is there a closet or something\nin the back?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "There's a shower room in the back."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Miu Iruma",
+    "Text": "A shower room! Why don't you boys go in\nand give each other a good scrubdown!?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Miu Iruma",
+    "Text": "You're already the perfect height, Ryoma!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Miu Iruma",
+    "Text": "You'll be lined up juuuuust right when you\nturn around to face Shuichi!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Miu Iruma",
+    "Text": "I-I was just kidding...\nI-I thought you'd laugh..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like a shower room.\n...I don't have to take a shower right now."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A tennis net...\nIt's stretched tight and looks sturdy."
+  }
+]

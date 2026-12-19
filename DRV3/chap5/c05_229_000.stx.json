@@ -1,0 +1,1668 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There is a way to disable the alarm system.\nAn <CLT=cltSTRONG>Electrobomb<CLT=cltNORMAL> would take it down."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "But Maki only had one bomb, and she used\nit during the raid this morning..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then the only other person who\ncould've used one is Kokichi, right?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Huuuh? Why would I use an Electrobomb?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Exisal Kokichi",
+    "Text": "I had no reason to shut off the alarm, right?\nI'd be at a disadvantage if I did that."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I guess so... I can't come up with a reason\nwhy Kokichi would wanna cut the alarm."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But we know that the alarm system\nwas neutralized. It had to be."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>In that case, then..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I've got it! Disabling the alarm system\nwasn't the real objective!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The main objective of Kokichi\nusing an Electrobomb was..."
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Disable the remote control"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps Kokichi was trying\nto knock out the remote control."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "If that's why, then only Kokichi would've\nbeen at a disadvantage, right?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "We were being very cautious of the\nExisals..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 16,
+    "Choice": "1",
+    "Text": "Keep Keebo away"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe it has something to do with Keebo?\nI remember that the Electrobomb hurt him..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "K1-B0",
+    "Text": "The Electrobomb may have been the reason\nI wasn't feeling well..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "But that wasn't because I'm a robot!\nI had an allergic reaction, you see!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 21,
+    "Choice": "2",
+    "Text": "Disable the press's safety function"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "Do you think the Electrobomb disabled\nan electronic device inside the hangar...?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The main objective of Kokichi\nusing an Electrobomb was..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was to deactivate the safety\nfunction on the press!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Maki Harukawa",
+    "Text": "Deactivate...the safety function?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Electrobomb wouldn't have just taken\ndown the alarm system..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...it also would have disabled the\n<CLT=cltSTRONG>hydraulic press's safety function<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's true, but...why would he do that?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's only one reason that\nanyone would want to do that..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But if I'm right, it means that we've\nbeen thinking about this all wrong!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Maki Harukawa",
+    "Text": "All wrong...?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What aspect of this case runs\ncontrary to the new evidence?"
+  },
+  {
+    "Id": 35,
+    "Choice": "0",
+    "Text": "The mastermind of the killing game"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe Kokichi isn't the mastermind..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? Why would that change?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 39,
+    "Choice": "1",
+    "Text": "Kaito's cause of death"
+  },
+  {
+    "Id": 40,
+    "Choice": "2",
+    "Text": "The credibility of the death video"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the bomb affected\nthe death video somehow."
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "The bomb interferes with communication...\nI don't think it affected the video camera..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "The safety function on the hydraulic press\nis meant to detect living organisms..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "Maybe that was neutralized somehow?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 48,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What piece of evidence is called into\nquestion if the safety function was off?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...<CLT=cltSTRONG>Kaito's cause of death<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the Electrobomb was used while Maki\nwas trying to deliver the antidote..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe Kaito didn't die by poison.\nIt could be something else entirely."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Yes, the cause of\ndeath could now be..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "K1-B0",
+    "Text": "Such as...?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 56,
+    "Speaker": "K1-B0",
+    "Text": "Is that a cause of death that we should\nconsider in place of the poisoned arrow...?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 58,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Other than the poisoned arrow, what\nis the other potential cause of death?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>hydraulic press<CLT=cltNORMAL>! Kaito could have\nbeen killed by the press after all!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What!? He could've!?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the safety was off, the press could have\ncrushed Kaito while he was still alive."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Maki Harukawa",
+    "Text": "Right after I threw the antidote, I tried\nto open the shutter..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Maki Harukawa",
+    "Text": "So...Kaito should've still been alive!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "K1-B0",
+    "Text": "And if he was crushed by the hydraulic press\nafter that, then we have our cause of death!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If that's the case, it'd mean the\none who killed Kaito wasn't Maki..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It would be whoever was operating the\nhydraulic press...<CLT=cltSTRONG>Kokichi<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Exisal Kokichi",
+    "Text": "I see...very impressive. The hydraulic press\n*could* have been the cause of death."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But that's...just a possibility."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Exisal Kokichi",
+    "Text": "It's possible that I killed Kaito with\nthe press, but there's no way to know."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Kaito's death could have been either \nthe <CLT=cltSTRONG>poison arrow<CLT=cltNORMAL> or the <CLT=cltSTRONG>hydraulic press<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Both causes are possible, but you'll never\nbe able to determine it..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Exisal Kokichi",
+    "Text": "...no matter what."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No matter what?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That's not true! We can probably\nsolve this mystery, too!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Right, Shuichi?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Is it really possible to determine\nKaito's actual cause of death?"
+  },
+  {
+    "Id": 80,
+    "Choice": "0",
+    "Text": "It is possible"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...No, there's no evidence that\ndetermines the cause of death absolutely."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? S-Shuichi?\nIt can't be..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I don't want to accept it either...\nI don't want to believe it, but...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 84,
+    "Choice": "1",
+    "Text": "It is not possible"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-What's wrong?\nSay something!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I don't want to accept it either...\nI don't want to believe it, but...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 88,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Was Kaito's cause of death the poisoned arrow or\nthe hydraulic press? Is it possible to tell?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I hate to admit it, but Kokichi is right.\nWe have no way to prove the cause of death."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What did you say!?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Exisal Kokichi",
+    "Text": "You can't check the body, and you don't\nhave any conclusive evidence..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Exisal Kokichi",
+    "Text": "You can't deduce any more from here on out.\nThere's no way to know what happened."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Exisal Kokichi",
+    "Text": "...But I know, cuz I was actually involved."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Ah!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So that's what you were trying to do..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You were trying to commit an unsolvable murder!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Nee-heehee... Do you finally get it?\nYup, that was my plan."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Exisal Kokichi",
+    "Text": "The gimmick of this murder case isn't\nthe unknown victim..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But rather, the <CLT=cltSTRONG>unknowable culprit<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Exisal Kokichi",
+    "Text": "No one understands but me!\nOnly *I* know the answer!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Exisal Kokichi",
+    "Text": "There's no more room for deduction here!\nChoose the culprit with your own intuition!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "K1-B0",
+    "Text": "I-Intuition?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Nee-heehee... Are you troubled?\nI'm sure robots don't have intuition, right?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But there's nothing you can do about it.\nThis is just how the trial goes."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Exisal (Red)",
+    "Text": "So...who is the culprit? Maki or me...?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Exisal Kokichi",
+    "Text": "The heart-racing excitement as the blackened\nand the spotless face off! It's...VOTING TIME!!!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Monokuma",
+    "Text": "Hey! That's my line! I'm the one\nwho decides when it's Voting Time!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Aw, c'mon... No one's gonna figure out the\ntruth. Let's just vote already."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Exisal Kokichi",
+    "Text": "This won't be a problem, right, Monokuma?\nCuz you know who the culprit is, don't you?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Exisal Kokichi",
+    "Text": "...Just like you always do."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Monokuma",
+    "Text": "...Eh?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Monokuma",
+    "Text": "Y-Yes...of course..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? What kind of a reaction is that?"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Monokuma",
+    "Text": "Th-The culprit, you say?\nAh, y-yes... Of c-course I know..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "Hm? Why do you seem so flustered?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Monokuma",
+    "Text": "F-Flustered? Me? Hahahaha!\nWhat are you talking about?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What's going on with\nMonokuma right now...?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma...do you not know who the culprit\nis, either!?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Monokuma",
+    "Text": "Huh!? Whaddaya mean I don't know!?\nUh, what don't I know, huh!?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You don't know, do you?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What does this mean!? Why doesn't \nMonokuma know who the culprit is!?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Monokuma...doesn't know who\nthe culprit is either?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If Monokuma doesn't know,\nwhat does that tell us about this case...?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Wait...<CLT=cltSTRONG>this case<CLT=cltMIND>?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, that's it! So that's what Kokichi's\n<CLT=cltSTRONG>real objective<CLT=cltNORMAL> was!"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What are you talking about?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi wasn't just trying to commit a murder\nthat we couldn't figure out..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He was trying to <CLT=cltSTRONG>commit a murder that\nMonokuma couldn't figure out<CLT=cltNORMAL>, either!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Maki Harukawa",
+    "Text": "...A murder Monokuma couldn't figure out?"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But what's the point of that? Kokichi's\nthe one who's controlling Monokuma!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But consider how many elements of this\ncase would be cleared up."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Prior to this case, Monokuma always knew\nthe specific details of each crime, correct?"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That must mean that he was using\nsome way of monitoring us..."
+  },
+  {
+    "Id": 137,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps there are hidden cameras, strategically\nplaced to avoid our detection..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't say for certain, but he must\nbe keeping watch somehow."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi probably used the Electrobomb\nto scramble whatever that was."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Electrobomb *would* prevent any cameras\nfrom sending video wirelessly."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Maki Harukawa",
+    "Text": "Which means, it wouldn't matter where the\nsurveillance cameras were hidden."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Like I said, what's the point!?\nKokichi's the one who's controlling Monokuma!"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Before we determine that for sure,\nI want to make one thing clear."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the objective were to create a crime\nthat would stump Monokuma, the Exisals..."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes...the Exisals weren't protecting\nMonokuma, they were..."
+  },
+  {
+    "Id": 146,
+    "Choice": "0",
+    "Text": "Attacking him"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They were attacking him"
+  },
+  {
+    "Id": 148,
+    "Speaker": "K1-B0",
+    "Text": "No... When I saw the Exisals, they weren't\nattacking."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Also, Monokuma and the Exisals are\nboth controlled by Kokichi!"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So there's no way they'd attack\nMonokuma!"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 152,
+    "Choice": "1",
+    "Text": "Bullying him"
+  },
+  {
+    "Id": 153,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Th-They were bullying Monokuma..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "K1-B0",
+    "Text": "Bullying him...? That's not what it looked\nlike to me."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Also, Monokuma and the Exisals are\nboth controlled by Kokichi!"
+  },
+  {
+    "Id": 156,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So there's no way they'd attack\nMonokuma!"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 158,
+    "Choice": "2",
+    "Text": "Watching him"
+  },
+  {
+    "Id": 159,
+    "Choice": "3",
+    "Text": "Admiring him"
+  },
+  {
+    "Id": 160,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...There's no way that's it."
+  },
+  {
+    "Id": 161,
+    "Speaker": "K1-B0",
+    "Text": "They had Monokuma surrounded...and if\nthey weren't protecting him, then..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "K1-B0",
+    "Text": "I assumed they were protecting him because\nthey didn't appear to be harming him, but..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 166,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The four Exisals in the courtyard\naround Monokuma..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They were <CLT=cltSTRONG>watching<CLT=cltNORMAL> Monokuma."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Watching him!?"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes. Remember what Monokuma said\nearlier in the investigation?"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Monokuma",
+    "Text": "Oh, at the time, the Exisals were on auto-pilot\nand directed to only observe me."
+  },
+  {
+    "Id": 171,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If they were protecting him like bodyguards,\nthey wouldn't have been facing him."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They would have been scanning\nthe area, watching us."
+  },
+  {
+    "Id": 173,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But they weren't. That implies that they\nweren't watching us, they were watching *him*."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They were trying to make sure that Monokuma\nwouldn't go near the crime scene."
+  },
+  {
+    "Id": 175,
+    "Speaker": "Maki Harukawa",
+    "Text": "That reminds me... Before I stole an Exisal,\nall four units were focused on Monokuma."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's why when I stole one to enter the\nhangar, the other three didn't pursue me."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So Monokuma must have been talking about\nMaki..."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Monokuma",
+    "Text": "Even if it puts someone at a disadvantage,\nthe class trial must always be fair."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Monokuma",
+    "Text": "The person who shared that info with me didn't\nseem interested in sharing it with you guys..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Monokuma",
+    "Text": "So you share it instead! That way, it'll be\nfair to all the participants!"
+  },
+  {
+    "Id": 181,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She didn't want to share that information\nbecause it would've linked her to the murder."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In which case...it could only be Maki."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You're right."
+  },
+  {
+    "Id": 184,
+    "Speaker": "K1-B0",
+    "Text": "Um, so...to summarize this discussion..."
+  },
+  {
+    "Id": 185,
+    "Speaker": "K1-B0",
+    "Text": "Kokichi used the Electrobomb in the hangar,\nand the Exisals to watch Monokuma..."
+  },
+  {
+    "Id": 186,
+    "Speaker": "K1-B0",
+    "Text": "Thereby creating a <CLT=cltSTRONG>scenario in which\nMonokuma has no idea who the culprit is<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 187,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I told you there's no point! \nKokichi's the one who's controlling Monokuma!"
+  },
+  {
+    "Id": 188,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, Kokichi might not be controlling Monokuma\nat all!"
+  },
+  {
+    "Id": 189,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What!?"
+  },
+  {
+    "Id": 190,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Kokichi's the mastermind, right!?\nShouldn't he be controlling Monoku—"
+  },
+  {
+    "Id": 191,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi might not be the mastermind!"
+  },
+  {
+    "Id": 192,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-Wh-Wh-Wh-Whaaat!?"
+  },
+  {
+    "Id": 193,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember that the only reason we think\nthat, is because Kokichi told us."
+  },
+  {
+    "Id": 194,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma hasn't said a word about that.\nIt's possible that Kokichi is just lying to us."
+  },
+  {
+    "Id": 195,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Ah-hahahaha! No way I lied!"
+  },
+  {
+    "Id": 196,
+    "Speaker": "Exisal Kokichi",
+    "Text": "I'm definitely controlling Monokuma. The\n<CLT=cltSTRONG>mastermind of the killing game<CLT=cltNORMAL> is totally me."
+  },
+  {
+    "Id": 197,
+    "Speaker": "Exisal Kokichi",
+    "Text": "The one who pitted humanity's last survivors\nagainst each other is...all me, baby!"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's right! He's a Remnant of Despair!\nHow'd we forget that?"
+  },
+  {
+    "Id": 199,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But that doesn't necessarily mean\nthat he's the mastermind."
+  },
+  {
+    "Id": 200,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...well...I guess.\nBut is that really possible?"
+  },
+  {
+    "Id": 201,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Well, Monokuma?"
+  },
+  {
+    "Id": 202,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 203,
+    "Speaker": "Monokuma",
+    "Text": "I can't answer that without causing problems,\ncuz I gotta run this trial fair and squa—"
+  },
+  {
+    "Id": 204,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Even more reason to give us the answer!"
+  },
+  {
+    "Id": 205,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If you don't tell us the truth right now,\nyou'll be an accomplice to Kokichi's lies."
+  },
+  {
+    "Id": 206,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Does that sound like a fair game?\nWould you say this class trial is fair?"
+  },
+  {
+    "Id": 207,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, tell us! Is Kokichi the\nreal mastermind or not!?"
+  },
+  {
+    "Id": 208,
+    "Speaker": "Exisal Kokichi",
+    "Text": "No need to think about it. You're being\nway too forward, y'know?"
+  },
+  {
+    "Id": 209,
+    "Speaker": "Monokuma",
+    "Text": "Aren't you normally the forward one?"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Ah!"
+  },
+  {
+    "Id": 211,
+    "Speaker": "Monokuma",
+    "Text": "I mean, I don't mind cuz that's probably\npart of your strategy, too..."
+  },
+  {
+    "Id": 212,
+    "Speaker": "Monokuma",
+    "Text": "But, in the interest of fairness, I suppose it's\ntime to tell the truth."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Monokuma",
+    "Text": "Unlike the lies you love so much, the truth\nshould be impartial to everyone."
+  },
+  {
+    "Id": 214,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 215,
+    "Speaker": "Maki Harukawa",
+    "Text": "...And what *is* that truth?"
+  },
+  {
+    "Id": 216,
+    "Speaker": "Monokuma",
+    "Text": "I'm not being controlled by Kokichi.\nCuz he's not the mastermind."
+  },
+  {
+    "Id": 217,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-Wh-Wh-WHA-WHA-WHA-WHAAAAAAAAAT!?"
+  },
+  {
+    "Id": 218,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Is that...really true?"
+  },
+  {
+    "Id": 219,
+    "Speaker": "Monokuma",
+    "Text": "Kokichi was just messing with you. I never\nonce said he was the mastermind."
+  },
+  {
+    "Id": 220,
+    "Speaker": "K1-B0",
+    "Text": "Then it was all Kokichi's lie!?"
+  },
+  {
+    "Id": 221,
+    "Speaker": "Monokuma",
+    "Text": "Yeah, that is what that would mean."
+  },
+  {
+    "Id": 222,
+    "Speaker": "Monokuma",
+    "Text": "With the key from the last motive, he was the\nfirst to learn the <CLT=cltSTRONG>truth of the outside world<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 223,
+    "Speaker": "Monokuma",
+    "Text": "Based on his deductions, he fabricated a lie\nto make you all think he was the mastermind."
+  },
+  {
+    "Id": 224,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see. Kokichi's own deductions..."
+  },
+  {
+    "Id": 225,
+    "Speaker": "Kokichi Oma",
+    "Text": "Do you wanna know?\nThen I'll tell you."
+  },
+  {
+    "Id": 226,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'm getting kinda bored with all the lying, so\neverything I say now will be the truth, 'kay?"
+  },
+  {
+    "Id": 227,
+    "Speaker": "Monokuma",
+    "Text": "His deductions got a lot of details right,\nthough. Pretty impressive, honestly."
+  },
+  {
+    "Id": 228,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 229,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But, what about the Exisals!?"
+  },
+  {
+    "Id": 230,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If Kokichi wasn't the mastermind, how'd\nhe control them so easily?"
+  },
+  {
+    "Id": 231,
+    "Speaker": "Monokuma",
+    "Text": "He just used <CLT=cltSTRONG>Miu's remote control<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 232,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Miu's remote control...?"
+  },
+  {
+    "Id": 233,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So the remote that Kokichi was using\nwas made by Miu?"
+  },
+  {
+    "Id": 234,
+    "Speaker": "Monokuma",
+    "Text": "Oh, you didn't know?"
+  },
+  {
+    "Id": 235,
+    "Speaker": "Monokuma",
+    "Text": "Miu not only invented the Electrobomb\nand the Electrohammer..."
+  },
+  {
+    "Id": 236,
+    "Speaker": "Monokuma",
+    "Text": "she also made a <CLT=cltSTRONG>remote control that can\nhijack any electronic device<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 237,
+    "Speaker": "Monokuma",
+    "Text": "Kokichi just slapped a receiver on each of\nthe Exisals and took them for a spin!"
+  },
+  {
+    "Id": 238,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Hey, isn't it a bit unfair to tell them\nall that?"
+  },
+  {
+    "Id": 239,
+    "Speaker": "Monokuma",
+    "Text": "Fairness has nothing to do with it.\nI offered up that info purely out of spite."
+  },
+  {
+    "Id": 240,
+    "Speaker": "Monokuma",
+    "Text": "Spite towards you, for trying to usurp the\nmastermind's role and take over the game!"
+  },
+  {
+    "Id": 241,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Well, whatever. It's way more interesting \nto defeat an enemy who plays dirty anyway."
+  },
+  {
+    "Id": 242,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wh-What's going on? It seems like\nthey're...actually fighting..."
+  },
+  {
+    "Id": 243,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's no doubt about it.\nKokichi isn't the mastermind."
+  },
+  {
+    "Id": 244,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Were we just being dragged around\nby Kokichi's lies the whole time!?"
+  },
+  {
+    "Id": 245,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What were you trying to accomplish by \npretending to be the mastermind, Kokichi?"
+  },
+  {
+    "Id": 246,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 247,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh! Now you're gonna be all quiet!?\nThis is so frustrating!"
+  },
+  {
+    "Id": 248,
+    "Speaker": "K1-B0",
+    "Text": "Then if he's not the mastermind, who is!?"
+  },
+  {
+    "Id": 249,
+    "Speaker": "Monokuma",
+    "Text": "Why are you so certain there's even\na mastermind to begin with?"
+  },
+  {
+    "Id": 250,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 251,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean?"
+  },
+  {
+    "Id": 252,
+    "Speaker": "Monokuma",
+    "Text": "Why, that's on a need-to-know basis, and\nyou don't need to know."
+  },
+  {
+    "Id": 253,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But I wanna know!"
+  },
+  {
+    "Id": 254,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>real mastermind<CLT=cltMIND> is not Kokichi...\nWho could it be?"
+  },
+  {
+    "Id": 255,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I was thinking it was Junko Enoshima,\nbut that can't be it."
+  },
+  {
+    "Id": 256,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>She's dead. We've never come\ninto contact with her."
+  },
+  {
+    "Id": 257,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If so...who's done this?\nWho planned this killing game?"
+  },
+  {
+    "Id": 258,
+    "Speaker": "Monokuma",
+    "Text": "Anyway, this conversation has flown off the\nrails. Let's get things back on track."
+  },
+  {
+    "Id": 259,
+    "Speaker": "Monokuma",
+    "Text": "This class trial is to figure out who the\nculprit is, not the mastermind."
+  },
+  {
+    "Id": 260,
+    "Speaker": "Monokuma",
+    "Text": "So, yeah... Get to talkin'!"
+  },
+  {
+    "Id": 261,
+    "Speaker": "Exisal Kokichi",
+    "Text": "I agree. Before we worry about who the\nmastermind is, or what my intent is..."
+  },
+  {
+    "Id": 262,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Let's figure out the culprit!"
+  },
+  {
+    "Id": 263,
+    "Speaker": "K1-B0",
+    "Text": "But Monokuma doesn't know who it is. How\nis he supposed to confirm the results?"
+  },
+  {
+    "Id": 264,
+    "Speaker": "Exisal Kokichi",
+    "Text": "We don't need to worry about that. Let's just\nleave the decision-making to Monokuma."
+  },
+  {
+    "Id": 265,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But...you gotta run the class trial, too.\nSo no mistakes, okaaaay?"
+  },
+  {
+    "Id": 266,
+    "Speaker": "Monokuma",
+    "Text": "...Are you tryin' to get me to do something?"
+  },
+  {
+    "Id": 267,
+    "Speaker": "Exisal Kokichi",
+    "Text": "You've been watching us solve all these cases,\nbut you can't be a spectator anymore."
+  },
+  {
+    "Id": 268,
+    "Speaker": "Exisal Kokichi",
+    "Text": "You're gonna participate in the class trial\nfrom here on out."
+  },
+  {
+    "Id": 269,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Huh?"
+  },
+  {
+    "Id": 270,
+    "Speaker": "Exisal Kokichi",
+    "Text": "So, let's resume this class trial!\nMonokuma, you gotta use your brain too!"
+  },
+  {
+    "Id": 271,
+    "Speaker": "Exisal Kokichi",
+    "Text": "This will be the final class trial!\nMe versus Monokuma!"
+  },
+  {
+    "Id": 272,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You versus Monokuma?"
+  },
+  {
+    "Id": 273,
+    "Speaker": "Exisal Kokichi",
+    "Text": "...When I play a game, I intend to win."
+  },
+  {
+    "Id": 274,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But what's considered winning in this game?\nBeating the other players?"
+  },
+  {
+    "Id": 275,
+    "Speaker": "Exisal Kokichi",
+    "Text": "No...beating the game's mastermind is\nthe true victory."
+  },
+  {
+    "Id": 276,
+    "Speaker": "Exisal Kokichi",
+    "Text": "And that's how I'll win! That's why I decided\nto challenge Monokuma!"
+  },
+  {
+    "Id": 277,
+    "Speaker": "Exisal Kokichi",
+    "Text": "If I can deceive Monokuma till the very end, \nthen I'll be the winner!"
+  },
+  {
+    "Id": 278,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're dragging us around like this...\njust so you can win a game?"
+  },
+  {
+    "Id": 279,
+    "Speaker": "K1-B0",
+    "Text": "As I suspected... Your thought process\ndefies all logic."
+  },
+  {
+    "Id": 280,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But since the outside world is in total ruin,\nthis game is the only entertainment we have..."
+  },
+  {
+    "Id": 281,
+    "Speaker": "Exisal Kokichi",
+    "Text": "At least I can enjoy this game to the fullest\nand feel good winning."
+  },
+  {
+    "Id": 282,
+    "Speaker": "Maki Harukawa",
+    "Text": "You really are a Remnant of Despair...\nYour way of thinking is just chaotic."
+  },
+  {
+    "Id": 283,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 284,
+    "Speaker": "Exisal Kokichi",
+    "Text": "...Remnant of Despair?"
+  },
+  {
+    "Id": 285,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Eh, whatevs. Let's just get this started."
+  },
+  {
+    "Id": 286,
+    "Speaker": "Exisal Kokichi",
+    "Text": "If the students or Monokuma don't know\nwho the culprit is, then I'm the winn—"
+  },
+  {
+    "Id": 287,
+    "Speaker": "Monokuma",
+    "Text": "Don't underestimate me.\nOr Shuichi and the others for that matter."
+  },
+  {
+    "Id": 288,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 289,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... It's just like a Remnant of Despair\nto try to assume control of the game."
+  },
+  {
+    "Id": 290,
+    "Speaker": "Monokuma",
+    "Text": "But these kids are all that's left\nof Hope's Peak Academy."
+  },
+  {
+    "Id": 291,
+    "Speaker": "Monokuma",
+    "Text": "If you think they're gonna make this easy\nfor you, you better think again!"
+  },
+  {
+    "Id": 292,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Whose side are you taking he—"
+  },
+  {
+    "Id": 293,
+    "Speaker": "Monokuma",
+    "Text": "Side? Isn't it obvious!?"
+  },
+  {
+    "Id": 294,
+    "Speaker": "Monokuma",
+    "Text": "...Monokuma joins your party."
+  },
+  {
+    "Id": 295,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!? Who invited you!?"
+  },
+  {
+    "Id": 296,
+    "Speaker": "Monokuma",
+    "Text": "Now, let's join forces and unravel the truth\nbehind this case!"
+  },
+  {
+    "Id": 297,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, we were going to do it anyway..."
+  },
+  {
+    "Id": 298,
+    "Speaker": "K1-B0",
+    "Text": "Let's just ignore Monokuma. His actions are\nalways beyond comprehension."
+  },
+  {
+    "Id": 299,
+    "Speaker": "Monokuma",
+    "Text": "Yeah! Let's just focus on the case!"
+  },
+  {
+    "Id": 300,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hey! Be quiet so we can ignore you!"
+  },
+  {
+    "Id": 301,
+    "Speaker": "Monokuma",
+    "Text": "Now, where should we start? We've already\nestablished what Kokichi is after..."
+  },
+  {
+    "Id": 302,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "He's just gonna keep talking anyway, isn't he?"
+  },
+  {
+    "Id": 303,
+    "Speaker": "Monokuma",
+    "Text": "In my experience, whenever you learn\na new fact..."
+  },
+  {
+    "Id": 304,
+    "Speaker": "Monokuma",
+    "Text": "...you learn something else along with it."
+  },
+  {
+    "Id": 305,
+    "Speaker": "K1-B0",
+    "Text": "Yes, let's look for that!"
+  },
+  {
+    "Id": 306,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You warmed up to him real fast...\nI guess you *are* both robots."
+  },
+  {
+    "Id": 307,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>So, another truth comes out...\n<CLT=cltSTRONG>That piece of evidence<CLT=cltMIND> makes more sense now."
+  },
+  {
+    "Id": 308,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND><CLT=cltSTRONG>The evidence<CLT=cltMIND> that I\ncouldn't wrap my head around."
+  },
+  {
+    "Id": 309,
+    "Speaker": "Monokuma",
+    "Text": "If Kokichi planned that from the start...then\nthat first piece of evidence is suspicious, no?"
+  },
+  {
+    "Id": 310,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 311,
+    "Speaker": "Monokuma",
+    "Text": "I already know about that. We need\nevidence of what I don't know about."
+  },
+  {
+    "Id": 312,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 313,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Monokuma doesn't know who the culprit is,\nwhat evidence needs to be analyzed again?"
+  },
+  {
+    "Id": 314,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's discuss the video of Kaito being\ncrushed by the hydraulic press."
+  },
+  {
+    "Id": 315,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi said that he filmed that video to\nprove he was not the victim."
+  },
+  {
+    "Id": 316,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But we know that Kokichi was trying to\nmislead Monokuma, so what about the video?"
+  },
+  {
+    "Id": 317,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's pretty strange to present evidence\nthat condemns you, after all."
+  },
+  {
+    "Id": 318,
+    "Speaker": "Monokuma",
+    "Text": "Then what kinda mistake was Kokichi tryin'\nto get me to make?"
+  },
+  {
+    "Id": 319,
+    "Speaker": "K1-B0",
+    "Text": "Maybe he crushed Kaito with the hydraulic\npress so the cause of death would be unknown?"
+  },
+  {
+    "Id": 320,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But if that were the only objective,\nthere would be no need to film it."
+  },
+  {
+    "Id": 321,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Discovering the crushed body would have\nbeen enough. No need to show us the film."
+  },
+  {
+    "Id": 322,
+    "Speaker": "Monokuma",
+    "Text": "That's true."
+  },
+  {
+    "Id": 323,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I guess you're starting to fit in after all.\nIf you get any cuter, I'm gonna hug you!"
+  },
+  {
+    "Id": 324,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Really?"
+  },
+  {
+    "Id": 325,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There must be a reason you went out of\nyour way to show us the body being crushed."
+  },
+  {
+    "Id": 326,
+    "Speaker": "Exisal Kokichi",
+    "Text": "No reason, really.\nThat's just my twisted personality."
+  },
+  {
+    "Id": 327,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>You're lying again, Kokichi.\nThere's a method to your madness."
+  },
+  {
+    "Id": 328,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If you wanted Monokuma to make a\nmistake, then showing us the video..."
+  },
+  {
+    "Id": 329,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>it must have something to do with\ntrying to fool Monokuma."
+  },
+  {
+    "Id": 330,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Taking the video of the murder but keeping\nthe victim's identity hidden..."
+  },
+  {
+    "Id": 331,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What does it show?\nWhat doesn't it show?"
+  }
+]

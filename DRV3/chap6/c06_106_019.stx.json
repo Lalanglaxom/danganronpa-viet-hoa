@@ -1,0 +1,753 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I knew you would come here."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "If you're reinvestigating old areas, you'd\nhave to come here eventually."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "But...before you do, listen to what I\nhave to say."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is this about the blueprints?\nHave you looked through all of them?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yeah I have, but something caught my eye\nthat worried me."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "Although, I'm not sure how significant it is."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Himiko, did you find anything\nin Rantaro's room?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'm not gonna tell you! Stop asking me!\nShut up! Leave me alone!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Why?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If I say I didn't find anything, you're gonna\ndecide I'm useless, aren't you...?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-I won't let that happen..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So...I guess she didn't find anything."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "Don't worry. I wasn't expecting anything\nfrom you anyway."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That's just as bad!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If it isn't in Rantaro's room, then\nwhere is his <CLT=cltSTRONG>Survivor Perk<CLT=cltMIND>?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We didn't find anything on his body.\nDid he hide it somewhere before he died?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...hiding it in your room would\nbe the safest place for it..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Did someone...take it?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Shuichi, what's wrong?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, we're going to check what's behind the\nhidden door, right? Let's hurry and do it."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah, you're right."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hidden door is where Rantaro was\ninvestigating just before he died..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There might be something in there\nthat would be a valuable clue."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>First, I should inspect the hidden door."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You've got guts to label me, the legendary mage,\nuseless!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Maki Harukawa",
+    "Text": "I wish you'd use your magic to be useful."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh!?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Stop it, Maki! We already know Himiko\nhas no use!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hey! How dare you say I have no boobs!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What? That's not what I said at all. It's plain\nto see you're bothered by your chest..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-I'm not bothered at all!"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I just misheard you cuz Shuichi's taking his\nsweet time! Hurry up and check the hidden door!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What? Why is it *my* fault?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Quit wasting time and check the hidden door!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Himiko Yumeno",
+    "Text": "L-Let's go! I'll repel the mastermind \nwith my magic!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Maki, what was in all those blueprints\nyou were looking through?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Maki Harukawa",
+    "Text": "I found a design that worried me a little.\nIt was drawn with *too* much detail..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks like...a vacuum.\nWhat a peculiar shape..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's a machine that sucks up bugs called\nthe Bugvac."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A \"Bugvac\"?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kokichi came up with the design? But, I thought\nthere weren't any bugs outside of Gonta's lab."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now that you mention it..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh... That cuz of tiny bugs."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Bugs...? I thought vermin were nowhere to be\nseen in this academy."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah, Gonta think that before, but..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "When out walking in courtyard, Gonta think\nhe see tiny bug."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...bug so tiny, even Gonta no could see it.\nAnd Gonta have 20/0.625 eyesight."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "So maybe Gonta just make mistake.\nBut Gonta think..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "No, maybe Gonta just see things..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta *was* always seeing <CLT=cltSTRONG>small bugs<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Gonta said he was just seeing things..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Maki Harukawa",
+    "Text": "Maybe Kokichi asked Miu to invent that\nto see for himself."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So Miu actually made this?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "After I found this design, I went to Miu's\nresearch lab..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "...and I found a prototype that she was\nstill working on."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "This is it. It may be a prototype but it seems\nto be functional already."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "The suction function is already finished."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As she said that, Maki flipped\nthe switch on the machine, and..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*vrrrooommm!*"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It has pretty strong suction..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Maki Harukawa",
+    "Text": "With this, you can vacuum up all the bugs\naround you at once."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm... Nothing in it."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yeah. It looks like it was used several times,\nbut it doesn't seem like they caught any."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki sighed and turned off\nthe bug catcher."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then does that mean there are no bugs?\nIt was just Gonta's imagination after all?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's probably the case..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, even if there were bugs, I don't know\nhow that would be a clue..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Maki Harukawa",
+    "Text": "But I wanted to tell you. Especially since I\nspent a lot of time investigating it."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right, thank you..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Were those bugs really just\nGonta's imagination?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There must be more to it than that..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Bugvac<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Y-You guys were here!?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh! If we were all gonna meet up,\nwhy didn't anyone tell me!?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I couldn't find anyone, so I was starting \nto get worried!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, sorry..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Maki Harukawa",
+    "Text": "...And where were you up until now?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You went to Rantaro's room, right?\nDid you find anything interesting?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is *this* expression...?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Maki Harukawa",
+    "Text": "There wasn't anything else besides the\nBugvac machine."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Maki Harukawa",
+    "Text": "It was just...a bunch of junk."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Maki Harukawa",
+    "Text": "They were drawings of weapons and huge\nrobots that kids would fantasize about."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Maki Harukawa",
+    "Text": "Some of the other drawing designs were\nmachines for pulling pranks on people."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Maki Harukawa",
+    "Text": "Let's hurry and check out the hidden door.\nThere isn't much time until dawn."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You don't have to tell me. I'm not going to\nkill... I'm just going to get revenge."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's weird... Sometimes you're just like him,\nyou know?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It still seems safe here."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's underground, so it won't be \ndestroyed that easily...right?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But I'm worried that if the building collapses,\nit's going to cause an avalanche of books."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Dying from being buried in books...\nThat wouldn't be a bad way to die."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Though, I don't want it to happen now."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...did Gonta's research lab \nget destroyed, too?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Judging by what's happened,\nthat could be the case..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So it's possible..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That the bugs we saw during the \"Insect Meet\nand Greet\" are loose in the school now...?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "D-Don't worry, it's okay! We didn't catch\nanything in the Bugvac, right?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah, you're right! Yeah, it's okay!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah, what a relief..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I know now's not the time to be worried about\nbugs, but...I'm still pretty mentally scarred..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, we're going to check what's behind the\nhidden door, right? Let's hurry and do it."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "With Keebo's attack just now, the mastermind\nwas defeated! We win! Part 3 is over!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We shouldn't count on things ending\nthat easily..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are still a lot of things to investigate,\nI can't turn back now!"
+  },
+  {
+    "Id": 107,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 108,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 109,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 110,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A hidden door is revealed when the\nbookcase swings open..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This door has been locked\nthis entire time."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With Keebo's help, we might be\nable to open it."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The door that can only be opened with a\ncard key... There must be something here."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Maybe...the mastermind is hiding behind\nthis hidden door?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then, if we kill them...we can end this\nkilling game..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, I told you, we can't kill them.\nIf you do that, we'd be the same—"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kyaaaaaahhh!!!"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh!?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Exisal (Red)",
+    "Text": "Found you!"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Exisal (Red)",
+    "Text": "You guys have been doin' whatever\nyou feel like, huh?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Exisal (Red)",
+    "Text": "You can't just go anywhere you want without\npermission! Father'll get mad!"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Exisal (Red)",
+    "Text": "I don't like it when Father gets mad!\nSo before he finds out about this..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Exisal (Red)",
+    "Text": "I'm gonna destroy you all!"
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Dammit! Everyone, run!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Exisal (Red)",
+    "Text": "Wahhhh! I can't move!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "K1-B0",
+    "Text": "Just stay put...for now."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Keebo, you saved us! As a reward, I'll use \nmy magic to turn you into a real boy—"
+  },
+  {
+    "Id": 134,
+    "Speaker": "K1-B0",
+    "Text": "So you need me to open that door, right?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yes please..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Are you ignoring me!? Well, I guess there's \nnothing I can do since I need to charge my—"
+  },
+  {
+    "Id": 137,
+    "Speaker": "K1-B0",
+    "Text": "...Please stand back. It's dangerous to be\ntoo close."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After that terse comment, Keebo\naimed his rocket launcher at the door."
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should ask Maki\nabout the blueprints first..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is Himiko making that face?\nI should ask her about it..."
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What did Maki find?\nI should ask her for the details."
+  },
+  {
+    "Id": 142,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is Himiko making that face?\nI should ask her about it..."
+  },
+  {
+    "Id": 143,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Alright...\nI should inspect the hidden door."
+  },
+  {
+    "Id": 144,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What did Maki find?\nI should ask her for the details."
+  },
+  {
+    "Id": 145,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is Himiko making that face?\nI should ask her about it..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Alright...\nI should inspect the hidden door."
+  },
+  {
+    "Id": 147,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 148,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 149,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  }
+]

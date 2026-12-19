@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "Monokuma is the obvious threat, but we\nneed to be wary of Kokichi's next move..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "He is persistent about this <CLT=cltSTRONG>game<CLT=cltNORMAL>, and will\nlikely interfere with our attempt to end it."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Then let's come up with a plan to defend\nagainst Kokichi's interference."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Keebo..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

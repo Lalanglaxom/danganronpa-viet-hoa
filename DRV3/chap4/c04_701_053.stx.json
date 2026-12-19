@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "I can see my training is already having \nresults for you and Maki Roll."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "But don't slow down here! It's important \nto keep up your training every day."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kaito for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? You think the training isn't \nenough for you?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "That's the spirit! But it's not good to get \nrisky! You gotta rest sometimes too, right?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kaito..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I grew a little closer today."
+  }
+]

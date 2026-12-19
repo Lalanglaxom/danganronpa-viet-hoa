@@ -1,0 +1,188 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "Good mooorning, Shuichi!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "G-Good morning..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kokichi Oma",
+    "Text": "Are you heading to the dining hall?\nNee-heehee, same here!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'm too hungry to do anything."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "But...now I'm sad."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kokichi Oma",
+    "Text": "With Kirumi dead, we can't eat her delicious\nmeals anymore..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "Waaaaaaaaahhh!!! I'd give anything to taste\nMom's miso soup again!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Kirumi's not your mother though..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "Uh, yeah? You think I don't know that?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kokichi Oma",
+    "Text": "Welp, see ya later!"
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He feels so bad that he can't train...\nIs he really okay?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm sure that there's medicine in the\nwarehouse, but if it's really serious..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You had...no one."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You found out that awful truth\nand gave up your life for Kirumi."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...I..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma, you wanted to fight with us,\ndidn't you?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was that not enough reason to live?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You could've fought with us, we could've\nfought together...then you could have lived."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We...couldn't have been your reason to live?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Maybe I'm just being arrogant."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi's final moments... I can't get the image\nof her running for her life out of my head."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can still hear her...\nHer scream of defiance."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps running isn't so bad...\nPerhaps we aren't strong enough to face it."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In order to live until the <CLT=cltSTRONG>end<CLT=cltMIND>..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*click...click...*"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It won't open.\nI suppose it's locked."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  }
+]

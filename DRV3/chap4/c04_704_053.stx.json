@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hi, Shuichi! How can Gonta help you today?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Gonta for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Okay! Gonta wanna spend time with you, too!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta would be happy if you help him think\nof stuff he can do to help everyone..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Gonta..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

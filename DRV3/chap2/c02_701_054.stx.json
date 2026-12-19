@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, it's you..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "Uggghhh... How could I have eaten so much?\nIt was pathetic of me..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kaito for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "O-Okay, then let's run!\nI'm gonna run off all that food!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I did some laps\naround the courtyard."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I grew a little closer today."
+  }
+]

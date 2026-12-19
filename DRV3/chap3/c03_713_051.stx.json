@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Angie Yonaga",
+    "Text": "What's up, Shuichi? Do you wanna join\nthe student council too?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Angie for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! The student council welcomes\nany and all!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After I declined her offer to join,\nAngie and I spent some time together..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie and I grew a little closer today."
+  }
+]

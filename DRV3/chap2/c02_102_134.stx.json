@@ -1,0 +1,713 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "This is the first time I've been in here."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a shower room, but it feels less like\nthe <CLT=cltSTRONG>Ultimate Tennis Pro's<CLT=cltMIND>..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...and more like the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltNORMAL>'s lab."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "Do you think it was made that way on purpose?\nDid they remodel the shower just for that?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I think they did."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez...Monokuma's got bad taste.\nWell, we already knew that."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "The <CLT=cltSTRONG>Ultimate Prisoner's Research Lab<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez...Monokuma's got bad taste.\nWell, we already knew that."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, on to the next place!\nNo point staying here!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 10,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 11,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 12,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 13,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...has no vines or barbed\nwire or bars blocking it."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And there was that one window I could\nsee from the pool area..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is probably that window.\nI should open it to make sure."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Just as I suspected..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The window you can see from the pool\nis the window to Ryoma's lab."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh, a pool..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm? Wait up. We're on the 3rd floor, \nso we're pretty high up, yeah?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaito Momota",
+    "Text": "If you did it just right, I think you could \njump right into the pool from here."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...and you can swim at any time\nother than nighttime."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It said that in the school rules and the\nrules in the pool area as well."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaito Momota",
+    "Text": "I see... Well, I don't wanna swim, \nso that doesn't really affect me."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaito Momota",
+    "Text": "Wait a sec, what's this?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaito Momota",
+    "Text": "Look, there's weird scratches on \nthe window frame."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're right...there are definite abrasions here."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These marks...are similar to the ones\nthat were on the gym's window frame."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive these marks aren't the result\nof opening and closing the window normally."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window frame is sturdy as well...\nThe gym's window frame was the same way."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like it would hold,\neven with a lot of weight on it."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaito Momota",
+    "Text": "Now you understand. Right, Shuichi?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaito Momota",
+    "Text": "How amazing I am to have noticed such \na super, ultra important clue..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaito Momota",
+    "Text": "It's all in a day's work for Kaito Momota,\nLuminary of the Stars!!!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I mean, I found a pretty important clue, too...\nbut I won't say that."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Marked Window Frame<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...has no vines or barbed\nwire or bars blocking it."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And this window is definitely the\none I saw from the pool area."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's on the 3rd floor so it's pretty high up,\nbut you could jump into the pool from here."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But the rules say you can't go\ninto the pool at nighttime."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaito Momota",
+    "Text": "The most important discovery about \nthis window..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaito Momota",
+    "Text": "Is the weird scratches on the window frame!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "I found it, so there's no mistake that it's\na super, ultra important clue!"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah...\nThat is an important clue..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These marks...are similar to the ones\nthat were on the gym's window frame."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive these marks aren't the result\nof opening and closing the window normally."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window frame is sturdy as well...\nThe gym's window frame was the same way."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like it would hold,\neven with a lot of weight on it."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...has no vines or barbed\nwire or bars blocking it."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Could it be...?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There was that one window I could\nsee from the pool area..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This might be it.\nI'm going to open it and check."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, this is definitely it!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The window I could see from the pool area\nis Ryoma's lab window."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "The 3rd floor's high up, but if they \naimed well, they could reach the pool..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kaito Momota",
+    "Text": "But Monokuma said you can't go \nin the pool at nighttime, right?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monokuma",
+    "Text": "If anyone violates a school regulation, a\ncampus-wide siren will blare..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monokuma",
+    "Text": "And then that person will be rrrrrripped\napart by the Exisals!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-You'd go that far?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monokuma",
+    "Text": "Well, so far the siren hasn't gone off.\nSo no one's needed to be ripped apart..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monokuma",
+    "Text": "...yet. Puhuhu."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because that hasn't happened yet...can we assume\nno one was in the gym or pool at nighttime?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monokuma",
+    "Text": "...Well, at the very least, no one alive."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kaito Momota",
+    "Text": "Why'd he say \"no one alive\"?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I believe he was hinting that a dead person\nwouldn't be considered to be \"breaking the rules.\""
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Which means it is possible that a dead body\nwas in the gym or the pool at nighttime..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kaito Momota",
+    "Text": "So there's a chance Ryoma was carried \nto the gym after he was killed?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kaito Momota",
+    "Text": "But, y'know, there's no point carrying \nhis body there if you can't even get in."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I don't know if it's safe to say\nthere was *no* point..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaito Momota",
+    "Text": "Wait a sec, what's this?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kaito Momota",
+    "Text": "Look, there's weird scratches on \nthe window frame."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah... It's as if something scraped against it."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These marks...are similar to the ones\nthat were on the gym's window frame."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive these marks aren't the result\nof opening and closing the window normally."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window frame is sturdy as well...\nThe gym's window frame was the same way."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like it would hold,\neven with a lot of weight on it."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kaito Momota",
+    "Text": "Now you understand, right Shuichi?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kaito Momota",
+    "Text": "How amazing I am to have noticed such \na super, ultra important clue..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kaito Momota",
+    "Text": "It's all in a day's work for Kaito Momota,\nLuminary of the Stars!!!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I mean, I found a pretty important clue, too...\nbut I won't say that."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Marked Window Frame<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...has no vines or barbed\nwire or bars blocking it."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And this window is definitely the\none I saw from the pool area."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's on the 3rd floor so it's pretty high up,\nbut you could jump into the pool from here."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But the rules say you can't go\ninto the pool at nighttime."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Monokuma",
+    "Text": "If anyone violates a school regulation, a\ncampus-wide siren will blare..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Monokuma",
+    "Text": "And then that person will be rrrrrripped\napart by the Exisals!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-You'd go that far?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Monokuma",
+    "Text": "Well, so far the siren hasn't gone off.\nSo no one's needed to be ripped apart..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Monokuma",
+    "Text": "...yet. Puhuhu."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because that hasn't happened yet...can we assume\nno one was in the gym or pool at nighttime?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monokuma",
+    "Text": "...Well, at the very least, no one alive."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kaito Momota",
+    "Text": "He musta said \"no one alive\" because..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kaito Momota",
+    "Text": "...he was hinting that if it was a dead person,\nit wouldn't be breaking the school rules."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kaito Momota",
+    "Text": "So it wouldn't have been a problem for a corpse\nto go in the pool or gym at nighttime..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kaito Momota",
+    "Text": "There's a chance Ryoma was carried \nto the gym after he was killed, right?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Kaito Momota",
+    "Text": "But, y'know, there's no point carrying \nhis body there if you can't even get in."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I don't know if it's safe to say\nthere was *no* point..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, anyway!\nWe need to focus on this discovery!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Kaito Momota",
+    "Text": "The weird scratches on the window frame..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kaito Momota",
+    "Text": "I found them, so there's no mistake that \nthey're a super, ultra important clue!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah...\nThat is an important clue..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These marks...are similar to the ones\nthat were on the gym's window frame."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive these marks aren't the result\nof opening and closing the window normally."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window frame is sturdy as well..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The gym's window frame was the same way."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like it would hold,\neven with a lot of weight on it."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There they are... The handcuffs."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Look, Kaito.\nHandcuffs hanging on the wall."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, they look like the ones in the tank.\nOr wait, *are* they the same?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I think so...\nHere, look."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "See? One empty hook. The handcuffs we found\nmust have been hung here."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means the culprit was\ndefinitely here..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Scratched Handcuffs<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>One empty hook left over...\nThe handcuffs must have come from here."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means the culprit was\ndefinitely here..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a pretty big stone sink.\nYou could fill it up with a lot of water..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? What's this...?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Scratches on the stone...\nlike something was scraped against it."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Kaito Momota",
+    "Text": "You're right... What made them?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Shuichi Saihara",
+    "Text": "These scratch marks are clearly not natural.\nThey must've been made by some kind of metal."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That *is* interesting..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Scratched Sink<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a pretty big stone sink.\nYou could fill it up with a lot of water..."
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are small scratches on it,\nlike it was scraped with something."
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These scratch marks are clearly not natural.\nThey must have been made by some kind of metal."
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That *is* interesting..."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We came here to confirm my suspicion\nabout the handcuffs found in the tank..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>but we found even more\nimportant clues than I expected."
+  },
+  {
+    "Id": 137,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Together with the fact that this is\nRyoma's own lab..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are too many points of concern to be\nmere coincidence. It must be important evidence."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kaito Momota",
+    "Text": "It seems like you figured something out...\nYou seem more confident."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Then, on to the next place!\nThere's no point staying here."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right."
+  }
+]

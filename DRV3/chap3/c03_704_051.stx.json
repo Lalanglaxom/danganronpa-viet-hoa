@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi, you should join student council!\nWork hard with Gonta to help everyone!"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Gonta for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hehe... Gonta so happy that Angie and\nothers need Gonta's help."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta need to watch more bug videos and\nfill up on fight!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I watched a documentary on bugs\nwith Gonta..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

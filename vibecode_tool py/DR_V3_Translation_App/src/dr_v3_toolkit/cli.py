@@ -5,7 +5,7 @@ import json
 import sys
 from pathlib import Path
 
-from .backup import make_backups, restore_working_po_from_copies, sync_by_filename_report
+from .backup import make_backups, restore_working_json_from_copies, sync_by_filename_report
 from .linewrap import wrap_path
 from .rules import apply_rules_to_path, load_rules
 from .search import search_path
@@ -34,7 +34,7 @@ def cmd_replace(args: argparse.Namespace) -> int:
     print(f"Rules loaded: {len(rules)}")
     print(f"Changes: {len(changes)}")
     for change in changes[:200]:
-        print(f"{change.file} | {change.msgctxt} | {change.rule_id} | {change.count}")
+        print(f"{change.file} | {change.entry_key} | {change.rule_id} | {change.count}")
         if args.verbose:
             print(f"  - {change.before}")
             print(f"  + {change.after}")
@@ -61,17 +61,17 @@ def cmd_search(args: argparse.Namespace) -> int:
     results = search_path(
         args.path,
         args.phrase,
-        search_msgid=args.msgid,
-        search_msgstr=args.msgstr,
+        search_source_text=args.source_text,
+        search_translated_text=args.translated_text,
         case_sensitive=args.case,
         whole_word=args.whole_word,
         speaker=getattr(args, "speaker", ""),
         raw=getattr(args, "raw", False),
     )
     for r in results:
-        print(f"{r.file} | {r.msgctxt} | msgid={r.hit_msgid} msgstr={r.hit_msgstr}")
-        print(f"  msgid : {r.msgid}")
-        print(f"  msgstr: {r.msgstr}")
+        print(f"{r.file} | {r.entry_key} | source_text={r.hit_source_text} translated_text={r.hit_translated_text}")
+        print(f"  source_text : {r.source_text}")
+        print(f"  translated_text: {r.translated_text}")
     print(f"Results: {len(results)}")
     return 0
 
@@ -119,13 +119,13 @@ def cmd_sync(args: argparse.Namespace) -> int:
 
 
 def cmd_restore_from_copy(args: argparse.Namespace) -> int:
-    results = restore_working_po_from_copies(args.paths, dry_run=args.dry_run)
+    results = restore_working_json_from_copies(args.paths, dry_run=args.dry_run)
     ok = sum(1 for r in results if r.ok)
     failed = len(results) - ok
     for r in results:
         status = "OK" if r.ok else "ERR"
-        print(f"{status} | {r.action} | {r.copy_po} -> {r.work_po}" + (f" | {r.error}" if r.error else ""))
-    print(f"Restored working PO files: {ok}")
+        print(f"{status} | {r.action} | {r.copy_json} -> {r.work_json}" + (f" | {r.error}" if r.error else ""))
+    print(f"Restored working JSON files: {ok}")
     if failed:
         print(f"Failed/skipped: {failed}")
     if args.dry_run:
@@ -142,12 +142,12 @@ def cmd_make_jobs(args: argparse.Namespace) -> int:
 
 
 def cmd_apply_response(args: argparse.Namespace) -> int:
-    count, errors = apply_response_to_file(args.po, args.response, allow_partial=args.allow_partial)
+    count, errors = apply_response_to_file(args.jdoc, args.response, allow_partial=args.allow_partial)
     print(f"Translations applied: {count}")
     if errors:
         print("Validation errors:")
         for e in errors:
-            print(f"  {e.uid} | {e.msgctxt} | {e.reason}")
+            print(f"  {e.uid} | {e.entry_key} | {e.reason}")
     return 1 if errors and not args.allow_partial else 0
 
 
@@ -177,7 +177,7 @@ def cmd_gemini_web(args: argparse.Namespace) -> int:
     )
 
     if not result.files:
-        print("No untranslated PO files found.")
+        print("No untranslated JSON files found.")
         return 0
 
     for item in result.files:
@@ -191,7 +191,7 @@ def cmd_gemini_web(args: argparse.Namespace) -> int:
         elif item.folder_rename_skipped_reason:
             print(f"  folder: skipped ({item.folder_rename_skipped_reason})")
         for err in item.errors[:50]:
-            print(f"  error: {err.uid} | {err.msgctxt} | {err.reason}")
+            print(f"  error: {err.uid} | {err.entry_key} | {err.reason}")
         if len(item.errors) > 50:
             print(f"  ... {len(item.errors) - 50} more errors")
 
@@ -201,10 +201,10 @@ def cmd_gemini_web(args: argparse.Namespace) -> int:
 
 
 def build_parser() -> argparse.ArgumentParser:
-    parser = argparse.ArgumentParser(prog="dr-po", description="Danganronpa PO Toolkit refactored base")
+    parser = argparse.ArgumentParser(prog="dr-JSON", description="Danganronpa JSON Toolkit refactored base")
     sub = parser.add_subparsers(dest="command", required=True)
 
-    p = sub.add_parser("validate", help="validate PO files against Copy.json backups")
+    p = sub.add_parser("validate", help="validate JSON files against Copy.json backups")
     p.add_argument("path")
     p.add_argument("--reports", help="folder to save .log and .html reports")
     p.set_defaults(func=cmd_validate)
@@ -217,7 +217,7 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--verbose", action="store_true")
     p.set_defaults(func=cmd_replace)
 
-    p = sub.add_parser("linewrap", help="wrap msgstr lines")
+    p = sub.add_parser("linewrap", help="wrap translated_text lines")
     p.add_argument("path")
     p.add_argument("--soft", type=int, default=58)
     p.add_argument("--hard", type=int, default=64)
@@ -226,11 +226,11 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--verbose", action="store_true")
     p.set_defaults(func=cmd_linewrap)
 
-    p = sub.add_parser("search", help="search PO files")
+    p = sub.add_parser("search", help="search JSON files")
     p.add_argument("path")
     p.add_argument("phrase", nargs="?", default="")
-    p.add_argument("--msgid", action=argparse.BooleanOptionalAction, default=True)
-    p.add_argument("--msgstr", action=argparse.BooleanOptionalAction, default=True)
+    p.add_argument("--source_text", action=argparse.BooleanOptionalAction, default=True)
+    p.add_argument("--translated_text", action=argparse.BooleanOptionalAction, default=True)
     p.add_argument("--case", action="store_true")
     p.add_argument("--whole-word", action="store_true")
     p.add_argument("--raw", action="store_true", help="match original text without stripping CLT tags or other formatting")
@@ -260,8 +260,8 @@ def build_parser() -> argparse.ArgumentParser:
     p.add_argument("--max-files", type=int)
     p.set_defaults(func=cmd_make_jobs)
 
-    p = sub.add_parser("apply-response", help="apply Gemini JSON response to a PO file")
-    p.add_argument("po")
+    p = sub.add_parser("apply-response", help="apply Gemini JSON response to a JSON file")
+    p.add_argument("jdoc")
     p.add_argument("response")
     p.add_argument("--allow-partial", action="store_true")
     p.set_defaults(func=cmd_apply_response)
@@ -273,7 +273,7 @@ def build_parser() -> argparse.ArgumentParser:
     p = sub.add_parser("gemini-web", help="automatic Gemini Web translation through Chrome remote debugging")
     p.add_argument("path")
     p.add_argument("--max-files", type=int, default=59)
-    p.add_argument("--max-lines", type=int, default=600, help="approx max PO lines per Gemini batch")
+    p.add_argument("--max-lines", type=int, default=600, help="approx max JSON lines per Gemini batch")
     p.add_argument("--max-entries", type=int, default=DEFAULT_MAX_ENTRIES_PER_BATCH, help="max entries per Gemini batch; smaller batches prevent Gemini Web hangs")
     p.add_argument("--wait", type=float, default=2.5, help="seconds after saving a batch before the next Gemini batch; minimum 2.5")
     p.add_argument("--timeout", type=int, default=180, help="seconds to wait for each Gemini response")

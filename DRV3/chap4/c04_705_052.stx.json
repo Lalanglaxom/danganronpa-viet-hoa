@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "A world without the killing game..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "Who asked for that!? We're having so much\nfun with this interesting game!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kokichi Oma",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "What's that pea-brained bitchlet planning?\nShe's gonna do something unnecessary, isn't she?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kokichi..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today,\ndespite my misgivings..."
+  }
+]

@@ -1,0 +1,927 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The alarm system is off.\nIt must still be affected by the Electrobomb."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I should investigate this place thoroughly...\nThere must be some clues around here."
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "Phew... I think I'm starting to feel a little\nbetter now."
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "I'm sorry to worry you, Shuichi."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I was a bit worried...\nI'm glad you're feeling better."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There was something I needed\nto ask Keebo."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Keebo. Before we went into the\nhangar this morning, you said..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "So I went to the hangar last night and tried\nto talk to him."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Maki Harukawa",
+    "Text": "You tried to...talk to him on your own?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "I'm sorry... I thought it would be preferable\nfor him to release Kaito peacefully..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "How did it go?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "It went about as well as I expected...\nThere was no response at all."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "But I did witness a few things."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You said that you witnessed a few things.\nWhat exactly did you see?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "Ah, yes. Since we were in a hurry, I only told\nyou about the Exisal returning to the hangar..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, you said the Exisals could pass through\nthe alarm system and barrier to the hangar."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "I never imagined something like this would\nhappen, so I didn't mention it before..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "K1-B0",
+    "Text": "But before I saw the Exisal, I saw <CLT=cltSTRONG>someone<CLT=typeNORMAL>\nheading toward the hangar."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You saw <CLT=cltSTRONG>someone<CLT=typeNORMAL>?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "I saw...Himiko."
+  },
+  {
+    "Id": 20,
+    "Speaker": "K1-B0",
+    "Text": "I was in my lab, trying to think of what I\nshould write to convince Kokichi..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "K1-B0",
+    "Text": "That's when I saw her walking toward the\nhangar, clutching something in her hands..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "I think it was a black bag."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A black bag?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "At the time, I assumed she was going there\nto examine things or plead with Kokichi."
+  },
+  {
+    "Id": 25,
+    "Speaker": "K1-B0",
+    "Text": "And since she came back later, I didn't\nthink much of it..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "But...after seeing her reaction this morning,\nI started to get a little suspicious."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What? What...did you see?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "She was acting like...she had something to\nhide. It's not that I want to suspect her..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True, it is suspicious..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You said you saw her come back, as well..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Was she holding the bag at that time?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "Now that I think about it...she didn't."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So she had it coming in,\nbut not leaving..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It has to be. That black bag Himiko\nwas carrying was—"
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "By the way, this is a little off-topic, Shuichi,\nbut..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? What is it?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "K1-B0",
+    "Text": "The reason I wasn't feeling well may have\nbeen due to the Electrobomb."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "But it was because of the electromagnetic\nparticles, not because I'm a robot..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "So what I experienced was akin to an\nallergic reaction such as hay fever..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "K1-B0",
+    "Text": "So it could have affected a human the same\nway! Being a robot had nothing to do with it!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, right...that must be it."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So that thing Himiko said was bothering\nhim. He really is a bit too sensitive..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>K1-B0's Account<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 44,
+    "Speaker": "K1-B0",
+    "Text": "Before I saw the Exisal enter the hangar\nlast night..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "I saw Himiko heading toward the hangar."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "While I was in my lab, trying to think of what\nto write to convince Kokichi..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "I saw her heading toward the hanger, clutching\nwhat appeard to be a black bag."
+  },
+  {
+    "Id": 48,
+    "Speaker": "K1-B0",
+    "Text": "A black bag?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "K1-B0",
+    "Text": "At the time, I assumed she was going there\nto examine things or plead with Kokichi."
+  },
+  {
+    "Id": 50,
+    "Speaker": "K1-B0",
+    "Text": "And since she came back later, I didn't\nthink much of it..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "K1-B0",
+    "Text": "But...after seeing her reaction this morning,\nI started to get a little suspicious."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What? What...did you see?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "K1-B0",
+    "Text": "She was acting like...she had something to\nhide. It's not that I want to suspect her..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "True, it is suspicious..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And when Himiko was coming back,\nshe didn't have the black bag..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She definitely had it with her when she\nwent in, but left empty-handed."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The black bag Keebo saw...\nmust be..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I've investigated thoroughly inside.\nI should check around the hangar now."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should get another look at\nwhere the Exisals are."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's an Electrohammer here...\nBut why?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why would there be an\nElectrohammer here?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's out of power.\nIt must have been used."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But used for what...?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "But, be careful. The Electrohammer runs\nout of battery pretty quickly."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "So if you use it against an Exisal, it'll run\nout of juice with just one shot, got it?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the Electrohammer's power is expended,\nit requires 24 hours to recharge..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We know that for certain..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Used Electrohammer<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remember the sight I saw yesterday..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Exisals protecting Monokuma\nfor some reason."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi said he was the mastermind,\nthe Exisals should have been around *him*."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So why were they still protecting\nMonokuma? And four of them, too..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I suppose I was so caught up thinking about\nKokichi, I ignored Monokuma..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Monokuma",
+    "Text": "Pay attention! Listen up! Take heed, I say!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma!?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Monokuma",
+    "Text": "It's just...I noticed that you came this way\nlast night, Shuichi."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh...?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... You were acting all sneaky, weren't\nyou?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Monokuma",
+    "Text": "Like a teenage boy tryin' to creep into the\nadult movie section of the video store."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Monokuma",
+    "Text": "But you didn't need to sneak around, cuz\nthe Exisals wouldn't have attacked you."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What are you saying?\nWe didn't have to sneak—"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Monokuma",
+    "Text": "Cuz everyone's coming to rent adult movies, so\nin a way, everyone going there is the same—"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No, not *that*!\nI meant about the Exisals not attacking us."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monokuma",
+    "Text": "Oh, at the time, the Exisals were on auto-pilot\nand directed to only observe me."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monokuma",
+    "Text": "Their movements are more limited now that\nthe Monokubs aren't around to pilot them."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Autopilot? You mean...the remote control\nthat Kokichi has?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monokuma",
+    "Text": "...Yeah, that's pretty much it."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So the Exisals were being controlled\nby Kokichi's remote control..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>but they were focusing on Monokuma?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Why are you telling me all of this?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This puts the person controlling\nyou at a disadvantage."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Monokuma",
+    "Text": "But we're not talking about that...\nWe're talking about this."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Monokuma",
+    "Text": "Even if it puts someone at a disadvantage,\nthe class trial must always be fair."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Monokuma",
+    "Text": "The person who shared that info with me didn't\nseem interested in sharing it with you guys..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Monokuma",
+    "Text": "So you share it instead! That way, it'll be\nfair to all the participants!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So someone else besides me\nknows this..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why wouldn't they share this information?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monokuma",
+    "Text": "Okaaaay! That's all I can tell you!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Monokuma",
+    "Text": "By the way, renting movies is so old school.\nIt's more thrilling to illegally download them..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Monokuma",
+    "Text": "It's like trying not to get caught by a big-game\nhunter while holding your breath during sex!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This information about the Exisals\ncould be a clue to solving this case..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should remember this."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Exisals Protecting Monokuma<CLT=cltSYSTEM>\" has been added\nto the Truth Bullets section of your Monopad."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why would there be an\nElectrohammer here?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's out of power.\nIt must have been used."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But used for what...?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kokichi Oma",
+    "Text": "But, be careful. The Electrohammer runs\nout of battery pretty quickly."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kokichi Oma",
+    "Text": "So if you use it against an Exisal, it'll run\nout of juice with just one shot, got it?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the Electrohammer's power is expended,\nit requires 24 hours to recharge..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We know that for certain..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "I remember the sight I saw yesterday..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So the Exisals were being controlled\nby Kokichi's remote control..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>but they were focusing on Monokuma?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi has control over the Exisals\nwith the remote control..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I don't understand why Monokuma\nwould tell me any of this."
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But someone else had this information,\nand they kept it to themselves."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's what Monokuma said..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Someone other than me knows,\nand they're not telling."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Could that person...be involved\nin this case?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the bathroom window."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the hangar's only window,\nand it's not possible to fit through."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That means the only way to get\ninto this hangar is through the shutter."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the bathroom window."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the hangar's only window,\nand it's not possible to fit through."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means the only way to get\ninto this hangar is through the shutter."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hangar's shutter..."
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a security alarm here."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You have to use the alarm remote to disable\nit to get near the shutter."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If you come near the shutter\nwithout the remote..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A loud alarm would go off\naround the entire academy."
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We had to use an Electrobomb\nto disable the sensor and the alarm."
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's how we got into the hangar."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... It's not *exactly* a bomb, though.\nEven if it is called an <CLT=cltSTRONG>Electrobomb<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Kokichi Oma",
+    "Text": "It jams electronic signals by scattering particles\nthat interfere with electromagnetic waves."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Kokichi Oma",
+    "Text": "For two hours, any and all electronic devices\nwithin 50 yards will be completely disabled."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's perfect for any secret activities too,\nsince it doesn't leave any debris behind."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kokichi Oma",
+    "Text": "This invention is extraordinary! But I only\nhave three of them..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Kokichi Oma",
+    "Text": "So I need to use them carefully. You guys will\nhave to settle for the Electrohammers."
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Now that I think about it...\nthere were three Electrobombs total."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>One was stolen by Maki,\nbut what of the other two?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Electrobomb<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 142,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a sensor alarm here."
+  },
+  {
+    "Id": 143,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You have to use the alarm remote to disable\nit to get near the shutter."
+  },
+  {
+    "Id": 144,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If you come near the shutter\nwithout the remote..."
+  },
+  {
+    "Id": 145,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A loud alarm would go off\naround the entire academy."
+  },
+  {
+    "Id": 146,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We had to use an Electrobomb\nto disable the sensor and the alarm."
+  },
+  {
+    "Id": 147,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's how we got into the hangar."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Now that I think about it...\nthere were three Electrobombs total."
+  },
+  {
+    "Id": 149,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>One was stolen by Maki,\nbut what of the other two?"
+  },
+  {
+    "Id": 150,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the control panel that controls\nthe electric barrier protecting the hangar."
+  },
+  {
+    "Id": 151,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We hit it with an Electrohammer,\nso it isn't operational right now."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right...\nWhat are these marks here?"
+  },
+  {
+    "Id": 153,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks as if it's been struck by\nsomething sharp. What could these be?"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait...how were they even able\nto damage this in the first place?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Getting near the control panel\nshould cause the alarm to go off."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You have to turn off the alarm\nbefore you even get close..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So how did the person who\ndid this get near the control panel?"
+  },
+  {
+    "Id": 158,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Hangar's Front Shutter<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 159,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the control panel that controls\nthe electric barrier protecting the hangar."
+  },
+  {
+    "Id": 160,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We hit it with an Electrohammer,\nso it isn't operational right now."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right, I was wondering...\nWhat are these marks here?"
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks as if it's been struck by\nsomething sharp. What could these be?"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait...how were they even able\nto damage this in the first place?"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Getting near the control panel\nshould cause the alarm to go off."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You have to turn off the alarm\nbefore you even get close..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So how did the person who\ndid this get near the control panel?"
+  },
+  {
+    "Id": 167,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nPerhaps I'll never get used to these after all."
+  },
+  {
+    "Id": 169,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The Exisal isn't showing any\nsigns of moving."
+  },
+  {
+    "Id": 170,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If Kokichi is alive, he can use his remote\ncontrol to move them as he pleases."
+  },
+  {
+    "Id": 171,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...that remote control Kokichi\nhas for the Exisals..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is it, exactly? Does he have that\nbecause he's the mastermind?"
+  },
+  {
+    "Id": 173,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What exactly did I witness here...?"
+  },
+  {
+    "Id": 174,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I know for certain that the Exisals are\nbeing controlled by Kokichi's remote control..."
+  },
+  {
+    "Id": 175,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But why were they focusing on Monokuma?"
+  },
+  {
+    "Id": 176,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's about all I was concerned\nwith in the hangar..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I still don't have enough clues...\nThere have to be more."
+  },
+  {
+    "Id": 178,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The other places that might\nyield some clues are..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki's lab...and my lab..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The crossbow in the bathroom,\nthe bottle of poison..."
+  },
+  {
+    "Id": 181,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to investigate those leads."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I should also inspect the three Exisals\nthat were protecting Monokuma."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why were they protecting him\nin the first place?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That might be related to\nthe case as well."
+  }
+]

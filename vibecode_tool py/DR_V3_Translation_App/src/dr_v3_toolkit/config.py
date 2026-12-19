@@ -36,7 +36,7 @@ DEFAULT_CONFIG = {
     "gemini_web_use_chatgpt": False,
     "gemini_translate_mode": "web",
     "gemini_api_key": "",
-    # Interactive API buttons in Search, duplicate views, and PO Viewer.
+    # Interactive API buttons in Search, duplicate views, and JSON Viewer.
     "gemini_api_single_model": "gemini-2.5-flash",
     "gemini_api_single_timeout_seconds": 90,
     "gemini_api_single_context_entries": 3,
@@ -54,8 +54,8 @@ DEFAULT_CONFIG = {
     "gemini_api_mass_sleep_seconds": 1.0,
     "gemini_api_mass_thinking_mode": "off",
     "gemini_api_mass_max_output_tokens": 0,
-    "po_viewer_suggest_min_score": 70,
-    "po_viewer_clt_color_mode": False,
+    "json_viewer_suggest_min_score": 70,
+    "json_viewer_clt_color_mode": False,
     "translafixer_hidden_duplicate_keys": [],
     "game_folder_path": "",
     "drat_folder_path": "",
@@ -85,7 +85,7 @@ DEFAULT_CONFIG.update({
         "linewrap",
         "search",
         "translafixer",
-        "po_viewer",
+        "json_viewer",
         "gemini_web",
     )
 })
@@ -111,6 +111,10 @@ def load_config(path: str | Path | None = None) -> dict[str, Any]:
         merged["wrap_shortcuts"] = default_wrap_shortcuts()
         merged["file_navigation_shortcuts"] = default_file_shortcuts()
         return merged
+
+    for old_key in [k for k in data if str(k).startswith("po_viewer")]:
+        data.setdefault("json_" + old_key[3:], data[old_key])
+        data.pop(old_key, None)
 
     # Migrate the former single wrap setting into four editable presets.
     # Preset 1 starts with the known base-64 behavior but remains customizable.

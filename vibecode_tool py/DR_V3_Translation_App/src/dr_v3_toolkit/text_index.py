@@ -1,14 +1,15 @@
 from __future__ import annotations
 
-"""Shared, incremental text/PO cache used by search, diff, and suggestions.
+"""Shared, incremental text/JSON cache used by search, diff, and suggestions.
 
-The toolkit repeatedly scans the same PO corpus from several screens.  Keeping a
+The toolkit repeatedly scans the same JSON corpus from several screens.  Keeping a
 single cache avoids re-reading, re-parsing, and re-normalising every file for each
-feature.  Entries are treated as read-only; callers that need to edit a PO should
-use :func:`load_po_clone`.
+feature.  Entries are treated as read-only; callers that need to edit a JSON should
+use :func:`load_json_clone`.
 """
 
 import os
+import json
 import re
 import threading
 from collections import OrderedDict
@@ -17,8 +18,8 @@ from dataclasses import dataclass
 from pathlib import Path
 from typing import Iterable
 
-from .models import POEntry, POFile, ParseIssue
-from .po_io import parse_po_text, po_unescape_quoted
+from .models import JsonEntry, JsonFile, ParseIssue
+from .json_io import _copy_path, _is_copy, parse_json_text
 from .text_utils import linebreak_insensitive_visible_text, visible_text
 
 FileSignature = tuple[int, int, int]
@@ -30,8 +31,6 @@ _CACHE_LOCK = threading.RLock()
 _CACHE_CHARS = 0
 _CACHE_GENERATION = 0
 
-_PO_FIELD_RE = re.compile(r'^(?:msgctxt|msgid|msgstr)\s+(".*")\s*$')
-_PO_CONTINUATION_RE = re.compile(r'^(".*")\s*$')
 
 
 @dataclass(frozen=True, slots=True)
@@ -47,10 +46,10 @@ class TextVariants:
 
 
 @dataclass(frozen=True, slots=True)
-class IndexedPOEntry:
-    entry: POEntry
-    msgid: TextVariants
-    msgstr: TextVariants
+class IndexedJsonEntry:
+    entry: JsonEntry
+    source_text: TextVariants
+    translated_text: TextVariants
     speaker: TextVariants
 
 
@@ -61,8 +60,8 @@ class TextDocument:
     fields: TextVariants
     raw_text: str | None
     weight: int
-    po: POFile | None = None
-    entries: tuple[IndexedPOEntry, ...] | None = None
+    jdoc: JsonFile | None = None
+    entries: tuple[IndexedJsonEntry, ...] | None = None
     parse_lock: threading.RLock | None = None
 
     def __post_init__(self) -> None:
@@ -126,38 +125,28 @@ def _variants_weight(variants: TextVariants) -> int:
     )
 
 
-def _extract_po_fields(raw_text: str) -> str:
-    """Decode PO fields cheaply before constructing entry objects."""
+def _json_texts(raw_text: str) -> list[str]:
+    try:
+        records = json.loads(raw_text.lstrip("\ufeff"))
+    except ValueError:
+        return []
+    values: list[str] = []
+    if isinstance(records, list):
+        for record in records:
+            if isinstance(record, dict):
+                values.extend(str(record.get(name) or "") for name in ("Speaker", "Text"))
+    return values
 
-    fields: list[str] = []
-    current: list[str] | None = None
 
-    def flush() -> None:
-        nonlocal current
-        if current is not None:
-            fields.append("".join(current))
-            current = None
+def _extract_json_fields(raw_text: str, path: Path | None = None) -> str:
+    """All searchable text of a file: its own Text/Speaker values plus the English Copy."""
 
-    for raw_line in raw_text.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
-        line = raw_line.strip()
-        field_match = _PO_FIELD_RE.match(line)
-        if field_match is not None:
-            flush()
-            try:
-                current = [po_unescape_quoted(field_match.group(1))]
-            except Exception:
-                current = [field_match.group(1)[1:-1]]
-            continue
-        continuation_match = _PO_CONTINUATION_RE.match(line)
-        if continuation_match is not None and current is not None:
-            try:
-                current.append(po_unescape_quoted(continuation_match.group(1)))
-            except Exception:
-                current.append(continuation_match.group(1)[1:-1])
-            continue
-        flush()
-    flush()
-    return "\n".join(fields)
+    values = _json_texts(raw_text)
+    if path is not None and not _is_copy(path):
+        copy = _copy_path(path)
+        if copy.is_file():
+            values.extend(_json_texts(_read_utf8(copy)))
+    return "\n".join(v for v in values if v)
 
 
 def _read_utf8(path: Path) -> str:
@@ -187,7 +176,7 @@ def get_text_document(path: str | Path) -> TextDocument:
             return cached
 
     raw_text = _read_utf8(p)
-    fields = make_text_variants(_extract_po_fields(raw_text))
+    fields = make_text_variants(_extract_json_fields(raw_text, p))
     document = TextDocument(
         path=p,
         signature=signature,
@@ -217,31 +206,31 @@ def get_text_document(path: str | Path) -> TextDocument:
 def ensure_indexed(document: TextDocument) -> TextDocument:
     """Parse and pre-index entry fields once, then reuse them across features."""
 
-    if document.po is not None and document.entries is not None:
+    if document.jdoc is not None and document.entries is not None:
         return document
     assert document.parse_lock is not None
     with document.parse_lock:
-        if document.po is not None and document.entries is not None:
+        if document.jdoc is not None and document.entries is not None:
             return document
         raw_text = document.raw_text
         if raw_text is None:
             raw_text = _read_utf8(document.path)
-        po = parse_po_text(raw_text, document.path)
-        indexed_entries: list[IndexedPOEntry] = []
+        jdoc = parse_json_text(raw_text, document.path)
+        indexed_entries: list[IndexedJsonEntry] = []
         entry_weight = 0
-        for entry in po.entries:
-            speaker_text = "\n".join(value for value in (entry.speaker, entry.msgctxt or "") if value)
-            msgid = make_text_variants(entry.msgid)
-            msgstr = make_text_variants(entry.msgstr)
+        for entry in jdoc.entries:
+            speaker_text = "\n".join(value for value in (entry.speaker, entry.entry_key or "") if value)
+            source_text = make_text_variants(entry.source_text)
+            translated_text = make_text_variants(entry.translated_text)
             speaker = make_text_variants(speaker_text)
-            indexed_entries.append(IndexedPOEntry(entry=entry, msgid=msgid, msgstr=msgstr, speaker=speaker))
-            entry_weight += _variants_weight(msgid) + _variants_weight(msgstr) + _variants_weight(speaker)
+            indexed_entries.append(IndexedJsonEntry(entry=entry, source_text=source_text, translated_text=translated_text, speaker=speaker))
+            entry_weight += _variants_weight(source_text) + _variants_weight(translated_text) + _variants_weight(speaker)
 
         old_weight = document.weight
-        # The parsed PO already owns all source strings; release the full raw file
+        # The parsed JSON already owns all source strings; release the full raw file
         # copy after indexing to reduce memory pressure.
         document.raw_text = None
-        document.po = po
+        document.jdoc = jdoc
         document.entries = tuple(indexed_entries)
         document.weight = _variants_weight(document.fields) + entry_weight
 
@@ -259,39 +248,40 @@ def get_indexed_document(path: str | Path) -> TextDocument:
     return ensure_indexed(get_text_document(path))
 
 
-def get_cached_po(path: str | Path) -> POFile:
+def get_cached_json(path: str | Path) -> JsonFile:
     document = get_indexed_document(path)
-    assert document.po is not None
-    return document.po
+    assert document.jdoc is not None
+    return document.jdoc
 
 
-def _clone_entry(entry: POEntry | None) -> POEntry | None:
+def _clone_entry(entry: JsonEntry | None) -> JsonEntry | None:
     if entry is None:
         return None
-    return POEntry(
+    return JsonEntry(
         index=entry.index,
-        msgctxt=entry.msgctxt,
-        msgid=entry.msgid,
-        msgstr=entry.msgstr,
+        entry_key=entry.entry_key,
+        source_text=entry.source_text,
+        translated_text=entry.translated_text,
         comments=list(entry.comments),
         extracted_comments=list(entry.extracted_comments),
         line=entry.line,
+        raw_data=dict(entry.raw_data),
     )
 
 
-def clone_po_file(po_file: POFile, *, path: str | Path | None = None) -> POFile:
+def clone_json_file(json_file: JsonFile, *, path: str | Path | None = None) -> JsonFile:
     """Deep-enough clone for callers that will edit entries in memory."""
 
-    return POFile(
-        path=Path(path) if path is not None else po_file.path,
-        header=_clone_entry(po_file.header),
-        entries=[_clone_entry(entry) for entry in po_file.entries if entry is not None],  # type: ignore[list-item]
-        issues=[ParseIssue(issue.level, issue.message, issue.line) for issue in po_file.issues],
+    return JsonFile(
+        path=Path(path) if path is not None else json_file.path,
+        header=_clone_entry(json_file.header),
+        entries=[_clone_entry(entry) for entry in json_file.entries if entry is not None],  # type: ignore[list-item]
+        issues=[ParseIssue(issue.level, issue.message, issue.line) for issue in json_file.issues],
     )
 
 
-def load_po_clone(path: str | Path) -> POFile:
-    return clone_po_file(get_cached_po(path), path=path)
+def load_json_clone(path: str | Path) -> JsonFile:
+    return clone_json_file(get_cached_json(path), path=path)
 
 
 def release_raw_text(document: TextDocument) -> None:
@@ -353,7 +343,7 @@ def prime_text_index(paths: Iterable[str | Path], *, parse_entries: bool = True,
             except (OSError, UnicodeError):
                 pass
         return
-    with ThreadPoolExecutor(max_workers=worker_count, thread_name_prefix="po-index") as executor:
+    with ThreadPoolExecutor(max_workers=worker_count, thread_name_prefix="JSON-index") as executor:
         list(executor.map(_safe_prime_one, ((loader, path) for path in path_list)))
 
 
@@ -369,6 +359,6 @@ def text_index_stats() -> dict[str, int]:
     with _CACHE_LOCK:
         return {
             "files": len(_TEXT_CACHE),
-            "parsed_files": sum(1 for document in _TEXT_CACHE.values() if document.po is not None),
+            "parsed_files": sum(1 for document in _TEXT_CACHE.values() if document.jdoc is not None),
             "weight_chars": _CACHE_CHARS,
         }

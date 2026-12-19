@@ -1,0 +1,509 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, the mastermind can't be a 17th person.\nThat contradicts what <CLT=cltSTRONG>Motherkuma<CLT=cltNORMAL> said."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Mother Monokuma",
+    "Text": "The one you're all looking for comes to\nthis room quite often."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It implies that the mastermind wasn't\nin the hidden room the whole time."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They must have been coming and going\nbetween the room and the academy, right?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would someone who has to stay completely\nhidden really risk that?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Right. If they were trying to hide,\nthey woulda just stayed put."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monotaro",
+    "Text": "I see! That's some impressive logic!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monophanie",
+    "Text": "Don't agree with him!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And during the investigation, I found a\n<CLT=cltSTRONG>classroom that makes Flashback Lights<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A classroom that makes Flashback Lights?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I'll explain the details later...\nBut there was something interesting..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Right at that moment, the\nclassroom door suddenly burst open."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*woosh!*"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There you are, Shuichi!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "H-Himiko!?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Huh? The classroom changed\nback to normal?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When the door is opened, the classroom\nreverts to its <CLT=cltSTRONG>original state<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Clearly, the room is hiding something."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Isn't it obvious?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The mastermind didn't want anyone to see them\nmaking Flashback Lights..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But why create such a classroom at all?\nIf the mastermind were a 17th person..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...they could have their own completely\nseparate room to make Flashback Lights."
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "Indeed... That would be much safer."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Knowing this, we can make a few assumptions\nabout the mastermind's identity."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "However, the implications...aren't good."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What an ominous way to say it..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But there's nothing to worry about!\nWe got this far because we're friends!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We're in this together, no matter what!\nThere's nothing to fear!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Y-Yeah! She's right!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The mastermind's identity..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Considering the facts we have,\nmy detective work points to..."
+  },
+  {
+    "Id": 32,
+    "Choice": "0",
+    "Text": "Kaede Akamatsu"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nThere's no hard evidence of that."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't be all ominous and then \nstop talking! We can face the truth!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I have to face the truth...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 36,
+    "Choice": "1",
+    "Text": "Kaede Akamatsu's twin sister"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...there's no real proof she\nhas a twin sister in the first place."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "We're all friends! We've overcome many hardships\nto get this far. So don't hesitate to tell us!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I have to face the truth...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 40,
+    "Choice": "2",
+    "Text": "A participant of the killing game"
+  },
+  {
+    "Id": 41,
+    "Choice": "3",
+    "Text": "The 17th person"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No, the evidence we've gathered so\nfar suggests there is no 17th person..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's okay, Shuichi! We're all friends!\nSo just tell us what's on your mind!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nI have to face the truth...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Who is it?\nWe came this far, so you should say it."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nI have to face the truth...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 48,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The identity of the mastermind is..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The mastermind is most likely...<CLT=cltSTRONG>one of the\nparticipants of this killing game<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "O-One of the...participants!?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "One of the 16 people who were forced\nto play this game. One of us."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What...did you say?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The classroom that makes Flashback Lights\nand the hidden room being visited often..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It all suggests that the mastermind is someone\n<CLT=cltSTRONG>we'd see every day at the academy<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "Someone we'd see every day...\nLike one of the 16 students?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That's crazy! There's no way one\nof us is the mastermind!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Because...we're all friends!\nWe swore to fight together!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... Then it just means that all your\nfriendship talk was a lie, right?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Sh-Shut up! That's not possible!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... You're upset and irrational. At times\nlike this, a voice of reason is necessary."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monokuma",
+    "Text": "Absolutely necessary!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monosuke",
+    "Text": "G-Got it! We're up!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Monophanie",
+    "Text": "Alright, we're gonna put on a reasonable yet\noutstanding show and earn our right to live!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monotaro",
+    "Text": "Eh? Our right to live...? Is someone about\nto die? Is that what's going on?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Whatever! I don't believe you!\nThere's no way the mastermind's here!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wait... Even if it's one of the 16 students, it\ndoesn't mean it's one of us, does it?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What do you mean?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "K1-B0",
+    "Text": "It's possible that the mastermind merely faked\ntheir death, and has been alive this whole time."
+  },
+  {
+    "Id": 69,
+    "Speaker": "K1-B0",
+    "Text": "Now that we know Monokuma will break rules\nas he sees fit, that possibility should be—"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Monokuma",
+    "Text": "What's that supposed to mean?\nHurry up and answer!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Monokuma",
+    "Text": "If you don't hurry up, I'm gonna blow up\nthe rest of the Monokubs!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Monophanie",
+    "Text": "Ahhh! Hurry up and answer!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The identity of the mastermind...\nWe'll know for sure..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>once we determine\nwho killed Rantaro."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I need to confirm something\nto find out who that is."
+  },
+  {
+    "Id": 76,
+    "Choice": "0",
+    "Text": "All of the causes of death"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If we pin down all of the causes of death\nfor everyone who has died so far..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "K1-B0",
+    "Text": "There are too many victims to determine if\none of them could've been the mastermind..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "K1-B0",
+    "Text": "But we know for certain that the mastermind\nwas involved in Rantaro's death, right?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 81,
+    "Choice": "1",
+    "Text": "Alibis for Rantaro's murder"
+  },
+  {
+    "Id": 82,
+    "Choice": "2",
+    "Text": "What happened after we first woke up"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's try to remember exactly what\nhappened after we all woke up."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hmm... I'm usually pretty good at\nremembering, but that was a while ago..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monophanie",
+    "Text": "Hey! Hurry up and answer!"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 89,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What I need to determine to\nuncover the mastermind is..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We need to go over everyone's <CLT=cltSTRONG>alibi<CLT=cltNORMAL>\nfor Rantaro's murder again."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Our alibis...from way back then?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "K1-B0",
+    "Text": "Didn't we discuss that during the first trial?\nWhat good would it do to discuss it again?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now that we know Rantaro was killed by the\nmastermind, it might lead somewhere."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We might find a hole in someone's alibi that\nwe didn't see at the time."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Maki Harukawa",
+    "Text": "...So we just have to give our alibis again."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Himiko Yumeno",
+    "Text": "F-Fine... Then let's do it."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So we can be sure that the mastermind's\nnot one of us..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... I wonder where this discussion\nwill lead."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Monokuma",
+    "Text": "Will it lead to a mastermind in this\nvery room? Or...not?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Monokuma",
+    "Text": "Either way, we're gonna make sure this\ntrial stays exciting!"
+  }
+]

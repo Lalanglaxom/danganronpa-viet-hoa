@@ -1,0 +1,198 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel as though there are less weapons\nhere than I remember..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, everyone's here.\nI hope you're all ready."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Are those weapons...?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "So you went to my lab yesterday to find\nweapons to use against Monokuma."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's because Kaito had them..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 8,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I suspected, there are two black bags\nhere, identical to the one in the hangar."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're cases for the crossbows.\nThe crossbows are inside, but disassembled."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks as if they don't even fit in the\ncase unless they're disassembled."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there are two...\nWhen I was here with Kaito before..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There were three of them."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And I'm sure that Kaito didn't\nhave a crossbow with him..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case...the crossbow in the hangar\n*must* have come from here."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Which means someone must have\nbrought it to the hangar from here."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...it's fairly difficult to put\ntogether the crossbow."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't believe you'd be able to\ndo it unless Maki taught you."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll think more about that later, for now\nI need to investigate."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Crossbow<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I suspected, there are two black bags\nhere, identical to the one in the hangar."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're cases for the crossbows.\nThe crossbows are inside, but disassembled."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks as if they don't even fit in the\ncase unless it's disassembled."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are two cases... But when Kaito and I\ncame here last, there were three."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And I'm sure that Kaito didn't\nhave a crossbow with him..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case...the crossbow in the hangar\n*must* have come from here."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Which means someone must have\nbrought it to the hangar from here."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...it's fairly difficult to put\ntogether the crossbow."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't believe you'd be able to\ndo it unless you were shown how."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll think more about that later.\nFor now, I should investigate more."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel as though there are less weapons\nhere than I remember..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, everyone's here.\nI hope you're all ready."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Are those weapons...?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "So you went to my lab yesterday to find\nweapons to use against Monokuma."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's because Kaito had them..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Look at all these guns..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even if they're all airsoft guns,\nit's a remarkable sight..."
+  }
+]

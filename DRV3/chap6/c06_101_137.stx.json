@@ -1,0 +1,928 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So this is Kokichi's lab..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It certainly does have that\n\"<CLT=cltSTRONG>evil organization<CLT=cltMIND>\" feel..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there's nothing that would\nidentify the <CLT=cltSTRONG>Remnants of Despair<CLT=cltMIND>."
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "Let's show him that the students of Hope's\nPeak Academy will never submit to <CLT=cltSTRONG>despair<CLT=typeNORMAL>!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Hope...? Despair...?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At that time...Kaito was in the Exisal..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it didn't seem like he knew anything\nabout the <CLT=cltSTRONG>Remnants of Despair<CLT=cltMIND>."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and Kaito weren't there when we\nused that <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But even without that memory...\nthe truth is the same."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If this lab was made for Kokichi, there should\nbe *some* link to the <CLT=cltSTRONG>Remnants<CLT=cltMIND>..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps it's hidden somewhere...\nI should investigate thoroughly."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "Back when we abandoned our <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> talents\nto escape the <CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "I...chose to walk a different\npath than that of an assassin..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "But in the end...I was dragged back."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "...It's nothing. Now's not the time to\nthink about that."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "Let's go to Kokichi's room. That's what\nyou wanted, right?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "Weren't we going to Kokichi's room?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Maki Harukawa",
+    "Text": "We only have until dawn... We don't have\ntime to mess around."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Kokichi we're talking about...\nThere must be *something* here!"
+  },
+  {
+    "Id": 21,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 22,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 23,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 24,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are matching shoes and suits\nof many colors here."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If this is the <CLT=cltSTRONG>Ultimate Supreme Leader<CLT=cltMIND>'s lab..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>are these uniforms for the other\nmembers of the organization?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are some...unsettling objects here...\nGas masks, handcuffs..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are also wigs and glasses, for disguises\nI imagine. But they seem...comical."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This...doesn't seem like something the\n<CLT=cltSTRONG>Remnants of Despair<CLT=cltNORMAL> would use..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A large table, one I imagine is used\nfor strategy meetings."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing of any particular interest\non top of the table."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A supercar...?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is this the kind of thing that members\nof this evil organization drive around?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...But would an <CLT=cltSTRONG>evil organization<CLT=cltMIND> really want\nto drive around in such flashy cars?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is more like...a child's idea of what an\n<CLT=cltSTRONG>evil organization<CLT=cltNORMAL> would have."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is Kokichi's chair. Definitely something\na <CLT=cltSTRONG>Supreme Leader<CLT=cltMIND> would sit in."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...something feels off.\nIt's all too...<CLT=cltSTRONG>cliche<CLT=cltMIND>."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It feels as if this entire room is\njust an elaborate prank."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Cave"
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This must be the emblem of the organization\nthat Kokichi leads."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...But do the <CLT=cltSTRONG>Remnants of Despair<CLT=cltMIND>\nput up emblems...?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a collection of files here,\nbound like a book."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...The Complete History of\nHope's Peak Academy?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I picked up the book and began rapidly\nflipping through the pages."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And inside..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Information on <CLT=cltSTRONG>Hope's Peak Academy<CLT=cltMIND>, \n<CLT=cltSTRONG>Future Foundation<CLT=cltMIND>, and the <CLT=cltSTRONG>Remnants of Despair<CLT=cltMIND>."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is...a history of the battle between\n<CLT=cltSTRONG>hope<CLT=cltNORMAL> and <CLT=cltSTRONG>despair<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But we've already remembered all this.\nWe know this information."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't suppose it'd make for a\nparticularly useful clue..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I don't...suppose..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No. Something's not right."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Something is off.\nBecause the things written in this book—"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you really have time to read a book?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! Maki!?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I flinched in surprise as Maki peeked\nat the thick book in my hands."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Maki Harukawa",
+    "Text": "...The Complete History of Hope's Peak Academy?\nWhat's the point of reading this now?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Maki Harukawa",
+    "Text": "You already remembered Hope's Peak Academy\nwith the <CLT=cltSTRONG>Flashback Light<CLT=typeNORMAL>, didn't you?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I...thought that as well..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Maki, this is perfect timing.\nWill you come with me?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Maki Harukawa",
+    "Text": "...For what?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I need you to tell me everything you remember\nabout the history of Hope's Peak Academy."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Maki Harukawa",
+    "Text": "Huh? But why?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I need to...check something important."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Maki Harukawa",
+    "Text": "I don't really understand...but I just need to\ntalk about it, right?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She gave me a big, almost theatrical sigh,\nthen started speaking in bored narration."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Maki Harukawa",
+    "Text": "It all began at Hope's Peak Academy..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Maki Harukawa",
+    "Text": "The Biggest, Most Awful, Most Tragic \nEvent in Human History..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Maki Harukawa",
+    "Text": "The world was plunged into ruin, and\nhumanity into the depths of <CLT=cltSTRONG>despair<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "This tragic event was caused by a lone\nhigh school girl..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "The <CLT=cltSTRONG>Ultimate Despair<CLT=typeNORMAL>, Junko Enoshima."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Maki Harukawa",
+    "Text": "In order to fulfill her plans to plunge\nhumanity and the world into utter despair..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Maki Harukawa",
+    "Text": "...she organized the killing game of\nHope's Peak Academy's 78th class."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Maki Harukawa",
+    "Text": "Trapped by the <CLT=cltSTRONG>Ultimate Despair<CLT=typeNORMAL>,\nthe 78th class..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Maki Harukawa",
+    "Text": "...was forced to participate\nin the killing game."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Maki Harukawa",
+    "Text": "But in the end, Junko Enoshima died at the hands\nof the very killing game she masterminded."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Maki Harukawa",
+    "Text": "With her death, the despair outbreaks ended,\nand the world slowly began to recover."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Maki Harukawa",
+    "Text": "But the <CLT=cltSTRONG>Remnants of Despair<CLT=typeNORMAL> continued to\ncarry out Junko's legacy of despair."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Maki Harukawa",
+    "Text": "The <CLT=cltSTRONG>Future Foundation<CLT=typeNORMAL> was established to\nfight against them, and their war raged on..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Maki Harukawa",
+    "Text": "Until one day, when the war suddenly ended."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The meteorites, right?\nYou can skip that part..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Do you...remember anything about the\n*new* Hope's Peak Academy?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Maki Harukawa",
+    "Text": "As for Hope's Peak Academy..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "It was later rebuilt by former members of the\nFuture Foundation and resumed operations..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Maki Harukawa",
+    "Text": "They continued to scout students who possessed\nUltimate-level talent, and that's all we know..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This...doesn't make sense."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No, that doesn't make sense,\nbecause what Maki just told me..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>is exactly what I remember."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then...what is written in the book?\nAre these just...lies?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Or...are they...?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I turned to one of the pages,\nalmost without thinking."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What's wrong?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it's just...the afterword written\non the last page..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It says that these documents were\ncollected by several esteemed researchers."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is the most thorough, accurate book\nwritten on the subject."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, it says it's the complete history.\nSo what's the problem?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The problem is...\nIf this is true..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>History of Hope's Peak<CLT=cltSYSTEM>\" has been added\nto the Truth Bullets section of your Monopad."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We can't ignore these inconsistencies.\nI should investigate more."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In order to investigate this..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to know more about Kokichi.\nI found this in *his* lab, after all..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...I think I'm going to go to \n<CLT=cltSTRONG>Kokichi's room<CLT=cltNORMAL> now..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why Kokichi's room?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I have to verify something."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I have to determine which things he said were\nthe <CLT=cltSTRONG>truth<CLT=cltNORMAL> and which were <CLT=cltSTRONG>lies<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Including...if he really was a <CLT=cltSTRONG>Remnant of Despair<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Maki Harukawa",
+    "Text": "Huh? There's no doubt that he was a <CLT=cltSTRONG>Remnant\nof Despair<CLT=typeNORMAL>. Because in that memory—"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, whatever. If that's what you want to\ndo, then I won't stop you."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I never would have imagined this..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That Kokichi's <CLT=cltSTRONG>lie<CLT=cltMIND> might be the\nbreakthrough we need to find the truth—"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, aaugh!"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What is this!?\nWhat's...happening?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey...what's going on?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Unknown Child",
+    "Text": "Hello... Are you one of the chosen for\nthe Gofer Project?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gofer Project...?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Unknown Child",
+    "Text": "I saw you on a flyer on the ground."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's...the <CLT=cltSTRONG>Remnants of Despair<CLT=cltNORMAL>'s doing.\nGofer Project participants are classified—"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Unknown Child",
+    "Text": "Are you one of them?\nI'm really good at remembering faces."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I get that a lot.\nJust a case of mistaken identity, I'm afraid."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They're all students from\nHope's Peak Academy, aren't they?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm...just a normal high school student.\nI don't have any special talent."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Unknown Child",
+    "Text": "I see... But you look just like him."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Don't worry about that. Hey, listen, should\nyou really be outside right now? The meteor—"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Unknown Child",
+    "Text": "I'm not scared of them!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Unknown Child",
+    "Text": "Because my dad told me the Future Foundation\nwill take care of those meteorites!"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Unknown Child",
+    "Text": "If the Gofer Project succeeds, then the\nmeteorites won't fall down!"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, I've heard...the Gofer Project\ndoesn't exist to save us..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Have you heard the rumor? All the participants\ndied in an accident..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Unknown Child",
+    "Text": "You're wrong! They didn't die!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How would you know that...?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Unknown Child",
+    "Text": "Because! Those people are the heroes\nthat will save the world, right?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Gofer Project wasn't created to save us—!"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Never mind."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Unknown Child",
+    "Text": "Heroes don't die!\nHeroes don't give up!"
+  },
+  {
+    "Id": 146,
+    "Speaker": "Unknown Child",
+    "Text": "That's why they're still alive!\nBecause they're heroes!"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Heroes...?"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah... Ah..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Th-That...was a memory...right?"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's...from that Flashback Light!"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... This <CLT=cltSTRONG>Flashback Light<CLT=typeNORMAL> has a\nspecial effect."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Maki Harukawa",
+    "Text": "Shuichi... Just now..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That...must have been the Flashback Light. The\none that Monokuma used after Kaito's trial."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Maki Harukawa",
+    "Text": "After Kaito's trial...?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Hey, what did you remember?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That memory..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Shuichi Saihara",
+    "Text": "was from when I tried to get away from the\n<CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL> and threw away my <CLT=cltSTRONG>talent<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Maki Harukawa",
+    "Text": "I...remembered the same thing."
+  },
+  {
+    "Id": 159,
+    "Speaker": "Maki Harukawa",
+    "Text": "But why...? Why did Monokuma give us\nthat memory?"
+  },
+  {
+    "Id": 160,
+    "Speaker": "Maki Harukawa",
+    "Text": "And...will we experience another flashback\nlike the one we just saw?"
+  },
+  {
+    "Id": 161,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I...don't know, but...\nI can't hesitate now."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki, let's focus on the investigation.\nThere are a lot of things we need to check."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You're heading to Kokichi's room, right?\nThen I'll go with you."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? You will...?"
+  },
+  {
+    "Id": 166,
+    "Speaker": "Maki Harukawa",
+    "Text": "Something about him...concerns me.\nThat's why I want to check..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 168,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She looks...worried.\nDid that flashback—"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What? Do you want to die?"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no, nothing.\nLet's go."
+  },
+  {
+    "Id": 171,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even so..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A hero, huh?"
+  },
+  {
+    "Id": 173,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have increased your <CLT=cltSTRONG>bond<CLT=cltSYSTEM>!\nYou can move more debris than before."
+  },
+  {
+    "Id": 174,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The afterword of The Complete History\nof Hope's Peak Academy says..."
+  },
+  {
+    "Id": 175,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Many researchers worked together to compile this\nbook, and are confident in its accuracy..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The information here should be\nperfectly correct."
+  },
+  {
+    "Id": 177,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if that's true, then my\nmemories, and Maki's memories..."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We can't ignore these inconsistencies.\nI should investigate more."
+  },
+  {
+    "Id": 180,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In order to investigate this..."
+  },
+  {
+    "Id": 181,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to know more about Kokichi.\nI found this in *his* lab, after all..."
+  },
+  {
+    "Id": 182,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A toy helicopter...?"
+  },
+  {
+    "Id": 183,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is this Kokichi's?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like the controller is over there..."
+  }
+]

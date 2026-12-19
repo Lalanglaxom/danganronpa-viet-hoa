@@ -1,0 +1,293 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Kaede. Is there anything you wish for me\nto do?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? Not at the moment."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Then why are you speaking to me?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why...?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh, that's right! Kirumi's a maid..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So she probably thinks I want her to\ndo something for me."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Sorry, Kirumi...for giving you the wrong idea."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I just wanted to have a chat with you. You know,\nwithout any of that <CLT=cltSTRONG>Ultimate Maid<CLT=cltNORMAL> stuff."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Have a chat...with me? Of course, I do not\nmind such requests."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's not a request, but more like... Well, I\ndon't wanna make this more complicated."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kirumi Tojo",
+    "Text": "To be quite frank...I wished to speak to you\nas well, Kaede."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Really? That's unexpected."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Is it?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, we don't have much in common... Oh, but\nI'm happy to talk anyway! Ask me anything!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Thank you. I have prepared some questions\nI would like you to answer."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi took out a notebook..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kirumi Tojo",
+    "Text": "These questions all concern food."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Do you have any food allergies I should be\naware of?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ummm... No, I don't have any."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Are there specific foods that you detest?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I can't think of any foods that I really like\nor really hate."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I see, most impressive. Then I shall move on\nto my next question..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Do you have a preference for certain\nbedding materials?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Bedding materials?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kirumi Tojo",
+    "Text": "For example, do you prefer down, buckwheat,\nmemory foam, or cotton pillows?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ummm... The pillow I have right now is\ngood enough..."
+  },
+  {
+    "Id": 26,
+    "Choice": "0",
+    "Text": "What are you planning?"
+  },
+  {
+    "Id": 27,
+    "Choice": "1",
+    "Text": "Are you doing research?"
+  },
+  {
+    "Id": 28,
+    "Choice": "2",
+    "Text": "Pillows are important"
+  },
+  {
+    "Id": 29,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 30,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is she asking this? Is this some kind\nof interrogation?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What are you planning?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Planning?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi gave me a confused look."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I am not planning anything.\nYou have quite an imagination, Kaede."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Sh-She laughed at me!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's pretty rare to see Kirumi laugh."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Are you doing research?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Oh, my apologies. Are my questions causing\nyou discomfort?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "No, I did say you could ask me anything, but..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Ah, I should have been forthright with my\nintentions."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Pillows are important."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes, a proper pillow will not only ensure a good\nnight's rest, but prevent maladies as well."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The pillows in the dormitory rooms seem\nadequate, I suppose..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kirumi Tojo",
+    "Text": "But I would prefer that everyone had their\nown custom pillow."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I understand, but...why are you so concerned\nabout that?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Why wouldn't I be concerned?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Your comfort matters very much to me, Kaede.\nHence, my questions."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kirumi Tojo",
+    "Text": "With the information you have provided,\nI can provide you with greater service."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What!? You'd do all that for me?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Not just for you, but for everyone else\nas well."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Once we are finished here, I intend to\npresent these questions to the others."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Oh, that's why she wanted to talk to me..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If you are not content for any reason, please\ncall for me and I shall fulfill any request."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "O-Okay, thanks."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi sure loves to take care of people..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Kirumi's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with her."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Kirumi, I returned\nto my room."
+  }
+]

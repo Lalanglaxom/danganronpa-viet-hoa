@@ -1,6 +1,6 @@
 Option Explicit
 
-' run_toolkit.vbs - Launch DR PO Toolkit GUI and offer to install missing GUI requirements.
+' run_toolkit.vbs - Launch DR JSON Toolkit GUI and offer to install missing GUI requirements.
 
 Dim shell, fso, folder, pythonExe, pythonConsole, scriptPath, requirementsPath
 Dim launchCmd, checkCmd, installCmd, checkExit, answer
@@ -13,7 +13,7 @@ shell.CurrentDirectory = folder
 scriptPath = folder & "\run_toolkit.py"
 requirementsPath = folder & "\requirements.txt"
 If Not fso.FileExists(scriptPath) Then
-    MsgBox "Cannot find run_toolkit.py in:" & vbCrLf & folder, vbCritical, "DR PO Toolkit"
+    MsgBox "Cannot find run_toolkit.py in:" & vbCrLf & folder, vbCritical, "DR JSON Toolkit"
     WScript.Quit 1
 End If
 
@@ -23,7 +23,7 @@ If Not fso.FileExists(pythonConsole) Then
 End If
 If Not fso.FileExists(pythonConsole) Then
     MsgBox "Cannot find the toolkit Python environment in:" & vbCrLf & folder & "\.venv\Scripts" & vbCrLf & vbCrLf & _
-        "Create it first with:" & vbCrLf & "py -m venv .venv", vbCritical, "DR PO Toolkit"
+        "Create it first with:" & vbCrLf & "py -m venv .venv", vbCritical, "DR JSON Toolkit"
     WScript.Quit 1
 End If
 
@@ -40,10 +40,10 @@ checkExit = shell.Run(checkCmd, 0, True)
 If checkExit <> 0 Then
     answer = MsgBox("PyQt6 is missing from this toolkit environment." & vbCrLf & vbCrLf & _
         "Install requirements now? A Command Prompt will open and show progress.", _
-        vbYesNo + vbQuestion, "DR PO Toolkit setup")
+        vbYesNo + vbQuestion, "DR JSON Toolkit setup")
     If answer = vbYes Then
         If Not fso.FileExists(requirementsPath) Then
-            MsgBox "Cannot find requirements.txt in:" & vbCrLf & folder, vbCritical, "DR PO Toolkit"
+            MsgBox "Cannot find requirements.txt in:" & vbCrLf & folder, vbCritical, "DR JSON Toolkit"
             WScript.Quit 1
         End If
         installCmd = "cmd /k cd /d " & Q(folder) & " && " & Q(pythonConsole) & _

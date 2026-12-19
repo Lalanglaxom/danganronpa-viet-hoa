@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez...\nEveryone's saying the same thing."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "It's not okay to lump them together just \nbecause they've both <CLT=cltSTRONG>killed<CLT=cltNORMAL> someone."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kaito for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Kaede and Kirumi...did both kill someone...\nBut that doesn't make them <CLT=cltSTRONG>murderous fiends<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some quiet time alone\nwith Kaito..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito and I grew a little closer today."
+  }
+]

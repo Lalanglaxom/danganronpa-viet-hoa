@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If you truly wish to speak with Rantaro,\nI shall prepare a seance at once."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "There are a few that would suit our needs.\nHmm...which, I wonder, would be best..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Do you have an interest in seances?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe...\nLet me tell you all about them, then."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo spent some time teaching\nme about seances..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

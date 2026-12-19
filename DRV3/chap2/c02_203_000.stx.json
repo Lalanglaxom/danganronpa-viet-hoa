@@ -1,0 +1,368 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe Himiko is right... The\nUnderwater Escape might be real magic."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because from what I've seen, there\nis <CLT=cltSTRONG>no trick or gimmick<CLT=cltNORMAL> in that tank!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Y-Yeah, see? Shuichi agrees...\nThere's no trick. It's magic..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Himiko, why do you look so surprised?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wait up, Shuichi! Why are you trying to\nwhite-knight your way into Himiko's heart!?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Just so you know, Himiko has already chosen me\nas her one and only soulmate!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That...certainly was\nnot my intention..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Maki Harukawa",
+    "Text": "But if that trick was actual \"magic,\" then I'm \nmore inclined to believe she's the culprit."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Angie Yonaga",
+    "Text": "If you can perform mysterious miracles, couldn't\nyou have just swapped places with Ryoma?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What...!?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Himiko Yumeno",
+    "Text": "N-No, wait... Ryoma couldn't have been \nkilled by the piranhas..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Cuz the piranhas I used in my show\nwere special. They <CLT=cltSTRONG>only eat dead flesh<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Only...dead flesh?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...That is a new fact."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What the—!? Are you just pretending to be nice\nto Himiko so she'll tell us the truth!?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no, that's not it..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But...Himiko's information was useful.\nRyoma was not killed by the piranhas."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's one more piece of\nevidence we have that proves that, too..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kokichi Oma",
+    "Text": "Huuuh? Are you sure it wasn't the piranhas?\nWe saw Ryoma reduced to bones!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kokichi Oma",
+    "Text": "He totally died from all the piranhas' \nchomps, right?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, Ryoma's death was not caused\nby the piranhas."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Monokuma File indicates the <CLT=cltSTRONG>cause of death\nis drowning<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaito Momota",
+    "Text": "So it wasn't the piranhas, then.\nHe was drowned."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oooohhh, I see. I haven't checked the \nMonokuma File yet, so that's news to me."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Y-You lying, little brat! Telling lies is what\nturns you into a degenerate male!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hehe, so what?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ryoma drowned, Himiko changed places with him,\nand then the piranhas ate him. Right?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "No, Himiko only had 60 seconds to\nescape from the tank..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "Even if they changed places at the start of the\nshow, that's insufficient time to drown someone."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If that is the case, then when did he drown?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>When did Ryoma drown?\nIt was obviously..."
+  },
+  {
+    "Id": 32,
+    "Choice": "0",
+    "Text": "Before the show started"
+  },
+  {
+    "Id": 33,
+    "Choice": "1",
+    "Text": "During the show"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wasn't it during the show?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "As I stated earlier, he could not have\ndrowned in such a short period of time."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 37,
+    "Choice": "2",
+    "Text": "After the piranhas dropped"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe it was after the piranhas\ndropped into the tank."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaito Momota",
+    "Text": "If he was still alive at that point,\nhe woulda tried to escape."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Is there something you'd like to say?\nIf so, you'd best speak up."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 44,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Speaking of when Ryoma drowned..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma was already drowned\n<CLT=cltSTRONG>before the show started<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Agreed."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Before being eaten by the piranhas,\nhe made no attempt to escape the water."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "To be precise, he made no movements\nwhatsoever."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes... By that point, he had already\njoined the ranks of the dead."
+  },
+  {
+    "Id": 50,
+    "Speaker": "K1-B0",
+    "Text": "Could that mean his body was hidden until\nthe culprit made it appear in the tank?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hidden...where?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The culprit would have had to hide the body\nnear the tank, and then show it during the act."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Miu Iruma",
+    "Text": "Easier said than done!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "Was there a place on stage where the \nculprit could've hid the body?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, wait. Himiko should know since she\nperformed The Underwater Escape trick."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "Himiko...why won't you just explain it\nto us?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Cuz it's magic."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y'know, maybe it really *was* magi—"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Maki Harukawa",
+    "Text": "Shut up."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Himiko is committed to her act.\nBut those who deal in dreams are oft liars."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wh-Why is everyone still picking on Himiko!?\nYou're all worse than a drunk dad's ramblings!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We should let him vent. After all, \nit's tough being the man of the house."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "Man...we gotta figure out how the trick \nworks to find where the body was hidden."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kirumi Tojo",
+    "Text": "But Himiko does not wish to tell us how\nshe performed her act."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Angie Yonaga",
+    "Text": "Then let's work together to reveal\nthe secret behind Himiko's trick!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "So...not real magic?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, it was real magic."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Maaagic... Maaaaagic... Maaaaaaaaagic!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, nooooo! It's Himiko's curse!\nHer curses are really powerful!!!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Aren't incantations usually more,\num...complicated than that?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Anyway, we first need to\ndetermine how Himiko performed the trick."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If we can't figure that out,\nthis case is going nowhere."
+  }
+]

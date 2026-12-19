@@ -1,0 +1,118 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Oh, Shuichi..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Ryoma. Are you headed to\nthe dining hall?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph...if I went there the way I am now, \nI'd just ruin the mood..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Listen... I can't even begin to imagine\nwhat your life has been like..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And I know that this is going to sound cliche, but..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You shouldn't give up on life. If you keep\nliving...I'm sure good things will happen."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Good things, huh?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Good things...are when your wishes, \nhopes, or dreams are fulfilled, right?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "What does that have to do with someone\nlike me with no wishes, hopes, or dreams?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But—"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "More importantly...did something happen\nto you?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "You haven't noticed? You look completely \ndifferent from yesterday."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "It's like your eyes have stopped focusing on the\npast... Hmph, your face looks more dependable."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's speech was low and melancholy.\nHe turned and walked away."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Stopped focusing on the past..."
+  },
+  {
+    "Id": 17,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 18,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 19,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 20,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  }
+]

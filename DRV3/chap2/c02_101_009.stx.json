@@ -1,0 +1,2728 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, Shuichi, you got a sec?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? What's wrong?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Before we start the investigation,\nthere's something I gotta tell you..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "You're my sidekick from now on!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Your sidekick?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm more of a scientist kinda guy, so I'm\nnot really cut out for investigations."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...that's a good quality to have\nfor an investigation..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Plus, the only stage fit for Kaito Momota,\nLuminary of the Stars, is the universe itself."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "So I'll leave the details to you.\nPave the path for my success!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, but, I don't know what to do as a \"sidekick\"..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't worry about it. I'll make all the \ntough calls, you just gotta do what I say."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He...loves to make decisions\non his own, doesn't he?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "So..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "I'll take full responsibility. Since you're my\nsidekick, there's nothing to worry about."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, let's get started!\nFirst we gotta check the Monokuma File!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yes, right."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito making me his sidekick\nlike this... Could it be...?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm...scared.\nI try hard not to be, but I'm scared."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't stop thinking about...the pain and sadness\nthat comes if I reveal the truth."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's what I'm afraid of..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is he trying to help me?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, what's the matter?\nLet's check the Monokuma File already."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, right."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At Kaito's behest, I looked over\nthe Monokuma File."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The victim is Ryoma Hoshi,\nthe <CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltMIND>..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The body was discovered in the gym."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The cause of death was drowning. His body was\nconsumed by piranhas until only bones remained."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No other injuries can be confirmed\nat this time."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaito Momota",
+    "Text": "What? There's less written here than before.\nI've got a bad feeling about this..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>time of death<CLT=cltNORMAL> isn't written here..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The previous Monokuma File indicated\nRantaro's <CLT=cltSTRONG>time of death<CLT=cltNORMAL>, correct?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The victim is Rantaro Amami...\nIt doesn't say what his <CLT=cltSTRONG>Ultimate<CLT=cltMIND> talent is..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The victim's body was discovered\nin the library."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSTRONG>The estimated time of death is 9:10 p.m.<CLT=cltMIND>"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The victim was subjected to blunt force trauma\nto the back of the skull..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>resulting in cranial fractures and immediate\ndeath. No other injuries were detected."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But the Monokuma File this time doesn't\nindicate a <CLT=cltSTRONG>time of death<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaito Momota",
+    "Text": "Did Monokuma mess up!?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...this was intentional."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma told us that he wouldn't give us any\ninformation that would reveal the culprit."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thinking about it that way..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It implies that the information would\nbe damning evidence for the culprit."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kaito Momota",
+    "Text": "So that means the key to this case\nis the <CLT=cltSTRONG>time of death<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaito Momota",
+    "Text": "Hah, there ya go!\nI knew I picked a good sidekick!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's one more thing in the\nMonokuma File that catches my eye..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's cause of death."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It says <CLT=cltSTRONG>drowning<CLT=cltMIND>...\nBut if that's the case..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We might be able to unravel\nthe case from there..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Monokuma File 2<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright. Now that we're done with the Monokuma\nFile, we can get started on the investigation."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "My first command to my new sidekick is..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "Investigate everywhere and find clues\nthat will lead us to the culprit!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He's pretty commanding,\nas I expected..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaito Momota",
+    "Text": "My first command to my new sidekick is..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "Investigate everywhere and find clues!\nDon't overlook anything, you got it?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "Other places we need to look are..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "First, the pool area.\nThen, Ryoma's dorm room."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "Then the <CLT=cltSTRONG>Ultimate Tennis Pro's Research Lab<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kaito Momota",
+    "Text": "And finally, the <CLT=cltSTRONG>Ultimate Magician's \nResearch Lab<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kaito Momota",
+    "Text": "We've got a lot of work ahead of us!\nSo get to it, Shuichi!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaito Momota",
+    "Text": "Is there something here?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "No, let's decide that after we search it!\nInvestigate anything that stands out!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, how long are you gonna investigate here?\nWe still gotta find the culprit, y'know?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta coulda saved him...\nNo, Gonta shoulda saved him...!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta...what's wrong?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "When piranhas attack Ryoma...\nIf Gonta had dived into tank..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Then...Gonta coulda help Ryoma. But Gonta\ngot scared. Too scared to do anything."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Sorry! Gonta really sorry!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaito Momota",
+    "Text": "A man shouldn't apologize so easily..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kaito Momota",
+    "Text": "And even if you had jumped in, \nthey just woulda eaten you too."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And from what I read in the Monokuma File,\nyou couldn't have saved him anyway, Gonta."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Really? Does it say that in Monokuma\nFile?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaito Momota",
+    "Text": "You haven't even read the Monokuma File yet?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "No...Gonta not really understand it... \nGonta not smart enough to be help..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kaito Momota",
+    "Text": "What are you talking about!? If you've got time\nto apologize, you've got time to read the file!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "If you think you can't help, then work\ntill you can! That's what you can do!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right, Gonta!\nYou're a huge help!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's some information that\nonly *you* know, after all."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Information...only Gonta know?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember? During the show,\nyou went up on the stage?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That was about...20 seconds before\nthe piranhas dropped, right?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y-Yeah... Cuz Gonta worry about Himiko..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Did you see inside the tank?\nDid you see Himiko or Ryoma?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "No, Gonta see no one in tank.\nGonta kinda surprised..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Angie Yonaga",
+    "Text": "Aw, you can't do that! We're still in\nthe middle of the show!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "B-But...if Gonta do nothing, Himiko get\neaten by piranhas—"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kaito Momota",
+    "Text": "But...when the piranhas were dropped and the\ncurtains opened, Ryoma was in the tank, right?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah, that right..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaito Momota",
+    "Text": "Then when did Ryoma get in there?\nYou didn't see it happen?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta dunno..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Everyone see Ryoma in tank when piranhas\ndrop in. After that..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "S-Sorry! Gonta shoulda watched tank\nbetter!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kaito Momota",
+    "Text": "Like I said, a man shouldn't apologize \nso easily!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y-Yeah. You right..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kaito Momota",
+    "Text": "But...this is a problem...\nNow I'm even more stumped."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kaito Momota",
+    "Text": "Even if Himiko disappearing was part of the\nUnderwater Escape Act..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kaito Momota",
+    "Text": "How did Ryoma get into the tank?\nWas that part of Himiko's trick?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive that mystery will be\nan important point of this case..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Gonta's Account<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "When Gonta go on stage, Gonta see no one\nin tank."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "So Gonta kinda surprised..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kaito Momota",
+    "Text": "But...when the piranhas were dropped and the\ncurtains opened, Ryoma was in the tank, right?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kaito Momota",
+    "Text": "So when did Ryoma get in there?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Kaito Momota",
+    "Text": "Even if Himiko disappearing was part of the\nUnderwater Escape Act..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kaito Momota",
+    "Text": "How did Ryoma get into the tank?\nWas that part of Himiko's trick?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive that mystery will be\nan important point of this case..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'm glad Himiko made this game more difficult.\nNow I won't be nearly as bored."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Kokichi Oma",
+    "Text": "Time to work hard to solve this mystery!\nGet ready, culprit, cuz here I cooome!"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Since the show was used for the murder,\nwe must investigate Himiko's trick as well."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Perhaps there are clues here?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I never would've imagined such a cruel \nmurder happening at such a fun show..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Why did the culprit commit such a \nbarbaric act? Did they wish to see us panic?"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think that was the sole motivation.\nThere was some other reason for it."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And that reason must be related\nto Himiko's magic show somehow..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So that means the culprit knew of Himiko's\ntrick and made use of it, yes?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If that's true, did Himiko tell someone?\nSomeone who thinks the trick is actual <CLT=cltSTRONG>magic<CLT=cltMIND>?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Since the show was used, we must \ninvestigate the trick as well."
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo murmured almost to himself,\nthen walked to the back of the stage."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaito Momota",
+    "Text": "Is there anything to investigate backstage?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Let's follow him. We should investigate\nthe entire area anyway."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We followed Kiyo backstage."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If we make Himiko's escape trick clear..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I suspect we will be able to determine\nhow Ryoma got into the tank as well."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But as far as Himiko is concerned, it was \n<CLT=cltSTRONG>\"real magic\"<CLT=cltNORMAL> with no tricks or mechanisms..."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She likely won't tell us, no matter how we ask.\nWe will need to discern the truth for ourselves.\n"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "To that end, I will investigate the back side\nof the stage once more..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "K1-B0",
+    "Text": "Although there are many unknown variables,\nthe first thing we need to make clear is..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "K1-B0",
+    "Text": "...when was Ryoma murdered?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, in the middle of the show, obviously."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Kaito Momota",
+    "Text": "The culprit knew how Himiko's trick worked \nand took advantage of it to kill Ryoma."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Kaito Momota",
+    "Text": "In other words, everyone watching \nthe show isn't suspicious."
+  },
+  {
+    "Id": 134,
+    "Speaker": "K1-B0",
+    "Text": "...Kaito, you didn't attend the show either,\ndid you?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Kaito Momota",
+    "Text": "N-No, but I'm still not suspicious. I forgot \na promise...so I was just eating breakfast."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Kaito Momota",
+    "Text": "You got it!? I'm not suspicious!"
+  },
+  {
+    "Id": 137,
+    "Speaker": "K1-B0",
+    "Text": "I do not understand how that explanation\nis supposed to convince me."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo does have a point..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "K1-B0",
+    "Text": "Although there are many unknown variables,\nthe first thing we need to make clear is..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "K1-B0",
+    "Text": "...when was Ryoma murdered?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's true, we definitely need\nto pin that down."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You were helping set up the show, right, Kirumi?\nDid you hear anything about the trick?"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kirumi Tojo",
+    "Text": "No, I did not hear a word."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Furthermore, my help consisted of sewing\nthe banner and curtains."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Kirumi Tojo",
+    "Text": "So I do not know the details of her trick."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see..."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I only sewed the the banners and curtain, so\nI do not know the details of her trick."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...my magic was supposed to make\neveryone smile..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Tenko Chabashira",
+    "Text": "D-Don't worry! Everyone *is* smiling!"
+  },
+  {
+    "Id": 150,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah...I don't think any of us\ncan smile right now."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko...? If it's alright, are you ready to talk\nabout your underwater escape trick?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We need to understand how your trick works\nif we're going to solve this mystery..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's no trick to my Underwater Escape\nAct. It was magic..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Kaito Momota",
+    "Text": "You're still saying that?\nDo you understand the situation we're in?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Himiko Yumeno",
+    "Text": "N-No matter how much you guys threaten me,\nmy answer won't change. It was...magic..."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "B-But—"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Okay, your time's up! The Q&A session is\nnow over!"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Unless you wanna feel the full volcanic wrath\nof my <CLT=cltSTRONG>Neo-Aikido<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Kaito Momota",
+    "Text": "Man...this guard is more strict than the\nsecurity at idol events."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No matter how much you guys threaten me,\nmy answer won't change. It was...magic..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Hmhm... Even after all my warnings, you\nstill wanna harass Himiko, huh?"
+  },
+  {
+    "Id": 162,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You must want me to smash your degnerate\nface into the ground real bad!"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Kaito Momota",
+    "Text": "This is pointless, Shuichi.\nLet's leave before we get thrown out."
+  },
+  {
+    "Id": 164,
+    "Speaker": "Tenko Chabashira",
+    "Text": "If Himiko says it's magic, then it's magic!\nGot it!?"
+  },
+  {
+    "Id": 165,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I'll use my <CLT=cltSTRONG>Neo-Aikido<CLT=cltNORMAL> to obliterate\nany degenerate male who bullies Himiko!"
+  },
+  {
+    "Id": 166,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if we don't understand the magic trick,\nhow can we possibly survive the trial?"
+  },
+  {
+    "Id": 167,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If Himiko doesn't tell us how the trick works,\nwe won't know how Ryoma was killed, right?"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But with the way she is...\nHow do we convince her?"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh! What if..."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ryoma was a former apprentice of Himiko's\nmaster and vowed revenge on him..."
+  },
+  {
+    "Id": 171,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And he murdered a lookalike of himself\nin order to sabotage her show!"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "...Or something like that. \nIt's happened before, probably!"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But...I guess something like that isn't\nvery likely in this setting..."
+  },
+  {
+    "Id": 174,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, that's right. We need to\nask Angie about the stage."
+  },
+  {
+    "Id": 175,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Angie. I wanted to ask you some\nquestions about the stage..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Angie Yonaga",
+    "Text": "Yep, I was in charge of all the art.\nI even built and painted the stage."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then, do you know anything about Himiko's\ntrick? How it worked, perhaps?"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Angie Yonaga",
+    "Text": "No, I dunno the trick.\nHimiko only said it was \"<CLT=cltSTRONG>magic<CLT=cltNORMAL>.\""
+  },
+  {
+    "Id": 179,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I see...\nI suppose she didn't tell Angie the secret either."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, by the way...you asked other people\nto help you with the preparations, right?"
+  },
+  {
+    "Id": 181,
+    "Speaker": "Angie Yonaga",
+    "Text": "Yep! We started the prepwork yesterday.\nLots of people helped out."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Angie Yonaga",
+    "Text": "Like, when we were moving the heavy tank\nand the stairs from Himiko's research lab..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Kaito Momota",
+    "Text": "Me and Keebo helped with that."
+  },
+  {
+    "Id": 184,
+    "Speaker": "Kaito Momota",
+    "Text": "The tank had a pulley, but because it \nwas so huge, it was still a lotta work."
+  },
+  {
+    "Id": 185,
+    "Speaker": "Angie Yonaga",
+    "Text": "And I asked Kirumi to sew the curtains\ncuz I hate sewing."
+  },
+  {
+    "Id": 186,
+    "Speaker": "Angie Yonaga",
+    "Text": "So basically, it's all thanks to Atua that\nthe show was a success."
+  },
+  {
+    "Id": 187,
+    "Speaker": "Kaito Momota",
+    "Text": "No, it's because of all of us."
+  },
+  {
+    "Id": 188,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was it really...a success?"
+  },
+  {
+    "Id": 189,
+    "Speaker": "Shuichi Saihara",
+    "Text": "By the way, were the piranhas\nyour idea?"
+  },
+  {
+    "Id": 190,
+    "Speaker": "Angie Yonaga",
+    "Text": "On its own, the Underwater Escape Act is\nno different from a normal magic show."
+  },
+  {
+    "Id": 191,
+    "Speaker": "Angie Yonaga",
+    "Text": "I thought it would make the show more\nexciting and divine if we used piranhas."
+  },
+  {
+    "Id": 192,
+    "Speaker": "Angie Yonaga",
+    "Text": "That's what Atua told me."
+  },
+  {
+    "Id": 193,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So Atua gives you that kind\nof advice too, does he?"
+  },
+  {
+    "Id": 194,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And about the piranha tank and the timer...\nThose were from Himiko's lab, correct?"
+  },
+  {
+    "Id": 195,
+    "Speaker": "Angie Yonaga",
+    "Text": "Yep, yep. According to the piranha tanks'\nmanual, it's synced up with the timer..."
+  },
+  {
+    "Id": 196,
+    "Speaker": "Angie Yonaga",
+    "Text": "When the timer goes off, the bottom of the\npiranha tank will open automatically."
+  },
+  {
+    "Id": 197,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I see. That means that most of the\nequipment came from Himiko's lab."
+  },
+  {
+    "Id": 198,
+    "Speaker": "Angie Yonaga",
+    "Text": "And right when we finished the prepwork\nand were about to take a break..."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Angie Yonaga",
+    "Text": "Gonta captured us, so we couldn't\nrehearse at all. Nyahahaha!"
+  },
+  {
+    "Id": 200,
+    "Speaker": "Angie Yonaga",
+    "Text": "When Gonta let us go, it was already nighttime\nso we couldn't go back to the gym."
+  },
+  {
+    "Id": 201,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh yeah, you can't enter the gym at nighttime."
+  },
+  {
+    "Id": 202,
+    "Speaker": "Angie Yonaga",
+    "Text": "So we decided to come to the gym today,\nbefore the morning announcement."
+  },
+  {
+    "Id": 203,
+    "Speaker": "Angie Yonaga",
+    "Text": "Himiko and I were waiting for the gym to open.\nOhh, I was so relieved the set was intact."
+  },
+  {
+    "Id": 204,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So no one could have snuck into\nthe gym before those two got there..."
+  },
+  {
+    "Id": 205,
+    "Speaker": "Angie Yonaga",
+    "Text": "What's up, Shuichi? Are you worried\ncuz of this confusing incident?"
+  },
+  {
+    "Id": 206,
+    "Speaker": "Angie Yonaga",
+    "Text": "Don't worry, it'll be fine."
+  },
+  {
+    "Id": 207,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 208,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua has spoken... You have nothing\nto worry about."
+  },
+  {
+    "Id": 209,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Nothing to worry about?"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nothing can escape Atua's sight.\nNot even the culprit."
+  },
+  {
+    "Id": 211,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! Atua is truly a divine force\nto be reckoned with!"
+  },
+  {
+    "Id": 212,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie is starting to sound\nmore and more...creepy."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Angie Yonaga",
+    "Text": "I was in charge of all the art.\nI even built and painted the stage."
+  },
+  {
+    "Id": 214,
+    "Speaker": "Angie Yonaga",
+    "Text": "But I dunno the trick to the Underwater Escape\nAct cuz Himiko only said it's \"<CLT=cltSTRONG>magic<CLT=cltNORMAL>.\""
+  },
+  {
+    "Id": 215,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 216,
+    "Speaker": "[EMPTY]",
+    "Text": "By the way, were the piranhas\nyour idea?"
+  },
+  {
+    "Id": 217,
+    "Speaker": "Angie Yonaga",
+    "Text": "On its own, the Underwater Escape Act is\nno different from a normal magic show."
+  },
+  {
+    "Id": 218,
+    "Speaker": "Angie Yonaga",
+    "Text": "I thought it would make the show more\nexciting and divine if we used piranhas."
+  },
+  {
+    "Id": 219,
+    "Speaker": "Angie Yonaga",
+    "Text": "That's what Atua told me."
+  },
+  {
+    "Id": 220,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 221,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, well, Atua aside..."
+  },
+  {
+    "Id": 222,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If I remember correctly, the piranha tank\nand the timer were both in Himiko's lab."
+  },
+  {
+    "Id": 223,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means that most of the\nequipment came from there."
+  },
+  {
+    "Id": 224,
+    "Speaker": "Angie Yonaga",
+    "Text": "And right when we finished the prepwork\nand were about to take a break..."
+  },
+  {
+    "Id": 225,
+    "Speaker": "Angie Yonaga",
+    "Text": "Gonta captured us, so we couldn't\nrehearse at all. Nyahahaha!"
+  },
+  {
+    "Id": 226,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And we didn't get out of the Insect Meet\nand Greet until well after nighttime started."
+  },
+  {
+    "Id": 227,
+    "Speaker": "Angie Yonaga",
+    "Text": "So we decided to come to the gym today,\nbefore the morning announcement."
+  },
+  {
+    "Id": 228,
+    "Speaker": "Angie Yonaga",
+    "Text": "Himiko and I were waiting for the gym to open.\nOhh, I was so relieved the set was intact."
+  },
+  {
+    "Id": 229,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So no one could have snuck into\nthe gym before those two got there..."
+  },
+  {
+    "Id": 230,
+    "Speaker": "Miu Iruma",
+    "Text": "Hey, phlegm wad! There's somethin' I need ya\nto tell me!"
+  },
+  {
+    "Id": 231,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...That's not a very polite way\nto ask someone for something."
+  },
+  {
+    "Id": 232,
+    "Speaker": "Miu Iruma",
+    "Text": "It's got nothin' to do with the incident, but...\nI heard Gonta captured you guys last night?"
+  },
+  {
+    "Id": 233,
+    "Speaker": "Miu Iruma",
+    "Text": "The hell was that all about? I was runnin'\naround so I got no clue what happened."
+  },
+  {
+    "Id": 234,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, yeah. Tell me too. I was also running, \nso I still don't know what went on."
+  },
+  {
+    "Id": 235,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How did Miu escape from Gonta?\nShe's not strong enough to fight him..."
+  },
+  {
+    "Id": 236,
+    "Speaker": "Miu Iruma",
+    "Text": "Chop-chop, you slimy shit!"
+  },
+  {
+    "Id": 237,
+    "Speaker": "Shuichi Saihara",
+    "Text": "W-Well...I suppose you could say that\nGonta was tricked into kidnapping us."
+  },
+  {
+    "Id": 238,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The first ones to get captured were Keebo,\nKiyo, Tsumugi, Tenko, and I."
+  },
+  {
+    "Id": 239,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko and Angie were brought in later."
+  },
+  {
+    "Id": 240,
+    "Speaker": "Kaito Momota",
+    "Text": "From the gym, right?"
+  },
+  {
+    "Id": 241,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Exactly. And Kokichi left the room\nafter, around 9:00 p.m..."
+  },
+  {
+    "Id": 242,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So they must have been brought in\nabout five minutes before that."
+  },
+  {
+    "Id": 243,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We were all forced to participate in Gonta's\nInsect Meet and Greet."
+  },
+  {
+    "Id": 244,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We were freed about an hour into\nnighttime, around 11:00 p.m."
+  },
+  {
+    "Id": 245,
+    "Speaker": "Kaito Momota",
+    "Text": "So from 9:00 p.m. to 11:00 p.m.,\neveryone there had an alibi."
+  },
+  {
+    "Id": 246,
+    "Speaker": "Kaito Momota",
+    "Text": "And then those people without an alibi\nare me, Kirumi, Maki, and...Ryoma."
+  },
+  {
+    "Id": 247,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahaha! I see you've learned what an\nalibi is, thanks to the previous incident!"
+  },
+  {
+    "Id": 248,
+    "Speaker": "Miu Iruma",
+    "Text": "But what the fuck is this \"<CLT=cltSTRONG>Insect Meet and\nGreet<CLT=cltNORMAL>\" bullshit!? Hah-hahaha!"
+  },
+  {
+    "Id": 249,
+    "Speaker": "Shuichi Saihara",
+    "Text": "By the way, Miu...\nHow were you able to get away from Gonta?"
+  },
+  {
+    "Id": 250,
+    "Speaker": "Miu Iruma",
+    "Text": "Hm? O-Oh...u-uh...well..."
+  },
+  {
+    "Id": 251,
+    "Speaker": "Miu Iruma",
+    "Text": "I, uh...I had to use...my secret woman weapon...\nA-And let's just leave it at that..."
+  },
+  {
+    "Id": 252,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...\"Secret woman weapon\"?"
+  },
+  {
+    "Id": 253,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahahaha!"
+  },
+  {
+    "Id": 254,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, hey, what's a \"secret woman weapon\"—"
+  },
+  {
+    "Id": 255,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahahaha!\nHah-hahahahahaha!"
+  },
+  {
+    "Id": 256,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is she trying to laugh it off...?"
+  },
+  {
+    "Id": 257,
+    "Speaker": "Kaito Momota",
+    "Text": "Shuichi, let's just leave her be.\nListening to her will just tire you out."
+  },
+  {
+    "Id": 258,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're probably right... Perhaps it's better\nto get the truth out of her at the class trial."
+  },
+  {
+    "Id": 259,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Insect Meet and Greet<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 260,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahahaha!\nHah-hahahahahaha!"
+  },
+  {
+    "Id": 261,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's just going to laugh everything\noff, isn't she?"
+  },
+  {
+    "Id": 262,
+    "Speaker": "Kaito Momota",
+    "Text": "Shuichi, let's just leave her be.\nListening to her will just tire you out."
+  },
+  {
+    "Id": 263,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're probably right... Perhaps it's better\nto get the truth out of her at the class trial."
+  },
+  {
+    "Id": 264,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 265,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 266,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 267,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 268,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 269,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate the stage.\nI'm sure there's a clue there."
+  },
+  {
+    "Id": 270,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the large water tank from the escape\ntrick. The glass is broken—it's in bad shape."
+  },
+  {
+    "Id": 271,
+    "Speaker": "Kaito Momota",
+    "Text": "Did you guys really need to break the glass?\nEverything's soaked now."
+  },
+  {
+    "Id": 272,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, if we had left Ryoma's body there,\nwe wouldn't have been able to investigate..."
+  },
+  {
+    "Id": 273,
+    "Speaker": "Kaito Momota",
+    "Text": "I guess it woulda taken way too long to \njust empty the whole tank with a bucket."
+  },
+  {
+    "Id": 274,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was a lot of clean up...\nbut at least we can investigate the tank now."
+  },
+  {
+    "Id": 275,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There might be a clue around here.\nI should take a closer look."
+  },
+  {
+    "Id": 276,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, you're right."
+  },
+  {
+    "Id": 277,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Because we broke the glass, there\nisn't much of anything left in the tank."
+  },
+  {
+    "Id": 278,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I should investigate the area\nthoroughly. There's bound to be something."
+  },
+  {
+    "Id": 279,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...is this?"
+  },
+  {
+    "Id": 280,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It is the control panel for the stage lights.\nIt allows you to raise and lower the batten."
+  },
+  {
+    "Id": 281,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I see..."
+  },
+  {
+    "Id": 282,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The control panel for the stage lights...\nThis raises and lowers the batten."
+  },
+  {
+    "Id": 283,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a ladder here...\nI wonder if it was used to set up the show."
+  },
+  {
+    "Id": 284,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the timer that was counting\ndown the escape trick..."
+  },
+  {
+    "Id": 285,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't realize...it was also a timer\nto reveal Ryoma's body."
+  },
+  {
+    "Id": 286,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's body is nothing more than a skeleton\nnow. Not even a shadow of what he was..."
+  },
+  {
+    "Id": 287,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch...what the heck is this?\nHey, is this really Ryoma?"
+  },
+  {
+    "Id": 288,
+    "Speaker": "Kaito Momota",
+    "Text": "I didn't see <CLT=cltSTRONG>the moment it happened<CLT=cltNORMAL>,\nso I can't believe it..."
+  },
+  {
+    "Id": 289,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I'm certain of it."
+  },
+  {
+    "Id": 290,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Everyone watching the show\nwitnessed it."
+  },
+  {
+    "Id": 291,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We saw...Ryoma become nothing but bones."
+  },
+  {
+    "Id": 292,
+    "Speaker": "Kaito Momota",
+    "Text": "I can't believe he died in such a gruesome way."
+  },
+  {
+    "Id": 293,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The water filled with blood so fast, we\ndidn't see the whole thing, thankfully..."
+  },
+  {
+    "Id": 294,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But this skeleton is unmistakably Ryoma's."
+  },
+  {
+    "Id": 295,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez, I know he wanted to die, but he \ndidn't have to actually go and do it."
+  },
+  {
+    "Id": 296,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...I don't think that's right, Kaito."
+  },
+  {
+    "Id": 297,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma wasn't trying to die.\nHe said as much."
+  },
+  {
+    "Id": 298,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He was jealous of us...who wanted to live."
+  },
+  {
+    "Id": 299,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? What do you mean he was jealous?"
+  },
+  {
+    "Id": 300,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm positive that Ryoma wanted to join us.\nThat's why he needed a reason to live."
+  },
+  {
+    "Id": 301,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So that he could have the same feelings we do,\nso that he could have that reason to keep going."
+  },
+  {
+    "Id": 302,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To fight alongside us..."
+  },
+  {
+    "Id": 303,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 304,
+    "Speaker": "Kaito Momota",
+    "Text": "Then...he was a real idiot.\nWho cares if you don't have a reason to live?"
+  },
+  {
+    "Id": 305,
+    "Speaker": "Kaito Momota",
+    "Text": "Can't your reason for living be something\nsimple like good food or your friends?"
+  },
+  {
+    "Id": 306,
+    "Speaker": "Kaito Momota",
+    "Text": "Damn it! That idiot!"
+  },
+  {
+    "Id": 307,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 308,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's body is nothing more than a skeleton\nnow. Not even a shadow of what he was..."
+  },
+  {
+    "Id": 309,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's no mistaking it..."
+  },
+  {
+    "Id": 310,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is...Ryoma."
+  },
+  {
+    "Id": 311,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He became a skeleton right before our eyes..."
+  },
+  {
+    "Id": 312,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...Ryoma didn't want to die.\nI'm positive that he wanted to join us."
+  },
+  {
+    "Id": 313,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He said as much...\nHe was jealous of us, who wanted to live."
+  },
+  {
+    "Id": 314,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is there anything suspicious\nabout this curtain...?"
+  },
+  {
+    "Id": 315,
+    "Speaker": "Kaito Momota",
+    "Text": "It's been bothering me... What was that\ncurtain for?"
+  },
+  {
+    "Id": 316,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was in order to hide the water tank."
+  },
+  {
+    "Id": 317,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When Himiko was performing her escape,\nthis was closed to prevent us from seeing."
+  },
+  {
+    "Id": 318,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, so that's what it is!\nThen is it some kind of clue?"
+  },
+  {
+    "Id": 319,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm... I don't believe so...\nI don't see anything suspicious about it."
+  },
+  {
+    "Id": 320,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This curtain was closed to prevent us from\nseeing Himiko's escape trick."
+  },
+  {
+    "Id": 321,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't see anything suspicious about it."
+  },
+  {
+    "Id": 322,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the large water tank from the escape\ntrick. The glass is broken, it's in bad shape."
+  },
+  {
+    "Id": 323,
+    "Speaker": "Kaito Momota",
+    "Text": "Did you guys really need to break the glass?\nEverything's soaked now."
+  },
+  {
+    "Id": 324,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, if we had left Ryoma's body there,\nwe wouldn't have been able to investigate..."
+  },
+  {
+    "Id": 325,
+    "Speaker": "Kaito Momota",
+    "Text": "I guess it woulda taken way too long to \njust empty the whole tank with a bucket."
+  },
+  {
+    "Id": 326,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was a lot of clean up...\nbut at least we can investigate the tank now."
+  },
+  {
+    "Id": 327,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There might be a clue around here.\nI should take a closer look."
+  },
+  {
+    "Id": 328,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, you're right."
+  },
+  {
+    "Id": 329,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Because we broke the glass, there\nisn't much of anything left in the tank."
+  },
+  {
+    "Id": 330,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I should investigate the area\nthoroughly. There's bound to be something."
+  },
+  {
+    "Id": 331,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't find anything of interest\ninside the tank."
+  },
+  {
+    "Id": 332,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's belongings are all gathered together.\nHis clothes, his Monopad, the key to his room..."
+  },
+  {
+    "Id": 333,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's it! If we use this key,\nwe can investigate Ryoma's room!"
+  },
+  {
+    "Id": 334,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm? What's in his room to investigate?"
+  },
+  {
+    "Id": 335,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>motive video<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 336,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We should find out whose video\nRyoma had."
+  },
+  {
+    "Id": 337,
+    "Speaker": "Kaito Momota",
+    "Text": "Then...you think Ryoma was killed \nbecause of that video?"
+  },
+  {
+    "Id": 338,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't say for certain...but we should\ncheck, just in case."
+  },
+  {
+    "Id": 339,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Although...\nhe might have had *my* video."
+  },
+  {
+    "Id": 340,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If that were the case,\nI might be a suspect..."
+  },
+  {
+    "Id": 341,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well, no point thinking about that now."
+  },
+  {
+    "Id": 342,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's belongings are all gathered together.\nHis clothes, his Monopad, the key to his room..."
+  },
+  {
+    "Id": 343,
+    "Speaker": "[EMPTY]",
+    "Text": "That's it! If we use this key,\nwe can investigate Ryoma's room!"
+  },
+  {
+    "Id": 344,
+    "Speaker": "[EMPTY]",
+    "Text": "The <CLT=cltSTRONG>motive video<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 345,
+    "Speaker": "[EMPTY]",
+    "Text": "We should find out whose video\nRyoma had."
+  },
+  {
+    "Id": 346,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Although...\nhe might have had *my* video."
+  },
+  {
+    "Id": 347,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If that were the case,\nI might be a suspect..."
+  },
+  {
+    "Id": 348,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well, no point thinking about that now."
+  },
+  {
+    "Id": 349,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Handcuffs...?\nWhy are there handcuffs here?"
+  },
+  {
+    "Id": 350,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Still locked...\nAnd there are small scratches on them."
+  },
+  {
+    "Id": 351,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The cuffs appear to be stainless steel,\nso not too hard to scratch."
+  },
+  {
+    "Id": 352,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They must have been scraping\nagainst something hard or sharp."
+  },
+  {
+    "Id": 353,
+    "Speaker": "Kaito Momota",
+    "Text": "What are those handcuffs?\nWere they in the tank?"
+  },
+  {
+    "Id": 354,
+    "Speaker": "Kaito Momota",
+    "Text": "But I've never seen handcuffs in the \nwarehouse. Where'd they come from?"
+  },
+  {
+    "Id": 355,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's true, there weren't any in the\nwarehouse. So where did they come from?"
+  },
+  {
+    "Id": 356,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If they weren't in the warehouse, another\nplace that might have handcuffs is..."
+  },
+  {
+    "Id": 357,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Could it be...he's a prisoner?"
+  },
+  {
+    "Id": 358,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's lab wasn't just for the <CLT=cltSTRONG>Ultimate Tennis\nPro<CLT=cltMIND>, but also for the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>..."
+  },
+  {
+    "Id": 359,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So perhaps some element of that\nwas in his lab as well."
+  },
+  {
+    "Id": 360,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Scratched Handcuffs<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 361,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Handcuffs...?\nWhy are there handcuffs here?"
+  },
+  {
+    "Id": 362,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Still locked...\nAnd there are small scratches on them."
+  },
+  {
+    "Id": 363,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The cuffs appear to be stainless steel,\nso not too hard to scratch."
+  },
+  {
+    "Id": 364,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They must have been scraping\nagainst something hard or sharp."
+  },
+  {
+    "Id": 365,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Where did they come from? There weren't any\nin the warehouse... Ah, wait..."
+  },
+  {
+    "Id": 366,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma's lab wasn't just for the <CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltMIND>,\nbut also for the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>..."
+  },
+  {
+    "Id": 367,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So perhaps some element of that\nwas in his lab as well."
+  },
+  {
+    "Id": 368,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hm? There's a square pane of glass\nat the bottom of the water tank..."
+  },
+  {
+    "Id": 369,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't look like a broken piece. The other\nfragments are far more random than this."
+  },
+  {
+    "Id": 370,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's nearly impossible for the broken water tank\nto produce such a perfect square of glass."
+  },
+  {
+    "Id": 371,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then what exactly is\nthis pane?"
+  },
+  {
+    "Id": 372,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Square Glass Pane<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 373,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a square pane of glass\nat the bottom of the water tank."
+  },
+  {
+    "Id": 374,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't look like a broken piece.\nThe other fragments are far more random than this."
+  },
+  {
+    "Id": 375,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's nearly impossible for the broken water tank\nto produce such a perfect square of glass."
+  },
+  {
+    "Id": 376,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then what exactly is\nthis pane?"
+  },
+  {
+    "Id": 377,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The fragments of the broken glass water tank\nhave been piled up."
+  },
+  {
+    "Id": 378,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many tiny pieces..."
+  },
+  {
+    "Id": 379,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and Tenko certainly didn't hold back\nwhen they threw Keebo at the glass."
+  },
+  {
+    "Id": 380,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a bucket...full of piranhas."
+  },
+  {
+    "Id": 381,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta said that he picked up all the\npiranhas and put them here."
+  },
+  {
+    "Id": 382,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't believe Gonta would do that with\nhis bare hands... Ah, wait, yes I can."
+  },
+  {
+    "Id": 383,
+    "Speaker": "Kaito Momota",
+    "Text": "When I think that Ryoma is inside their \nstomachs, I don't even feel like eating them..."
+  },
+  {
+    "Id": 384,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Why would you even consider\neating them in the first place?"
+  },
+  {
+    "Id": 385,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! Only the strong can survive in this\nworld that Atua has created."
+  },
+  {
+    "Id": 386,
+    "Speaker": "Angie Yonaga",
+    "Text": "The least we can do is pray for Ryoma's soul,\nso that he may enter Atua's kingdom."
+  },
+  {
+    "Id": 387,
+    "Speaker": "Kaito Momota",
+    "Text": "Can he really go there looking like this?"
+  },
+  {
+    "Id": 388,
+    "Speaker": "Angie Yonaga",
+    "Text": "Those piranhas sure were a miraculous mystery.\nMaybe Atua was behind those videos, too..."
+  },
+  {
+    "Id": 389,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What are you talking about?"
+  },
+  {
+    "Id": 390,
+    "Speaker": "Angie Yonaga",
+    "Text": "I noticed it right as the show started..."
+  },
+  {
+    "Id": 391,
+    "Speaker": "Angie Yonaga",
+    "Text": "I feel like there are more piranhas today\nthan yesterday when we were preparing."
+  },
+  {
+    "Id": 392,
+    "Speaker": "Shuichi Saihara",
+    "Text": "More piranhas?"
+  },
+  {
+    "Id": 393,
+    "Speaker": "Kaito Momota",
+    "Text": "What, did they multiply overnight? There's no\nway they could reproduce that fast."
+  },
+  {
+    "Id": 394,
+    "Speaker": "Angie Yonaga",
+    "Text": "But, but compared to yesterday...the piranhas\nlooked super crammed into that tank."
+  },
+  {
+    "Id": 395,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, so they looked more\ncrammed together..."
+  },
+  {
+    "Id": 396,
+    "Speaker": "Angie Yonaga",
+    "Text": "The water was too murky, so I couldn't tell\nhow many more piranhas there were..."
+  },
+  {
+    "Id": 397,
+    "Speaker": "Angie Yonaga",
+    "Text": "But anyway, it was super super super super\nsuper crammed."
+  },
+  {
+    "Id": 398,
+    "Speaker": "Angie Yonaga",
+    "Text": "Super super super super super crammed."
+  },
+  {
+    "Id": 399,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez, we get it."
+  },
+  {
+    "Id": 400,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>More piranhas than yesterday...\nthere might be something to that."
+  },
+  {
+    "Id": 401,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Crammed Piranhas<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 402,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a bucket...full of piranhas."
+  },
+  {
+    "Id": 403,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta said that he picked up all the\npiranhas and put them here."
+  },
+  {
+    "Id": 404,
+    "Speaker": "Angie Yonaga",
+    "Text": "I noticed it right as the show started..."
+  },
+  {
+    "Id": 405,
+    "Speaker": "Angie Yonaga",
+    "Text": "I feel like there are more piranhas today\nthan yesterday when we were preparing."
+  },
+  {
+    "Id": 406,
+    "Speaker": "Angie Yonaga",
+    "Text": "But, but compared to yesterday...the piranhas\nlooked super crammed into that tank."
+  },
+  {
+    "Id": 407,
+    "Speaker": "Angie Yonaga",
+    "Text": "The water was too murky, so I couldn't tell\nhow many more piranhas there were..."
+  },
+  {
+    "Id": 408,
+    "Speaker": "Angie Yonaga",
+    "Text": "But anyway, it was super super super super\nsuper crammed."
+  },
+  {
+    "Id": 409,
+    "Speaker": "Angie Yonaga",
+    "Text": "Super super super super super crammed."
+  },
+  {
+    "Id": 410,
+    "Speaker": "Kaito Momota",
+    "Text": "Like I said, we get it."
+  },
+  {
+    "Id": 411,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>More piranhas than yesterday...\nthere might be something to that."
+  },
+  {
+    "Id": 412,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a pretty long rope...\nWhat was this used for?"
+  },
+  {
+    "Id": 413,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Hmm, I estimate it is roughly 65 feet in length."
+  },
+  {
+    "Id": 414,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You can tell just by looking at it?"
+  },
+  {
+    "Id": 415,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I am well versed in ropes. I once visited a \nvillage where their...use...was commonplace."
+  },
+  {
+    "Id": 416,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... When it was time for me to leave, \nthe women of the village all begged me to stay..."
+  },
+  {
+    "Id": 417,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I find that deeply disturbing,\nbut I have to focus on this investigation."
+  },
+  {
+    "Id": 418,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway, what is this rope?\nCould this be related to the case?"
+  },
+  {
+    "Id": 419,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It is a very long rope..."
+  },
+  {
+    "Id": 420,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo said that it was about\n65 feet long."
+  },
+  {
+    "Id": 421,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway, what is this rope?\nCould this be related to the case?"
+  },
+  {
+    "Id": 422,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What...?\nThere's a puddle behind the staircase..."
+  },
+  {
+    "Id": 423,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This isn't a puddle from when we broke the\ntank... The floor around it is completely dry."
+  },
+  {
+    "Id": 424,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps...someone who was wet\nwas here, doing something..."
+  },
+  {
+    "Id": 425,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Changing wet clothes?"
+  },
+  {
+    "Id": 426,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 427,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But how would you get from the water tank\nto this space behind the staircase?"
+  },
+  {
+    "Id": 428,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 429,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>This may be a vital clue for understanding\nthe underwater escape trick..."
+  },
+  {
+    "Id": 430,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Wet Staircase<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 431,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a puddle behind the staircase."
+  },
+  {
+    "Id": 432,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This isn't a puddle from when we broke the\ntank... The floor around it is completely dry."
+  },
+  {
+    "Id": 433,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps...someone who was wet\nwas here, doing something..."
+  },
+  {
+    "Id": 434,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This staircase goes up to the\ntop of the stage."
+  },
+  {
+    "Id": 435,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At first glance...there's nothing\nparticularly suspicious about it."
+  },
+  {
+    "Id": 436,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There might be some trick to it,\nbut only a magician would know."
+  },
+  {
+    "Id": 437,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This staircase goes up to the\ntop of the stage."
+  },
+  {
+    "Id": 438,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Inspecting it closely, I can see that\nsome places on the side are wet..."
+  },
+  {
+    "Id": 439,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That might have something to\ndo with the puddle next to it."
+  },
+  {
+    "Id": 440,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a curtain covering it, but I believe\nthere's a window on the other side."
+  },
+  {
+    "Id": 441,
+    "Speaker": "Kaito Momota",
+    "Text": "What's the matter? You wanna check that\nwindow out?"
+  },
+  {
+    "Id": 442,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yeah, but—"
+  },
+  {
+    "Id": 443,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, it's too high up to reach, huh?"
+  },
+  {
+    "Id": 444,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, it is pretty high...\nEven higher than the piranha tank."
+  },
+  {
+    "Id": 445,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Higher than the piranha tank..."
+  },
+  {
+    "Id": 446,
+    "Speaker": "Kaito Momota",
+    "Text": "That's right! There was a ladder next \nto the stage! I'll go get it!"
+  },
+  {
+    "Id": 447,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito quickly headed off to the stage."
+  },
+  {
+    "Id": 448,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He returned carrying the ladder that was\nset up beside the stage over his shoulder."
+  },
+  {
+    "Id": 449,
+    "Speaker": "Kaito Momota",
+    "Text": "But, y'know...shouldn't the sidekick be \nthe one bringing the ladder?"
+  },
+  {
+    "Id": 450,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, y-yeah, I suppose so... Thank you."
+  },
+  {
+    "Id": 451,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After setting up the ladder on top of\nthe stage, I climbed up the rungs..."
+  },
+  {
+    "Id": 452,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You can just barely reach the window\nwith this. And if you open the curtain..."
+  },
+  {
+    "Id": 453,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, the window is open!"
+  },
+  {
+    "Id": 454,
+    "Speaker": "Kaito Momota",
+    "Text": "If the window's open, does that \nmean the culprit used it?"
+  },
+  {
+    "Id": 455,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The culprit may have gone in and out\nthrough this window..."
+  },
+  {
+    "Id": 456,
+    "Speaker": "Kaito Momota",
+    "Text": "So what's on the other side \nof the window?"
+  },
+  {
+    "Id": 457,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't see much...but I think it's the pool."
+  },
+  {
+    "Id": 458,
+    "Speaker": "Kaito Momota",
+    "Text": "A pool, huh? I heard we had \none here somewhere."
+  },
+  {
+    "Id": 459,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Let's check it out later! The \nculprit probably went through there!"
+  },
+  {
+    "Id": 460,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait... What is this...?"
+  },
+  {
+    "Id": 461,
+    "Speaker": "Kaito Momota",
+    "Text": "Hm? What's up?"
+  },
+  {
+    "Id": 462,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Nothing, it just looks like\nmarks on the window frame..."
+  },
+  {
+    "Id": 463,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The window frame has distinct abrasions,\nperhaps scratched by something..."
+  },
+  {
+    "Id": 464,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This might be related to the case...\nI should remember it."
+  },
+  {
+    "Id": 465,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Marked Window Frame<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 466,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I climbed down from the ladder\nto the stage."
+  },
+  {
+    "Id": 467,
+    "Speaker": "Kaito Momota",
+    "Text": "You done investigating the window?\nThen I'll go put the ladder back."
+  },
+  {
+    "Id": 468,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, that would be great.\nThank you, Kaito."
+  },
+  {
+    "Id": 469,
+    "Speaker": "Kaito Momota",
+    "Text": "Shouldn't the sidekick be doing this!?"
+  },
+  {
+    "Id": 470,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He complained...\nbut he still put the ladder back for me."
+  },
+  {
+    "Id": 471,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I know we just saw it, but...\nthe window *was* open, right?"
+  },
+  {
+    "Id": 472,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, and the pool's on the other side, \nisn't it?"
+  },
+  {
+    "Id": 473,
+    "Speaker": "Kaito Momota",
+    "Text": "Let's go check it out later! The culprit musta\ngone in and out of the gym from there."
+  },
+  {
+    "Id": 474,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And in addition to that..."
+  },
+  {
+    "Id": 475,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The window frame has distinct abrasions,\nperhaps scratched by something..."
+  },
+  {
+    "Id": 476,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That might be related to the case...\nI should remember it."
+  },
+  {
+    "Id": 477,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I stood on stage and looked up,\nthe piranha tank was directly overhead."
+  },
+  {
+    "Id": 478,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was set up so that the bottom would open\nwhen the timer had reached zero."
+  },
+  {
+    "Id": 479,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bottom is open now,\nand the tank is empty."
+  },
+  {
+    "Id": 480,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't look as though it has a lid...\nI can see the ceiling straight through."
+  },
+  {
+    "Id": 481,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And only the front side is glass.\nThe other sides are made of wood."
+  },
+  {
+    "Id": 482,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So the piranha tank had no lid,\nand only the front was made of glass."
+  },
+  {
+    "Id": 483,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh yeah. That tank was from Himiko's\nresearch lab."
+  },
+  {
+    "Id": 484,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Kaito, you helped carry supplies\nfor the show, right?"
+  },
+  {
+    "Id": 485,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah. Me, Keebo, Himiko, and Angie.\nIt was a lot of work."
+  },
+  {
+    "Id": 486,
+    "Speaker": "Kaito Momota",
+    "Text": "But...I just helped carry it.\nI wonder how they hung it from there."
+  },
+  {
+    "Id": 487,
+    "Speaker": "Kaito Momota",
+    "Text": "It was a heavy tank full of water and piranhas.\nIt couldn't have been easy to lift."
+  },
+  {
+    "Id": 488,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems this is where the lighting batten\nfor the gym is attached."
+  },
+  {
+    "Id": 489,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Kirumi."
+  },
+  {
+    "Id": 490,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The control panel on the side of the stage\nallows you to raise and lower the batten."
+  },
+  {
+    "Id": 491,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems they lowered the batten, attached\nthe piranha tank to it, then raised it again."
+  },
+  {
+    "Id": 492,
+    "Speaker": "Kaito Momota",
+    "Text": "Hmm, I never knew lighting battens were \nsturdy enough to lift a tank like that."
+  },
+  {
+    "Id": 493,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Since it was built to lift heavy objects, it\nis probably quite sturdy."
+  },
+  {
+    "Id": 494,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Piranha Tank<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 495,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I stood on stage and looked up,\nthe piranha tank was directly overhead."
+  },
+  {
+    "Id": 496,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was set up so that the bottom would open\nwhen the timer had reached zero."
+  },
+  {
+    "Id": 497,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bottom is open now,\nand the tank is empty."
+  },
+  {
+    "Id": 498,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't look as though it has a lid...\nI can see the ceiling straight through."
+  },
+  {
+    "Id": 499,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And only the front side is glass.\nThe other sides are made of wood."
+  },
+  {
+    "Id": 500,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So the piranha tank had no lid,\nand only the front was made of glass."
+  },
+  {
+    "Id": 501,
+    "Speaker": "Kaito Momota",
+    "Text": "That tank was from Himiko's research lab."
+  },
+  {
+    "Id": 502,
+    "Speaker": "Kaito Momota",
+    "Text": "Me, Keebo, Himiko, and Angie brought in\nall the equipment for the show."
+  },
+  {
+    "Id": 503,
+    "Speaker": "Kaito Momota",
+    "Text": "Then I guess they used the gym's lighting \nbatten to lift the piranha tank up there."
+  },
+  {
+    "Id": 504,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes, the control panel on the side of the stage\nallows you to raise and lower the batten."
+  },
+  {
+    "Id": 505,
+    "Speaker": "Kirumi Tojo",
+    "Text": "They must have lowered the batten, attached\nthe piranha tank to it, then raised it again."
+  },
+  {
+    "Id": 506,
+    "Speaker": "Kaito Momota",
+    "Text": "Hmm, I never knew lighting battens were \nsturdy enough to lift a tank like that."
+  },
+  {
+    "Id": 507,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Since it was built to lift heavy objects, it\nis probably quite sturdy."
+  },
+  {
+    "Id": 508,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing strange about it from behind.\nOther than the large size, it's a normal tank."
+  },
+  {
+    "Id": 509,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "All sides of the tank seem to be made of a \nspecial type of glass. I see no hidden doors..."
+  },
+  {
+    "Id": 510,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Very mysterious. How, I wonder, \ndid Himiko escape from the tank?"
+  },
+  {
+    "Id": 511,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, if we figured it out easily, it wouldn't \nbe a magic trick."
+  },
+  {
+    "Id": 512,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I believe that if we figure out the route Himiko\ntook, we will discover how Ryoma got in there."
+  },
+  {
+    "Id": 513,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is true... There is a high probability\nthat they used the same route."
+  },
+  {
+    "Id": 514,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>To reveal how Ryoma got\n*into* the tank..."
+  },
+  {
+    "Id": 515,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to reveal how Himiko\nmanaged to get *out* of it."
+  },
+  {
+    "Id": 516,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing strange about it from behind.\nOther than the large size, it's a normal tank."
+  },
+  {
+    "Id": 517,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "All sides of the tank seem to be made of a \nspecial type of glass. I see no hidden doors..."
+  },
+  {
+    "Id": 518,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Very mysterious. How, I wonder, \ndid Himiko escape from the tank?"
+  },
+  {
+    "Id": 519,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I believe that if we figure out the route Himiko\ntook, we will discover how Ryoma got in there."
+  },
+  {
+    "Id": 520,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is true... I need to reveal how\nRyoma got into the tank..."
+  },
+  {
+    "Id": 521,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It appears I have to figure out\nthe trick of Himiko's underwater escape..."
+  },
+  {
+    "Id": 522,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I believe...we've investigated\neverything we need to for now."
+  },
+  {
+    "Id": 523,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, our investigation's over now...\nSo who's the culprit?"
+  },
+  {
+    "Id": 524,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...can't say for certain yet.\nThere are other places I need to investigate."
+  },
+  {
+    "Id": 525,
+    "Speaker": "Kaito Momota",
+    "Text": "What!? You still don't know? I never thought\ndetective work would be such...work."
+  },
+  {
+    "Id": 526,
+    "Speaker": "Kaito Momota",
+    "Text": "So where else do we gotta investigate?"
+  },
+  {
+    "Id": 527,
+    "Speaker": "Shuichi Saihara",
+    "Text": "First, the pool next to the gym."
+  },
+  {
+    "Id": 528,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They're connected by the window above\nthe stage, so that needs to be looked at."
+  },
+  {
+    "Id": 529,
+    "Speaker": "Shuichi Saihara",
+    "Text": "After that, I want to go to Ryoma's room\nand find out which <CLT=cltSTRONG>motive video<CLT=cltNORMAL> he had."
+  },
+  {
+    "Id": 530,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then, I want to investigate the\n<CLT=cltSTRONG>Ultimate Tennis Pro's lab<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 531,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I've deduced that the handcuffs we found in the\nwater tank probably came from there."
+  },
+  {
+    "Id": 532,
+    "Speaker": "Kaito Momota",
+    "Text": "Is that everything?"
+  },
+  {
+    "Id": 533,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Last of all, to the <CLT=cltSTRONG>Ultimate Magician's lab<CLT=cltNORMAL>.\nI want to know more about Himiko's trick..."
+  },
+  {
+    "Id": 534,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If we go there, I'm sure there'll\nbe some kind of clue."
+  },
+  {
+    "Id": 535,
+    "Speaker": "Kaito Momota",
+    "Text": "So we've still got a lot to do then, huh?"
+  },
+  {
+    "Id": 536,
+    "Speaker": "Kaito Momota",
+    "Text": "Good luck, Shuichi! After all, it's gonna be\nyou doing all the heavy lifting here!"
+  },
+  {
+    "Id": 537,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...right."
+  },
+  {
+    "Id": 538,
+    "Speaker": "Kaito Momota",
+    "Text": "What do you mean \"right\"!?\nAre you saying I'm useless!?"
+  },
+  {
+    "Id": 539,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Is there a right way to respond to that?"
+  },
+  {
+    "Id": 540,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I've investigated just about everything to\ndo with the stage..."
+  },
+  {
+    "Id": 541,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I still don't know how\nthe trick was performed."
+  },
+  {
+    "Id": 542,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, how long are you gonna investigate here?\nWe still gotta find the culprit, y'know?"
+  },
+  {
+    "Id": 543,
+    "Speaker": "Kaito Momota",
+    "Text": "Come on, let's go."
+  },
+  {
+    "Id": 544,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait! Kaito!"
+  }
+]

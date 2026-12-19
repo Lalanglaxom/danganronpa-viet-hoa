@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What do you want...?\nThe student council's very busy, y'know?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Are you trying to stop us? We're doing this \nfor the peace of the academy."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Himiko?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Spending time with Himiko Yumeno Event 4"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Himiko..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko and I grew a little closer today."
+  }
+]

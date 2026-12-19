@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Angie Yonaga",
+    "Text": "What could that memory mean? I mean, it's\nimpossible that a funeral was held for me."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Angie Yonaga",
+    "Text": "Cuz I have Atua. So I'm in no danger of\ndying, y'know?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Angie Yonaga",
+    "Text": "<CLT=cltMIND>Should I hang out with Angie for a while?\nShe might be in a mood..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Angie for a while?\nShe might be in a mood..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Angie Yonaga",
+    "Text": "Okay! Then what should we do?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie spent some time showing me\nher art supplies in her lab."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie and I grew a little closer today."
+  }
+]

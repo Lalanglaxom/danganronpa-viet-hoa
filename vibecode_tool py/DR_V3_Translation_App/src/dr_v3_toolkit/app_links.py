@@ -9,7 +9,7 @@ from urllib.parse import parse_qs, urlencode, urlparse
 
 APP_LINK_SCHEME = "drpo"
 APP_LINK_HOST = "open"
-APP_LINK_SERVER_NAME = "DR_PO_Toolkit_EntryLinks_v1"
+APP_LINK_SERVER_NAME = "DR_JSON_Toolkit_EntryLinks_v1"
 
 
 @dataclass(frozen=True, slots=True)
@@ -80,7 +80,7 @@ def register_url_protocol() -> bool:
         command = protocol_command()
         icon = str(Path(sys.executable).resolve(strict=False))
         with winreg.CreateKey(winreg.HKEY_CURRENT_USER, root) as key:
-            winreg.SetValueEx(key, "", 0, winreg.REG_SZ, "URL:DR PO Toolkit entry")
+            winreg.SetValueEx(key, "", 0, winreg.REG_SZ, "URL:DR JSON Toolkit entry")
             winreg.SetValueEx(key, "URL Protocol", 0, winreg.REG_SZ, "")
         with winreg.CreateKey(winreg.HKEY_CURRENT_USER, root + r"\DefaultIcon") as key:
             winreg.SetValueEx(key, "", 0, winreg.REG_SZ, f'"{icon}",0')

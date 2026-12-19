@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "You know, Shuichi..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The best detectives in the world were\nalive during the Victorian era..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Have you read many novels about\nthe detectives of that era?"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kirumi for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If you do not mind, would you tell me which\ndetective from that era you admire most?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I spent some time\ndiscussing detective novels."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I grew a little closer today."
+  }
+]

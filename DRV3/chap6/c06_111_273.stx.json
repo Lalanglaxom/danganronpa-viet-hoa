@@ -1,0 +1,913 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The next time we come out of the \ntrial grounds, it'll all be over, right!?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-We can win, right...?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "O-Of course..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "It'll be okay... This class trial should be\nmuch easier than the others."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Why?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "Up until now, we had to find the culprits among\nthe people in our group during the class trials."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's why we couldn't work together even if we\nwanted to. But...this time, it's different."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah, since there isn't a culprit among us,\nwe can work together without any doubts."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We're all going to be working together\nthis time... I already feel more at ease!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But...I wish it had happened sooner.\nAt the beginning, there were 16 of us..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But now there's only 4 of us standing here,\nplus Keebo who's coming later."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "...We're about to head to the last battle.\nWhy are you so depressed?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, sorry... You're right."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "...Thank you for waiting."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That was fast, Keebo."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>His weapons have been removed. I suppose\nwe don't have to worry about him attacking..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What? Are you disappointed?\nDid you prefer your sci-fi gear after all?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "K1-B0",
+    "Text": "No, it's not that..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "K1-B0",
+    "Text": "I'm just...very sorry!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo bowed at the waist to us."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "I acted recklessly and put you all in\nserious danger..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "I'm sorry! I'm very, very sorry!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What's wrong? You're totally different\nfrom before when you were in battle mode..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "...Shuichi, you told me earlier not to give up\n<CLT=cltSTRONG>hope<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Th-That's right..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "I finally realized that you were right..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "My inner voice told me..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Your inner voice? I thought you said\nyou couldn't hear it anymore..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "K1-B0",
+    "Text": "Well, I had the Monokubs repair me in addition\nto removing my battle gear..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "And now, for some reason, I can hear my\ninner voice again."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So he can hear it again\nafter the repairs..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it looks like...\nHis hair...looks like...an antenna..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Does that mean it wasn't\njust decoration?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And now that I think about it, what is his\n\"inner voice\" exactly? What does he hear?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "K1-B0",
+    "Text": "I was wrong to try to destroy everything\njust to avoid losing to <CLT=cltSTRONG>despair<CLT=typeNORMAL>..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "Even if I had followed though, there would've\nbeen no <CLT=cltSTRONG>hope<CLT=typeNORMAL> or <CLT=cltSTRONG>future<CLT=typeNORMAL> left afterward."
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "In which case, my actions would have merely\nresulted in a different <CLT=cltSTRONG>despair<CLT=typeNORMAL> altogether."
+  },
+  {
+    "Id": 40,
+    "Speaker": "K1-B0",
+    "Text": "...I do not expect you to forgive me.\nWhat I did was foolish."
+  },
+  {
+    "Id": 41,
+    "Speaker": "K1-B0",
+    "Text": "But...will you allow me to fight alongside\nyou!? I want to help you find the truth!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "Please!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course, Keebo.\nThat's what I've wanted from the start."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "If it wasn't for you, we wouldn't have been\nable to do this."
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "So...you'll allow me?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "Oh... You seem angry, Tsumugi.\nWould you prefer I not help...?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm not mad...I'm just holding myself back."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When someone says \"please\" that strongly,\nI always want to respond with, \"But I refuse.\""
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But I can read the mood here...\nSo I'm holding back."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well of course."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, I'm okay now! Of course you can\nfight with us, Keebo!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's a big wall between living things and\nobjects, but you're our friend, Keebo."
+  },
+  {
+    "Id": 54,
+    "Speaker": "K1-B0",
+    "Text": "Th-Thank you..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "K1-B0",
+    "Text": "Um... By the way, Maki, I've been meaning\nto ask you, but..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "K1-B0",
+    "Text": "What is that...vacuum cleaner you're\ncarrying?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "...It's the Bugvac. I think Kokichi designed\nit and had Miu make it."
+  },
+  {
+    "Id": 58,
+    "Speaker": "K1-B0",
+    "Text": "Ah yes, Gonta had mentioned something\nabout <CLT=cltSTRONG>tiny bugs<CLT=typeNORMAL> before..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I thought it could be\na clue to something."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But we can't seem to catch any bugs\nwith it. It doesn't seem like there are any."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Maki Harukawa",
+    "Text": "So it really was just Gonta's imagination,\nafter all."
+  },
+  {
+    "Id": 62,
+    "Speaker": "K1-B0",
+    "Text": "Wait, it might be too soon to determine that."
+  },
+  {
+    "Id": 63,
+    "Speaker": "K1-B0",
+    "Text": "Can we...wait until I've examined it with\nmy eyes, at least?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Your eyes?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean, Keebo?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What good can your eyes do? It's not like\nyou've got good eyesight, right?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "K1-B0",
+    "Text": "That was true...until I installed my zoom\nfunction."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Your zoom function?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "K1-B0",
+    "Text": "It was in my lab, next to the jet pack and\nrocket launcher..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "K1-B0",
+    "Text": "Thanks to that zoom function, my vision\nhas increased a hundredfold."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A hundredfold!?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's a power-up that goes way past\nyour default settings!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "K1-B0",
+    "Text": "This is the true talent of the Ultimate\nRobot..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "K1-B0",
+    "Text": "Because I'm a robot, I can evolve in ways\nthat are simply not possible for a human."
+  },
+  {
+    "Id": 75,
+    "Speaker": "K1-B0",
+    "Text": "I've...finally accepted that."
+  },
+  {
+    "Id": 76,
+    "Speaker": "K1-B0",
+    "Text": "There are notable differences between us,\nbut they're nothing for me to be ashamed of."
+  },
+  {
+    "Id": 77,
+    "Speaker": "K1-B0",
+    "Text": "Because...with my <CLT=cltSTRONG>talent<CLT=typeNORMAL>, it's possible that\nI can save you all."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo took the Bugvac from\nMaki, and..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "K1-B0",
+    "Text": "It's worth a shot. At maximum zoom, my vision\nis on par with that of a microscope."
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "...Maki, I'll borrow this Bugvac for a moment."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He stared at it intensely."
+  },
+  {
+    "Id": 82,
+    "Speaker": "K1-B0",
+    "Text": "...I see it!\nI'll print out this memory!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Just as before, Keebo printed a\npicture from right out of his mouth."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He took it from his lips\nand handed it to me."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is this...Monokuma!?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Maki Harukawa",
+    "Text": "Are these the <CLT=cltSTRONG>small bugs<CLT=typeNORMAL> Gonta was talking\nabout?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "K1-B0",
+    "Text": "A human's eyes would not be able to see\nthings that exist at a nanoscopic level."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Himiko Yumeno",
+    "Text": "For Gonta to have noticed them...\nhis vision really was superhuman."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey, what are these things holding?\nAre they holding cameras?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "K1-B0",
+    "Text": "...Why don't we ask them?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We can *talk* to this?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "K1-B0",
+    "Text": "Yes, I have already installed an augmented\nhearing function."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-I guess anything is possible..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "K1-B0",
+    "Text": "Start talking. Now.\nOr I'll squish you one by one."
+  },
+  {
+    "Id": 95,
+    "Speaker": "K1-B0",
+    "Text": "Whatever function you serve, you'll be\nunable to carry it out..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "K1-B0",
+    "Text": "Do you accept these terms?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo asked in a way that made it\nclear it was not up for negotiation."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "K1-B0",
+    "Text": "They call themselves...<CLT=cltSTRONG>Nanokumas<CLT=typeNORMAL>.\nApparently they're members of the Monokubs."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? This little thing...?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then there were actually six Monokubs?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "K1-B0",
+    "Text": "Not quite. These don't exist as individuals,\nbut rather as a hivemind."
+  },
+  {
+    "Id": 103,
+    "Speaker": "K1-B0",
+    "Text": "They travel through the air in a swarm,\ncovering every square inch of this campus."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So it's not just one...it's a\nwhole swarm of Monokubs."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If they're that small, they coulda been \nin my nose or mouth and I'd never know."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't like the thought of that..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "K1-B0",
+    "Text": "And their function..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "K1-B0",
+    "Text": "is to record footage of the events that are\nunfolding here, and transmit it to Monokuma."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "K1-B0",
+    "Text": "Using their tiny cameras, they record\nfootage and transmit it wirelessly..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "K1-B0",
+    "Text": "Motherkuma receives the footage and parses\nit before sending it off to Monokuma."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You mean...like a security camera!?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're so small that they can't be\nseen with the naked eye..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They must be the security cameras!"
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>The Sixth Monokub<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Himiko Yumeno",
+    "Text": "S-So there were security cameras after all."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Maki Harukawa",
+    "Text": "And they'd been recording the footage\nwirelessly..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kokichi was correct to use the Electrobomb."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Maki Harukawa",
+    "Text": "When he used it, the Nanokumas were unable\nto send any footage back to Monokuma."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, in that case, I doubt Monokuma\nknew the real culprit."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...the more I learn, the more I wish that\nKokichi had just worked with us normally."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's impossible. No matter how many times\nhe reincarnates, he's a liar down to his soul."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I never would have imaged that the sixth\nMonokub would be security cameras."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's how Monokuma was able to\nkeep watch of this entire academy."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...He's toying with us."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He's not just confident.\nHe's *sure* he's going to win."
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I know that must be what\nhe's thinking..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Maki Harukawa",
+    "Text": "...At least we know that important detail now.\nI'm glad you told us before the class trial."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah! Thanks Keebo!"
+  },
+  {
+    "Id": 130,
+    "Speaker": "K1-B0",
+    "Text": "You're welcome, but...we should get going now."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Yeah, we don't know what Monokuma will\ndo if we show up late."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Y-You're right... Then let's start heading\nto the trial grounds."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Okay."
+  },
+  {
+    "Id": 134,
+    "Speaker": "K1-B0",
+    "Text": "I'm glad I was able to help."
+  },
+  {
+    "Id": 135,
+    "Speaker": "K1-B0",
+    "Text": "I wouldn't want you to think my sci-fi weaponry\nis the only growth I've displayed thus far."
+  },
+  {
+    "Id": 136,
+    "Speaker": "K1-B0",
+    "Text": "...Well then, let's go.\nMonokuma is expecting us."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Maki, you brought that thing with you, huh?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You act like you're cold and distant,\nbut you're suprisingly warm and serious..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I finally feel like I've figured out \nhow close we are now."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Himiko Yumeno",
+    "Text": "In the end, we couldn't find the mastermind."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "They must be really good at hide and seek.\nBut...they can't escape my magic."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'll hit them with my \"All Your Relationships\nWill End Up Being Love Triangles\" curse!"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That would be...very helpful, Himiko."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Maki Harukawa",
+    "Text": "With Keebo's eyes, huh...?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Maki Harukawa",
+    "Text": "If Gonta couldn't even see it, I doubt Keebo\nwould be able to see it either."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Maki Harukawa",
+    "Text": "Relax. If we end up failing, and it comes time\nfor me to kill you..."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Maki Harukawa",
+    "Text": "I'll make sure to end your life swiftly,\nso you won't have to suffer."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Th-Thank you?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Keebo...seems completely different from earlier."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Maybe it's like...equipping all those weapons\nenhanced his feelings too."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It happens with cosplay too. When you wear a\ncosplay, you start acting like that character."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Gonta discovered it, Kokichi made a design,\nMiu built the device..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It was because of all of them that Keebo\nwas able to find the final clue."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's almost like...everyone's cheering us on."
+  },
+  {
+    "Id": 155,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo's eyes? What does he mean?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Let's go! To the final trial,\nwith my friends!"
+  },
+  {
+    "Id": 157,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 158,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 159,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 160,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 161,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo's eyes? What does he mean?"
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Let's go! To the final trial,\nwith my friends!"
+  },
+  {
+    "Id": 163,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo's eyes? What does he mean?"
+  },
+  {
+    "Id": 164,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*rumble rumble!*"
+  },
+  {
+    "Id": 165,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Alright... Let's go."
+  },
+  {
+    "Id": 166,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's no point in worrying anymore.\nRight now..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>we only need to think about\ngetting out of here alive."
+  },
+  {
+    "Id": 168,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And so, we put the destroyed Ultimate Academy\nbehind us..."
+  },
+  {
+    "Id": 169,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>and headed to the final trial grounds."
+  },
+  {
+    "Id": 170,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Carrying the last of the survivors,\nthe elevator brought us down."
+  },
+  {
+    "Id": 171,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could be waiting for the five of us?"
+  },
+  {
+    "Id": 172,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm sure...this is the end of <CLT=cltSTRONG>despair<CLT=cltMIND>."
+  },
+  {
+    "Id": 173,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And the beginning of <CLT=cltSTRONG>hope<CLT=cltMIND>."
+  },
+  {
+    "Id": 174,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everything ends here."
+  },
+  {
+    "Id": 175,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everything."
+  },
+  {
+    "Id": 176,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The killing game of Hope's Peak Academy...\nThe killing game of Jabberwock Island..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And the killing game of this Ultimate Academy."
+  },
+  {
+    "Id": 178,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How much more until they're satisfied?\nThis is the end of it."
+  },
+  {
+    "Id": 179,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm...tired of this."
+  },
+  {
+    "Id": 180,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We're going to end it."
+  },
+  {
+    "Id": 181,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We're going to end this cruel game."
+  }
+]

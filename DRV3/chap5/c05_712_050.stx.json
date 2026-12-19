@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Being a hero is lonely..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's a classic plot! There are even heroes \nwho are lonely because they're too strong."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tsumugi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm holding out for a hero who can clean \nup this whole mess with one punch!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi talked to me passionately\nabout her favorite hero..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi and I grew a little closer today."
+  }
+]

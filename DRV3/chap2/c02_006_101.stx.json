@@ -1,0 +1,124 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>There are <CLT=cltSTRONG>Hidden Monokumas<CLT=cltSYSTEM> around the Ultimate\nAcademy. Maybe you've already seen one!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You can collect <CLT=cltSTRONG>Hidden Monokumas<CLT=cltSYSTEM> by \n<CLT=cltSTRONG>investigating<CLT=cltSYSTEM> them."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Your collection will be displayed on\nthe shelf in this room, so get busy filling it!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>They're fun to look for when you\nwant to take a little break from everything."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, that's right. Tenko asked\nme to set up a parasol."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I feel like she's gonna throw me\nif I don't get it ready..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Anyway, what is the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>?\nIt's still bothering me..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And...why did Rantaro know?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I suppose I won't get anywhere\nthinking about it by myself. Time for action..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's still some time left today...\nI need to think of a plan!"
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 17,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 18,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 19,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 20,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to rest in bed?\nFree Time will end if you do."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  }
+]

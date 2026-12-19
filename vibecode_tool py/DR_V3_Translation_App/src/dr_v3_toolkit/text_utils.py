@@ -56,7 +56,7 @@ def user_multiline_text(text: str) -> str:
 
     GUI search fields are often single-line widgets, so users type ``\\n`` to
     mean a real line break.  Keeping this conversion in one place makes Search,
-    PO Viewer, and Duplicate/Diff dialogs behave the same way.
+    JSON Viewer, and Duplicate/Diff dialogs behave the same way.
     """
     return (text or "").replace(r"\r", "\r").replace(r"\n", "\n").replace(r"\t", "\t")
 
@@ -291,10 +291,10 @@ def placeholders_by_type(text: str) -> dict[str, list[str]]:
     return {name: pattern.findall(text or "") for name, pattern in PLACEHOLDER_PATTERNS.items()}
 
 
-def order_number(msgctxt: str | None) -> int | None:
-    if not msgctxt:
+def order_number(entry_key: str | None) -> int | None:
+    if not entry_key:
         return None
-    m = re.match(r"^\s*(\d+)\b", msgctxt)
+    m = re.match(r"^\s*(\d+)\b", entry_key)
     return int(m.group(1)) if m else None
 
 

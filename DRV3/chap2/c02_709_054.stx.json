@@ -1,0 +1,43 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Himiko Yumeno Ch.2 Free Activity 5"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Himiko?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Spend time with Himiko Yumeno Event 5"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Himiko..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko and I grew a little closer today."
+  }
+]

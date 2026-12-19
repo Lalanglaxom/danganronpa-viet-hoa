@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Do you think it'll be okay if we don't do\nanything about Maki?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tenko Chabashira",
+    "Text": "She told us to stay away from her, but..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I still think it's dangerous to leave a killer\nlike her unattended!"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tenko for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tenko Chabashira",
+    "Text": "We don't need to antagonize her, but let's\nkeep a close eye on her, just in case!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time stalking Maki\nwith Tenko..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

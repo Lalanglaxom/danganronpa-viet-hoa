@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh Shuichi..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Kokichi say stuff that hard to understand...\nMake Gonta feel sleepy..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Gonta for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "O-Okay. Gonta like spending time with\nShuichi, but..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, yeah, I get it! I'm not wanted here!\nI don't care, so do whatever you want!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "S-Sorry, Kokichi.\nGonta come see you later..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What should we do, Shuichi? Gonta feel\nlike taking break..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I took a well-earned break."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

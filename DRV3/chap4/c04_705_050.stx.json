@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's a shame I couldn't find the door for the\nmotive <CLT=cltSTRONG>card key<CLT=cltNORMAL>... I searched real hard, too..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kokichi for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kokichi Oma",
+    "Text": "No, it's too soon to give up! I'll rely on your\ndetective's intuition to help me instead!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi dragged me around the complex,\ntrying to find places to use the card key."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Damn... Nothing."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today,\ndespite my misgivings..."
+  }
+]

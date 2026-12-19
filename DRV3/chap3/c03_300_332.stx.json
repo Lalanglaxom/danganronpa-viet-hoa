@@ -1,0 +1,902 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Wow! Seriously!? You're correct again!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "A-Amazing! This is the third correct\nverdict in a row!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monotaro",
+    "Text": "If you manage to get 12 correct verdicts in\na row, you'll proceed to the bonus round!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monophanie",
+    "Text": "How's this gonna last that long!?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "...It's finally over."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, not yet.\nI haven't...heard his answer yet."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Kiyo...why?\nWhy did you kill Angie and Tenko?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah! He no need to kill them both, no\nmatter what <CLT=cltSTRONG>motive<CLT=cltNORMAL> he have!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Motive?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Did your motive have something to do with \nthe transfer student who was <CLT=cltSTRONG>resurrected<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Even if it did, though...\nHow did that trigger a murder?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kokichi Oma",
+    "Text": "Don't tell me... Were you actually scared of\nthe <CLT=cltSTRONG>resurrection ritual<CLT=cltNORMAL>, Kaito?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Sh-Shut up!\nI never said I was scared!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... The <CLT=cltSTRONG>resurrection ritual<CLT=cltNORMAL>\nhad nothing to do with it."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Nothing to do with it...?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Because we're friends, I'll tell you...\nI never once believed in the <CLT=cltSTRONG>ritual<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I would never kill someone\nover such a silly thing as that."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "...So it has nothing to do with the motive?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-Then...why?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "For the one that I love..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "There is...someone that I love."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "From the bottom of my heart.\nSomeone so dear...someone I long for."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I love her with all my heart.\nAnd she loves me with all her heart."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes, we vowed an endless love to\neach other...forever bound by fate."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "None can come between us.\nWe are bound by an intense love..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "No matter what anyone says."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Miu Iruma",
+    "Text": "Braggin' about your perfect love life!?\nFuck you! Some of us aren't that lucky...!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaito Momota",
+    "Text": "So to see this lover of yours,\nyou had to escape..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's why you killed Angie and Tenko?\nBut, why did you need to kill both-"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If you asked if I did it to escape this\nplace, my answer would be... \"No.\""
+  },
+  {
+    "Id": 31,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Because I have no need to escape \nthis place. The one I love...is inside."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Inside?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Miu Iruma",
+    "Text": "D-Don't look at me!\nI...I'm not his lover!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kokichi Oma",
+    "Text": "Calm down, no one would want a disgusting\nshit-stuffed bitch like you anyway."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-Wh-What the what!?!?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaito Momota",
+    "Text": "Kiyo! Who is it!?\nWho's this person you love!?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Is it really one of us?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Mmm... When I say \"inside,\" \nI do not mean \"inside this academy.\""
+  },
+  {
+    "Id": 39,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I mean...inside me."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes, the one I love lives inside me.\nMy dearest <CLT=cltSTRONG>Sister<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "S-Sister!?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Miu Iruma",
+    "Text": "D-Don't look at me!\nI...I'm not his sister!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, duh. If you were his sister, he\nwould've killed himself already."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Your sister? But...didn't you say \nshe was your lover?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... It is not that difficult.\nMy sister is my lover."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I loved her so deeply...\nAnd she loved me so deeply..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The fact that we were siblings...\nmeant nothing to us."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "They called it \"<CLT=cltSTRONG>forbidden love<CLT=cltNORMAL>,\" but\nnone could stop the love we shared..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ooh... How I long for my sister's warmth..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The only time I felt at peace...was when \nI was enveloped in my sister's warmth!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That is why...for my beloved sister...\nI had to-"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-You had to escape from here, right?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "No...\nI had to kill for her."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Sister was very sickly..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She was always in and out of the \nhospital ever since she was a child."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Because of that, she didn't have many \nfriends. She always seemed so lonely..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Even if I could be her little brother \nand her lover, I couldn't be her friend."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So I thought I'd find her some friends.\nFriends for my <CLT=cltSTRONG>dear deceased sister<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Deceased...?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "My sister is now a ghost, so her\nfriends should be ghosts, too, right?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "For Sister's sake...I've killed many!\nTo send her 100 friends!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "They were all wonderful people!\nWorthy of being Sister's friends!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Wh-What...?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "K1-B0",
+    "Text": "This is too impossible to understand...!\nToo...impossible!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Sister is very happy."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes, Korekiyo... I am very happy.\nThanks to you, I am not lonely."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "C-Could it be...that the lipstick\nversion of Kiyo is..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I am Korekiyo's older sister. Thank you \nfor looking after my little brother."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What the hell!?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "After I lost my beloved sister, I was \nso distraught, I nearly went mad."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But Sister came to save me."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She visited me during one of my\nseances and stayed inside me..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe...now I can see her whenever\nI want. I'm never lonely..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That's wonderful, Korekiyo.\nYour love made the impossible, possible."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kaito Momota",
+    "Text": "A-Are you...serious!?\nIs this...really a spirit!?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Maki Harukawa",
+    "Text": "He's just delusional..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Hmhmhm... What a sad girl who can't \neven believe in the power of love..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Miu Iruma",
+    "Text": "E-Either way, he's totally outta his mind.\nI mean...he killed for a dead chick."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kokichi Oma",
+    "Text": "You said you killed a lot already, right? \nSo it wasn't just the two you killed here?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... Seems like he was already\ncrazy before he got here..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kokichi Oma",
+    "Text": "You didn't kill to escape from here—\nthat wasn't your purpose from the get-go..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kokichi Oma",
+    "Text": "You just wanted to slaughter a bunch, huh!?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Do not make me out to be some\nbloodthirsty, indiscriminate killer."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I only kill girls who I think are \nworthy of being Sister's friends."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Only girls?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see... So when we were deciding\non who should be the medium..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Before that, let's choose a spiritual\nmedium. It would work best with a girl..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You said it would work best with a girl."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I spent my time evaluating\nall the girls here..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And besides Maki and Miu,\nthey were all worthy!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "All worthy of being Sister's friends!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Himiko Yumeno",
+    "Text": "All...worthy?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Miu Iruma",
+    "Text": "Hey, how come I'm not included!?\nI mean, not like I care!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then...the second vicitim...\ncould've been me?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Tenko...died in place of me?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then I'll do it."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I can't think of anyone but me\nthat Angie's spirit should go in."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...No, I'll do it."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Himiko would've been great, but\nTenko volunteering made me so happy..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Her noble, earnest heart made\nher a perfect friend for Sister."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She even infiltrated the student\ncouncil to protect Himiko."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Infiltrate? Really?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But...how did you...?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... It was obvious to me.\nI have studied many people."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes! She stood up against the\ndarkness of this school all by herself!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "All for her beloved friend!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I was so touched by that! Wonderful!\nShe was a perfect friend for Sister!"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I can't understand why\nyou didn't like her, Himiko."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Though...I was planning on having you \nbecome Sister's friend, too...eventually."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Wh-What...? You do all that for—"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wooow, you did all that just to kill. For you\nto go that far...that's pretty impressive."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "You were interested in <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>,\njust so you could use it to kill someone, right?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It interested me as an anthropologist,\nof course. But more than that..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I wanted to kill for Sister!\nI cannot deny that overpowering feeling!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito, are you okay?\nYou look...kinda pale..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaito Momota",
+    "Text": "D-Don't worry about it... \nLet's focus on Kiyo right now."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Allow me to explain, though.\nI did not plan to kill both of them."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I knew I would have plenty of\nchances after escaping this place."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But Angie walked in on me preparing and \nI ended up killing her a different way."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So I figured I may as well kill\nsomeone else, too."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "After all, it would be a shame to just\nwaste the seance trick I prepared."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Y-You're talking like...you killed her\njust because you could..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "No, not just because I could...\nI was sending another friend to Sister."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Korekiyo, you're such a thoughtful little\nbrother. But it was bad to get greedy."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "You're right... Because of that, now I\ncan't send 100 friends to Sister."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Do you understand now? Those were the\ncircumstances of Korekiyo's crime."
+  },
+  {
+    "Id": 132,
+    "Speaker": "K1-B0",
+    "Text": "I...I do not understand. This is all too\nimpossible for me to understand."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Th-That right... Killing two friends for your\ndead sister!?"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "That...wrong! That so wrong!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Oh, don't get so worked up."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "There's something I learned after\nSister's death..."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Death only changes a person's form.\nThe soul lives on as a ghost."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That's right. Even though I'm a ghost now,\nI am always by Korekiyo's side."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Thank you, Sister...\nI love you."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Himiko Yumeno",
+    "Text": "C-Cut it out already!"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I don't understand anything you're saying.\nNothing's making sense."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's not fair! Why did Angie and Tenko \nhave to die for something so unfair!?"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Monokuma",
+    "Text": "Because <CLT=cltSTRONG>death<CLT=cltNORMAL> is unfair."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Himiko Yumeno",
+    "Text": "All deaths are <CLT=cltSTRONG>unfair deaths<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Why do you think news stations get such high\nratings when they're reporting about death?"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Because...everyone likes unfair deaths."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well if you look at it like that, this whole\nkilling game embodies that philosophy, right?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gifted high school students forced to play\na killing game..."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Kokichi Oma",
+    "Text": "Man! If people were watching this, they\nwould get a kick out of it!"
+  },
+  {
+    "Id": 151,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If people were watching this...?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Miu Iruma",
+    "Text": "Knock off the bullshit! Only sick fucks\nwould enjoy watching this!"
+  },
+  {
+    "Id": 153,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hell yeah! If I wasn't in this killing game,\nI would have so much fun watching!"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... The nature of this killing\ngame is yet shrouded in mystery..."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But my role in it is over. I have \nfinished my explanation to you, friends."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I think I shall go and see her now...\nMy beloved sister..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I was unable to send her 100 friends,\nbut at least I can see her again now."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It's alright, sweet Korekiyo...\nCome to me."
+  },
+  {
+    "Id": 159,
+    "Speaker": "Monokuma",
+    "Text": "Looks like you're already prepared.\nNow then, let's get started..."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Monokuma",
+    "Text": "It's the moment you've all been\nwaiting for—Punishment Time!"
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Punishment Time..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "My beloved sister... At long last...\nI'll finally get to see you again..."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes... From now on, no one\nwill try to stop us."
+  },
+  {
+    "Id": 164,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "We can be together without having\nto hide our love from others..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Wait! I can't accept this!"
+  },
+  {
+    "Id": 166,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Like I said, there's no such thing\nas a death that can be accepted."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Why do you think so many different\ncultures have funeral rites?"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Why do you think rumors of ways\nto resurrect the dead never cease?"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The living must find a reason, however \nforced, to accept death when it happens."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "How you come to terms with death\nalso determines how you live, yes?"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What...?"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That was the answer I reached.\nHow about you?"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "How will you live a life that faces death?"
+  },
+  {
+    "Id": 174,
+    "Speaker": "Monokuma",
+    "Text": "I've prepared a special punishment for the\n<CLT=cltSTRONG>Ultimate Anthropologist<CLT=cltNORMAL>, Korekiyo Shinguji!"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I will watch over you all as a ghost!\nAs your friend, I will watch over you!"
+  },
+  {
+    "Id": 176,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It won't be just me and Korekiyo...\nAll those who died will be watching."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... I'll be watching to see how \nyou face the death of your friends."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I'll be watching...forever and ever..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Monokuma",
+    "Text": "Let's give it everything we've got!\nIt's...PUNISHMENT TIIIME!"
+  }
+]

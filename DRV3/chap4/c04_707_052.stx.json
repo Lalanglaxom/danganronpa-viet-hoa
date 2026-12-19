@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "Everyone else seems to have been given\nan appropriate lab..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "So how come my lab has a sci-fi theme!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "This is probably more robophobia..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "Krgh... You seem rather unperturbed by this..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "Shuichi, you can be very insensitive at times..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I am?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Keebo..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

@@ -1,0 +1,218 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Oh? Are you going out, Shuichi?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yeah...Kaito asked me to come meet him."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ah, yes. I saw him near the wisterias.\nSo it was you he was waiting for..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But...having a secret meeting? At a time such\nas this? Do you intend to exchange <CLT=cltSTRONG>motives<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know...maybe.\nHe just asked me to meet him, I don't know why."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe...I was merely joking.\nHowever..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It would be understandable for one to come\nto that conclusion. Please keep that in mind."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Well, since I have witnessed you here, \nI suggest you avoid taking any foolish actions."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In any event, good night..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Now I'm even more worried...\nSomething...could happen to me..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kirumi...? What are you doing?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kirumi Tojo",
+    "Text": "What am I doing...?\nI am returning to my room."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...Also, it would seem that the rooms of the\ndeceased are now locked."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Really?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes... Monokuma must be responsible\nfor this."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Rantaro in particular seemed to know more\nthan he let on..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Perhaps there is something in his room that\nMonokuma does not wish for us to see."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, well..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kirumi Tojo",
+    "Text": "At any rate, we cannot do anything about\nwhat has already come to pass..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I shall return to my room.\nI bid you goodnight, Shuichi."
+  },
+  {
+    "Id": 20,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 21,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 22,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 23,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito said he'd be waiting in the courtyard.\nI'm nervous, but...I won't know unless I go..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  }
+]

@@ -1,0 +1,343 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Good morning, Himiko."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh, good morning..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? Tired?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh...? It's because I ran here \nfrom my room."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You got tired just from that...?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, why did you run?\nAre you in a hurry?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I decided to live life facing forward.\nThat's why I can't stop."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Actually, I can't even walk!\nI need to be constantly running forward!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-Isn't that a bit extreme?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "...Huh? It's extreme?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I know you want to be positive, but that\ndoesn't mean you have to start sprinting."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You don't want to live *too* fast.\nIt makes me worried."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Is that so...?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I don't know..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What don't you know?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I want to live life facing forward\nfor Tenko and Angie's sakes..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But I don't know what I'm supposed to do."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'm probably paying for saying that \neverything was a pain up till now..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, why don't we start with\ngetting some excercise?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Here, this is a keikogi belt."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You can wear this and train in the\ndojo, just like Tenko did."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Himiko Yumeno",
+    "Text": "...Will that make me positive?\nCan I live life facing forward?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I can't say for certain...but it's better\nthan just sitting around doing nothing."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hm...you're right!\nJoin me there, Shuichi!"
+  },
+  {
+    "Id": 28,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 29,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 30,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 31,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to go with Himiko?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I don't think I'll be going with you..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What!? You're not!?\nYou can't read the mood at all!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Oh well... Thanks for pointing me \nin the right direction."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>I turned her down.\nPerhaps...I should have gone with her."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course I will, Himiko."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Thanks, Shuichi."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You're a good person. But does that make\nyou a good detective?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, *apprentice* detective.\nAnyway, when did you want to train?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Himiko Yumeno",
+    "Text": "They say good deeds should be done quickly,\nso I'll start right after breakfast."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well, I'll see you later."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Sorry... Saying discouraging stuff like that\nis probably far from being positive..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I probably have to...figure out what it means \nto live facing forward as I go..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...good idea."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Alright then. I'll go scarf down some breakfast.\nSee ya..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hey, Tenko...\nCan you see Himiko from wherever you are?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You've reached her, Tenko."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki. Good morning."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Good morning."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...This is a bit awkward."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito's obliviousness made last\nnight...weird."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But the way she talked about it like\nshe didn't care, that got to me..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Hey, about last night."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "You probably assumed I didn't care..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Maki Harukawa",
+    "Text": "But, that wasn't it at all."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It wasn't?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're not fit to be a detective when you\nassume things without listening first."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then...what were you trying to do?\nWhy did you bring it up?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I used the item, the vine suddenly\nwithered... How does that work?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Pool Entrance Zelda Gimmick Plant"
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So this is the key to the gate..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Casino Door Hexagon Wrench Gimmick(Closed)"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Casino Door Hexagon Wrench Gimmick(Open)"
+  }
+]

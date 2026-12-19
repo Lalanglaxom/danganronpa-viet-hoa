@@ -1,0 +1,968 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "My <CLT=cltSTRONG>inner voice<CLT=cltNORMAL> is telling me I need\nto...remedy this situation."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "That is why I will not give up!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "I will not give up hope until the very end!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Junko Enoshima",
+    "Text": "What?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "We can't give up. No matter what, <CLT=cltSTRONG>hope<CLT=cltNORMAL>\nis always within reach."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "We must keep our heads high and search for\n<CLT=cltSTRONG>hope<CLT=cltNORMAL>, especially in deepest despair."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hope...?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Junko Enoshima",
+    "Text": "Huh...? What hope...?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "...You said so yourself—this killing game\nis the Ultimate Real Fiction."
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "If this is both real and fiction, then logically\nit can't all be fictional..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "Even if this world is fiction, even if we're\nfiction, there must be something we can do."
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "So there must be a way to break through\nthis! I won't give up hope! Not ever!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Junko Enoshima",
+    "Text": "Oh geez... How annoying..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "The outside world doesn't just want despair...\nIt wants hope, too..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "If our voices have reached the outside world,\nthen what my <CLT=cltSTRONG>inner voice<CLT=cltNORMAL> is telling me is—"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, your inner voice?\nThat's the <CLT=cltSTRONG>voice of the outside world<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "...What?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I know cuz I wrote your plotline, too."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There's no way I wouldn't know\nwho that is you're hearing."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's the voice of the outside world."
+  },
+  {
+    "Id": 20,
+    "Speaker": "K1-B0",
+    "Text": "The voice of the outside world...?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "From the start of this killing game,\nyou've had a unique role..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're the <CLT=cltSTRONG>audience surrogate<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "A-Audience surrogate?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "Your inner voice allows communication\nbetween yourself and the audience..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Hifumi Yamada",
+    "Text": "That function exists to keep the\naudience entertained."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kiyotaka Ishimaru",
+    "Text": "Now tell me—what is your inner voice!?\nSpeak clearly and enunciate!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>What is my inner voice...?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>If I'm a surrogate for the audience...and we've\nbeen communicating this whole time, then..."
+  },
+  {
+    "Id": 29,
+    "Choice": "0",
+    "Text": "Keebo's conscience"
+  },
+  {
+    "Id": 30,
+    "Speaker": "K1-B0",
+    "Text": "My...conscience?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Your conscience was a part \nof my script too."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But if it was just that, it wouldn't\nbe nearly as fun for the audience."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So I decided to make you a character \nthe audience could connect with. Literally!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>My inner voice that's been guiding me this\nwhole time... Could it actually be...?"
+  },
+  {
+    "Id": 35,
+    "Choice": "1",
+    "Text": "The mastermind's will"
+  },
+  {
+    "Id": 36,
+    "Speaker": "K1-B0",
+    "Text": "Is it...the mastermind's voice?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I may have written your character,\nbut I didn't mess with your inner voice."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cuz then there'd be no point to it."
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>My inner voice that's been guiding me this\nwhole time... Could it actually be...?"
+  },
+  {
+    "Id": 40,
+    "Choice": "2",
+    "Text": "Audience survey"
+  },
+  {
+    "Id": 41,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You exist solely for the audience\nto enjoy Danganronpa more."
+  },
+  {
+    "Id": 43,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>My inner voice that's been guiding me this\nwhole time... Could it actually be...?"
+  },
+  {
+    "Id": 44,
+    "Choice": "Question",
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>My inner voice is actually..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "An...<CLT=cltSTRONG>audience survey<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Gundham Tanaka",
+    "Text": "Mwah-hahahahahaha! Well done! \nYes! Indeed, that is the truth!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Chihiro Fujisaki",
+    "Text": "It's two-way communication that lets \nyou participate in the program from home."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Sakura Ogami",
+    "Text": "That is your inner voice's true nature. \nThe results of an audience survey."
+  },
+  {
+    "Id": 49,
+    "Speaker": "K1-B0",
+    "Text": "The voice I relied on for guidance...was just\nthe audience...answering survey questions!?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Fuyuhiko Kuzuryu",
+    "Text": "And every move you made was dictated by\nthe audience's answers to that survey."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kazuichi Souda",
+    "Text": "For this season of Danganronpa, the main\ngimmick is <CLT=cltSTRONG>audience participation<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That antenna on your head lets\nyou receive their answers."
+  },
+  {
+    "Id": 53,
+    "Speaker": "K1-B0",
+    "Text": "Th-This is an antenna...?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When your antenna broke and you went crazy..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That was a big problem for us. We got\nflooded with complaints from the audience."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Aoi Asahina",
+    "Text": "But that's not your only role...\nYou're also the audience's <CLT=cltSTRONG>camera<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 57,
+    "Speaker": "K1-B0",
+    "Text": "C-Camera...?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Your eyes..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "...are the eyes of the audience itself!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "K1-B0",
+    "Text": "The...audience's eyes?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The outside world has been watching\nfrom your eyes the whole time!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It lets them feel like they're really\na part of the Danganronpa world!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And it's all thanks to you!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why I'm so glad you\nsurvived all the way through!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cuz now I can use you to plunge \nthe outside world into despair!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "K1-B0",
+    "Text": "D-Despair...?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Junko Enoshima",
+    "Text": "If the audience surrogate falls into \ndespair, then the audience does, too."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Junko Enoshima",
+    "Text": "By making you fall into despair, I can \nmake the entire world fall into despair!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Junko Enoshima",
+    "Text": "My despair will turn from fiction to\nfact and destroy reality itself."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Junko Enoshima",
+    "Text": "Puhuhu... Isn't that just \nthe most delightful despair?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "K1-B0",
+    "Text": "Wh-Why would you go to all this trouble!?\nIsn't Junko Enoshima...just a costume?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Teruteru Hanamura",
+    "Text": "Oh Keebo, mon petit doudou...\nMy cosplay is a perfect reproduction."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Yasuhiro Hagakure",
+    "Text": "Actually doing stuff the characters would\nis totally part of that!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "Is that why...you want the world to fall\ninto despair?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That's...messed up!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Hiyoko Saionji",
+    "Text": "Heeheehee... But that's the whole\npoint of Danganronpa..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "The outside world wants to see horrible\nsetups and payoffs!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Nagito Komaeda",
+    "Text": "What could be more horrible than a fictional\ndespair eroding the real world?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Junko Enoshima",
+    "Text": "No one could've imagined \nan end this hopeless."
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "K1-B0",
+    "Text": "...No."
+  },
+  {
+    "Id": 82,
+    "Speaker": "K1-B0",
+    "Text": "I won't give in to despair!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huuuh?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "K1-B0",
+    "Text": "If I'm a surrogate for the audience..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "K1-B0",
+    "Text": "Then I will use my inner voice to broadcast\n<CLT=cltSTRONG>hope<CLT=cltNORMAL> to the outside world!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Junko Enoshima",
+    "Text": "I already fuckin' told ya!\nThe outside world only wants despair!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "There's no way to spread hope to an \naudience that watches killing games."
+  },
+  {
+    "Id": 88,
+    "Speaker": "K1-B0",
+    "Text": "No! My inner voice already told me what\nto do! I need to <CLT=cltSTRONG>remedy<CLT=cltNORMAL> this!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "K1-B0",
+    "Text": "If that's the voice of the outside world, then\nthe outside world actually wants <CLT=cltSTRONG>hope<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 90,
+    "Speaker": "K1-B0",
+    "Text": "So I will trust the outside world!\nI will trust in <CLT=cltSTRONG>hope<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM><CLT=cltSTRONG>Hope<CLT=cltSYSTEM> has been recorded in the Monopad.\nYou can view it in the Truth Bullet menu."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Junko Enoshima",
+    "Text": "What is this?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "K1-B0",
+    "Text": "This is the power of hope!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "K1-B0",
+    "Text": "I will not lose to your despair! Not when I'm\ncarrying the hope of the outside world!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Junko Enoshima",
+    "Text": "Ugh, how annoying. Hope?\nThat's not popular..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, if I can get someone like you to \nfall into despair, that'd be a great ending."
+  },
+  {
+    "Id": 97,
+    "Speaker": "K1-B0",
+    "Text": "I won't let you do that!\nHope will never give in to despair!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oooh? You're going to go that far?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Hajime Hinata",
+    "Text": "Then...let's settle this."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Makoto Naegi",
+    "Text": "The final battle between hope and despair!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Monokuma",
+    "Text": "Yahoo! Now that's what Danganronpa's all about!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "K1-B0",
+    "Text": "Settle this...how?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Nagito Komaeda",
+    "Text": "Yes, that is a problem. The class trial is in\ndisarray because Monokuma broke a rule..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You're the one who broke the rule..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Sayaka Maizono",
+    "Text": "How about we start over \nand have a special vote?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "K1-B0",
+    "Text": "...A special vote? But you're the one who\nbroke the rules in the first place—"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kazuichi Souda",
+    "Text": "Whatever, man! We've made it this far\ntogether! Let's just do one last vote!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Monokuma",
+    "Text": "Cuz that's what Danganronpa's all about!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This final special vote will determine..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Between Keebo and I...\nWhich of us should get punished?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "K1-B0",
+    "Text": "...What?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Toko Fukawa",
+    "Text": "Th-This'll be a vote to determine\nhow this s-story ends..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "You guys have to decide whether this story\nends in hope or despair."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Himiko Yumeno",
+    "Text": "To end in hope...?"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Maki Harukawa",
+    "Text": "To end in despair...?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We decide...?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Monokuma",
+    "Text": "Oh man, this is great! The outside world\nis starting to get jazzed up!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "K1-B0",
+    "Text": "Hope will definitely win!\nNo one here wants despair to win!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Y-Yeah...that's right.\nWe can't side with the mastermind—"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Peko Pekoyama",
+    "Text": "Even if that choice ends in your suffering?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Suffering?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Leon Kuwata",
+    "Text": "Alright! Lemme explain what's \ngonna happen after the vote!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Junko Enoshima",
+    "Text": "If Keebo, representing hope, is punished\nand I, representing despair, win..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Chiaki Nanami",
+    "Text": "Then per the rules, the killing school semester\nwill continue until only two students remain."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're...going to continue the game?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Yasuhiro Hagakure",
+    "Text": "No need to worry! Cuz there aren't gonna\nbe any more murders!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Yasuhiro Hagakure",
+    "Text": "My predictions are always correct 30% of the\ntime!"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Chihiro Fujisaki",
+    "Text": "Even if we make new Flashback Light \nmotives for you, you'd know they're lies..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "So no matter how many motives we provide,\nit's more likely that nothing will happen."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Nothing will happen...?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Mikan Tsumiki",
+    "Text": "You can all live happily ever after in\nthe academy."
+  },
+  {
+    "Id": 132,
+    "Speaker": "K1-B0",
+    "Text": "No! That's no way to live! Imprisoned in this\nschool, living lives of despair—"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Toko Fukawa",
+    "Text": "E-Even if you went outside,\nthere'd be n-no point."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Byakuya Togami",
+    "Text": "As I said, all your memories \nare nothing but fiction."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Byakuya Togami",
+    "Text": "Your hometowns, your families, your friends...\nThey never existed in the first place."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cuz they're all fiction!"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Akane Owari",
+    "Text": "Danganronpa characters can only live in\nthe Danganronpa setting."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Teruteru Hanamura",
+    "Text": "There's no reason to pull outta school.\nOnly losers pull out."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-Then at least put us back how we were!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Sonia Nevermind",
+    "Text": "Silence! Weep not over spilt milk!"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Aoi Asahina",
+    "Text": "Huh? I told you guys already. You can't get\nrid of memories with Flashback Lights."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "Flashback Lights can only overwrite \nold memories with new ones."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Monokuma",
+    "Text": "But if you're absolutely serious..."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Monokuma",
+    "Text": "...then use a Flashback Light to become\na different fictional character, instead."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So we...can't go back to the way we were?"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Junko Enoshima",
+    "Text": "Fuck yeah!\nHow 'bout that despair!?"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Junko Enoshima",
+    "Text": "But if I, representing despair, am punished, \nand Keebo, representing hope, wins..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Chiaki Nanami",
+    "Text": "Then this killing game will end, of course."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Kiyotaka Ishimaru",
+    "Text": "However, you must follow the rules!\nThe game will continue until the final two!"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So only <CLT=cltSTRONG>two<CLT=cltNORMAL> of you can graduate."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...?"
+  },
+  {
+    "Id": 153,
+    "Speaker": "Maki Harukawa",
+    "Text": "Out of the four of us...only two can survive?"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Celestia Ludenberg",
+    "Text": "Yes, that is so. I will let you decide\nthe <CLT=cltSTRONG>two who will survive<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We got this far...and you're telling us\nto sacrifice more of our friends?"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Hiyoko Saionji",
+    "Text": "It's just two measly sacrifices, and then the\nrest of you losers can leave the academy."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Gundham Tanaka",
+    "Text": "However...even if you do escape to the outside\nworld, you will find it most unwelcoming."
+  },
+  {
+    "Id": 159,
+    "Speaker": "K1-B0",
+    "Text": "...No! As long as we never give up, there\nwill always be hope!"
+  },
+  {
+    "Id": 160,
+    "Speaker": "Fuyuhiko Kuzuryu",
+    "Text": "Tch... Well if you're gonna be a pussy\nabout it, do whatever you want..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Peko Pekoyama",
+    "Text": "Can you choose which two will survive?\nCan you choose which two will be sacrificed?"
+  },
+  {
+    "Id": 162,
+    "Speaker": "K1-B0",
+    "Text": "I sacrifice myself!"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? Keebo..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "K1-B0",
+    "Text": "If it will bring hope to everyone and the\noutside world, I will gladly sacrifice myself..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "B-But, Keebo..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "K1-B0",
+    "Text": "...It's okay."
+  },
+  {
+    "Id": 167,
+    "Speaker": "K1-B0",
+    "Text": "Even if it destroys my body, I will defeat\ndespair!"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Himiko Yumeno",
+    "Text": "K-Keebo!"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Mondo Owada",
+    "Text": "Even if you sacrifice yourself, \nyou still need one more."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Makoto Naegi",
+    "Text": "In order for hope to win, there \nneeds to be one more sacrifice."
+  },
+  {
+    "Id": 171,
+    "Speaker": "Makoto Naegi",
+    "Text": "Shuichi, Maki, and Himiko. One of \nthem has to sacrifice themselves..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Makoto Naegi",
+    "Text": "...or hope can't win."
+  },
+  {
+    "Id": 173,
+    "Speaker": "Ibuki Mioda",
+    "Text": "Do you got the guts to make such a\nheartless choice?"
+  },
+  {
+    "Id": 174,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-That's..."
+  },
+  {
+    "Id": 175,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Sonia Nevermind",
+    "Text": "Do you understand now? Even if you\nchoose hope, you will still suffer."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "You don't need to choose the hard way.\nNo one expects you guys to do that."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Aoi Asahina",
+    "Text": "Yeah! There'll be no more killing, \nso let's just all stay here together!"
+  },
+  {
+    "Id": 179,
+    "Speaker": "Hiyoko Saionji",
+    "Text": "There's no reason to go outside.\nLet's stay here together."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Sayaka Maizono",
+    "Text": "Won't you...stay here together?"
+  },
+  {
+    "Id": 181,
+    "Speaker": "Mikan Tsumiki",
+    "Text": "Let's all stay together..."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Chihiro Fujisaki",
+    "Text": "I want to stay here with you..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Maki Harukawa",
+    "Text": "Here? Together?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "Chiaki Nanami",
+    "Text": "I think everyone will feel a lot better after\nthey vote for Keebo..."
+  },
+  {
+    "Id": 185,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "C'mon, let's stay together. Please?"
+  },
+  {
+    "Id": 186,
+    "Speaker": "Junko Enoshima",
+    "Text": "Together...okay?"
+  },
+  {
+    "Id": 187,
+    "Speaker": "K1-B0",
+    "Text": "Don't let her fool you!"
+  },
+  {
+    "Id": 188,
+    "Speaker": "K1-B0",
+    "Text": "Despair won't end this killing game..."
+  },
+  {
+    "Id": 189,
+    "Speaker": "K1-B0",
+    "Text": "Only hope will!"
+  },
+  {
+    "Id": 190,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hope...?"
+  },
+  {
+    "Id": 191,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hope...?"
+  },
+  {
+    "Id": 192,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hope...?"
+  }
+]

@@ -16,18 +16,18 @@ class ParseIssue:
 
 
 @dataclass(slots=True)
-class POEntry:
-    """One gettext PO entry used by DR script files.
+class JsonEntry:
+    """One gettext JSON entry used by DR script files.
 
     The toolkit mainly targets the DR format:
-      comments + msgctxt + msgid + msgstr
-    Header entries have msgctxt=None and are stored separately on POFile.header.
+      comments + entry_key + source_text + translated_text
+    Header entries have entry_key=None and are stored separately on JsonFile.header.
     """
 
     index: int
-    msgctxt: str | None
-    msgid: str
-    msgstr: str
+    entry_key: str | None
+    source_text: str
+    translated_text: str
     comments: list[str] = field(default_factory=list)
     extracted_comments: list[str] = field(default_factory=list)
     line: int = 0
@@ -35,21 +35,21 @@ class POEntry:
 
     @property
     def uid(self) -> str:
-        """Stable batch key. Includes index to avoid duplicate msgctxt collisions."""
-        ctx = self.msgctxt or ""
+        """Stable batch key. Includes index to avoid duplicate entry_key collisions."""
+        ctx = self.entry_key or ""
         return f"{self.index:05d}|{ctx}"
 
     @property
     def speaker(self) -> str:
-        if not self.msgctxt:
+        if not self.entry_key:
             return ""
-        if "|" in self.msgctxt:
-            return self.msgctxt.split("|", 1)[1].strip()
+        if "|" in self.entry_key:
+            return self.entry_key.split("|", 1)[1].strip()
         return ""
 
     @property
     def is_translated(self) -> bool:
-        return bool(self.msgstr.strip())
+        return bool(self.translated_text.strip())
 
     @property
     def japanese_context(self) -> str:
@@ -57,27 +57,27 @@ class POEntry:
 
 
 @dataclass(slots=True)
-class POFile:
+class JsonFile:
     path: Path | None
-    header: POEntry | None
-    entries: list[POEntry]
+    header: JsonEntry | None
+    entries: list[JsonEntry]
     issues: list[ParseIssue] = field(default_factory=list)
 
-    def by_uid(self) -> dict[str, POEntry]:
+    def by_uid(self) -> dict[str, JsonEntry]:
         return {entry.uid: entry for entry in self.entries}
 
-    def by_msgctxt(self) -> dict[str, POEntry]:
-        result: dict[str, POEntry] = {}
+    def by_entry_key(self) -> dict[str, JsonEntry]:
+        result: dict[str, JsonEntry] = {}
         for entry in self.entries:
-            if entry.msgctxt is not None and entry.msgctxt not in result:
-                result[entry.msgctxt] = entry
+            if entry.entry_key is not None and entry.entry_key not in result:
+                result[entry.entry_key] = entry
         return result
 
-    def duplicate_contexts(self) -> dict[str, list[POEntry]]:
-        seen: dict[str, list[POEntry]] = {}
+    def duplicate_contexts(self) -> dict[str, list[JsonEntry]]:
+        seen: dict[str, list[JsonEntry]] = {}
         for entry in self.entries:
-            if entry.msgctxt is not None:
-                seen.setdefault(entry.msgctxt, []).append(entry)
+            if entry.entry_key is not None:
+                seen.setdefault(entry.entry_key, []).append(entry)
         return {k: v for k, v in seen.items() if len(v) > 1}
 
 
@@ -100,7 +100,7 @@ class ReplacementRule:
 class ReplacementChange:
     file: Path
     uid: str
-    msgctxt: str
+    entry_key: str
     rule_id: str
     before: str
     after: str
@@ -113,7 +113,7 @@ class ValidationIssue:
     check: str
     detail: str
     file: Path | None = None
-    msgctxt: str | None = None
+    entry_key: str | None = None
     line: int = 0
 
     def as_dict(self) -> dict[str, Any]:
@@ -122,6 +122,6 @@ class ValidationIssue:
             "check": self.check,
             "detail": self.detail,
             "file": str(self.file) if self.file else "",
-            "msgctxt": self.msgctxt or "",
+            "entry_key": self.entry_key or "",
             "line": self.line,
         }

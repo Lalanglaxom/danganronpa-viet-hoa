@@ -1,0 +1,193 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like a maintenance room for a\nrobot. There are machine parts everywhere."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This...is definitely Keebo's lab."
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "Whose...lab is this?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh? Isn't it yours?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "I don't want this. I don't like this sort of...\nsci-fi technology."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "...Can we leave now?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I imagine that a lot of things in here would\nreally help you out. You should take a look."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "No...I do not want to be assisted by \nsci-fi technology."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "We shouldn't rely on the power of sci-fi\nfor anything."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wouldn't that include you, Keebo?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "Anyway...I would prefer a more Japanese\ntheme, since I like that food the most."
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "...Even though I can only stare at it."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So how could you prefer the food?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "At the very least, I'd like some kimonos in my\nlab and a porch with wind chimes."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah...that would be nice."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't seem like Keebo is\ngoing to use this lab."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well, he's free to do as he pleases.\nNothing I can do about that."
+  },
+  {
+    "Id": 17,
+    "Speaker": "K1-B0",
+    "Text": "I don't want this to be my lab. I don't like\nsci-fi technology."
+  },
+  {
+    "Id": 18,
+    "Speaker": "K1-B0",
+    "Text": "I'd rather have Japanese clothing such as\nkimonos, and a porch with wind chimes, too."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't seem like Keebo is\ngoing to use this lab."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Nothing I can do about that."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-haha! This is fuckin' awesome! Look at\nall these upgrade parts!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Miu Iruma",
+    "Text": "Ohhh, you'd look so pretty with this, Keebo..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Miu Iruma",
+    "Text": "I want you to make lots of cute noises!\nHeh, hehehehe..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "S-Stop! Don't mention that in front of\nShuichi..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is that...something to be\nembarrassed about, Keebo?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 27,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 28,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 29,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 30,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These monitors are everywhere,\nbut I don't see any cameras."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How is the mastermind behind this\nkilling game monitoring us?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Or...are we not really\nbeing watched at all?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, I've finished investigating all\nthe items this time."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito should be waiting in the dining\nhall. I should gather everyone there."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spoke with everyone and told them\nto gather at the dining hall."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After a time, everyone had\ngathered in the dining hall."
+  }
+]

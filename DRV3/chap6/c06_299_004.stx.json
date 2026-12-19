@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Yeah! We wanna keep enjoying the game!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "Let's put this all behind us and resume\nthe killing game!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Danganronpa will never end!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it...really over?"
+  },
+  {
+    "Id": 4,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...I'm going to forfeit this game!"
+  },
+  {
+    "Id": 6,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...I'm going to forfeit this game!"
+  },
+  {
+    "Id": 8,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 9,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would you like to retry?"
+  }
+]

@@ -59,10 +59,10 @@ from PyQt6.QtWidgets import (
 )
 
 from .app_links import APP_LINK_SERVER_NAME, is_entry_url, parse_entry_url, register_url_protocol
-from .backup import index_po_files_by_name, sync_by_filename_report
+from .backup import index_json_files_by_name, sync_by_filename_report
 from .cancel import OperationCancelled
 from .config import load_config, save_config
-from .discovery import iter_po_files
+from .discovery import iter_json_files
 from .dr_options import DR_FILE_OPTIONS, DR_FILE_OPTION_KEYS, default_selected_options, option_name
 from .git_tools import (
     DANGANVIETHOA_REPOSITORY_URL,
@@ -78,19 +78,19 @@ from .gemini_web import (
     DEFAULT_CHROME_USER_DATA_DIR,
     DEFAULT_GEMINI_URL,
     DEFAULT_MAX_ENTRIES_PER_BATCH,
-    discover_untranslated_po_files,
+    discover_untranslated_json_files,
     open_chrome_debug,
     run_gemini_web_path,
 )
 from .chatgpt_web import DEFAULT_CHATGPT_URL, run_chatgpt_web_path
-from .linewrap import normalize_wrap_presets, wrap_msgstr, wrap_po_file
-from .models import POEntry
+from .linewrap import normalize_wrap_presets, wrap_translated_text, wrap_json_file
+from .models import JsonEntry
 from .notifications import play_task_notification
-from .po_io import load_po, save_po
-from .text_index import get_cached_po, load_po_clone, prime_text_index
+from .json_io import load_json, save_json
+from .text_index import get_cached_json, load_json_clone, prime_text_index
 from .rules import apply_rules_to_entry, apply_rules_to_file, load_rules, rule_to_dict
 from .search import SearchResult, search_files
-from .startup_index import configured_po_files
+from .startup_index import configured_json_files
 from .shortcuts import (
     CUSTOM_SHORTCUT_ACTIONS,
     CUSTOM_SHORTCUT_LABELS,
@@ -116,10 +116,10 @@ from .translafixer import (
     TranslationSuggestionIndex,
     apply_translafix,
     build_translation_map,
-    collect_source_po_files,
+    collect_source_json_files,
     find_reference_duplicate_sources,
     find_reference_translation_conflicts,
-    msgid_match_key,
+    source_text_match_key,
     suggestion_match_key,
 )
 from .validation import format_text_report, validate_path, write_reports
@@ -311,7 +311,7 @@ class CltHighlighter(QSyntaxHighlighter):
 
 
 class VisibleNewlinePlainTextEdit(QPlainTextEdit):
-    """Plain PO text editor; per-line metrics are shown above the field."""
+    """Plain JSON text editor; per-line metrics are shown above the field."""
 
 
 CLT_TAG_RE = re.compile(r"<\s*clt(?P<code>\s*=\s*\w+)?\s*>", re.IGNORECASE)
@@ -372,9 +372,9 @@ def clt_rich_html(text: str, *, color_mode: bool = False) -> str:
 class NoFocusCellDelegate(QStyledItemDelegate):
     """Hide focus rectangles while keeping a visible current-entry highlight.
 
-    PO Viewer navigation often keeps focus in the Vietnamese editor. In that state Qt can
+    JSON Viewer navigation often keeps focus in the Vietnamese editor. In that state Qt can
     draw the table selection as inactive, or leave older multi-row selections looking like
-    the active entry. For the PO Viewer table, always paint only the current row as the
+    the active entry. For the JSON Viewer table, always paint only the current row as the
     highlighted entry, regardless of which widget has keyboard focus.
     """
 
@@ -569,7 +569,7 @@ class PersistentWrapShortcutFilter(QObject):
 
 
 class RepeatedSuggestionShortcutFilter(QObject):
-    """Apply Ctrl+1/2/3 repeatedly while Ctrl remains held in PO Viewer."""
+    """Apply Ctrl+1/2/3 repeatedly while Ctrl remains held in JSON Viewer."""
 
     def __init__(self, root: QWidget, callbacks: dict[int, Callable[[], None]]) -> None:
         super().__init__(root)
@@ -659,14 +659,14 @@ class ToolkitGUI(QMainWindow):
         self.rule_loading_fields = False
         self.rule_auto_timer: QTimer | None = None
 
-        self.setWindowTitle("Chiaki PO Toolkit — PyQt")
+        self.setWindowTitle("Chiaki JSON Toolkit — PyQt")
         self.resize(1180, 720)
         self._apply_style()
         self._build()
         self.setMinimumSize(800, 450)
 
     def start_initial_indexing(self) -> None:
-        """Warm all configured PO files in the background after the window opens."""
+        """Warm all configured JSON files in the background after the window opens."""
 
         if self._startup_index_started:
             return
@@ -675,15 +675,15 @@ class ToolkitGUI(QMainWindow):
 
         def worker() -> None:
             try:
-                po_files = configured_po_files(config_snapshot)
-                self._startup_index_file_count = len(po_files)
-                prime_text_index(po_files, parse_entries=True)
+                json_files = configured_json_files(config_snapshot)
+                self._startup_index_file_count = len(json_files)
+                prime_text_index(json_files, parse_entries=True)
             except Exception as exc:
                 # Startup warming is an optimisation. Feature calls still refresh
                 # files on demand, so an indexing error must never prevent launch.
                 self._startup_index_error = str(exc)
 
-        thread = threading.Thread(target=worker, name="startup-po-index", daemon=True)
+        thread = threading.Thread(target=worker, name="startup-JSON-index", daemon=True)
         self._startup_index_thread = thread
         thread.start()
 
@@ -691,7 +691,7 @@ class ToolkitGUI(QMainWindow):
         link = parse_entry_url(value)
         if link is None:
             return False
-        opener = getattr(self, "_open_file_in_po_viewer", None)
+        opener = getattr(self, "_open_file_in_json_viewer", None)
         if not callable(opener):
             return False
         return bool(opener(link.file, context=link.context or None, line=link.line or None))
@@ -852,7 +852,7 @@ class ToolkitGUI(QMainWindow):
         layout.setSpacing(6)
 
         top = QHBoxLayout()
-        title = QLabel("☾ Chiaki PO Toolkit")
+        title = QLabel("☾ Chiaki JSON Toolkit")
         title.setObjectName("title")
         top.addWidget(title)
         self.task_progress = QProgressBar()
@@ -887,7 +887,7 @@ class ToolkitGUI(QMainWindow):
         self._build_linewrap_tab()
         self._build_search_tab()
         self._build_translafixer_tab()
-        self._build_po_viewer_tab()
+        self._build_json_viewer_tab()
         self._build_translate_tab()
         self._build_repack_tab()
 
@@ -955,7 +955,7 @@ class ToolkitGUI(QMainWindow):
             f"Whole-file wrap: <b>{key(WRAP_ENTIRE_FILE_ACTION)}</b>."
         )
         file_keys = (
-            f"Switch PO files with <b>{key(FILE_PREVIOUS_ACTION)}</b> / "
+            f"Switch JSON files with <b>{key(FILE_PREVIOUS_ACTION)}</b> / "
             f"<b>{key(FILE_NEXT_ACTION)}</b>."
         )
 
@@ -967,11 +967,11 @@ class ToolkitGUI(QMainWindow):
             "Rules & Replace": (
                 "Replacement rules execute <b>strictly from top to bottom</b>. Drag a rule to change its position; "
                 "each lower rule receives the text produced by the rules above it. Use <b>Run Replace</b> for mass replacement. "
-                "<b>Ctrl+R</b> is the preset-replace shortcut in Search, duplicate views, and PO Viewer."
+                "<b>Ctrl+R</b> is the preset-replace shortcut in Search, duplicate views, and JSON Viewer."
             ),
             "Line Wrap": (
                 "Configure the four wrap presets here. The assigned wrap keys are used from Search, duplicate views, "
-                f"and PO Viewer. {wrap_keys}"
+                f"and JSON Viewer. {wrap_keys}"
             ),
             "Search": (
                 f"{common_editor} {wrap_keys} {file_keys} Select rows to apply an action to several results; "
@@ -981,14 +981,14 @@ class ToolkitGUI(QMainWindow):
                 "Use this tab to scan/apply reference translations and open duplicate/conflict views. "
                 f"Inside the duplicate view, {common_editor} {wrap_keys} {file_keys}"
             ),
-            "PO Viewer": (
+            "JSON Viewer": (
                 f"{common_editor} <b>Ctrl+Up</b> / <b>Ctrl+Down</b> moves between entries; "
                 "<b>Ctrl+E</b> or <b>F2</b> focuses Vietnamese; hold Ctrl and press <b>1</b>/<b>2</b>/<b>3</b> "
                 f"for suggestions; <b>Alt+0</b> rebuilds suggestions. {wrap_keys} {file_keys}"
             ),
             "AI Translation": (
                 "Configure Web/API translation and run the selected mode from this tab. "
-                "<b>Ctrl+G</b> is used for single-entry Gemini translation in Search, duplicate views, and PO Viewer; "
+                "<b>Ctrl+G</b> is used for single-entry Gemini translation in Search, duplicate views, and JSON Viewer; "
                 "it does not start the mass-translation run here."
             ),
             "Repack": "Set the source and target folders, then use <b>Sync by Filename</b>.",
@@ -1004,7 +1004,7 @@ class ToolkitGUI(QMainWindow):
         root.setSpacing(8)
 
         intro = QLabel(
-            "Assign shortcuts for wrapping and switching PO files. A shortcut may be one chord, including "
+            "Assign shortcuts for wrapping and switching JSON files. A shortcut may be one chord, including "
             "three held keys such as Ctrl+Shift+1, or a sequence of up to three chords. Single-chord "
             "wrap shortcuts remain repeatable while their modifier is held. The first section below shows instructions "
             "for the tab that was active when you opened this window."
@@ -1063,9 +1063,9 @@ class ToolkitGUI(QMainWindow):
             "Direct one-chord presets can be pressed repeatedly in any order without releasing a held modifier.",
         )
         add_assignment_group(
-            "PO file switching",
+            "JSON file switching",
             FILE_SHORTCUT_ACTIONS,
-            "These assignments switch to the previous or next loaded PO file in Search, duplicate views, and PO Viewer.",
+            "These assignments switch to the previous or next loaded JSON file in Search, duplicate views, and JSON Viewer.",
         )
 
         shortcut_status = QLabel("Changes save when each shortcut field finishes recording.")
@@ -1091,9 +1091,9 @@ class ToolkitGUI(QMainWindow):
             <p><b>Custom shortcuts:</b> a chord may include modifiers, such as Ctrl+Shift+1.
             A sequence may contain up to three chords. Direct single-chord wrap assignments remain repeatable: keep
             the modifier held and press the assigned preset keys in any order.</p>
-            <p><b>PO Viewer:</b> Ctrl+E or F2 focuses Vietnamese. Ctrl+Up / Ctrl+Down changes entry.
+            <p><b>JSON Viewer:</b> Ctrl+E or F2 focuses Vietnamese. Ctrl+Up / Ctrl+Down changes entry.
             Hold Ctrl and press 1/2/3 for suggestions. Alt+0 rebuilds suggestions.</p>
-            <p>Custom wrap and file-switch assignments apply immediately in Search, duplicate views, and PO Viewer.</p>
+            <p>Custom wrap and file-switch assignments apply immediately in Search, duplicate views, and JSON Viewer.</p>
             """
         )
         content_layout.addWidget(help_view)
@@ -1340,14 +1340,14 @@ class ToolkitGUI(QMainWindow):
         return bool(
             self.config.get(
                 "text_view_clt_color_mode",
-                self.config.get("po_viewer_clt_color_mode", False),
+                self.config.get("json_viewer_clt_color_mode", False),
             )
         )
 
     def _save_clt_color_mode(self, enabled: bool) -> None:
-        """Persist the shared CLT display mode and its legacy PO Viewer key."""
+        """Persist the shared CLT display mode and its legacy JSON Viewer key."""
         self.config["text_view_clt_color_mode"] = bool(enabled)
-        self.config["po_viewer_clt_color_mode"] = bool(enabled)
+        self.config["json_viewer_clt_color_mode"] = bool(enabled)
         save_config(self.config)
 
     def _button_tooltip(self, text: str) -> str:
@@ -1358,20 +1358,20 @@ class ToolkitGUI(QMainWindow):
             "None": "Clear all selections in this section.",
             "Browse": "Choose a file or folder.",
             "Close": "Close this window.",
-            "Run Validate": "Validate selected PO files and report issues.",
-            "Run Replace": "Apply mass replacement rules to selected PO files.",
+            "Run Validate": "Validate selected JSON files and report issues.",
+            "Run Replace": "Apply mass replacement rules to selected JSON files.",
             "Load": "Load data from the selected file or path.",
             "Save": "Save current changes.",
-            "Save msgstr": "Save the current Vietnamese translation.",
+            "Save translated_text": "Save the current Vietnamese translation.",
             "Add Rule": "Create a new replacement rule.",
             "Delete": "Delete the selected rule or item.",
             "Enable Selected": "Enable the selected rules.",
             "Disable Selected": "Disable the selected rules.",
             "Apply Wrap": "Apply line wrapping to the test text.",
             "Clear": "Clear the current list or text box.",
-            "Run Line Wrap": "Wrap msgstr lines in selected PO files.",
-            "Search": "Search selected PO files.",
-            "Open File": "Open the selected result in PO Viewer.",
+            "Run Line Wrap": "Wrap translated_text lines in selected JSON files.",
+            "Search": "Search selected JSON files.",
+            "Open File": "Open the selected result in JSON Viewer.",
             "Find Prev": "Move to the previous match.",
             "Find Next": "Move to the next match.",
             "Replace": "Replace the current match.",
@@ -1379,14 +1379,14 @@ class ToolkitGUI(QMainWindow):
             "Replace Selected": "Replace matches in selected rows only.",
             "Replace All": "Replace all matches in this view.",
             "Preset Replace": "Apply all enabled ordered replacement rules to the selected/current entries.",
-            "Add .json": "Add one or more PO source files.",
-            "Add folder": "Add a folder containing PO files.",
+            "Add .json": "Add one or more JSON source files.",
+            "Add folder": "Add a folder containing JSON files.",
             "Add Folders": "Add one or more folders.",
             "Remove": "Remove selected items from this list.",
             "Diff Dupes": "Show duplicate English entries with different Vietnamese translations.",
             "All Dupes": "Show all duplicate English entries.",
             "Run Translafixer": "Apply Translafixer suggestions to selected targets.",
-            "Open": "Open the selected item in PO Viewer.",
+            "Open": "Open the selected item in JSON Viewer.",
             "Find": "Open search and replace for this view.",
             "Apply": "Apply the selected or current value.",
             "Undo": "Undo the most recent edit action.",
@@ -1394,7 +1394,7 @@ class ToolkitGUI(QMainWindow):
             "Unhide": "Show selected hidden duplicate groups again.",
             "Reload": "Reload data from disk.",
             "Refresh": "Refresh the current list or suggestions.",
-            "Run Translation": "Run Gemini translation on selected PO files.",
+            "Run Translation": "Run Gemini translation on selected JSON files.",
             "Open Chrome": "Open Chrome with remote debugging for Gemini Web.",
             "Repack": "Copy files from the source folder over same-named files in the target folder.",
             "Sync by Filename": "Sync files of any type by matching filename from source to target.",
@@ -1420,7 +1420,7 @@ class ToolkitGUI(QMainWindow):
             return "warnButton"
         if clean in {"Repack", "Sync by Filename"}:
             return "deployButton"
-        if clean in {"Save", "Save msgstr", "Apply", "Apply Wrap"}:
+        if clean in {"Save", "Save translated_text", "Apply", "Apply Wrap"}:
             return "successButton"
         if clean.startswith("Run") or clean in {"Search", "Replace All", "Add Rule", "Add .json", "Add folder", "Add Folders", "Enable Selected", "Load"}:
             return "primaryButton" if not secondary else "infoButton"
@@ -1559,7 +1559,7 @@ class ToolkitGUI(QMainWindow):
 
         def browse_path() -> None:
             if file:
-                path, _ = QFileDialog.getOpenFileName(self, label, edit.text() or str(Path.cwd()), "PO/JSON/Text (*.json *.json *.txt);;All files (*.*)")
+                path, _ = QFileDialog.getOpenFileName(self, label, edit.text() or str(Path.cwd()), "JSON/JSON/Text (*.json *.json *.txt);;All files (*.*)")
             else:
                 path = QFileDialog.getExistingDirectory(self, label, edit.text() or str(Path.cwd()))
             if path:
@@ -1658,16 +1658,16 @@ class ToolkitGUI(QMainWindow):
             logwrite("No input paths. Select file groups with Working folders in Settings, or enable Extra path.", "warn")
         return paths
 
-    def _iter_unique_po_paths(self, paths: list[Path], *, include_copy: bool = False) -> list[Path]:
+    def _iter_unique_json_paths(self, paths: list[Path], *, include_copy: bool = False) -> list[Path]:
         found: list[Path] = []
         seen: set[str] = set()
         for base in paths:
-            for po_path in iter_po_files(base, include_copy=include_copy):
-                key = self._path_key(po_path)
+            for json_path in iter_json_files(base, include_copy=include_copy):
+                key = self._path_key(json_path)
                 if key in seen:
                     continue
                 seen.add(key)
-                found.append(po_path)
+                found.append(json_path)
         return found
 
     def _open_settings_dialog(self) -> None:
@@ -1736,7 +1736,7 @@ class ToolkitGUI(QMainWindow):
 
         def browse_path() -> None:
             if file:
-                path, _ = QFileDialog.getOpenFileName(self, label, edit.text() or str(Path.cwd()), "PO/JSON/Text (*.json *.json *.txt);;All files (*.*)")
+                path, _ = QFileDialog.getOpenFileName(self, label, edit.text() or str(Path.cwd()), "JSON/JSON/Text (*.json *.json *.txt);;All files (*.*)")
             else:
                 path = QFileDialog.getExistingDirectory(self, label, edit.text() or str(Path.cwd()))
             if path:
@@ -2493,19 +2493,19 @@ class ToolkitGUI(QMainWindow):
                 return
             rules = load_rules(rules_edit.text().strip())
             enabled_rules = [rule for rule in rules if rule.enabled]
-            po_files = self._iter_unique_po_paths(paths)
+            json_files = self._iter_unique_json_paths(paths)
             changes = []
-            progresswrite(0, len(po_files), "Replacing PO files")
-            for file_index, po_path in enumerate(po_files, start=1):
+            progresswrite(0, len(json_files), "Replacing JSON files")
+            for file_index, json_path in enumerate(json_files, start=1):
                 self._check_stop()
-                changes.extend(apply_rules_to_file(po_path, enabled_rules, dry_run=dry_run.isChecked()))
-                progresswrite(file_index, len(po_files), f"Replace {po_path.name}")
-            logwrite(f"Inputs: {len(paths)} | PO files: {len(po_files)}")
+                changes.extend(apply_rules_to_file(json_path, enabled_rules, dry_run=dry_run.isChecked()))
+                progresswrite(file_index, len(json_files), f"Replace {json_path.name}")
+            logwrite(f"Inputs: {len(paths)} | JSON files: {len(json_files)}")
             logwrite(f"Rules loaded: {len(rules)} | enabled: {len(enabled_rules)}")
             logwrite(f"Changes: {len(changes)}", "good" if changes else "")
             for change in changes[:300]:
                 self._check_stop()
-                logwrite(f"{change.file.name} | {change.msgctxt} | replacements={change.count}")
+                logwrite(f"{change.file.name} | {change.entry_key} | replacements={change.count}")
                 logwrite(f"- {change.before}", "warn")
                 logwrite(f"+ {change.after}", "good")
             if len(changes) > 300:
@@ -2649,7 +2649,7 @@ class ToolkitGUI(QMainWindow):
         def apply_test() -> None:
             preset_index = self._active_linewrap_preset_index()
             soft_value, hard_value, cuts_value = self._linewrap_settings(preset_index)
-            fixed, changed = wrap_msgstr(
+            fixed, changed = wrap_translated_text(
                 test_input.toPlainText(),
                 soft=soft_value,
                 hard=hard_value,
@@ -2669,22 +2669,22 @@ class ToolkitGUI(QMainWindow):
                 return
             preset_index = self._active_linewrap_preset_index()
             soft_value, hard_value, cuts_value = self._linewrap_settings(preset_index)
-            po_files = self._iter_unique_po_paths(paths)
+            json_files = self._iter_unique_json_paths(paths)
             results: dict[Path, int] = {}
-            progresswrite(0, len(po_files), "Wrapping PO files")
-            for file_index, po_path in enumerate(po_files, start=1):
+            progresswrite(0, len(json_files), "Wrapping JSON files")
+            for file_index, json_path in enumerate(json_files, start=1):
                 self._check_stop()
-                results[po_path] = wrap_po_file(
-                    po_path,
+                results[json_path] = wrap_json_file(
+                    json_path,
                     soft=soft_value,
                     hard=hard_value,
                     max_cuts=cuts_value,
                     dry_run=dry.isChecked(),
                 )
-                progresswrite(file_index, len(po_files), f"Line wrap {po_path.name}")
+                progresswrite(file_index, len(json_files), f"Line wrap {json_path.name}")
             logwrite(
                 f"Preset W{preset_index + 1}: Soft={soft_value}, Hard={hard_value}, Cuts={cuts_value} | "
-                f"Inputs: {len(paths)} | PO files: {len(po_files)}"
+                f"Inputs: {len(paths)} | JSON files: {len(json_files)}"
             )
             for path, n in results.items():
                 self._check_stop()
@@ -2715,17 +2715,17 @@ class ToolkitGUI(QMainWindow):
         speaker.setPlaceholderText("Speaker/context: | = OR, & = AND")
         speaker.setToolTip(r"Use | for OR, & for AND, and \| or \& to search for a literal operator.")
         search_row.addWidget(speaker, 1)
-        search_msgid = QCheckBox("EN")
-        search_msgid.setChecked(True)
-        search_msgstr = QCheckBox("VI")
-        search_msgstr.setChecked(True)
+        search_source_text = QCheckBox("EN")
+        search_source_text.setChecked(True)
+        search_translated_text = QCheckBox("VI")
+        search_translated_text.setChecked(True)
         search_case = QCheckBox("Case")
         search_whole = QCheckBox("Whole word")
         search_raw = QCheckBox("Raw")
-        search_raw.setToolTip("Match original parsed PO text exactly without removing CLT tags, brackets, quotes, or line breaks.")
+        search_raw.setToolTip("Match original parsed JSON text exactly without removing CLT tags, brackets, quotes, or line breaks.")
         clt_color_btn = self._tool_button("CLT T", "CLT view: Tags", width=48)
         search_btn = self._button("Search")
-        for w in [search_msgid, search_msgstr, search_case, search_whole, search_raw, clt_color_btn, search_btn]:
+        for w in [search_source_text, search_translated_text, search_case, search_whole, search_raw, clt_color_btn, search_btn]:
             search_row.addWidget(w)
         layout.addLayout(search_row)
 
@@ -2761,7 +2761,7 @@ class ToolkitGUI(QMainWindow):
         selected_info.setWordWrap(True)
         right_layout.addWidget(selected_info)
         en_header = QHBoxLayout()
-        en_label = QLabel("English / msgid")
+        en_label = QLabel("English / source_text")
         en_label.setStyleSheet(f"color: {ACCENT_SOFT}; font-weight: 900;")
         en_character_count_label = QLabel("—")
         en_character_count_label.setObjectName("muted")
@@ -2774,14 +2774,14 @@ class ToolkitGUI(QMainWindow):
         en_header.addStretch()
         en_header.addWidget(en_character_count_label)
         right_layout.addLayout(en_header)
-        msgid_box = QPlainTextEdit(); msgid_box.setReadOnly(True)
-        msgid_box.setStyleSheet(
+        source_text_box = QPlainTextEdit(); source_text_box.setReadOnly(True)
+        source_text_box.setStyleSheet(
             f"QPlainTextEdit {{ color: {WHITE}; background: {EN_BG}; border: 1px solid {PURPLE}; border-radius: 9px; }}"
         )
-        msgid_box._clt_highlighter = CltHighlighter(msgid_box.document())  # keep highlighter alive
-        right_layout.addWidget(msgid_box)
+        source_text_box._clt_highlighter = CltHighlighter(source_text_box.document())  # keep highlighter alive
+        right_layout.addWidget(source_text_box)
         vi_header = QHBoxLayout()
-        vi_label = QLabel("Vietnamese / msgstr")
+        vi_label = QLabel("Vietnamese / translated_text")
         vi_label.setStyleSheet(f"color: {TEAL}; font-weight: 900;")
         vi_character_count_label = QLabel("—")
         vi_character_count_label.setObjectName("muted")
@@ -2794,19 +2794,19 @@ class ToolkitGUI(QMainWindow):
         vi_header.addStretch()
         vi_header.addWidget(vi_character_count_label)
         right_layout.addLayout(vi_header)
-        msgstr_box = QPlainTextEdit()
-        msgstr_box.setStyleSheet(
+        translated_text_box = QPlainTextEdit()
+        translated_text_box.setStyleSheet(
             f"QPlainTextEdit {{ color: {WHITE}; background: {VI_BG}; border: 1px solid {TEAL}; border-radius: 9px; }}"
         )
-        self._set_plain_text_visible_rows(msgid_box, 4)
-        self._set_plain_text_visible_rows(msgstr_box, 4)
-        msgstr_box._clt_highlighter = CltHighlighter(msgstr_box.document())  # keep highlighter alive
-        right_layout.addWidget(msgstr_box, 1)
+        self._set_plain_text_visible_rows(source_text_box, 4)
+        self._set_plain_text_visible_rows(translated_text_box, 4)
+        translated_text_box._clt_highlighter = CltHighlighter(translated_text_box.document())  # keep highlighter alive
+        right_layout.addWidget(translated_text_box, 1)
 
         edit_buttons = QHBoxLayout()
         edit_buttons.setSpacing(4)
         open_btn = self._button("Open File", secondary=True)
-        save_btn = self._button("Save msgstr")
+        save_btn = self._button("Save translated_text")
         preset_replace_btn = self._button("Preset Replace", secondary=True)
         gemini_btn = self._button("Gemini", secondary=True)
         gemini_btn.setToolTip("Translate selected/current Search results with Gemini API (Ctrl+G).")
@@ -2819,7 +2819,7 @@ class ToolkitGUI(QMainWindow):
         edit_buttons.addWidget(wrap_label)
         search_wrap_buttons = self._add_linewrap_preset_buttons(
             edit_buttons,
-            lambda preset_index: wrap_selected_msgstrs(preset_index),
+            lambda preset_index: wrap_selected_translated_texts(preset_index),
             action="Wrap selected Search results",
         )
         edit_buttons.addStretch()
@@ -2830,7 +2830,7 @@ class ToolkitGUI(QMainWindow):
         repl_layout = QGridLayout(replace_group)
         find_edit = QPlainTextEdit()
         find_edit.setFixedHeight(58)
-        find_edit.setPlaceholderText(r"Find text; another find. Spaces or pasted line breaks also match line breaks in msgstr. Use \; for literal ;.")
+        find_edit.setPlaceholderText(r"Find text; another find. Spaces or pasted line breaks also match line breaks in translated_text. Use \; for literal ;.")
         repl_edit = QPlainTextEdit()
         repl_edit.setFixedHeight(58)
         repl_edit.setPlaceholderText(r"Replacement text; another replacement. Use pasted line breaks or \n for a line break, and \; for literal ;.")
@@ -2886,8 +2886,8 @@ class ToolkitGUI(QMainWindow):
             return "Chars: " + "  |  ".join(str(count) for count in counts)
 
         def update_search_character_counts() -> None:
-            en_character_count_label.setText(characters_per_line_text(msgid_box.toPlainText()))
-            vi_character_count_label.setText(characters_per_line_text(msgstr_box.toPlainText()))
+            en_character_count_label.setText(characters_per_line_text(source_text_box.toPlainText()))
+            vi_character_count_label.setText(characters_per_line_text(translated_text_box.toPlainText()))
 
         def wrap_settings() -> tuple[int, int, int]:
             return self._linewrap_settings()
@@ -2946,7 +2946,7 @@ class ToolkitGUI(QMainWindow):
         def set_search_actions_enabled(enabled: bool) -> None:
             for widget in [
                 table,
-                msgstr_box,
+                translated_text_box,
                 replace_group,
                 clt_color_btn,
                 open_btn,
@@ -2973,14 +2973,14 @@ class ToolkitGUI(QMainWindow):
                 for row, result in enumerate(self.search_results):
                     result_rows[row] = row
                     context_bits = []
-                    if result.msgctxt:
-                        context_bits.append(result.msgctxt)
+                    if result.entry_key:
+                        context_bits.append(result.entry_key)
                     context_bits.append(result.file.name)
                     context_text = " | ".join(context_bits)
                     values = [
                         compact(context_text, 260),
-                        compact(result.msgid),
-                        compact(result.msgstr),
+                        compact(result.source_text),
+                        compact(result.translated_text),
                     ]
                     for col, value in enumerate(values):
                         item = QTableWidgetItem(value)
@@ -2988,13 +2988,13 @@ class ToolkitGUI(QMainWindow):
                         if col == 0:
                             item.setForeground(QBrush(QColor(MUTED)))
                             item.setBackground(QBrush(QColor(CONTEXT_BG)))
-                            item.setToolTip(f"{result.file}\n{result.msgctxt}")
+                            item.setToolTip(f"{result.file}\n{result.entry_key}")
                             if getattr(result, "hit_speaker", False):
                                 font = item.font()
                                 font.setBold(True)
                                 item.setFont(font)
                         elif col == 1:
-                            bg_color = EN_HIT_BG if result.hit_msgid else EN_BG
+                            bg_color = EN_HIT_BG if result.hit_source_text else EN_BG
                             item.setForeground(QBrush(QColor(WHITE)))
                             item.setBackground(QBrush(QColor(bg_color)))
                             item.setData(
@@ -3002,12 +3002,12 @@ class ToolkitGUI(QMainWindow):
                                 f'<span style="color:{WHITE};">'
                                 f'{clt_rich_html(value, color_mode=bool(clt_view_state["enabled"]))}</span>',
                             )
-                            if result.hit_msgid:
+                            if result.hit_source_text:
                                 font = item.font()
                                 font.setBold(True)
                                 item.setFont(font)
                         elif col == 2:
-                            bg_color = VI_HIT_BG if result.hit_msgstr else VI_BG
+                            bg_color = VI_HIT_BG if result.hit_translated_text else VI_BG
                             item.setForeground(QBrush(QColor(WHITE)))
                             item.setBackground(QBrush(QColor(bg_color)))
                             item.setData(
@@ -3015,7 +3015,7 @@ class ToolkitGUI(QMainWindow):
                                 f'<span style="color:{WHITE};">'
                                 f'{clt_rich_html(value, color_mode=bool(clt_view_state["enabled"]))}</span>',
                             )
-                            if result.hit_msgstr:
+                            if result.hit_translated_text:
                                 font = item.font()
                                 font.setBold(True)
                                 item.setFont(font)
@@ -3063,8 +3063,8 @@ class ToolkitGUI(QMainWindow):
             clt_view_state["enabled"] = bool(enabled)
             clt_color_btn.setText(f"CLT {'C' if enabled else 'T'}")
             clt_color_btn.setToolTip(f"CLT view: {'Color' if enabled else 'Tags'}")
-            msgid_box._clt_highlighter.set_color_spans(enabled)
-            msgstr_box._clt_highlighter.set_color_spans(enabled)
+            source_text_box._clt_highlighter.set_color_spans(enabled)
+            translated_text_box._clt_highlighter.set_color_spans(enabled)
             table.setUpdatesEnabled(False)
             try:
                 for row in range(table.rowCount()):
@@ -3072,7 +3072,7 @@ class ToolkitGUI(QMainWindow):
                     if idx is None or idx < 0 or idx >= len(self.search_results):
                         continue
                     result = self.search_results[idx]
-                    for col, value in ((1, compact(result.msgid)), (2, compact(result.msgstr))):
+                    for col, value in ((1, compact(result.source_text)), (2, compact(result.translated_text))):
                         item = table.item(row, col)
                         if item is not None:
                             item.setData(
@@ -3102,31 +3102,31 @@ class ToolkitGUI(QMainWindow):
             if idx is None:
                 return
             result = self.search_results[idx]
-            context_text = f"{result.msgctxt} | {result.file.name}" if result.msgctxt else result.file.name
+            context_text = f"{result.entry_key} | {result.file.name}" if result.entry_key else result.file.name
             selected_info.setText(context_text)
             selected_info.setToolTip(str(result.file))
-            msgid_box.setPlainText(result.msgid)
-            msgstr_box.setPlainText(result.msgstr)
-            self._clear_text_editor_undo(msgstr_box)
+            source_text_box.setPlainText(result.source_text)
+            translated_text_box.setPlainText(result.translated_text)
+            self._clear_text_editor_undo(translated_text_box)
 
         def file_signature(path: Path) -> tuple[int, int]:
             stat = path.stat()
             return stat.st_mtime_ns, stat.st_size
 
-        def load_search_po(path: Path):
+        def load_search_json(path: Path):
             key = self._path_key(path)
             signature = file_signature(path)
             cached = search_save_cache.get(key)
             if cached is not None and cached[0] == signature:
                 return cached[1]
-            po = load_po(path)
-            search_save_cache[key] = (signature, po)
-            return po
+            jdoc = load_json(path)
+            search_save_cache[key] = (signature, jdoc)
+            return jdoc
 
-        def cache_saved_po(path: Path, po: object) -> None:
+        def cache_saved_json(path: Path, jdoc: object) -> None:
             key = self._path_key(path)
             try:
-                search_save_cache[key] = (file_signature(path), po)
+                search_save_cache[key] = (file_signature(path), jdoc)
             except OSError:
                 search_save_cache.pop(key, None)
 
@@ -3145,8 +3145,8 @@ class ToolkitGUI(QMainWindow):
             item = table.item(row, 2)
             if item is None:
                 return None
-            value = compact(self.search_results[idx].msgstr)
-            bg_color = VI_HIT_BG if self.search_results[idx].hit_msgstr else VI_BG
+            value = compact(self.search_results[idx].translated_text)
+            bg_color = VI_HIT_BG if self.search_results[idx].hit_translated_text else VI_BG
             item.setText(value)
             item.setForeground(QBrush(QColor(WHITE)))
             item.setBackground(QBrush(QColor(bg_color)))
@@ -3203,8 +3203,8 @@ class ToolkitGUI(QMainWindow):
             successful_changes: list[dict[str, object]] = []
             for file_number, (path, file_changes) in enumerate(grouped.items(), start=1):
                 try:
-                    po = load_search_po(path)
-                    by_uid = po.by_uid()
+                    jdoc = load_search_json(path)
+                    by_uid = jdoc.by_uid()
                     missing = 0
                     changed_on_disk = 0
                     for change in file_changes:
@@ -3214,14 +3214,14 @@ class ToolkitGUI(QMainWindow):
                             missing += 1
                             continue
                         target = str(change["target"])
-                        if entry.msgstr != target:
-                            entry.msgstr = target
+                        if entry.translated_text != target:
+                            entry.translated_text = target
                             changed_on_disk += 1
-                        if entry.msgstr == target:
+                        if entry.translated_text == target:
                             successful_changes.append(change)
                     if changed_on_disk:
-                        save_po(po, path)
-                    cache_saved_po(path, po)
+                        save_json(jdoc, path)
+                    cache_saved_json(path, jdoc)
                     if missing:
                         save_state["errors"].append(
                             f"{path.name}: {missing} entr{'y was' if missing == 1 else 'ies were'} not found"
@@ -3239,8 +3239,8 @@ class ToolkitGUI(QMainWindow):
                 if not isinstance(path, Path):
                     continue
                 for idx in result_indices_for_entry(path, uid):
-                    if self.search_results[idx].msgstr != target:
-                        self.search_results[idx].msgstr = target
+                    if self.search_results[idx].translated_text != target:
+                        self.search_results[idx].translated_text = target
                     changed_indices.add(idx)
 
             if record_undo and successful_changes:
@@ -3272,10 +3272,10 @@ class ToolkitGUI(QMainWindow):
 
             current_idx = current_result_index()
             if current_idx is not None and current_idx in changed_indices:
-                current_text = self.search_results[current_idx].msgstr
-                if msgstr_box.toPlainText() != current_text:
-                    msgstr_box.setPlainText(current_text)
-                    self._clear_text_editor_undo(msgstr_box)
+                current_text = self.search_results[current_idx].translated_text
+                if translated_text_box.toPlainText() != current_text:
+                    translated_text_box.setPlainText(current_text)
+                    self._clear_text_editor_undo(translated_text_box)
             finish_progress(finish_label.format(total=len(successful_changes), visible=len(changed_indices)))
             return len(successful_changes), len(changed_indices)
 
@@ -3291,14 +3291,14 @@ class ToolkitGUI(QMainWindow):
                     continue
                 result = self.search_results[idx]
                 normalized_new = unicodedata.normalize("NFC", new_text)
-                if result.msgstr == normalized_new:
+                if result.translated_text == normalized_new:
                     continue
                 changes.append(
                     {
                         "index": idx,
                         "file": result.file,
                         "uid": result.uid,
-                        "old": result.msgstr,
+                        "old": result.translated_text,
                         "new": normalized_new,
                     }
                 )
@@ -3317,14 +3317,14 @@ class ToolkitGUI(QMainWindow):
                 status.setText("Select a result first.")
                 return
             changed = save_updates(
-                {idx: msgstr_box.toPlainText()},
+                {idx: translated_text_box.toPlainText()},
                 progress_label="Saving current result",
             )
             current_file = self.search_results[idx].file.name
             message = f"Saved {current_file}." if changed else f"No change in {current_file}."
             status.setText(message + save_error_suffix())
 
-        def wrap_selected_msgstrs(preset_index: int | None = None) -> None:
+        def wrap_selected_translated_texts(preset_index: int | None = None) -> None:
             save_state["errors"] = []
             indices = selected_result_indices()
             if not indices:
@@ -3343,11 +3343,11 @@ class ToolkitGUI(QMainWindow):
             for position, idx in enumerate(unique_indices, start=1):
                 if idx < 0 or idx >= len(self.search_results):
                     continue
-                source = msgstr_box.toPlainText() if idx == current_idx else self.search_results[idx].msgstr
-                fixed, changed = wrap_msgstr(source, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
+                source = translated_text_box.toPlainText() if idx == current_idx else self.search_results[idx].translated_text
+                fixed, changed = wrap_translated_text(source, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
                 if changed:
                     wrapped_count += 1
-                if changed or source != self.search_results[idx].msgstr:
+                if changed or source != self.search_results[idx].translated_text:
                     updates[idx] = fixed
                 if position % 25 == 0 or position == len(unique_indices):
                     update_progress(position, len(unique_indices), "Wrapping selected results")
@@ -3358,10 +3358,10 @@ class ToolkitGUI(QMainWindow):
                 changed = 0
                 finish_progress("No wrapping changes")
             if current_idx is not None and 0 <= current_idx < len(self.search_results):
-                current_text = self.search_results[current_idx].msgstr
-                if msgstr_box.toPlainText() != current_text:
-                    msgstr_box.setPlainText(current_text)
-                    self._clear_text_editor_undo(msgstr_box)
+                current_text = self.search_results[current_idx].translated_text
+                if translated_text_box.toPlainText() != current_text:
+                    translated_text_box.setPlainText(current_text)
+                    self._clear_text_editor_undo(translated_text_box)
             status.setText(
                 f"W{self._active_linewrap_preset_index() + 1}: wrapped {wrapped_count} selected result(s), saved {changed}. "
                 f"Soft={soft_value}, Hard={hard_value}, Cuts={cuts_value}."
@@ -3375,17 +3375,17 @@ class ToolkitGUI(QMainWindow):
                 return
             result = self.search_results[idx]
             try:
-                po = load_search_po(result.file)
+                jdoc = load_search_json(result.file)
             except Exception as exc:
                 status.setText(f"Could not load {result.file.name}: {exc}")
                 return
             soft_value, hard_value, cuts_value = self._linewrap_settings()
             changes: list[dict[str, object]] = []
             wrapped_count = 0
-            current_text = msgstr_box.toPlainText()
-            for entry in po.entries:
-                source = current_text if entry.uid == result.uid else entry.msgstr
-                fixed, did_change = wrap_msgstr(
+            current_text = translated_text_box.toPlainText()
+            for entry in jdoc.entries:
+                source = current_text if entry.uid == result.uid else entry.translated_text
+                fixed, did_change = wrap_translated_text(
                     source,
                     soft=soft_value,
                     hard=hard_value,
@@ -3393,14 +3393,14 @@ class ToolkitGUI(QMainWindow):
                 )
                 if did_change:
                     wrapped_count += 1
-                if fixed != entry.msgstr:
+                if fixed != entry.translated_text:
                     matching = result_indices_for_entry(result.file, entry.uid)
                     changes.append(
                         {
                             "index": matching[0] if matching else -1,
                             "file": result.file,
                             "uid": entry.uid,
-                            "old": entry.msgstr,
+                            "old": entry.translated_text,
                             "new": fixed,
                         }
                     )
@@ -3437,43 +3437,43 @@ class ToolkitGUI(QMainWindow):
                 QMessageBox.warning(self, "Search", "Enter the Gemini API key in the AI Translation tab, or set GEMINI_API_KEY.")
                 return
             current = current_result_index()
-            work_by_file: dict[Path, list[tuple[int, POEntry]]] = {}
-            context_by_file: dict[Path, list[POEntry]] = {}
+            work_by_file: dict[Path, list[tuple[int, JsonEntry]]] = {}
+            context_by_file: dict[Path, list[JsonEntry]] = {}
             for result_index in sorted(set(indices)):
                 if result_index < 0 or result_index >= len(self.search_results):
                     continue
                 result = self.search_results[result_index]
-                source_translation = msgstr_box.toPlainText() if result_index == current else result.msgstr
+                source_translation = translated_text_box.toPlainText() if result_index == current else result.translated_text
                 try:
-                    file_po = load_search_po(result.file)
+                    file_json = load_search_json(result.file)
                 except Exception as exc:
                     status.setText(f"Could not load {result.file.name} for Gemini context: {exc}")
                     return
-                actual_entry = next((entry for entry in file_po.entries if entry.uid == result.uid), None)
+                actual_entry = next((entry for entry in file_json.entries if entry.uid == result.uid), None)
                 if actual_entry is None:
                     actual_entry = next(
                         (
                             entry
-                            for entry in file_po.entries
-                            if (entry.msgctxt or "") == (result.msgctxt or "") and int(entry.line or 0) == int(result.line or 0)
+                            for entry in file_json.entries
+                            if (entry.entry_key or "") == (result.entry_key or "") and int(entry.line or 0) == int(result.line or 0)
                         ),
                         None,
                     )
                 if actual_entry is None:
                     continue
-                request_entry = POEntry(
+                request_entry = JsonEntry(
                     index=actual_entry.index,
-                    msgctxt=actual_entry.msgctxt,
-                    msgid=result.msgid,
-                    msgstr=source_translation,
+                    entry_key=actual_entry.entry_key,
+                    source_text=result.source_text,
+                    translated_text=source_translation,
                     comments=list(actual_entry.comments),
                     extracted_comments=list(actual_entry.extracted_comments),
                     line=actual_entry.line,
                 )
                 work_by_file.setdefault(result.file, []).append((result_index, request_entry))
-                context_by_file[result.file] = copy.deepcopy(list(file_po.entries))
+                context_by_file[result.file] = copy.deepcopy(list(file_json.entries))
             if not work_by_file:
-                status.setText("No matching PO entries were available for Gemini.")
+                status.setText("No matching JSON entries were available for Gemini.")
                 return
 
             model = self._gemini_api_profile_model("single")
@@ -3519,7 +3519,7 @@ class ToolkitGUI(QMainWindow):
                     + save_error_suffix()
                 )
                 if errors:
-                    preview = "\n".join(f"{entry.msgctxt or entry.uid}: {entry.reason}" for entry in errors[:8])
+                    preview = "\n".join(f"{entry.entry_key or entry.uid}: {entry.reason}" for entry in errors[:8])
                     more = f"\n... {len(errors) - 8} more" if len(errors) > 8 else ""
                     QMessageBox.warning(
                         self,
@@ -3573,7 +3573,7 @@ class ToolkitGUI(QMainWindow):
                     updates: dict[int, str] = {}
                     errors = []
                     completed = 0
-                    previous_file_context: list[POEntry] = []
+                    previous_file_context: list[JsonEntry] = []
                     groups = list(work_by_file.items())
                     for group_index, (file_path, items) in enumerate(groups):
                         self._check_stop()
@@ -3608,7 +3608,7 @@ class ToolkitGUI(QMainWindow):
                             for context_entry in file_context:
                                 translated = translated_by_uid.get(context_entry.uid)
                                 if translated is not None:
-                                    context_entry.msgstr = translated
+                                    context_entry.translated_text = translated
                             previous_file_context.extend(file_context)
                             if len(previous_file_context) > context_limit:
                                 previous_file_context = previous_file_context[-context_limit:]
@@ -3636,14 +3636,14 @@ class ToolkitGUI(QMainWindow):
             if current is None or len(self.search_results) <= 1:
                 return
             current_path = self._path_key(self.search_results[current].file)
-            keep_editor_focus = msgstr_box.hasFocus()
+            keep_editor_focus = translated_text_box.hasFocus()
             for offset in range(1, len(self.search_results) + 1):
                 candidate = (current + delta * offset) % len(self.search_results)
                 if self._path_key(self.search_results[candidate].file) == current_path:
                     continue
                 select_result(candidate)
                 if keep_editor_focus:
-                    QTimer.singleShot(0, lambda: msgstr_box.setFocus(Qt.FocusReason.ShortcutFocusReason))
+                    QTimer.singleShot(0, lambda: translated_text_box.setFocus(Qt.FocusReason.ShortcutFocusReason))
                 status.setText(f"Switched to {self.search_results[candidate].file.name}.")
                 return
             status.setText("Only one file is present in the Search results.")
@@ -3662,34 +3662,34 @@ class ToolkitGUI(QMainWindow):
                 status.setText("Another action is already running. Stop it first.")
                 return
 
-            begin_progress("Collecting PO files", 0)
-            po_files: list[Path] = []
+            begin_progress("Collecting JSON files", 0)
+            json_files: list[Path] = []
             seen_files: set[str] = set()
             for root in paths:
-                for po_path in iter_po_files(root):
-                    key = self._path_key(po_path)
+                for json_path in iter_json_files(root):
+                    key = self._path_key(json_path)
                     if key in seen_files:
                         continue
                     seen_files.add(key)
-                    po_files.append(po_path)
-                    if len(po_files) % 100 == 0:
+                    json_files.append(json_path)
+                    if len(json_files) % 100 == 0:
                         repaint_progress()
-            if not po_files:
-                finish_progress("No PO files found")
-                status.setText("No PO files found in the selected input paths.")
+            if not json_files:
+                finish_progress("No JSON files found")
+                status.setText("No JSON files found in the selected input paths.")
                 return
 
             search_options = {
-                "search_msgid": search_msgid.isChecked(),
-                "search_msgstr": search_msgstr.isChecked(),
+                "search_source_text": search_source_text.isChecked(),
+                "search_translated_text": search_translated_text.isChecked(),
                 "case_sensitive": search_case.isChecked(),
                 "whole_word": search_whole.isChecked(),
                 "speaker": speaker_text,
                 "raw": search_raw.isChecked(),
             }
             source_paths = [str(path) for path in paths]
-            begin_progress("Searching files", len(po_files))
-            status.setText(f"Searching {len(po_files)} PO file(s)...")
+            begin_progress("Searching files", len(json_files))
+            status.setText(f"Searching {len(json_files)} JSON file(s)...")
             search_btn.setEnabled(False)
             set_search_actions_enabled(False)
             self.stop_button.setEnabled(True)
@@ -3723,15 +3723,15 @@ class ToolkitGUI(QMainWindow):
                     search_undo_stack.clear()
                     search_save_cache.clear()
                     fill_table()
-                    status.setText(f"Found {len(self.search_results)} result(s) from {len(po_files)} PO file(s).")
+                    status.setText(f"Found {len(self.search_results)} result(s) from {len(json_files)} JSON file(s).")
                     if self.search_results:
                         table.selectRow(0)
                         table.setCurrentCell(0, 0)
                         load_selected()
                     else:
                         selected_info.clear()
-                        msgid_box.clear()
-                        msgstr_box.clear()
+                        source_text_box.clear()
+                        translated_text_box.clear()
                     if text.strip() and not user_multiline_text(find_edit.toPlainText()).strip():
                         first_text = next((part.strip() for part in text.split(";") if part.strip()), text.strip())
                         find_edit.setPlainText(first_text)
@@ -3783,7 +3783,7 @@ class ToolkitGUI(QMainWindow):
                         signals.progress.emit(done, total, path.name)
 
                     results = search_files(
-                        po_files,
+                        json_files,
                         text,
                         progress=report,
                         **search_options,
@@ -3807,13 +3807,13 @@ class ToolkitGUI(QMainWindow):
                 status.setText("Select a result first.")
                 return
             result = self.search_results[idx]
-            opener = getattr(self, "_open_file_in_po_viewer", None)
+            opener = getattr(self, "_open_file_in_json_viewer", None)
             if callable(opener):
                 source_roots = getattr(self, "search_source_paths", None)
                 if not isinstance(source_roots, list):
                     source_roots = [str(path) for path in self._processing_paths("search", extra_edit=path_edit, include_extra=include_extra, require_any=False)]
                 if opener(result.file, uid=result.uid, source_paths=source_roots):
-                    status.setText(f"Opened {result.file.name} in PO Viewer.")
+                    status.setText(f"Opened {result.file.name} in JSON Viewer.")
                     return
             if not self._open_external(result.file):
                 QMessageBox.warning(self, "Open file", f"Could not open file:\n{result.file}")
@@ -3835,7 +3835,7 @@ class ToolkitGUI(QMainWindow):
             return compiled
 
         def result_matches(idx: int, compiled: list[tuple[re.Pattern[str], object]]) -> bool:
-            return any(pattern.search(self.search_results[idx].msgstr) for pattern, _replacement in compiled)
+            return any(pattern.search(self.search_results[idx].translated_text) for pattern, _replacement in compiled)
 
         def select_result(idx: int) -> None:
             row = result_rows.get(idx)
@@ -3878,11 +3878,11 @@ class ToolkitGUI(QMainWindow):
             for position, idx in enumerate(unique_indices, start=1):
                 if idx < 0 or idx >= len(self.search_results):
                     continue
-                before = self.search_results[idx].msgstr
+                before = self.search_results[idx].translated_text
                 after = before
                 after, row_hits = apply_search_replace_sequence(after, compiled)
                 if row_hits:
-                    after, wrapped = wrap_msgstr(after, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
+                    after, wrapped = wrap_translated_text(after, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
                     updates[idx] = after
                     total_hits += row_hits
                     if wrapped:
@@ -3931,16 +3931,16 @@ class ToolkitGUI(QMainWindow):
                 if idx < 0 or idx >= len(self.search_results):
                     continue
                 result = self.search_results[idx]
-                source_text = msgstr_box.toPlainText() if idx == current else result.msgstr
-                temp_entry = POEntry(
+                source_text = translated_text_box.toPlainText() if idx == current else result.translated_text
+                temp_entry = JsonEntry(
                     index=idx,
-                    msgctxt=result.msgctxt or None,
-                    msgid=result.msgid,
-                    msgstr=source_text,
+                    entry_key=result.entry_key or None,
+                    source_text=result.source_text,
+                    translated_text=source_text,
                     line=result.line,
                 )
                 new_text, hits = apply_rules_to_entry(temp_entry, rules)
-                if hits and new_text != result.msgstr:
+                if hits and new_text != result.translated_text:
                     updates[idx] = new_text
                     total_hits += sum(count for _rule, count, _before, _after in hits)
                     matched_rules += len(hits)
@@ -3958,7 +3958,7 @@ class ToolkitGUI(QMainWindow):
             if self._undo_focused_text_editor():
                 return
             focus = QApplication.focusWidget()
-            if (focus is table or (focus is not None and table.isAncestorOf(focus))) and self._undo_text_editor(msgstr_box):
+            if (focus is table or (focus is not None and table.isAncestorOf(focus))) and self._undo_text_editor(translated_text_box):
                 return
             if not search_undo_stack:
                 status.setText("Nothing to undo.")
@@ -3995,10 +3995,10 @@ class ToolkitGUI(QMainWindow):
         save_btn.clicked.connect(save_current)
         preset_replace_btn.clicked.connect(preset_replace_selected)
         gemini_btn.clicked.connect(translate_search_with_gemini_api)
-        msgid_box.textChanged.connect(update_search_character_counts)
-        msgstr_box.textChanged.connect(update_search_character_counts)
+        source_text_box.textChanged.connect(update_search_character_counts)
+        translated_text_box.textChanged.connect(update_search_character_counts)
         update_search_character_counts()
-        msgstr_box.installEventFilter(self)
+        translated_text_box.installEventFilter(self)
         prev_btn.clicked.connect(lambda: find_step(-1))
         next_btn.clicked.connect(lambda: find_step(1))
         current_btn.clicked.connect(replace_current)
@@ -4021,7 +4021,7 @@ class ToolkitGUI(QMainWindow):
                 index + 1: (
                     lambda preset_index=index: (
                         self._set_active_linewrap_preset(preset_index),
-                        wrap_selected_msgstrs(preset_index),
+                        wrap_selected_translated_texts(preset_index),
                     )
                 )
                 for index in range(4)
@@ -4094,7 +4094,7 @@ class ToolkitGUI(QMainWindow):
                     for i in range(list_widget.count())
                 }
                 added = 0
-                for candidate in collect_source_po_files(raw_paths):
+                for candidate in collect_source_json_files(raw_paths):
                     resolved = str(Path(candidate).expanduser().resolve(strict=False))
                     if resolved in existing:
                         continue
@@ -4146,7 +4146,7 @@ class ToolkitGUI(QMainWindow):
 
         source_box, _source_list, source_files, save_source_files = build_path_picker(
             "Translafixer Source — used to translafix/fill",
-            "Known-good source .json files. Run Translafixer and PO Viewer TF fill read from here.",
+            "Known-good source .json files. Run Translafixer and JSON Viewer TF fill read from here.",
             "translafixer_source_files",
             "translafixer_source_list_widget",
             "Drop known-good .json files or folders used for Translafixer fixing.",
@@ -4216,7 +4216,7 @@ class ToolkitGUI(QMainWindow):
                 )
                 logwrite(f"Source files scanned: {result.source_files}")
                 logwrite(f"Source entries: {result.source_entries}")
-                logwrite(f"Usable msgid translations: {result.usable_translations}", "good" if result.usable_translations else "warn")
+                logwrite(f"Usable source_text translations: {result.usable_translations}", "good" if result.usable_translations else "warn")
                 if result.skipped_source_targets:
                     logwrite(f"Skipped selected source files inside target folder: {result.skipped_source_targets}", "warn")
                 if result.empty_source_entries:
@@ -4224,9 +4224,9 @@ class ToolkitGUI(QMainWindow):
                 if result.duplicate_same:
                     logwrite(f"Duplicate same source translations: {result.duplicate_same}")
                 if result.conflicts:
-                    logwrite(f"Ambiguous source msgid skipped: {result.ambiguous_msgids}", "warn")
+                    logwrite(f"Ambiguous source source_text skipped: {result.ambiguous_source_texts}", "warn")
                     for conflict in result.conflicts[:25]:
-                        preview = conflict.msgid.replace("\n", " ")
+                        preview = conflict.source_text.replace("\n", " ")
                         if len(preview) > 120:
                             preview = preview[:119] + "…"
                         logwrite(f"  conflict: {preview} | {conflict.file.name}:{conflict.line}", "warn")
@@ -4258,7 +4258,7 @@ class ToolkitGUI(QMainWindow):
 
         run_btn.clicked.connect(lambda: self._run_threaded(run_btn, log, run))
 
-    # ---------------- PO Viewer ----------------
+    # ---------------- JSON Viewer ----------------
     def _list_widget_or_config_paths(self, attr_name: str, config_key: str) -> list[str]:
         widget = getattr(self, attr_name, None)
         if widget is not None:
@@ -4277,7 +4277,7 @@ class ToolkitGUI(QMainWindow):
     ) -> list[Path]:
         """Return every existing Working folder configured in Settings.
 
-        This powers PO Viewer suggestions, which should use all available local
+        This powers JSON Viewer suggestions, which should use all available local
         translation files from configured game folders.
         """
         paths: list[Path] = []
@@ -4385,7 +4385,7 @@ class ToolkitGUI(QMainWindow):
             note_text
             + "Raw comparison: line breaks, spaces, and CLT tags all count. "
             + "Edit Vietnamese, then Apply to copy it to this source group. "
-            + "Open switches to PO Viewer on the selected file/entry."
+            + "Open switches to JSON Viewer on the selected file/entry."
         )
         note.setObjectName("muted")
         note.setWordWrap(True)
@@ -4455,13 +4455,13 @@ class ToolkitGUI(QMainWindow):
 
         en_box = VisibleNewlinePlainTextEdit()
         en_box.setReadOnly(True)
-        en_box.setPlaceholderText("English msgid")
+        en_box.setPlaceholderText("English source_text")
         en_box.setFont(QFont("Consolas", 8))
         en_box.verticalScrollBar().setSingleStep(6)
         en_box.setLineWrapMode(QPlainTextEdit.LineWrapMode.WidgetWidth)
         en_box._clt_highlighter = CltHighlighter(en_box.document())  # keep highlighter alive
         vi_box = VisibleNewlinePlainTextEdit()
-        vi_box.setPlaceholderText("Edit Vietnamese msgstr here. Use Apply to copy it to this source group.")
+        vi_box.setPlaceholderText("Edit Vietnamese translated_text here. Use Apply to copy it to this source group.")
         vi_box.setFont(QFont("Consolas", 8))
         vi_box.verticalScrollBar().setSingleStep(6)
         vi_box.setLineWrapMode(QPlainTextEdit.LineWrapMode.WidgetWidth)
@@ -4486,7 +4486,7 @@ class ToolkitGUI(QMainWindow):
         next_source_btn = self._button("Next", secondary=True)
         next_source_btn.setToolTip("Jump to the next duplicate source group.")
         open_file_btn = self._button("Open", secondary=True)
-        open_file_btn.setToolTip("Open the selected .json file in PO Viewer and jump to this entry.")
+        open_file_btn.setToolTip("Open the selected .json file in JSON Viewer and jump to this entry.")
         search_replace_btn = self._button("Find", secondary=True)
         search_replace_btn.setToolTip("Find/replace text in the duplicate view. Replacement edits Vietnamese only.")
         clt_color_btn = self._tool_button("CLT T", "CLT view: Tags", width=48)
@@ -4536,7 +4536,7 @@ class ToolkitGUI(QMainWindow):
         footer.addWidget(close_btn)
         root.addLayout(footer)
 
-        po_cache: dict[Path, object] = {}
+        json_cache: dict[Path, object] = {}
         changed_files: set[Path] = set()
         apply_undo_stack: list[list[dict[str, object]]] = []
         search_replace_state: dict[str, object] = {}
@@ -4554,22 +4554,22 @@ class ToolkitGUI(QMainWindow):
             return path.expanduser().resolve(strict=False)
 
         conflict_files = sorted({resolved(entry.file) for entry in all_conflict_entries}, key=lambda item: str(item).casefold())
-        self._begin_task_progress("Loading duplicate PO files", len(conflict_files))
+        self._begin_task_progress("Loading duplicate JSON files", len(conflict_files))
         self._pump_task_progress()
         try:
-            for file_index, po_path in enumerate(conflict_files, start=1):
-                po_cache[po_path] = load_po_clone(po_path)
-                self._update_task_progress(file_index, len(conflict_files), f"Loading duplicate {po_path.name}")
+            for file_index, json_path in enumerate(conflict_files, start=1):
+                json_cache[json_path] = load_json_clone(json_path)
+                self._update_task_progress(file_index, len(conflict_files), f"Loading duplicate {json_path.name}")
                 self._pump_task_progress()
         except Exception as exc:
-            self._finish_task_progress("Duplicate PO load failed")
+            self._finish_task_progress("Duplicate JSON load failed")
             QMessageBox.critical(self, view_title, f"Could not load duplicate files:\n{exc}")
             return
 
         original_translations: dict[tuple[Path, str], str] = {}
-        for po_path, po_file in po_cache.items():
-            for entry in getattr(po_file, "entries", []):
-                original_translations[(po_path, entry.uid)] = entry.msgstr
+        for json_path, json_file in json_cache.items():
+            for entry in getattr(json_file, "entries", []):
+                original_translations[(json_path, entry.uid)] = entry.translated_text
 
         def push_duplicate_undo(changes: list[dict[str, object]]) -> None:
             filtered = [change for change in changes if str(change.get("old", "")) != str(change.get("new", ""))]
@@ -4591,12 +4591,12 @@ class ToolkitGUI(QMainWindow):
             return {"row": row, "path": path, "uid": entry.uid, "old": old_text, "new": new_text, "label": label}
 
         def refresh_changed_file(path: Path) -> None:
-            po_file = po_cache.get(path)
-            if po_file is None:
+            json_file = json_cache.get(path)
+            if json_file is None:
                 return
             has_changes = any(
-                original_translations.get((path, entry.uid), entry.msgstr) != entry.msgstr
-                for entry in getattr(po_file, "entries", [])
+                original_translations.get((path, entry.uid), entry.translated_text) != entry.translated_text
+                for entry in getattr(json_file, "entries", [])
             )
             if has_changes:
                 changed_files.add(path)
@@ -4781,20 +4781,20 @@ class ToolkitGUI(QMainWindow):
                 "line": entry.line,
                 "source": entry.source,
                 "speaker": entry.speaker,
-                "msgctxt": entry.msgctxt,
+                "entry_key": entry.entry_key,
             }
 
         def entry_from_payload(payload: dict[str, object]):
             path = resolved(Path(str(payload.get("path") or "")))
-            po = po_cache.get(path)
-            if po is None:
+            jdoc = json_cache.get(path)
+            if jdoc is None:
                 return None, None
             uid = str(payload.get("uid") or "")
             try:
                 row = int(payload.get("row", -1))
             except Exception:
                 row = -1
-            entries = getattr(po, "entries", [])
+            entries = getattr(jdoc, "entries", [])
             if 0 <= row < len(entries) and (not uid or entries[row].uid == uid):
                 return path, entries[row]
             if uid:
@@ -4888,7 +4888,7 @@ class ToolkitGUI(QMainWindow):
             path, entry = entry_from_payload(payload)
             if path is None or entry is None:
                 return False
-            old_text = entry.msgstr
+            old_text = entry.translated_text
             if old_text == text:
                 if update_detail:
                     detail_loading["value"] = True
@@ -4899,7 +4899,7 @@ class ToolkitGUI(QMainWindow):
                 return False
             if undo_label:
                 push_duplicate_undo([{"row": row, "path": path, "uid": entry.uid, "old": old_text, "new": text, "label": undo_label}])
-            entry.msgstr = text
+            entry.translated_text = text
             refresh_changed_file(path)
             loading["value"] = True
             try:
@@ -4925,9 +4925,9 @@ class ToolkitGUI(QMainWindow):
                 clear_detail()
                 return
             _path, entry = entry_from_payload(payload)
-            source = str(payload.get("source") or getattr(entry, "msgid", "") or "") if entry is not None else str(payload.get("source") or "")
-            translation = getattr(entry, "msgstr", "") if entry is not None else (table.item(row, 3).text() if table.item(row, 3) else "")
-            speaker = str(payload.get("speaker") or getattr(entry, "speaker", "") or payload.get("msgctxt") or getattr(entry, "msgctxt", "") or "")
+            source = str(payload.get("source") or getattr(entry, "source_text", "") or "") if entry is not None else str(payload.get("source") or "")
+            translation = getattr(entry, "translated_text", "") if entry is not None else (table.item(row, 3).text() if table.item(row, 3) else "")
+            speaker = str(payload.get("speaker") or getattr(entry, "speaker", "") or payload.get("entry_key") or getattr(entry, "entry_key", "") or "")
             path_text = ""
             path_obj = _path if isinstance(_path, Path) else None
             if path_obj is not None:
@@ -4977,7 +4977,7 @@ class ToolkitGUI(QMainWindow):
                     group_item.setToolTip(hidden_tip)
                     group_item.setTextAlignment(Qt.AlignmentFlag.AlignCenter)
                     table.setItem(row, 0, group_item)
-                    speaker_text = entry.speaker or entry.msgctxt or ""
+                    speaker_text = entry.speaker or entry.entry_key or ""
                     table.setItem(row, 1, make_item(speaker_text, bg=HIDDEN_BG_2 if is_hidden else PANEL_2, fg=hidden_fg, italic=is_hidden))
                     en_item = make_item(entry.source, bg=HIDDEN_BG if is_hidden else EN_BG, fg=hidden_fg, italic=is_hidden)
                     en_item.setToolTip(("Hidden duplicate group.\n" if is_hidden else "") + entry.source)
@@ -5085,7 +5085,7 @@ class ToolkitGUI(QMainWindow):
                 payload = item.data(Qt.ItemDataRole.UserRole) if item is not None else None
                 path, entry = entry_from_payload(payload) if isinstance(payload, dict) else (None, None)
                 if path is not None and entry is not None:
-                    old_text = entry.msgstr
+                    old_text = entry.translated_text
                     new_text, hits = apply_rules_to_entry(entry, rules)
                     if hits:
                         total_hits += sum(count for _rule, count, _before, _after in hits)
@@ -5248,8 +5248,8 @@ class ToolkitGUI(QMainWindow):
                     payload = item.data(Qt.ItemDataRole.UserRole)
                     path, entry = entry_from_payload(payload) if isinstance(payload, dict) else (None, None)
                     if path is not None and entry is not None:
-                        old_text = entry.msgstr
-                        fixed, did_change = wrap_msgstr(item.text(), soft=soft_value, hard=hard_value, max_cuts=cuts_value)
+                        old_text = entry.translated_text
+                        fixed, did_change = wrap_translated_text(item.text(), soft=soft_value, hard=hard_value, max_cuts=cuts_value)
                         if did_change and set_entry_translation(row, fixed, update_detail=(row == current_row)):
                             undo_rows.append({"row": row, "path": path, "uid": entry.uid, "old": old_text, "new": fixed, "label": "wrap"})
                             changed += 1
@@ -5284,28 +5284,28 @@ class ToolkitGUI(QMainWindow):
             path, _current_entry = entry_from_payload(payload)
             if path is None:
                 return
-            po_file = po_cache.get(path)
-            if po_file is None:
+            json_file = json_cache.get(path)
+            if json_file is None:
                 QMessageBox.warning(dialog, view_title, f"Could not load {path.name}.")
                 return
             soft_value, hard_value, cuts_value = self._linewrap_settings()
             changes: list[dict[str, object]] = []
             changed = 0
-            entries = list(getattr(po_file, "entries", []))
+            entries = list(getattr(json_file, "entries", []))
             self._begin_task_progress(f"Wrapping {path.name}", len(entries))
             self._pump_task_progress()
             loading["value"] = True
             try:
                 for position, entry in enumerate(entries, start=1):
-                    old_text = entry.msgstr
-                    fixed, did_change = wrap_msgstr(
+                    old_text = entry.translated_text
+                    fixed, did_change = wrap_translated_text(
                         old_text,
                         soft=soft_value,
                         hard=hard_value,
                         max_cuts=cuts_value,
                     )
                     if did_change:
-                        entry.msgstr = fixed
+                        entry.translated_text = fixed
                         row = visible_row_for_entry(path, entry.uid)
                         changes.append(
                             {
@@ -5353,8 +5353,8 @@ class ToolkitGUI(QMainWindow):
             if not api_key:
                 QMessageBox.warning(dialog, view_title, "Enter the Gemini API key in the AI Translation tab, or set GEMINI_API_KEY.")
                 return
-            work_by_path: dict[Path, list[tuple[int, POEntry]]] = {}
-            context_by_path: dict[Path, list[POEntry]] = {}
+            work_by_path: dict[Path, list[tuple[int, JsonEntry]]] = {}
+            context_by_path: dict[Path, list[JsonEntry]] = {}
             seen: set[tuple[Path, str]] = set()
             for row in rows:
                 item = table.item(row, 3)
@@ -5363,20 +5363,20 @@ class ToolkitGUI(QMainWindow):
                 if path is None or entry is None or (path, entry.uid) in seen:
                     continue
                 seen.add((path, entry.uid))
-                source = str(payload.get("source") or entry.msgid)
-                request_entry = POEntry(
+                source = str(payload.get("source") or entry.source_text)
+                request_entry = JsonEntry(
                     index=entry.index,
-                    msgctxt=entry.msgctxt,
-                    msgid=source,
-                    msgstr=entry.msgstr,
+                    entry_key=entry.entry_key,
+                    source_text=source,
+                    translated_text=entry.translated_text,
                     comments=list(entry.comments),
                     extracted_comments=list(entry.extracted_comments),
                     line=entry.line,
                 )
                 work_by_path.setdefault(path, []).append((row, request_entry))
-                po_file = po_cache.get(path)
-                if po_file is not None:
-                    context_by_path[path] = copy.deepcopy(list(getattr(po_file, "entries", [])))
+                json_file = json_cache.get(path)
+                if json_file is not None:
+                    context_by_path[path] = copy.deepcopy(list(getattr(json_file, "entries", [])))
             if not work_by_path:
                 QMessageBox.warning(dialog, view_title, "No duplicate entries were available for Gemini.")
                 return
@@ -5423,9 +5423,9 @@ class ToolkitGUI(QMainWindow):
                     item = table.item(row, 3)
                     row_payload = item.data(Qt.ItemDataRole.UserRole) if item is not None else None
                     path, entry = entry_from_payload(row_payload) if isinstance(row_payload, dict) else (None, None)
-                    if path is None or entry is None or entry.msgstr == translation:
+                    if path is None or entry is None or entry.translated_text == translation:
                         continue
-                    old_text = entry.msgstr
+                    old_text = entry.translated_text
                     if set_entry_translation(row, translation, update_detail=(row == current_row)):
                         changes.append(
                             {
@@ -5443,7 +5443,7 @@ class ToolkitGUI(QMainWindow):
                 update_status()
                 status.setText(status.text() + f" | Gemini changed={changed}" + (f" | tokens: {usage}" if usage else ""))
                 if errors:
-                    preview = "\n".join(f"{entry.msgctxt or entry.uid}: {entry.reason}" for entry in errors[:8])
+                    preview = "\n".join(f"{entry.entry_key or entry.uid}: {entry.reason}" for entry in errors[:8])
                     more = f"\n... {len(errors) - 8} more" if len(errors) > 8 else ""
                     QMessageBox.warning(
                         dialog,
@@ -5499,7 +5499,7 @@ class ToolkitGUI(QMainWindow):
                     translations_by_row: dict[int, str] = {}
                     errors = []
                     completed = 0
-                    previous_file_context: list[POEntry] = []
+                    previous_file_context: list[JsonEntry] = []
                     groups = list(work_by_path.items())
                     for group_index, (path, items) in enumerate(groups):
                         self._check_stop()
@@ -5534,7 +5534,7 @@ class ToolkitGUI(QMainWindow):
                             for context_entry in file_context:
                                 translated = translated_by_uid.get(context_entry.uid)
                                 if translated is not None:
-                                    context_entry.msgstr = translated
+                                    context_entry.translated_text = translated
                             previous_file_context.extend(file_context)
                             if len(previous_file_context) > context_limit:
                                 previous_file_context = previous_file_context[-context_limit:]
@@ -5606,11 +5606,11 @@ class ToolkitGUI(QMainWindow):
                     if isinstance(row_payload, dict) and str(row_payload.get("key") or "") == key:
                         path, entry = entry_from_payload(row_payload)
                         if path is not None and entry is not None:
-                            if entry.msgstr == new_text:
+                            if entry.translated_text == new_text:
                                 update_row_visual(row, new_text)
                             else:
-                                undo_rows.append({"row": row, "path": path, "uid": entry.uid, "old": entry.msgstr, "new": new_text})
-                                entry.msgstr = new_text
+                                undo_rows.append({"row": row, "path": path, "uid": entry.uid, "old": entry.translated_text, "new": new_text})
+                                entry.translated_text = new_text
                                 refresh_changed_file(path)
                                 if item is not None:
                                     item.setText(new_text)
@@ -5647,13 +5647,13 @@ class ToolkitGUI(QMainWindow):
                     old_text = str(change.get("old") or "")
                     if not isinstance(path, Path) or not uid:
                         continue
-                    po_file = po_cache.get(path)
-                    if po_file is None:
+                    json_file = json_cache.get(path)
+                    if json_file is None:
                         continue
-                    entry = next((candidate for candidate in getattr(po_file, "entries", []) if candidate.uid == uid), None)
+                    entry = next((candidate for candidate in getattr(json_file, "entries", []) if candidate.uid == uid), None)
                     if entry is None:
                         continue
-                    entry.msgstr = old_text
+                    entry.translated_text = old_text
                     affected_paths.add(path)
                     for row in range(table.rowCount()):
                         item = table.item(row, 3)
@@ -5873,7 +5873,7 @@ class ToolkitGUI(QMainWindow):
                 path, entry = entry_from_payload(payload)
                 if path is None or entry is None:
                     return False
-                old_text = entry.msgstr
+                old_text = entry.translated_text
                 if old_text == new_text:
                     return False
                 if set_entry_translation(row, new_text, update_detail=(row == table.currentRow())):
@@ -5924,11 +5924,11 @@ class ToolkitGUI(QMainWindow):
                         if isinstance(payload, dict):
                             path, entry = entry_from_payload(payload)
                             if path is not None and entry is not None:
-                                old_text = entry.msgstr
+                                old_text = entry.translated_text
                                 new_text, count = apply_search_replace_sequence(old_text, compiled)
                                 if count > 0 and new_text != old_text:
                                     undo_rows.append({"row": row, "path": path, "uid": entry.uid, "old": old_text, "new": new_text, "label": "replace all"})
-                                    entry.msgstr = new_text
+                                    entry.translated_text = new_text
                                     refresh_changed_file(path)
                                     if item is not None:
                                         item.setText(new_text)
@@ -5972,13 +5972,13 @@ class ToolkitGUI(QMainWindow):
             find_edit.selectAll()
 
         def save_one_file(path: Path) -> tuple[bool, str | None]:
-            po = po_cache.get(path)
-            if po is None:
+            jdoc = json_cache.get(path)
+            if jdoc is None:
                 return False, f"{path}: not loaded"
             try:
-                save_po(po, path)
-                for entry in getattr(po, "entries", []):
-                    original_translations[(path, entry.uid)] = entry.msgstr
+                save_json(jdoc, path)
+                for entry in getattr(jdoc, "entries", []):
+                    original_translations[(path, entry.uid)] = entry.translated_text
                 changed_files.discard(path)
                 return True, None
             except Exception as exc:
@@ -5989,7 +5989,7 @@ class ToolkitGUI(QMainWindow):
                 status.setText("No changed files to save.")
                 return
             save_paths = sorted(list(changed_files), key=lambda item: str(item).casefold())
-            self._begin_task_progress("Saving duplicate PO files", len(save_paths))
+            self._begin_task_progress("Saving duplicate JSON files", len(save_paths))
             self._pump_task_progress()
             saved = 0
             errors: list[str] = []
@@ -6001,14 +6001,14 @@ class ToolkitGUI(QMainWindow):
                     errors.append(error)
                 self._update_task_progress(file_index, len(save_paths), f"Saving duplicate {path.name}")
                 self._pump_task_progress()
-            self._finish_task_progress(f"Saved {saved}/{len(save_paths)} duplicate PO files")
+            self._finish_task_progress(f"Saved {saved}/{len(save_paths)} duplicate JSON files")
             if errors:
                 QMessageBox.warning(self, view_title, "Some files could not be saved:\n" + "\n".join(errors[:10]))
             update_status()
             if saved:
                 status.setText(status.text() + f" | saved={saved}")
 
-        def open_selected_file_in_po_viewer() -> None:
+        def open_selected_file_in_json_viewer() -> None:
             payload = current_payload()
             if not isinstance(payload, dict):
                 QMessageBox.warning(dialog, view_title, "Select a duplicate row first.")
@@ -6021,7 +6021,7 @@ class ToolkitGUI(QMainWindow):
                 reply = QMessageBox.question(
                     dialog,
                     "Open File",
-                    "This file has unsaved edits in the duplicate view. Save this file before opening it in PO Viewer?",
+                    "This file has unsaved edits in the duplicate view. Save this file before opening it in JSON Viewer?",
                     QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No | QMessageBox.StandardButton.Cancel,
                     QMessageBox.StandardButton.Yes,
                 )
@@ -6033,9 +6033,9 @@ class ToolkitGUI(QMainWindow):
                         QMessageBox.warning(dialog, "Open File", "Could not save before opening:\n" + (error or str(path)))
                         return
                     update_status()
-            opener = getattr(self, "_open_file_in_po_viewer", None)
+            opener = getattr(self, "_open_file_in_json_viewer", None)
             if not callable(opener):
-                QMessageBox.warning(dialog, view_title, "PO Viewer is not ready yet.")
+                QMessageBox.warning(dialog, view_title, "JSON Viewer is not ready yet.")
                 return
             line_value: int | None = None
             try:
@@ -6046,12 +6046,12 @@ class ToolkitGUI(QMainWindow):
                 line_value = None
             uid_value = str(payload.get("uid") or "") or None
             # Pass the already-loaded duplicate file list instead of selected root folders.
-            # That keeps Open fast in large Working folders while preserving a useful PO Viewer file dropdown.
-            source_files = [str(item) for item in sorted(po_cache.keys(), key=lambda value: str(value).casefold())]
+            # That keeps Open fast in large Working folders while preserving a useful JSON Viewer file dropdown.
+            source_files = [str(item) for item in sorted(json_cache.keys(), key=lambda value: str(value).casefold())]
             if opener(path, uid=uid_value, line=line_value, source_paths=source_files):
-                status.setText(f"Opened {path.name} in PO Viewer.")
+                status.setText(f"Opened {path.name} in JSON Viewer.")
             else:
-                QMessageBox.warning(dialog, view_title, f"Could not open in PO Viewer:\n{path}")
+                QMessageBox.warning(dialog, view_title, f"Could not open in JSON Viewer:\n{path}")
 
         def refresh_dialog() -> None:
             nonlocal result, all_group_count
@@ -6084,7 +6084,7 @@ class ToolkitGUI(QMainWindow):
                 entries_by_key[conflict_entry.key].append(conflict_entry)
             result = refreshed_result
             all_group_count = len(entries_by_key)
-            po_cache.clear()
+            json_cache.clear()
             original_translations.clear()
             changed_files.clear()
             apply_undo_stack.clear()
@@ -6093,21 +6093,21 @@ class ToolkitGUI(QMainWindow):
                 {resolved(entry.file) for entry in all_conflict_entries},
                 key=lambda item: str(item).casefold(),
             )
-            self._begin_task_progress("Reloading duplicate PO files", len(current_conflict_files))
+            self._begin_task_progress("Reloading duplicate JSON files", len(current_conflict_files))
             try:
-                for file_index, po_path in enumerate(current_conflict_files, start=1):
-                    po_cache[po_path] = load_po_clone(po_path)
-                    self._update_task_progress(file_index, len(current_conflict_files), f"Reloading duplicate {po_path.name}")
+                for file_index, json_path in enumerate(current_conflict_files, start=1):
+                    json_cache[json_path] = load_json_clone(json_path)
+                    self._update_task_progress(file_index, len(current_conflict_files), f"Reloading duplicate {json_path.name}")
                     self._pump_task_progress()
             except Exception as exc:
-                self._finish_task_progress("Duplicate PO reload failed")
+                self._finish_task_progress("Duplicate JSON reload failed")
                 QMessageBox.critical(dialog, view_title, f"Could not reload duplicate files:\n{exc}")
                 return
             file_labels.clear()
             file_labels.update(minimal_file_labels(current_conflict_files))
-            for po_path, po_file in po_cache.items():
-                for entry in getattr(po_file, "entries", []):
-                    original_translations[(po_path, entry.uid)] = entry.msgstr
+            for json_path, json_file in json_cache.items():
+                for entry in getattr(json_file, "entries", []):
+                    original_translations[(json_path, entry.uid)] = entry.translated_text
             populate(displayed_conflict_entries())
             status.setText(status.text() + " | refreshed")
 
@@ -6117,7 +6117,7 @@ class ToolkitGUI(QMainWindow):
         vi_box.textChanged.connect(detail_changed)
         prev_source_btn.clicked.connect(lambda: jump_duplicate_source(-1))
         next_source_btn.clicked.connect(lambda: jump_duplicate_source(1))
-        open_file_btn.clicked.connect(open_selected_file_in_po_viewer)
+        open_file_btn.clicked.connect(open_selected_file_in_json_viewer)
         search_replace_btn.clicked.connect(open_search_replace_dialog)
         clt_color_btn.clicked.connect(toggle_duplicate_clt_color_mode)
         apply_group_btn.clicked.connect(apply_to_same_source)
@@ -6170,12 +6170,12 @@ class ToolkitGUI(QMainWindow):
         dialog.raise_()
         dialog.activateWindow()
 
-    def _build_po_viewer_tab(self) -> None:
-        _tab, layout = self._new_tab("PO Viewer")
-        self._dr_option_selector(layout, "po_viewer")
-        self._po_viewer_tab_widget = _tab
+    def _build_json_viewer_tab(self) -> None:
+        _tab, layout = self._new_tab("JSON Viewer")
+        self._dr_option_selector(layout, "json_viewer")
+        self._json_viewer_tab_widget = _tab
 
-        initial_source = str(self.config.get("po_viewer_source") or self.config.get("po_viewer_file", ""))
+        initial_source = str(self.config.get("json_viewer_source") or self.config.get("json_viewer_file", ""))
         file_combo = QComboBox()
         file_combo.setSizeAdjustPolicy(QComboBox.SizeAdjustPolicy.AdjustToMinimumContentsLengthWithIcon)
         file_combo.setMinimumContentsLength(24)
@@ -6192,16 +6192,16 @@ class ToolkitGUI(QMainWindow):
         source_edit = QLineEdit(initial_source)
         source_edit.setPlaceholderText("Optional extra .json file(s) or folder; ignored unless Extra is checked...")
         source_extra_check = QCheckBox("Use extra")
-        source_extra_check.setChecked(bool(self.config.get(self._include_extra_config_key("po_viewer"), False)))
-        source_extra_check.setToolTip("When on, the manual PO source is loaded together with selected Working folders.")
-        open_po_btn = self._tool_button("", "Open current .json in the system default app", QStyle.StandardPixmap.SP_FileIcon)
+        source_extra_check.setChecked(bool(self.config.get(self._include_extra_config_key("json_viewer"), False)))
+        source_extra_check.setToolTip("When on, the manual JSON source is loaded together with selected Working folders.")
+        open_json_btn = self._tool_button("", "Open current .json in the system default app", QStyle.StandardPixmap.SP_FileIcon)
         browse_files_btn = self._tool_button("", "Pick extra .json file(s)", QStyle.StandardPixmap.SP_DialogOpenButton)
         browse_folder_btn = self._tool_button("", "Pick extra folder", QStyle.StandardPixmap.SP_DirOpenIcon)
         load_btn = self._tool_button("☑↻", "Load selected checkbox Working folders + enabled Extra source", width=44)
         save_btn = self._tool_button("", "Save current .json", QStyle.StandardPixmap.SP_DialogSaveButton)
         source_row.addWidget(source_extra_check)
         source_row.addWidget(source_edit, 1)
-        source_row.addWidget(open_po_btn)
+        source_row.addWidget(open_json_btn)
         source_row.addWidget(browse_files_btn)
         source_row.addWidget(browse_folder_btn)
         source_row.addWidget(load_btn)
@@ -6215,7 +6215,7 @@ class ToolkitGUI(QMainWindow):
         wrap_all_btn = self._tool_button("All", "Wrap all translations with the active preset", width=38)
         fill_btn = self._tool_button("TF", "Fill from Translafixer sources", width=38)
         gemini_selected_btn = self._tool_button("AI", "Translate selected rows with Gemini API", width=38)
-        undo_edit_btn = self._tool_button("Undo", "Undo the latest PO text change (Ctrl+Z)", width=46)
+        undo_edit_btn = self._tool_button("Undo", "Undo the latest JSON text change (Ctrl+Z)", width=46)
         undo_edit_btn.setEnabled(False)
         search_replace_btn = self._tool_button("⌕", "Search / replace (Ctrl+F)", width=34)
         preset_replace_btn = self._tool_button("Preset", "Apply enabled ordered replacement rules to selected/current rows", width=58)
@@ -6235,7 +6235,7 @@ class ToolkitGUI(QMainWindow):
         self._add_linewrap_preset_buttons(
             tools,
             lambda preset_index: wrap_selected(preset_index),
-            action="Wrap selected/current PO Viewer rows",
+            action="Wrap selected/current JSON Viewer rows",
         )
         tools.addWidget(wrap_all_btn)
         tools.addSpacing(8)
@@ -6253,7 +6253,7 @@ class ToolkitGUI(QMainWindow):
         table = QTableWidget()
         table.setObjectName("poViewerTable")
         table.setColumnCount(4)
-        table.setHorizontalHeaderLabels(["#", "Speaker / Context", "English msgid", "Vietnamese msgstr"])
+        table.setHorizontalHeaderLabels(["#", "Speaker / Context", "English source_text", "Vietnamese translated_text"])
         table.verticalHeader().setVisible(False)
         table.verticalHeader().setDefaultSectionSize(36)
         table.verticalHeader().setMinimumSectionSize(36)
@@ -6295,11 +6295,11 @@ class ToolkitGUI(QMainWindow):
 
         en_box = VisibleNewlinePlainTextEdit()
         en_box.setReadOnly(True)
-        en_box.setPlaceholderText("English msgid")
+        en_box.setPlaceholderText("English source_text")
         en_box.setFont(QFont("Consolas", 9))
         en_box._clt_highlighter = CltHighlighter(en_box.document())  # keep highlighter alive
         vi_box = VisibleNewlinePlainTextEdit()
-        vi_box.setPlaceholderText("Edit Vietnamese msgstr here. English is read-only.")
+        vi_box.setPlaceholderText("Edit Vietnamese translated_text here. English is read-only.")
         vi_box.setFont(QFont("Consolas", 9))
         vi_box._clt_highlighter = CltHighlighter(vi_box.document())  # keep highlighter alive
         self._set_plain_text_visible_rows(en_box, 4)
@@ -6380,11 +6380,11 @@ class ToolkitGUI(QMainWindow):
         suggest_min_score = QSpinBox()
         suggest_min_score.setRange(0, 100)
         suggest_min_score.setSuffix("%")
-        suggest_min_score.setValue(max(0, min(100, int(self.config.get("po_viewer_suggest_min_score", 70)))))
+        suggest_min_score.setValue(max(0, min(100, int(self.config.get("json_viewer_suggest_min_score", 70)))))
         refresh_suggest_btn = self._button("Refresh", secondary=True)
         apply_suggest_btn = self._button("Apply", secondary=True)
         undo_suggest_btn = self._button("Undo", secondary=True)
-        undo_suggest_btn.setToolTip("Undo the latest PO text change: typing, table edits, wrapping, suggestions, replacements, Translafixer, or Gemini (Ctrl+Z).")
+        undo_suggest_btn.setToolTip("Undo the latest JSON text change: typing, table edits, wrapping, suggestions, replacements, Translafixer, or Gemini (Ctrl+Z).")
         undo_suggest_btn.setEnabled(False)
         suggest_controls.addWidget(QLabel("Min match"))
         suggest_controls.addWidget(suggest_min_score)
@@ -6404,7 +6404,7 @@ class ToolkitGUI(QMainWindow):
         layout.addWidget(content_split, 1)
 
         state: dict[str, object] = {
-            "po": None,
+            "jdoc": None,
             "path": None,
             "file_paths": [],
             "source_paths": [],
@@ -6429,7 +6429,7 @@ class ToolkitGUI(QMainWindow):
             "undo_batch": None,
             "undoing": False,
             "pending_text_undo": None,
-            "po_cache": {},
+            "json_cache": {},
             "suggestion_building": False,
             "suggestion_build_token": 0,
             "suggestion_build_thread": None,
@@ -6441,8 +6441,8 @@ class ToolkitGUI(QMainWindow):
         viewer_config_timer.setSingleShot(True)
         viewer_config_timer.timeout.connect(lambda: save_config(self.config))
 
-        def po_file():
-            return state["po"]
+        def json_file():
+            return state["jdoc"]
 
         def current_path() -> Path | None:
             value = state.get("path")
@@ -6488,7 +6488,7 @@ class ToolkitGUI(QMainWindow):
                 item.setBackground(QColor(bg))
             return item
 
-        def po_viewer_text_height(text: str, column: int) -> int:
+        def json_viewer_text_height(text: str, column: int) -> int:
             width = max(48, table.columnWidth(column) - 14)
             bounds = table.fontMetrics().boundingRect(
                 0,
@@ -6500,27 +6500,27 @@ class ToolkitGUI(QMainWindow):
             )
             return max(table.fontMetrics().height(), bounds.height())
 
-        def update_po_viewer_row_height(row: int) -> None:
+        def update_json_viewer_row_height(row: int) -> None:
             if row < 0 or row >= table.rowCount():
                 return
             heights = []
             for column in (1, 2, 3):
                 item = table.item(row, column)
-                heights.append(po_viewer_text_height(item.text() if item is not None else "", column))
+                heights.append(json_viewer_text_height(item.text() if item is not None else "", column))
             table.setRowHeight(row, max(36, max(heights, default=table.fontMetrics().height()) + 14))
 
-        def update_all_po_viewer_row_heights() -> None:
+        def update_all_json_viewer_row_heights() -> None:
             table.setUpdatesEnabled(False)
             try:
                 for row in range(table.rowCount()):
-                    update_po_viewer_row_height(row)
+                    update_json_viewer_row_height(row)
             finally:
                 table.setUpdatesEnabled(True)
             table.viewport().update()
 
         row_height_timer = QTimer(_tab)
         row_height_timer.setSingleShot(True)
-        row_height_timer.timeout.connect(update_all_po_viewer_row_heights)
+        row_height_timer.timeout.connect(update_all_json_viewer_row_heights)
         table.horizontalHeader().sectionResized.connect(lambda *_args: row_height_timer.start(120))
 
         def set_cell_clt_html(item: QTableWidgetItem | None, text: str, *, color: str = TEXT) -> None:
@@ -6533,39 +6533,39 @@ class ToolkitGUI(QMainWindow):
             item.setData(HTML_ROLE, f'<span style="color:{color};">{clt_rich_html(text, color_mode=bool(state.get("clt_color_mode")))}</span>')
 
         def row_context(entry) -> str:
-            return entry.speaker or entry.msgctxt or ""
+            return entry.speaker or entry.entry_key or ""
 
-        def _po_undo_stack() -> list[dict[str, object]]:
+        def _json_undo_stack() -> list[dict[str, object]]:
             stack = state.get("undo_stack")
             if not isinstance(stack, list):
                 stack = []
                 state["undo_stack"] = stack
             return stack
 
-        def update_po_undo_controls() -> None:
+        def update_json_undo_controls() -> None:
             native_available = bool(vi_box.document().isUndoAvailable())
-            available = bool(_po_undo_stack()) or isinstance(state.get("pending_text_undo"), dict) or native_available
+            available = bool(_json_undo_stack()) or isinstance(state.get("pending_text_undo"), dict) or native_available
             undo_edit_btn.setEnabled(available)
             undo_suggest_btn.setEnabled(available)
 
-        def trim_po_undo_stack() -> None:
-            stack = _po_undo_stack()
+        def trim_json_undo_stack() -> None:
+            stack = _json_undo_stack()
             if len(stack) > 500:
                 del stack[:-500]
 
-        def push_po_undo_action(label: str, changes: dict[int, dict[str, str]]) -> None:
-            po = po_file()
-            if po is None:
+        def push_json_undo_action(label: str, changes: dict[int, dict[str, str]]) -> None:
+            jdoc = json_file()
+            if jdoc is None:
                 return
             action_changes: list[dict[str, object]] = []
             for row, change in sorted(changes.items()):
-                if row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+                if row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                     continue
                 old_text = str(change.get("old", ""))
                 new_text = str(change.get("new", ""))
                 if old_text == new_text:
                     continue
-                entry = po.entries[row]  # type: ignore[union-attr]
+                entry = jdoc.entries[row]  # type: ignore[union-attr]
                 action_changes.append(
                     {
                         "row": row,
@@ -6576,11 +6576,11 @@ class ToolkitGUI(QMainWindow):
                 )
             if not action_changes:
                 return
-            _po_undo_stack().append({"label": label, "changes": action_changes})
-            trim_po_undo_stack()
-            update_po_undo_controls()
+            _json_undo_stack().append({"label": label, "changes": action_changes})
+            trim_json_undo_stack()
+            update_json_undo_controls()
 
-        def record_po_undo(row: int, old_text: str, new_text: str, label: str = "edit") -> None:
+        def record_json_undo(row: int, old_text: str, new_text: str, label: str = "edit") -> None:
             if old_text == new_text or state.get("undoing"):
                 return
             batch = state.get("undo_batch")
@@ -6597,48 +6597,48 @@ class ToolkitGUI(QMainWindow):
                     else:
                         changes[row] = {"old": old_text, "new": new_text}
                 return
-            push_po_undo_action(label, {row: {"old": old_text, "new": new_text}})
+            push_json_undo_action(label, {row: {"old": old_text, "new": new_text}})
 
-        def begin_po_undo_batch(label: str) -> None:
+        def begin_json_undo_batch(label: str) -> None:
             if state.get("undo_batch") is None:
                 state["undo_batch"] = {"label": label, "changes": {}}
 
-        def end_po_undo_batch() -> None:
+        def end_json_undo_batch() -> None:
             batch = state.get("undo_batch")
             state["undo_batch"] = None
             if not isinstance(batch, dict):
                 return
             changes = batch.get("changes")
             if isinstance(changes, dict):
-                push_po_undo_action(str(batch.get("label") or "edit"), changes)
+                push_json_undo_action(str(batch.get("label") or "edit"), changes)
 
         def clear_pending_text_undo() -> None:
             state["pending_text_undo"] = None
-            update_po_undo_controls()
+            update_json_undo_controls()
 
         def commit_pending_text_undo(*, clear_native: bool = True) -> bool:
             pending = state.get("pending_text_undo")
             clear_pending_text_undo()
             if not isinstance(pending, dict):
                 return False
-            po = po_file()
-            if po is None:
+            jdoc = json_file()
+            if jdoc is None:
                 return False
             try:
                 row = int(pending.get("row", -1))
             except Exception:
                 return False
-            if row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            if row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return False
-            entry = po.entries[row]  # type: ignore[union-attr]
+            entry = jdoc.entries[row]  # type: ignore[union-attr]
             expected_uid = str(pending.get("uid", ""))
             if expected_uid and entry.uid != expected_uid:
                 return False
             old_text = str(pending.get("old", ""))
-            new_text = entry.msgstr
+            new_text = entry.translated_text
             if old_text == new_text:
                 return False
-            push_po_undo_action("text edit", {row: {"old": old_text, "new": new_text}})
+            push_json_undo_action("text edit", {row: {"old": old_text, "new": new_text}})
             if clear_native and row == table.currentRow():
                 self._clear_text_editor_undo(vi_box)
             return True
@@ -6646,8 +6646,8 @@ class ToolkitGUI(QMainWindow):
         def track_pending_text_undo(row: int, old_text: str, new_text: str) -> None:
             if state.get("undoing"):
                 return
-            po = po_file()
-            if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            jdoc = json_file()
+            if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return
             pending = state.get("pending_text_undo")
             if isinstance(pending, dict):
@@ -6661,7 +6661,7 @@ class ToolkitGUI(QMainWindow):
             if not isinstance(pending, dict):
                 pending = {
                     "row": row,
-                    "uid": po.entries[row].uid,  # type: ignore[union-attr]
+                    "uid": jdoc.entries[row].uid,  # type: ignore[union-attr]
                     "old": old_text,
                     "new": new_text,
                 }
@@ -6671,28 +6671,28 @@ class ToolkitGUI(QMainWindow):
                 clear_pending_text_undo()
             else:
                 state["pending_text_undo"] = pending
-                update_po_undo_controls()
+                update_json_undo_controls()
 
         def row_for_undo_change(change: dict[str, object]) -> int | None:
-            po = po_file()
-            if po is None:
+            jdoc = json_file()
+            if jdoc is None:
                 return None
             uid = str(change.get("uid", ""))
             try:
                 row = int(change.get("row", -1))
             except Exception:
                 row = -1
-            if 0 <= row < len(po.entries) and (not uid or po.entries[row].uid == uid):  # type: ignore[union-attr]
+            if 0 <= row < len(jdoc.entries) and (not uid or jdoc.entries[row].uid == uid):  # type: ignore[union-attr]
                 return row
             if uid:
-                for idx, entry in enumerate(po.entries):  # type: ignore[union-attr]
+                for idx, entry in enumerate(jdoc.entries):  # type: ignore[union-attr]
                     if entry.uid == uid:
                         return idx
             return None
 
-        def undo_last_po_change() -> None:
+        def undo_last_json_change() -> None:
             if self._undo_focused_text_editor():
-                update_po_undo_controls()
+                update_json_undo_controls()
                 return
             focus = QApplication.focusWidget()
             if (
@@ -6701,19 +6701,19 @@ class ToolkitGUI(QMainWindow):
                 or (focus is not None and (table.isAncestorOf(focus) or suggestions_list.isAncestorOf(focus)))
             ):
                 if self._undo_text_editor(vi_box):
-                    update_po_undo_controls()
+                    update_json_undo_controls()
                     return
             commit_pending_text_undo()
-            stack = _po_undo_stack()
+            stack = _json_undo_stack()
             if not stack:
                 set_status("Nothing to undo.")
-                update_po_undo_controls()
+                update_json_undo_controls()
                 return
             action = stack.pop()
             raw_changes = action.get("changes", [])
             if not isinstance(raw_changes, list):
                 set_status("Nothing to undo.")
-                update_po_undo_controls()
+                update_json_undo_controls()
                 return
             restored_rows: list[int] = []
             state["undoing"] = True
@@ -6731,7 +6731,7 @@ class ToolkitGUI(QMainWindow):
                 state["undoing"] = False
             if not restored_rows:
                 set_status("Nothing to undo.")
-                update_po_undo_controls()
+                update_json_undo_controls()
                 return
             try:
                 keep_vi_focus = _focus_is_vi_editor()
@@ -6740,8 +6740,8 @@ class ToolkitGUI(QMainWindow):
             select_entry_row(restored_rows[0], center=True, keep_vi_focus=keep_vi_focus)
             refresh_suggestions_for_row(table.currentRow())
             label = str(action.get("label") or "edit")
-            set_status(f"Undid {label}: {len(restored_rows)} PO entr{'ies' if len(restored_rows) != 1 else 'y'}. Save when ready.")
-            update_po_undo_controls()
+            set_status(f"Undid {label}: {len(restored_rows)} JSON entr{'ies' if len(restored_rows) != 1 else 'y'}. Save when ready.")
+            update_json_undo_controls()
 
         def _same_file(a: Path | None, b: Path | None) -> bool:
             if a is None or b is None:
@@ -6761,7 +6761,7 @@ class ToolkitGUI(QMainWindow):
                 cache.clear()
 
         def current_live_suggestion_index() -> TranslationSuggestionIndex:
-            po = po_file()
+            jdoc = json_file()
             path = current_path()
             revision = int(state.get("live_suggestion_revision", 0))
             cached_revision = int(state.get("live_suggestion_index_revision", -1))
@@ -6775,8 +6775,8 @@ class ToolkitGUI(QMainWindow):
             ):
                 return cached_index
             index = TranslationSuggestionIndex()
-            if po is not None:
-                index.add_po_file(po, path)
+            if jdoc is not None:
+                index.add_json_file(jdoc, path)
             state["live_suggestion_index"] = index
             state["live_suggestion_index_revision"] = revision
             state["live_suggestion_index_path"] = path_key
@@ -6786,9 +6786,9 @@ class ToolkitGUI(QMainWindow):
             signature_items: list[tuple[str, int, int]] = []
             for raw_path in self._all_configured_working_paths():
                 try:
-                    po_path = Path(str(raw_path)).expanduser()
-                    resolved = str(po_path.resolve(strict=False))
-                    stat = po_path.stat() if po_path.exists() else None
+                    json_path = Path(str(raw_path)).expanduser()
+                    resolved = str(json_path.resolve(strict=False))
+                    stat = json_path.stat() if json_path.exists() else None
                     signature_items.append((resolved, int(stat.st_mtime_ns if stat else 0), int(stat.st_size if stat else 0)))
                 except Exception:
                     signature_items.append((str(raw_path), 0, 0))
@@ -6838,7 +6838,7 @@ class ToolkitGUI(QMainWindow):
                     state["suggestion_index"] = TranslationSuggestionIndex()
                     state["suggestion_source_result"] = None
                     if not was_quiet:
-                        QMessageBox.warning(self, "PO Viewer", f"Could not build suggestion index from Settings Working folders:\n{error}")
+                        QMessageBox.warning(self, "JSON Viewer", f"Could not build suggestion index from Settings Working folders:\n{error}")
                     return
                 state["suggestion_source_signature"] = result_signature
                 state["suggestion_index"] = index
@@ -6927,21 +6927,21 @@ class ToolkitGUI(QMainWindow):
             force_rebuild = bool(state.get("pending_suggestion_force"))
             state["pending_suggestion_force"] = False
             suggestions_list.clear()
-            po = po_file()
-            if po is None:
+            jdoc = json_file()
+            if jdoc is None:
                 return
             if not isinstance(row, int):
                 row = table.currentRow()
-            if row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            if row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return
             # Ignore stale delayed refreshes after the user has already moved again.
             if row != table.currentRow() and not force_rebuild:
                 return
             index = ensure_suggestion_index(force=force_rebuild, quiet=not force_rebuild)
             live_index = current_live_suggestion_index()
-            target = po.entries[row]  # type: ignore[union-attr]
+            target = jdoc.entries[row]  # type: ignore[union-attr]
             min_score = suggest_min_score.value() / 100.0
-            key = _suggestion_cache_key(target.msgid, min_score, target.uid)
+            key = _suggestion_cache_key(target.source_text, min_score, target.uid)
             cache = state.get("suggestion_cache")
             if not isinstance(cache, dict):
                 cache = {}
@@ -6949,13 +6949,13 @@ class ToolkitGUI(QMainWindow):
             suggestions = None if force_rebuild else cache.get(key)
             if suggestions is None:
                 current = current_path()
-                disk_candidates = index.suggest(target.msgid, min_score=min_score, limit=15) if index is not None else []
+                disk_candidates = index.suggest(target.source_text, min_score=min_score, limit=15) if index is not None else []
                 # Ignore every disk candidate from the current file; the live
                 # in-memory overlay below is authoritative for that file.
                 disk_candidates = [item for item in disk_candidates if not _same_file(item.file, current)]
                 live_candidates = [
                     item
-                    for item in live_index.suggest(target.msgid, min_score=min_score, limit=15)
+                    for item in live_index.suggest(target.source_text, min_score=min_score, limit=15)
                     if item.uid != target.uid
                 ]
                 combined = sorted(live_candidates + disk_candidates, key=lambda item: item.score, reverse=True)
@@ -6993,7 +6993,7 @@ class ToolkitGUI(QMainWindow):
             row = table.currentRow()
             item = suggestions_list.currentItem()
             if row < 0 or item is None:
-                QMessageBox.warning(self, "PO Viewer", "Select a row and a suggestion first.")
+                QMessageBox.warning(self, "JSON Viewer", "Select a row and a suggestion first.")
                 return
             data = item.data(Qt.ItemDataRole.UserRole)
             if not isinstance(data, dict):
@@ -7016,28 +7016,28 @@ class ToolkitGUI(QMainWindow):
             apply_selected_suggestion()
 
         def refresh_row_style(row: int) -> None:
-            po = po_file()
-            if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            jdoc = json_file()
+            if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return
-            entry = po.entries[row]  # type: ignore[union-attr]
+            entry = jdoc.entries[row]  # type: ignore[union-attr]
             for col, color in [(0, PANEL_3), (1, PANEL_2), (2, EN_BG)]:
                 item = table.item(row, col)
                 if item is not None:
                     item.setBackground(QColor(color))
             en_item = table.item(row, 2)
-            set_cell_clt_html(en_item, entry.msgid, color=TEXT)
+            set_cell_clt_html(en_item, entry.source_text, color=TEXT)
             vi_item = table.item(row, 3)
             if vi_item is not None:
-                vi_color = TEXT if entry.msgstr.strip() else WARN
-                vi_item.setBackground(QColor(VI_BG if entry.msgstr.strip() else "#4a3828"))
+                vi_color = TEXT if entry.translated_text.strip() else WARN
+                vi_item.setBackground(QColor(VI_BG if entry.translated_text.strip() else "#4a3828"))
                 vi_item.setForeground(QBrush(QColor(vi_color)))
-                set_cell_clt_html(vi_item, entry.msgstr, color=vi_color)
+                set_cell_clt_html(vi_item, entry.translated_text, color=vi_color)
 
         def load_detail(row: int) -> None:
-            po = po_file()
+            jdoc = json_file()
             state["detail_loading"] = True
             try:
-                if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+                if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                     en_box.clear()
                     vi_box.clear()
                     jp_box.clear()
@@ -7048,41 +7048,42 @@ class ToolkitGUI(QMainWindow):
                     en_character_count_label.setText("—")
                     vi_character_count_label.setText("—")
                     return
-                entry = po.entries[row]  # type: ignore[union-attr]
+                entry = jdoc.entries[row]  # type: ignore[union-attr]
                 speaker = entry.speaker.strip() or "—"
-                speaker_text = f"Speaker: {speaker}"
-                speaker_tooltip = entry.msgctxt or ""
+                entry_id = entry.raw_data.get("Id", entry.index)
+                speaker_text = f"Id: {entry_id}  |  Speaker: {speaker}"
+                speaker_tooltip = entry.entry_key or ""
                 en_speaker_label.setText(speaker_text)
                 en_speaker_label.setToolTip(speaker_tooltip)
                 vi_speaker_label.setText(speaker_text)
                 vi_speaker_label.setToolTip(speaker_tooltip)
-                if en_box.toPlainText() != entry.msgid:
-                    en_box.setPlainText(entry.msgid)
-                if vi_box.toPlainText() != entry.msgstr:
-                    vi_box.setPlainText(entry.msgstr)
+                if en_box.toPlainText() != entry.source_text:
+                    en_box.setPlainText(entry.source_text)
+                if vi_box.toPlainText() != entry.translated_text:
+                    vi_box.setPlainText(entry.translated_text)
                     self._clear_text_editor_undo(vi_box)
                 if jp_box.toPlainText() != entry.japanese_context:
                     jp_box.setPlainText(entry.japanese_context)
-                update_character_count_labels(entry.msgid, entry.msgstr)
-                set_status(f"Entry {row + 1}/{len(po.entries)} | line {entry.line}")  # type: ignore[union-attr]
+                update_character_count_labels(entry.source_text, entry.translated_text)
+                set_status(f"Entry {row + 1}/{len(jdoc.entries)} | line {entry.line}")  # type: ignore[union-attr]
                 refresh_suggestions_for_row(row)
             finally:
                 state["detail_loading"] = False
 
         def set_entry_translation(row: int, text: str, *, dirty: bool = True, record_undo: bool = True, undo_label: str = "edit") -> bool:
-            po = po_file()
-            if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            jdoc = json_file()
+            if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return False
-            entry = po.entries[row]  # type: ignore[union-attr]
-            if entry.msgstr == text:
+            entry = jdoc.entries[row]  # type: ignore[union-attr]
+            if entry.translated_text == text:
                 return False
             if record_undo:
                 commit_pending_text_undo()
-            old_text = entry.msgstr
+            old_text = entry.translated_text
             if record_undo:
-                record_po_undo(row, old_text, text, undo_label)
-            invalidate_po_cache()
-            entry.msgstr = text
+                record_json_undo(row, old_text, text, undo_label)
+            invalidate_json_cache()
+            entry.translated_text = text
             invalidate_live_suggestion_index()
             state["loading"] = True
             try:
@@ -7099,39 +7100,39 @@ class ToolkitGUI(QMainWindow):
                         self._clear_text_editor_undo(vi_box)
                 finally:
                     state["detail_loading"] = False
-                update_character_count_labels(entry.msgid, text)
+                update_character_count_labels(entry.source_text, text)
             refresh_row_style(row)
-            update_po_viewer_row_height(row)
+            update_json_viewer_row_height(row)
             if dirty:
                 state["dirty"] = True
                 set_status(f"Edited entry {row + 1}. Save when ready.")
             return True
 
         def populate_table() -> None:
-            po = po_file()
-            total_entries = len(po.entries) if po is not None else 0  # type: ignore[union-attr]
-            self._begin_task_progress("Loading PO entries", total_entries)
+            jdoc = json_file()
+            total_entries = len(jdoc.entries) if jdoc is not None else 0  # type: ignore[union-attr]
+            self._begin_task_progress("Loading JSON entries", total_entries)
             self._pump_task_progress()
             state["loading"] = True
             table.setUpdatesEnabled(False)
             table.blockSignals(True)
             try:
                 table.clearContents()
-                if po is None:
+                if jdoc is None:
                     table.setRowCount(0)
                     return
                 table.setRowCount(total_entries)
-                for row, entry in enumerate(po.entries):  # type: ignore[union-attr]
+                for row, entry in enumerate(jdoc.entries):  # type: ignore[union-attr]
                     number = make_item(str(row + 1), bg=PANEL_3)
                     number.setTextAlignment(Qt.AlignmentFlag.AlignCenter)
                     table.setItem(row, 0, number)
                     table.setItem(row, 1, make_item(row_context(entry), bg=PANEL_2))
-                    table.setItem(row, 2, make_item(entry.msgid, bg=EN_BG))
-                    table.setItem(row, 3, make_item(entry.msgstr, editable=True, bg=VI_BG if entry.msgstr.strip() else "#4a3828"))
+                    table.setItem(row, 2, make_item(entry.source_text, bg=EN_BG))
+                    table.setItem(row, 3, make_item(entry.translated_text, editable=True, bg=VI_BG if entry.translated_text.strip() else "#4a3828"))
                     refresh_row_style(row)
-                    update_po_viewer_row_height(row)
+                    update_json_viewer_row_height(row)
                     if (row + 1) % 50 == 0 or row + 1 == total_entries:
-                        label = f"Loading {current_path().name}" if current_path() is not None else "Loading PO entries"
+                        label = f"Loading {current_path().name}" if current_path() is not None else "Loading JSON entries"
                         self._update_task_progress(row + 1, total_entries, label)
                         self._pump_task_progress()
                 if table.rowCount():
@@ -7141,13 +7142,13 @@ class ToolkitGUI(QMainWindow):
                 table.blockSignals(False)
                 table.setUpdatesEnabled(True)
                 state["loading"] = False
-                self._finish_task_progress(f"Loaded {total_entries} PO entries")
+                self._finish_task_progress(f"Loaded {total_entries} JSON entries")
             table.viewport().update()
             row_height_timer.start(0)
             if table.rowCount():
                 load_detail(0)
 
-        def discover_po_files(paths: list[str | Path]) -> list[Path]:
+        def discover_json_files(paths: list[str | Path]) -> list[Path]:
             found: list[Path] = []
             seen: set[str] = set()
             for raw in paths:
@@ -7155,15 +7156,15 @@ class ToolkitGUI(QMainWindow):
                 if not text:
                     continue
                 base = Path(text).expanduser()
-                for po_path in iter_po_files(base, include_copy=False):
+                for json_path in iter_json_files(base, include_copy=False):
                     try:
-                        key = str(po_path.resolve())
+                        key = str(json_path.resolve())
                     except OSError:
-                        key = str(po_path)
+                        key = str(json_path)
                     if key in seen:
                         continue
                     seen.add(key)
-                    found.append(po_path)
+                    found.append(json_path)
             return sorted(found, key=lambda item: str(item).lower())
 
         def file_label(path: Path) -> str:
@@ -7200,10 +7201,10 @@ class ToolkitGUI(QMainWindow):
             update_source_edit: bool = True,
         ) -> None:
             source_paths = [Path(str(item)).expanduser() for item in paths if str(item).strip()]
-            self._begin_task_progress("Discovering PO files")
+            self._begin_task_progress("Discovering JSON files")
             self._pump_task_progress()
-            files = discover_po_files(source_paths)
-            self._begin_task_progress("Building PO file list", len(files))
+            files = discover_json_files(source_paths)
+            self._begin_task_progress("Building JSON file list", len(files))
             state["loading_files"] = True
             file_combo.blockSignals(True)
             try:
@@ -7215,21 +7216,21 @@ class ToolkitGUI(QMainWindow):
                     file_combo.setEnabled(True)
                     state["file_paths"] = files
                     state["source_paths"] = source_paths
-                    for file_index, po_path in enumerate(files, start=1):
-                        file_combo.addItem(file_label(po_path), str(po_path))
+                    for file_index, json_path in enumerate(files, start=1):
+                        file_combo.addItem(file_label(json_path), str(json_path))
                         if file_index % 50 == 0 or file_index == len(files):
-                            self._update_task_progress(file_index, len(files), "Building PO file list")
+                            self._update_task_progress(file_index, len(files), "Building JSON file list")
                             self._pump_task_progress()
-                    preferred = str(current_path() or self.config.get("po_viewer_file", ""))
+                    preferred = str(current_path() or self.config.get("json_viewer_file", ""))
                     if preferred:
-                        for idx, po_path in enumerate(files):
-                            if str(po_path) == preferred:
+                        for idx, json_path in enumerate(files):
+                            if str(json_path) == preferred:
                                 file_combo.setCurrentIndex(idx)
                                 break
             finally:
                 file_combo.blockSignals(False)
                 state["loading_files"] = False
-                self._finish_task_progress(f"Found {len(files)} PO file(s)")
+                self._finish_task_progress(f"Found {len(files)} JSON file(s)")
 
             if not files:
                 state["file_paths"] = []
@@ -7241,10 +7242,10 @@ class ToolkitGUI(QMainWindow):
             state["source_text"] = source_text
             if update_source_edit:
                 source_edit.setText(source_text)
-                self.config["po_viewer_source"] = source_text
+                self.config["json_viewer_source"] = source_text
             else:
-                self.config["po_viewer_source"] = source_edit.text().strip()
-            self.config["po_viewer_files"] = [str(item) for item in files]
+                self.config["json_viewer_source"] = source_edit.text().strip()
+            self.config["json_viewer_files"] = [str(item) for item in files]
             save_config(self.config)
             if not quiet:
                 set_status(f"Found {len(files)} .json file{'s' if len(files) != 1 else ''}. Copy files skipped.")
@@ -7252,105 +7253,105 @@ class ToolkitGUI(QMainWindow):
                 load_file()
 
         def load_source_from_text() -> None:
-            paths = self._processing_paths("po_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
+            paths = self._processing_paths("json_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
             if not paths:
-                QMessageBox.warning(self, "PO Viewer", "No input paths. Select file groups with Working folders in Settings, or enable Extra source.")
+                QMessageBox.warning(self, "JSON Viewer", "No input paths. Select file groups with Working folders in Settings, or enable Extra source.")
                 return
             source_text = "; ".join(str(path) for path in paths)
             set_file_list(paths, source_text, auto_load=True, update_source_edit=False)
 
-        def invalidate_po_cache(path: Path | None = None) -> None:
+        def invalidate_json_cache(path: Path | None = None) -> None:
             target = path or current_path()
-            cache = state.get("po_cache")
+            cache = state.get("json_cache")
             if target is not None and isinstance(cache, dict):
                 cache.pop(self._path_key(target), None)
 
-        def load_po_cached(path: Path):
-            cache = state.get("po_cache")
+        def load_json_cached(path: Path):
+            cache = state.get("json_cache")
             if not isinstance(cache, dict):
                 cache = {}
-                state["po_cache"] = cache
+                state["json_cache"] = cache
             stat = path.stat()
             key = self._path_key(path)
             cached = cache.get(key)
             if isinstance(cached, dict) and cached.get("mtime_ns") == stat.st_mtime_ns and cached.get("size") == stat.st_size:
-                cached_po = cached.get("po")
-                if cached_po is not None:
-                    return cached_po, True
-            loaded = load_po_clone(path)
+                cached_json = cached.get("jdoc")
+                if cached_json is not None:
+                    return cached_json, True
+            loaded = load_json_clone(path)
             if len(cache) >= 12:
                 cache.pop(next(iter(cache)), None)
-            cache[key] = {"mtime_ns": stat.st_mtime_ns, "size": stat.st_size, "po": loaded}
+            cache[key] = {"mtime_ns": stat.st_mtime_ns, "size": stat.st_size, "jdoc": loaded}
             return loaded, False
 
-        def cache_current_po() -> None:
-            po = po_file()
+        def cache_current_json() -> None:
+            jdoc = json_file()
             path = current_path()
-            cache = state.get("po_cache")
-            if po is None or path is None or not isinstance(cache, dict):
+            cache = state.get("json_cache")
+            if jdoc is None or path is None or not isinstance(cache, dict):
                 return
             try:
                 stat = path.stat()
             except OSError:
                 return
-            cache[self._path_key(path)] = {"mtime_ns": stat.st_mtime_ns, "size": stat.st_size, "po": po}
+            cache[self._path_key(path)] = {"mtime_ns": stat.st_mtime_ns, "size": stat.st_size, "jdoc": jdoc}
 
         def load_file(path: Path | None = None) -> None:
             if path is None:
                 path = current_file_path()
             if path is None:
-                paths = self._processing_paths("po_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
+                paths = self._processing_paths("json_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
                 if paths:
                     set_file_list(paths, "; ".join(str(path) for path in paths), auto_load=True, update_source_edit=False)
                     return
-                QMessageBox.warning(self, "PO Viewer", "No input paths. Select file groups with Working folders in Settings, or enable Extra source.")
+                QMessageBox.warning(self, "JSON Viewer", "No input paths. Select file groups with Working folders in Settings, or enable Extra source.")
                 return
             path = Path(path).expanduser()
             if not path.is_file() or path.suffix.lower() != ".json":
-                QMessageBox.warning(self, "PO Viewer", "Choose a real .json file.")
+                QMessageBox.warning(self, "JSON Viewer", "Choose a real .json file.")
                 return
             try:
-                po, from_cache = load_po_cached(path)
+                jdoc, from_cache = load_json_cached(path)
             except Exception as exc:
-                QMessageBox.critical(self, "PO Viewer", f"Could not load file:\n{exc}")
+                QMessageBox.critical(self, "JSON Viewer", f"Could not load file:\n{exc}")
                 return
-            state["po"] = po
+            state["jdoc"] = jdoc
             state["path"] = path
             state["dirty"] = False
             invalidate_live_suggestion_index()
             clear_pending_text_undo()
-            _po_undo_stack().clear()
+            _json_undo_stack().clear()
             self._clear_text_editor_undo(vi_box)
-            update_po_undo_controls()
+            update_json_undo_controls()
             select_combo_path(path)
-            self.config["po_viewer_file"] = str(path)
-            if not self.config.get("po_viewer_source"):
-                self.config["po_viewer_source"] = str(path)
+            self.config["json_viewer_file"] = str(path)
+            if not self.config.get("json_viewer_source"):
+                self.config["json_viewer_source"] = str(path)
             viewer_config_timer.start(350)
             populate_table()
-            issue_count = len(po.issues)
+            issue_count = len(jdoc.issues)
             extra = f" | issues={issue_count}" if issue_count else ""
             cache_note = " | cached" if from_cache else ""
-            set_status(f"Loaded {len(po.entries)} entries from {path.name}{extra}{cache_note}")
+            set_status(f"Loaded {len(jdoc.entries)} entries from {path.name}{extra}{cache_note}")
 
         def save_file() -> None:
-            po = po_file()
+            jdoc = json_file()
             path = current_path()
-            if po is None or path is None:
-                QMessageBox.warning(self, "PO Viewer", "No file loaded.")
+            if jdoc is None or path is None:
+                QMessageBox.warning(self, "JSON Viewer", "No file loaded.")
                 return
             self._begin_task_progress(f"Saving {path.name}", 1)
             self._pump_task_progress()
             commit_pending_text_undo()
             try:
-                save_po(po, path)
+                save_json(jdoc, path)
             except Exception as exc:
                 self._finish_task_progress(f"Save failed: {path.name}")
-                QMessageBox.critical(self, "PO Viewer", f"Could not save file:\n{exc}")
+                QMessageBox.critical(self, "JSON Viewer", f"Could not save file:\n{exc}")
                 return
             self._update_task_progress(1, 1, f"Saving {path.name}")
             state["dirty"] = False
-            cache_current_po()
+            cache_current_json()
             state["suggestion_index"] = None
             state["suggestion_source_signature"] = None
             cache = state.get("suggestion_cache")
@@ -7361,8 +7362,8 @@ class ToolkitGUI(QMainWindow):
             self._finish_task_progress(f"Saved {path.name}")
 
         def select_entry_row(row: int, *, center: bool = False, keep_vi_focus: bool = False) -> None:
-            po = po_file()
-            if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            jdoc = json_file()
+            if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return
             selection = table.selectionModel()
             table.setUpdatesEnabled(False)
@@ -7387,19 +7388,19 @@ class ToolkitGUI(QMainWindow):
                 table.viewport().update()
 
         def select_entry_uid(uid: str | None = None, *, context: str | None = None, line: int | None = None, center: bool = True, keep_vi_focus: bool = False) -> bool:
-            po = po_file()
-            if po is None:
+            jdoc = json_file()
+            if jdoc is None:
                 return False
             target = -1
             if uid:
-                for row, entry in enumerate(po.entries):  # type: ignore[union-attr]
+                for row, entry in enumerate(jdoc.entries):  # type: ignore[union-attr]
                     if entry.uid == uid:
                         target = row
                         break
             if target < 0 and context:
                 context_rows = [
-                    (row, entry) for row, entry in enumerate(po.entries)  # type: ignore[union-attr]
-                    if (entry.msgctxt or "") == context
+                    (row, entry) for row, entry in enumerate(jdoc.entries)  # type: ignore[union-attr]
+                    if (entry.entry_key or "") == context
                 ]
                 if context_rows:
                     if line is not None:
@@ -7407,7 +7408,7 @@ class ToolkitGUI(QMainWindow):
                     else:
                         target = context_rows[0][0]
             if target < 0 and line is not None:
-                for row, entry in enumerate(po.entries):  # type: ignore[union-attr]
+                for row, entry in enumerate(jdoc.entries):  # type: ignore[union-attr]
                     if int(entry.line or 0) >= line:
                         target = row
                         break
@@ -7427,7 +7428,7 @@ class ToolkitGUI(QMainWindow):
                 return
 
             dialog = QDialog(self)
-            dialog.setWindowTitle("PO Viewer Search / Replace")
+            dialog.setWindowTitle("JSON Viewer Search / Replace")
             dialog.setModal(False)
             dialog.resize(520, 210)
             root = QVBoxLayout(dialog)
@@ -7440,8 +7441,8 @@ class ToolkitGUI(QMainWindow):
             replace_edit = QLineEdit(str(state.get("search_replace_replace", "")))
             replace_edit.setPlaceholderText("Replacement; another replacement. Use \\n for a line break and \\; for literal ;.")
             scope_combo = QComboBox()
-            scope_combo.addItem("Vietnamese msgstr", "vi")
-            scope_combo.addItem("English msgid", "en")
+            scope_combo.addItem("Vietnamese translated_text", "vi")
+            scope_combo.addItem("English source_text", "en")
             scope_combo.addItem("Both", "both")
             form.addRow("Find", find_edit)
             form.addRow("Replace", replace_edit)
@@ -7498,16 +7499,16 @@ class ToolkitGUI(QMainWindow):
                 scope = str(scope_combo.currentData())
                 fields: list[tuple[str, str]] = []
                 if scope in {"vi", "both"}:
-                    fields.append(("vi", entry.msgstr))
+                    fields.append(("vi", entry.translated_text))
                 if scope in {"en", "both"}:
-                    fields.append(("en", entry.msgid))
+                    fields.append(("en", entry.source_text))
                 return fields
 
             def find_in_row(row: int, compiled: list[tuple[re.Pattern[str], object]]) -> tuple[str, re.Match[str]] | None:
-                po = po_file()
-                if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+                jdoc = json_file()
+                if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                     return None
-                entry = po.entries[row]  # type: ignore[union-attr]
+                entry = jdoc.entries[row]  # type: ignore[union-attr]
                 for field, text_value in fields_for_entry(entry):
                     for pattern, _replacement in compiled:
                         match = pattern.search(text_value)
@@ -7524,14 +7525,14 @@ class ToolkitGUI(QMainWindow):
                 box.setFocus(Qt.FocusReason.ShortcutFocusReason)
 
             def find_match(direction: int = 1) -> bool:
-                po = po_file()
+                jdoc = json_file()
                 compiled = compile_patterns()
-                if po is None:
+                if jdoc is None:
                     status_label.setText("Load a .json file first.")
                     return False
                 if compiled is None:
                     return False
-                total = len(po.entries)  # type: ignore[union-attr]
+                total = len(jdoc.entries)  # type: ignore[union-attr]
                 if total <= 0:
                     status_label.setText("No entries loaded.")
                     return False
@@ -7560,14 +7561,14 @@ class ToolkitGUI(QMainWindow):
                 return False
 
             def replace_current() -> None:
-                po = po_file()
+                jdoc = json_file()
                 compiled = compile_patterns()
                 row = table.currentRow()
-                if po is None or compiled is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+                if jdoc is None or compiled is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                     status_label.setText("Find a loaded entry first.")
                     return
-                entry = po.entries[row]  # type: ignore[union-attr]
-                new_text, count = apply_search_replace_sequence(entry.msgstr, compiled, count_per_pattern=1)
+                entry = jdoc.entries[row]  # type: ignore[union-attr]
+                new_text, count = apply_search_replace_sequence(entry.translated_text, compiled, count_per_pattern=1)
                 if count <= 0:
                     status_label.setText("Current row has no Vietnamese match to replace.")
                     return
@@ -7576,32 +7577,32 @@ class ToolkitGUI(QMainWindow):
                 find_match(1)
 
             def replace_all() -> None:
-                po = po_file()
+                jdoc = json_file()
                 compiled = compile_patterns()
-                if po is None:
+                if jdoc is None:
                     status_label.setText("Load a .json file first.")
                     return
                 if compiled is None:
                     return
-                total_entries = len(po.entries)  # type: ignore[union-attr]
+                total_entries = len(jdoc.entries)  # type: ignore[union-attr]
                 changed_rows = 0
                 total_matches = 0
-                self._begin_task_progress("Replacing PO entries", total_entries)
+                self._begin_task_progress("Replacing JSON entries", total_entries)
                 self._pump_task_progress()
-                begin_po_undo_batch("replace all")
+                begin_json_undo_batch("replace all")
                 try:
-                    for row, entry in enumerate(po.entries):  # type: ignore[union-attr]
-                        new_text, count = apply_search_replace_sequence(entry.msgstr, compiled)
+                    for row, entry in enumerate(jdoc.entries):  # type: ignore[union-attr]
+                        new_text, count = apply_search_replace_sequence(entry.translated_text, compiled)
                         if count > 0:
                             total_matches += count
                             if set_entry_translation(row, new_text, undo_label="replace all"):
                                 changed_rows += 1
                         if (row + 1) % 25 == 0 or row + 1 == total_entries:
-                            self._update_task_progress(row + 1, total_entries, "Replacing PO entries")
+                            self._update_task_progress(row + 1, total_entries, "Replacing JSON entries")
                             self._pump_task_progress()
                 finally:
-                    end_po_undo_batch()
-                    self._finish_task_progress(f"Replaced {total_matches} PO matches")
+                    end_json_undo_batch()
+                    self._finish_task_progress(f"Replaced {total_matches} JSON matches")
                 refresh_suggestions_for_row(table.currentRow())
                 status_label.setText(f"Replaced {total_matches} match{'es' if total_matches != 1 else ''} in {changed_rows} row{'s' if changed_rows != 1 else ''}.")
 
@@ -7613,7 +7614,7 @@ class ToolkitGUI(QMainWindow):
             find_edit.returnPressed.connect(lambda: find_match(1))
             dialog_undo_shortcut = QShortcut(QKeySequence("Ctrl+Z"), dialog)
             dialog_undo_shortcut.setContext(Qt.ShortcutContext.WidgetWithChildrenShortcut)
-            dialog_undo_shortcut.activated.connect(undo_last_po_change)
+            dialog_undo_shortcut.activated.connect(undo_last_json_change)
             dialog.finished.connect(lambda _result: state.pop("search_replace_dialog", None))
             state["search_replace_dialog"] = dialog
             state["search_replace_dialog_undo_shortcut"] = dialog_undo_shortcut
@@ -7621,10 +7622,10 @@ class ToolkitGUI(QMainWindow):
             find_edit.setFocus(Qt.FocusReason.ShortcutFocusReason)
             find_edit.selectAll()
 
-        def open_file_in_po_viewer(path: str | Path, *, uid: str | None = None, context: str | None = None, line: int | None = None, source_paths: list[str] | None = None) -> bool:
+        def open_file_in_json_viewer(path: str | Path, *, uid: str | None = None, context: str | None = None, line: int | None = None, source_paths: list[str] | None = None) -> bool:
             target = Path(str(path)).expanduser()
             if not target.is_file() or target.suffix.lower() != ".json":
-                QMessageBox.warning(self, "PO Viewer", f"Could not open in PO Viewer:\n{target}")
+                QMessageBox.warning(self, "JSON Viewer", f"Could not open in JSON Viewer:\n{target}")
                 return False
             roots = [item for item in (source_paths or []) if str(item).strip()]
             files = state.get("file_paths")
@@ -7642,7 +7643,7 @@ class ToolkitGUI(QMainWindow):
                 set_file_list([target], str(target), auto_load=False, quiet=True)
             load_file(target)
             select_entry_uid(uid, context=context, line=line, center=True)
-            tab_widget = getattr(self, "_po_viewer_tab_widget", None)
+            tab_widget = getattr(self, "_json_viewer_tab_widget", None)
             if tab_widget is not None:
                 self.tabs.setCurrentWidget(tab_widget)
             self.raise_()
@@ -7650,21 +7651,21 @@ class ToolkitGUI(QMainWindow):
             QTimer.singleShot(0, focus_vi_editor)
             return True
 
-        self._open_file_in_po_viewer = open_file_in_po_viewer
+        self._open_file_in_json_viewer = open_file_in_json_viewer
 
-        def open_current_po_external() -> None:
+        def open_current_json_external() -> None:
             path = current_path() or current_file_path()
             if path is None:
-                QMessageBox.warning(self, "PO Viewer", "Load or select a .json file first.")
+                QMessageBox.warning(self, "JSON Viewer", "Load or select a .json file first.")
                 return
             path = Path(path).expanduser()
             if not path.is_file() or path.suffix.lower() != ".json":
-                QMessageBox.warning(self, "PO Viewer", "Current selection is not a real .json file.")
+                QMessageBox.warning(self, "JSON Viewer", "Current selection is not a real .json file.")
                 return
             if state.get("dirty"):
                 reply = QMessageBox.question(
                     self,
-                    "PO Viewer",
+                    "JSON Viewer",
                     "This file has unsaved edits. Open the saved file on disk anyway?",
                     QMessageBox.StandardButton.Yes | QMessageBox.StandardButton.No,
                     QMessageBox.StandardButton.No,
@@ -7672,7 +7673,7 @@ class ToolkitGUI(QMainWindow):
                 if reply != QMessageBox.StandardButton.Yes:
                     return
             if not QDesktopServices.openUrl(QUrl.fromLocalFile(str(path))):
-                QMessageBox.warning(self, "PO Viewer", f"Could not open file in default app:\n{path}")
+                QMessageBox.warning(self, "JSON Viewer", f"Could not open file in default app:\n{path}")
                 return
             set_status(f"Opened {path.name} in default app.")
 
@@ -7687,8 +7688,8 @@ class ToolkitGUI(QMainWindow):
             if paths:
                 source_edit.setText("; ".join(paths))
                 source_extra_check.setChecked(True)
-                self.config["po_viewer_source"] = source_edit.text().strip()
-                self.config[self._include_extra_config_key("po_viewer")] = True
+                self.config["json_viewer_source"] = source_edit.text().strip()
+                self.config[self._include_extra_config_key("json_viewer")] = True
                 save_config(self.config)
                 load_source_from_text()
 
@@ -7703,8 +7704,8 @@ class ToolkitGUI(QMainWindow):
             if folder:
                 source_edit.setText(folder)
                 source_extra_check.setChecked(True)
-                self.config["po_viewer_source"] = source_edit.text().strip()
-                self.config[self._include_extra_config_key("po_viewer")] = True
+                self.config["json_viewer_source"] = source_edit.text().strip()
+                self.config[self._include_extra_config_key("json_viewer")] = True
                 save_config(self.config)
                 load_source_from_text()
 
@@ -7717,38 +7718,38 @@ class ToolkitGUI(QMainWindow):
             if state.get("detail_loading"):
                 return
             row = table.currentRow()
-            po = po_file()
-            if po is None or row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+            jdoc = json_file()
+            if jdoc is None or row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                 return
             new_text = vi_box.toPlainText()
-            old_text = po.entries[row].msgstr  # type: ignore[union-attr]
+            old_text = jdoc.entries[row].translated_text  # type: ignore[union-attr]
             update_character_count_labels()
             track_pending_text_undo(row, old_text, new_text)
             set_entry_translation(row, new_text, record_undo=False)
 
         def wrap_rows(rows: list[int], preset_index: int | None = None) -> None:
-            po = po_file()
-            if po is None:
-                QMessageBox.warning(self, "PO Viewer", "Load a file first.")
+            jdoc = json_file()
+            if jdoc is None:
+                QMessageBox.warning(self, "JSON Viewer", "Load a file first.")
                 return
-            valid_rows = [row for row in rows if 0 <= row < len(po.entries)]  # type: ignore[union-attr]
+            valid_rows = [row for row in rows if 0 <= row < len(jdoc.entries)]  # type: ignore[union-attr]
             soft_value, hard_value, cuts_value = self._linewrap_settings(preset_index)
             changed = 0
-            self._begin_task_progress("Wrapping PO entries", len(valid_rows))
+            self._begin_task_progress("Wrapping JSON entries", len(valid_rows))
             self._pump_task_progress()
-            begin_po_undo_batch("wrap")
+            begin_json_undo_batch("wrap")
             try:
                 for position, row in enumerate(valid_rows, start=1):
-                    entry = po.entries[row]  # type: ignore[union-attr]
-                    fixed, did_change = wrap_msgstr(entry.msgstr, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
+                    entry = jdoc.entries[row]  # type: ignore[union-attr]
+                    fixed, did_change = wrap_translated_text(entry.translated_text, soft=soft_value, hard=hard_value, max_cuts=cuts_value)
                     if did_change and set_entry_translation(row, fixed, undo_label="wrap"):
                         changed += 1
                     if position % 25 == 0 or position == len(valid_rows):
-                        self._update_task_progress(position, len(valid_rows), "Wrapping PO entries")
+                        self._update_task_progress(position, len(valid_rows), "Wrapping JSON entries")
                         self._pump_task_progress()
             finally:
-                end_po_undo_batch()
-                self._finish_task_progress(f"Wrapped {changed} PO entr{'y' if changed == 1 else 'ies'}")
+                end_json_undo_batch()
+                self._finish_task_progress(f"Wrapped {changed} JSON entr{'y' if changed == 1 else 'ies'}")
             set_status(
                 f"W{self._active_linewrap_preset_index() + 1}: wrapped {changed} translation entr{'y' if changed == 1 else 'ies'} "
                 f"using Soft={soft_value}, Hard={hard_value}, Cuts={cuts_value}."
@@ -7759,7 +7760,7 @@ class ToolkitGUI(QMainWindow):
             if not rows and table.currentRow() >= 0:
                 rows = [table.currentRow()]
             if not rows:
-                QMessageBox.warning(self, "PO Viewer", "Select entries to wrap.")
+                QMessageBox.warning(self, "JSON Viewer", "Select entries to wrap.")
                 return
             wrap_rows(rows, preset_index)
 
@@ -7767,15 +7768,15 @@ class ToolkitGUI(QMainWindow):
             wrap_rows(list(range(table.rowCount())), self._active_linewrap_preset_index())
 
         def preset_replace_selected() -> None:
-            po = po_file()
-            if po is None:
-                QMessageBox.warning(self, "PO Viewer", "Load a file first.")
+            jdoc = json_file()
+            if jdoc is None:
+                QMessageBox.warning(self, "JSON Viewer", "Load a file first.")
                 return
             rows = selected_rows()
             if not rows and table.currentRow() >= 0:
                 rows = [table.currentRow()]
             if not rows:
-                QMessageBox.warning(self, "PO Viewer", "Select one or more entries first.")
+                QMessageBox.warning(self, "JSON Viewer", "Select one or more entries first.")
                 return
             try:
                 rules = self._enabled_preset_rules()
@@ -7789,11 +7790,11 @@ class ToolkitGUI(QMainWindow):
             total_hits = 0
             self._begin_task_progress("Applying preset rules", len(rows))
             self._pump_task_progress()
-            begin_po_undo_batch("preset replace")
+            begin_json_undo_batch("preset replace")
             try:
                 for position, row in enumerate(rows, start=1):
-                    if 0 <= row < len(po.entries):  # type: ignore[union-attr]
-                        entry = po.entries[row]  # type: ignore[union-attr]
+                    if 0 <= row < len(jdoc.entries):  # type: ignore[union-attr]
+                        entry = jdoc.entries[row]  # type: ignore[union-attr]
                         new_text, hits = apply_rules_to_entry(entry, rules)
                         if hits:
                             total_hits += sum(count for _rule, count, _before, _after in hits)
@@ -7802,8 +7803,8 @@ class ToolkitGUI(QMainWindow):
                     self._update_task_progress(position, len(rows), "Applying preset rules")
                     self._pump_task_progress()
             finally:
-                end_po_undo_batch()
-                self._finish_task_progress(f"Preset replaced {changed} PO entries")
+                end_json_undo_batch()
+                self._finish_task_progress(f"Preset replaced {changed} JSON entries")
             refresh_suggestions_for_row(table.currentRow())
             set_status(f"Preset rules replaced {total_hits} hit(s) in {changed} selected entr{'y' if changed == 1 else 'ies'}. Save when ready.")
 
@@ -7832,7 +7833,7 @@ class ToolkitGUI(QMainWindow):
             if persist:
                 self._save_clt_color_mode(enabled)
             if not quiet:
-                set_status("CLT color view enabled. Tags are hidden in table/suggestions; text uses in-game colors." if enabled else "CLT tag view enabled. Raw CLT tags are visible in the PO table.")
+                set_status("CLT color view enabled. Tags are hidden in table/suggestions; text uses in-game colors." if enabled else "CLT tag view enabled. Raw CLT tags are visible in the JSON table.")
 
         def toggle_clt_color_mode() -> None:
             set_clt_color_mode(not bool(state.get("clt_color_mode")))
@@ -7848,13 +7849,13 @@ class ToolkitGUI(QMainWindow):
             table.viewport().update()
 
         def fill_from_translafixer_sources() -> None:
-            po = po_file()
-            if po is None:
-                QMessageBox.warning(self, "PO Viewer", "Load a file first.")
+            jdoc = json_file()
+            if jdoc is None:
+                QMessageBox.warning(self, "JSON Viewer", "Load a file first.")
                 return
             sources = self._translafixer_source_paths()
             if not sources:
-                QMessageBox.warning(self, "PO Viewer", "Add source files/folders in the Translafixer tab first.")
+                QMessageBox.warning(self, "JSON Viewer", "Add source files/folders in the Translafixer tab first.")
                 return
             self._begin_task_progress("Reading Translafixer sources")
             self._pump_task_progress()
@@ -7862,47 +7863,47 @@ class ToolkitGUI(QMainWindow):
                 translations, result = build_translation_map(sources)
             except Exception as exc:
                 self._finish_task_progress("Translafixer source read failed")
-                QMessageBox.critical(self, "PO Viewer", f"Could not read Translafixer sources:\n{exc}")
+                QMessageBox.critical(self, "JSON Viewer", f"Could not read Translafixer sources:\n{exc}")
                 return
             rows = selected_rows()
             mode = "selected"
             if not rows:
-                rows = [i for i, entry in enumerate(po.entries) if not entry.msgstr.strip()]  # type: ignore[union-attr]
+                rows = [i for i, entry in enumerate(jdoc.entries) if not entry.translated_text.strip()]  # type: ignore[union-attr]
                 mode = "empty"
             if not rows:
-                self._finish_task_progress("No PO entries to fill")
+                self._finish_task_progress("No JSON entries to fill")
                 set_status("No selected rows and no empty translations to fill.")
                 return
             matched = 0
             changed = 0
             unchanged = 0
-            self._begin_task_progress("Filling PO entries", len(rows))
-            begin_po_undo_batch("translafix")
+            self._begin_task_progress("Filling JSON entries", len(rows))
+            begin_json_undo_batch("translafix")
             try:
                 for position, row in enumerate(rows, start=1):
-                    if row < 0 or row >= len(po.entries):  # type: ignore[union-attr]
+                    if row < 0 or row >= len(jdoc.entries):  # type: ignore[union-attr]
                         continue
-                    entry = po.entries[row]  # type: ignore[union-attr]
-                    replacement = translations.get(msgid_match_key(entry.msgid))
+                    entry = jdoc.entries[row]  # type: ignore[union-attr]
+                    replacement = translations.get(source_text_match_key(entry.source_text))
                     if replacement is not None:
                         matched += 1
-                        if entry.msgstr == replacement:
+                        if entry.translated_text == replacement:
                             unchanged += 1
                         elif set_entry_translation(row, replacement, undo_label="translafix"):
                             changed += 1
                     if position % 25 == 0 or position == len(rows):
-                        self._update_task_progress(position, len(rows), "Filling PO entries")
+                        self._update_task_progress(position, len(rows), "Filling JSON entries")
                         self._pump_task_progress()
             finally:
-                end_po_undo_batch()
-                self._finish_task_progress(f"Filled {changed} PO entr{'y' if changed == 1 else 'ies'}")
-            conflict_note = f" | conflicts skipped={result.ambiguous_msgids}" if result.ambiguous_msgids else ""
+                end_json_undo_batch()
+                self._finish_task_progress(f"Filled {changed} JSON entr{'y' if changed == 1 else 'ies'}")
+            conflict_note = f" | conflicts skipped={result.ambiguous_source_texts}" if result.ambiguous_source_texts else ""
             set_status(
                 f"Translafix {mode}: source files={result.source_files}, usable={result.usable_translations}, "
                 f"matched={matched}, changed={changed}, unchanged={unchanged}{conflict_note}"
             )
 
-        def previous_po_viewer_file_context(limit: int) -> list[POEntry]:
+        def previous_json_viewer_file_context(limit: int) -> list[JsonEntry]:
             if limit <= 0 or not self._gemini_api_cross_file_context_enabled():
                 return []
             files = state.get("file_paths")
@@ -7913,18 +7914,18 @@ class ToolkitGUI(QMainWindow):
             active_index = next((index for index, item in enumerate(ordered_paths) if _same_file(item, active_path)), None)
             if active_index is None or active_index <= 0:
                 return []
-            chunks: list[list[POEntry]] = []
+            chunks: list[list[JsonEntry]] = []
             remaining = limit
-            po_cache = state.get("po_cache")
+            json_cache = state.get("json_cache")
             for previous_path in reversed(ordered_paths[:active_index]):
                 if remaining <= 0:
                     break
-                cached_po = po_cache.get(previous_path) if isinstance(po_cache, dict) else None
+                cached_json = json_cache.get(previous_path) if isinstance(json_cache, dict) else None
                 try:
-                    previous_po = cached_po if cached_po is not None else get_cached_po(previous_path)
+                    previous_json = cached_json if cached_json is not None else get_cached_json(previous_path)
                 except Exception:
                     continue
-                entries = list(getattr(previous_po, "entries", []))
+                entries = list(getattr(previous_json, "entries", []))
                 if not entries:
                     continue
                 take = entries[-remaining:]
@@ -7936,19 +7937,19 @@ class ToolkitGUI(QMainWindow):
             if self._active_thread is not None and self._active_thread.is_alive():
                 QMessageBox.warning(self, "Busy", "Another action is already running. Stop it first.")
                 return
-            po = po_file()
-            if po is None:
-                QMessageBox.warning(self, "PO Viewer", "Load a file first.")
+            jdoc = json_file()
+            if jdoc is None:
+                QMessageBox.warning(self, "JSON Viewer", "Load a file first.")
                 return
             rows = selected_rows()
             if not rows and table.currentRow() >= 0:
                 rows = [table.currentRow()]
             if not rows:
-                QMessageBox.warning(self, "PO Viewer", "Select one or more entries first.")
+                QMessageBox.warning(self, "JSON Viewer", "Select one or more entries first.")
                 return
             api_key = str(self.config.get("gemini_api_key", "")).strip() or os.environ.get("GEMINI_API_KEY", "").strip()
             if not api_key:
-                QMessageBox.warning(self, "PO Viewer", "Enter the Gemini API key in the AI Translation tab, or set GEMINI_API_KEY.")
+                QMessageBox.warning(self, "JSON Viewer", "Enter the Gemini API key in the AI Translation tab, or set GEMINI_API_KEY.")
                 return
 
             prompt = SYSTEM_INSTRUCTIONS
@@ -7959,15 +7960,15 @@ class ToolkitGUI(QMainWindow):
             thinking_mode = self._gemini_api_profile_thinking_mode("single")
             max_output_tokens = self._gemini_api_profile_max_output_tokens("single")
             context_limit = self._gemini_api_context_limit("single")
-            source_po = po
+            source_json = jdoc
             source_path = current_path()
-            original_entries = [po.entries[row] for row in rows if 0 <= row < len(po.entries)]  # type: ignore[union-attr]
+            original_entries = [jdoc.entries[row] for row in rows if 0 <= row < len(jdoc.entries)]  # type: ignore[union-attr]
             request_entries = copy.deepcopy(original_entries)
-            context_entries = copy.deepcopy(list(po.entries))  # type: ignore[union-attr]
-            previous_file_context = copy.deepcopy(previous_po_viewer_file_context(context_limit))
+            context_entries = copy.deepcopy(list(jdoc.entries))  # type: ignore[union-attr]
+            previous_file_context = copy.deepcopy(previous_json_viewer_file_context(context_limit))
             by_uid = {entry.uid: row for row, entry in zip(rows, request_entries)}
 
-            self._begin_task_progress("Gemini API PO entries", len(request_entries))
+            self._begin_task_progress("Gemini API JSON entries", len(request_entries))
             set_status(
                 f"Gemini API translating {len(request_entries)} selected entr{'y' if len(request_entries) == 1 else 'ies'}..."
             )
@@ -7992,27 +7993,27 @@ class ToolkitGUI(QMainWindow):
                 if not isinstance(translations, dict) or not isinstance(errors, list):
                     return
                 task_state["applied"] = True
-                if po_file() is not source_po or current_path() != source_path:
+                if json_file() is not source_json or current_path() != source_path:
                     self._finish_task_progress("Gemini result not applied")
                     QMessageBox.warning(
                         self,
                         "Gemini API",
-                        "The loaded PO file changed while Gemini was working, so the returned translation was not applied.",
+                        "The loaded JSON file changed while Gemini was working, so the returned translation was not applied.",
                     )
                     return
                 changed = 0
-                begin_po_undo_batch("gemini")
+                begin_json_undo_batch("gemini")
                 try:
                     for uid, translation in translations.items():
                         row = by_uid.get(uid)
                         if row is not None and isinstance(translation, str) and set_entry_translation(row, translation, undo_label="gemini"):
                             changed += 1
                 finally:
-                    end_po_undo_batch()
+                    end_json_undo_batch()
                 refresh_suggestions_for_row(table.currentRow())
-                self._finish_task_progress(f"Gemini translated {changed} PO entr{'y' if changed == 1 else 'ies'}")
+                self._finish_task_progress(f"Gemini translated {changed} JSON entr{'y' if changed == 1 else 'ies'}")
                 if errors:
-                    preview = "\n".join(f"{e.msgctxt or e.uid}: {e.reason}" for e in errors[:8])
+                    preview = "\n".join(f"{e.entry_key or e.uid}: {e.reason}" for e in errors[:8])
                     more = f"\n... {len(errors) - 8} more" if len(errors) > 8 else ""
                     QMessageBox.warning(
                         self,
@@ -8070,7 +8071,7 @@ class ToolkitGUI(QMainWindow):
 
                     def report_gemini_progress(done: int, total: int) -> None:
                         self._check_stop()
-                        signals.progress.emit(done, total, "Gemini API PO entries")
+                        signals.progress.emit(done, total, "Gemini API JSON entries")
 
                     translations, errors = translate_entries_with_client(
                         request_entries,
@@ -8137,30 +8138,30 @@ class ToolkitGUI(QMainWindow):
         table.currentCellChanged.connect(current_changed)
         table.itemChanged.connect(table_item_changed)
         vi_box.textChanged.connect(vi_text_changed)
-        open_po_btn.clicked.connect(open_current_po_external)
+        open_json_btn.clicked.connect(open_current_json_external)
         browse_files_btn.clicked.connect(browse_files)
         browse_folder_btn.clicked.connect(browse_folder)
         load_btn.clicked.connect(load_source_from_text)
         save_btn.clicked.connect(save_file)
         file_combo.currentIndexChanged.connect(lambda _idx: None if state.get("loading_files") else load_file())
         source_edit.returnPressed.connect(load_source_from_text)
-        source_edit.editingFinished.connect(lambda: (self.config.__setitem__("po_viewer_source", source_edit.text().strip()), save_config(self.config)))
-        source_extra_check.stateChanged.connect(lambda _state: (self.config.__setitem__(self._include_extra_config_key("po_viewer"), source_extra_check.isChecked()), save_config(self.config)))
+        source_edit.editingFinished.connect(lambda: (self.config.__setitem__("json_viewer_source", source_edit.text().strip()), save_config(self.config)))
+        source_extra_check.stateChanged.connect(lambda _state: (self.config.__setitem__(self._include_extra_config_key("json_viewer"), source_extra_check.isChecked()), save_config(self.config)))
         wrap_view_btn.clicked.connect(toggle_visual_wrap)
         clt_color_btn.clicked.connect(toggle_clt_color_mode)
         wrap_all_btn.clicked.connect(wrap_all)
         fill_btn.clicked.connect(fill_from_translafixer_sources)
         gemini_selected_btn.clicked.connect(translate_selected_with_gemini_api)
-        undo_edit_btn.clicked.connect(undo_last_po_change)
+        undo_edit_btn.clicked.connect(undo_last_json_change)
         search_replace_btn.clicked.connect(open_search_replace_dialog)
         preset_replace_btn.clicked.connect(preset_replace_selected)
-        dup_ref_btn.clicked.connect(lambda: self._open_reference_duplicates_dialog(tab_key="po_viewer"))
+        dup_ref_btn.clicked.connect(lambda: self._open_reference_duplicates_dialog(tab_key="json_viewer"))
         refresh_suggest_btn.clicked.connect(lambda: refresh_suggestions_for_row(table.currentRow(), force_rebuild=True))
         apply_suggest_btn.clicked.connect(apply_selected_suggestion)
-        undo_suggest_btn.clicked.connect(undo_last_po_change)
+        undo_suggest_btn.clicked.connect(undo_last_json_change)
         suggestions_list.itemDoubleClicked.connect(lambda _item: apply_selected_suggestion())
-        vi_box.undoAvailable.connect(lambda _available: update_po_undo_controls())
-        suggest_min_score.valueChanged.connect(lambda _value: (self.config.__setitem__("po_viewer_suggest_min_score", suggest_min_score.value()), save_config(self.config), refresh_suggestions_for_row(table.currentRow())))
+        vi_box.undoAvailable.connect(lambda _available: update_json_undo_controls())
+        suggest_min_score.valueChanged.connect(lambda _value: (self.config.__setitem__("json_viewer_suggest_min_score", suggest_min_score.value()), save_config(self.config), refresh_suggestions_for_row(table.currentRow())))
 
         shortcuts: list[QShortcut] = []
 
@@ -8182,9 +8183,9 @@ class ToolkitGUI(QMainWindow):
         add_shortcut("Ctrl+E", focus_vi_editor)
         add_shortcut("F2", focus_vi_editor)
         add_shortcut("Ctrl+S", save_file)
-        add_shortcut("Ctrl+Z", undo_last_po_change)
+        add_shortcut("Ctrl+Z", undo_last_json_change)
         add_shortcut("Ctrl+F", open_search_replace_dialog)
-        po_viewer_wrap_filter = PersistentWrapShortcutFilter(
+        json_viewer_wrap_filter = PersistentWrapShortcutFilter(
             _tab,
             {
                 index + 1: (
@@ -8204,19 +8205,19 @@ class ToolkitGUI(QMainWindow):
             _tab,
             {number: (lambda suggestion_number=number: apply_suggestion_number(suggestion_number)) for number in range(1, 4)},
         )
-        po_viewer_undo_filter = RoutedUndoShortcutFilter(_tab, undo_last_po_change)
+        json_viewer_undo_filter = RoutedUndoShortcutFilter(_tab, undo_last_json_change)
         add_shortcut(PRESET_REPLACE_SHORTCUT, preset_replace_selected)
         add_shortcut(GEMINI_TRANSLATE_SHORTCUT, translate_selected_with_gemini_api)
         add_shortcut(SUGGESTION_REFRESH_SHORTCUT, lambda: refresh_suggestions_for_row(table.currentRow(), force_rebuild=True))
-        self._po_viewer_shortcuts = shortcuts
-        self._po_viewer_wrap_filter = po_viewer_wrap_filter
-        self._po_viewer_suggestion_filter = suggestion_shortcut_filter
-        self._po_viewer_undo_filter = po_viewer_undo_filter
+        self._json_viewer_shortcuts = shortcuts
+        self._json_viewer_wrap_filter = json_viewer_wrap_filter
+        self._json_viewer_suggestion_filter = suggestion_shortcut_filter
+        self._json_viewer_undo_filter = json_viewer_undo_filter
 
         set_clt_color_mode(bool(state.get("clt_color_mode")), persist=False, quiet=True)
-        update_po_undo_controls()
+        update_json_undo_controls()
 
-        initial_paths = self._processing_paths("po_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
+        initial_paths = self._processing_paths("json_viewer", extra_edit=source_edit, include_extra=source_extra_check, require_any=False)
         if initial_paths:
             set_file_list(initial_paths, "; ".join(str(path) for path in initial_paths), auto_load=False, quiet=True, update_source_edit=False)
 
@@ -8246,7 +8247,7 @@ class ToolkitGUI(QMainWindow):
         api_key_edit.setEchoMode(QLineEdit.EchoMode.Password)
         api_key_edit.setPlaceholderText("Shared by single-entry and mass Gemini API translation, or set GEMINI_API_KEY")
         api_key_edit.setToolTip(
-            "This key is shared. The settings below are separate: Single entry is used by Search, duplicate views, and PO Viewer; Mass translation is used by this tab."
+            "This key is shared. The settings below are separate: Single entry is used by Search, duplicate views, and JSON Viewer; Mass translation is used by this tab."
         )
         form.addRow("Gemini API key", api_key_edit)
         layout.addLayout(form)
@@ -8271,7 +8272,7 @@ class ToolkitGUI(QMainWindow):
 
         single_page = QWidget()
         single_form = QFormLayout(single_page)
-        single_note = QLabel("Used by AI buttons in Search, duplicate/diff views, and PO Viewer. Each selected entry is a separate request.")
+        single_note = QLabel("Used by AI buttons in Search, duplicate/diff views, and JSON Viewer. Each selected entry is a separate request.")
         single_note.setWordWrap(True)
         single_form.addRow(single_note)
         api_single_model_edit = QLineEdit(self._gemini_api_profile_model("single"))
@@ -8488,7 +8489,7 @@ class ToolkitGUI(QMainWindow):
                     progress=lambda done, total, path: progresswrite(done, total, f"{provider} Web {path.name}"),
                 )
                 if not result.files:
-                    logwrite(f"No untranslated PO files found in {input_path}.", "warn")
+                    logwrite(f"No untranslated JSON files found in {input_path}.", "warn")
                     continue
                 total_files += len(result.files)
                 total_translated += result.total_translated
@@ -8508,11 +8509,11 @@ class ToolkitGUI(QMainWindow):
                     elif item.folder_rename_skipped_reason:
                         logwrite(f"  folder: skipped ({item.folder_rename_skipped_reason})", "warn")
                     for e in item.errors[:40]:
-                        logwrite(f"  {e.uid} | {e.msgctxt} | {e.reason}", "bad")
+                        logwrite(f"  {e.uid} | {e.entry_key} | {e.reason}", "bad")
                     if len(item.errors) > 40:
                         logwrite(f"  ... {len(item.errors) - 40} more errors", "warn")
             if not total_files:
-                logwrite("No untranslated PO files found.", "warn")
+                logwrite("No untranslated JSON files found.", "warn")
                 return
             logwrite(f"Total translated: {total_translated}", "good")
             if total_errors:
@@ -8536,39 +8537,39 @@ class ToolkitGUI(QMainWindow):
                 max_output_tokens=api_mass_max_output.value(),
             )
             limit = api_mass_max_files.value()
-            po_files: list[Path] = []
+            json_files: list[Path] = []
             seen: set[str] = set()
             for base in paths:
                 self._check_stop()
-                if limit > 0 and len(po_files) >= limit:
+                if limit > 0 and len(json_files) >= limit:
                     break
                 if base.is_file():
                     candidates = [base] if base.suffix.lower() == ".json" else []
                 else:
-                    candidates = discover_untranslated_po_files(base, max_files=None)
+                    candidates = discover_untranslated_json_files(base, max_files=None)
                 for candidate in candidates:
                     key = self._path_key(candidate)
                     if key in seen:
                         continue
                     seen.add(key)
-                    po_files.append(candidate)
-                    if limit > 0 and len(po_files) >= limit:
+                    json_files.append(candidate)
+                    if limit > 0 and len(json_files) >= limit:
                         break
-            if not po_files:
-                logwrite("No untranslated PO files found.", "warn")
+            if not json_files:
+                logwrite("No untranslated JSON files found.", "warn")
                 return
             total_changed = 0
             total_errors = 0
             context_limit = api_mass_context_entries.value()
             use_previous_files = api_mass_context_across_files.isChecked() and context_limit > 0
-            previous_file_context: list[POEntry] = []
-            progresswrite(0, len(po_files), "Gemini API files")
-            for idx, po_path in enumerate(po_files, start=1):
+            previous_file_context: list[JsonEntry] = []
+            progresswrite(0, len(json_files), "Gemini API files")
+            for idx, json_path in enumerate(json_files, start=1):
                 self._check_stop()
-                progresswrite(idx - 1, len(po_files), f"Gemini API {po_path.name}")
-                logwrite(f"[{idx}/{len(po_files)}] Gemini API translating {po_path}")
+                progresswrite(idx - 1, len(json_files), f"Gemini API {json_path.name}")
+                logwrite(f"[{idx}/{len(json_files)}] Gemini API translating {json_path}")
                 changed, errors = translate_file_with_client(
-                    po_path,
+                    json_path,
                     client,
                     batch_size=api_mass_batch_entries.value(),
                     sleep_seconds=api_mass_wait_seconds.value(),
@@ -8582,19 +8583,19 @@ class ToolkitGUI(QMainWindow):
                 total_errors += len(errors)
                 if use_previous_files:
                     try:
-                        translated_po = get_cached_po(po_path)
-                        previous_file_context.extend(translated_po.entries)
+                        translated_json = get_cached_json(json_path)
+                        previous_file_context.extend(translated_json.entries)
                         if len(previous_file_context) > context_limit:
                             previous_file_context = previous_file_context[-context_limit:]
                     except Exception as exc:
-                        logwrite(f"  context: could not reload {po_path.name}: {exc}", "warn")
+                        logwrite(f"  context: could not reload {json_path.name}: {exc}", "warn")
                 tag = "good" if not errors else "warn"
                 logwrite(f"  applied={changed} | errors={len(errors)}", tag)
                 for e in errors[:40]:
-                    logwrite(f"  {e.uid} | {e.msgctxt} | {e.reason}", "bad")
+                    logwrite(f"  {e.uid} | {e.entry_key} | {e.reason}", "bad")
                 if len(errors) > 40:
                     logwrite(f"  ... {len(errors) - 40} more errors", "warn")
-                progresswrite(idx, len(po_files), f"Gemini API {po_path.name}")
+                progresswrite(idx, len(json_files), f"Gemini API {json_path.name}")
             logwrite(f"Total translated: {total_changed}", "good")
             logwrite(f"Token usage: {client.total_usage.summary()}", "good")
             if total_errors:

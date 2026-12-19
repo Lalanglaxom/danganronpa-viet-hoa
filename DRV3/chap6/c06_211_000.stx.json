@@ -1,0 +1,683 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The most important fact we discovered\nduring the investigation is this..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The shot put ball that Rantaro was killed with,\nwas <CLT=cltSTRONG>different<CLT=cltNORMAL> than the one Kaede had!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monophanie",
+    "Text": "What'd you say!?\nI have no idea what's going on!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "A different shot put ball? What do you mean?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I found a shot put ball in the trashcan\nin the hidden room."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But it was not the murder weapon. That shot\nput ball didn't have any blood on it."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rather..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...there was a <CLT=cltSTRONG>pink fiber<CLT=cltNORMAL> stuck to that shot."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monokuma",
+    "Text": "...Pink fiber? So what?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Do you remember how Kaede was\ncarrying the shot put ball?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede's backpack.\nShe was carrying the shot put ball in there."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Despite its weight, it would have been\neasy to carry in a backpack."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I noticed you also had a spare vest,\nwhich you could have wrapped it in."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would prevent the cameras you\nwere carrying from being damaged."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I see... She had it in her backpack!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was wrapped in her spare vest."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Her <CLT=cltSTRONG>*pink* vest<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "I see... The shot put ball you found in the\nhidden room had a pink fiber on it..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, it's a fiber from her vest."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That can only mean that the ball I found\nwas the one that was in Kaede's backpack."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Monosuke",
+    "Text": "Wh-What'd you say!? Really, I got no idea\nwhat you're talkin' about!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That shot put ball did not have blood on it,\nso it could not have been the murder weapon."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In short, the shot that Kaede used\ndidn't hit Rantaro!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Monosuke",
+    "Text": "Th-Then...maybe they just washed off\nthe blood!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If so, the fiber on the shot put ball would\nhave been washed off as well!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's clear to me that the real murder weapon\nis <CLT=cltSTRONG>different<CLT=cltNORMAL> than the shot Kaede had."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, Kaede set up the bookcase and\nrolled the shot into the vent..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But that shot didn't hit Rantaro!\nHer plan <CLT=cltSTRONG>failed<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Monotaro",
+    "Text": "F-Failed!? I don't even know what that means!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-If you found that shot put ball\nin the hidden room, then that means..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I found the shot put ball\nin the hidden room because..."
+  },
+  {
+    "Id": 32,
+    "Choice": "0",
+    "Text": "It was always there"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The shot put ball was always\nin the hidden room."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Monophanie",
+    "Text": "...Huh?\nIs there something wrong about that?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 36,
+    "Choice": "1",
+    "Text": "The mastermind took it"
+  },
+  {
+    "Id": 37,
+    "Choice": "2",
+    "Text": "Monokuma took it"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma took it away!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monokuma",
+    "Text": "How many times do I gotta repeat myself?\nI can't help a killing game participant."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 41,
+    "Choice": "3",
+    "Text": "The Monokubs took it"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Monokubs took it away!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monotaro",
+    "Text": "What!? We did!?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Monosuke",
+    "Text": "That's impossible! We can't help the\nparticipants!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well?\nI wanna know the answer!"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 49,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I found the shot put ball\nin the hidden room because..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>mastermind<CLT=cltNORMAL> took it from the library.\nOnly they could get in that room, after all."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The mastermind took it?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "K1-B0",
+    "Text": "So they recovered the shot that missed\nRantaro, and he was killed by a different one."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro was killed by the mastermind, who\nmade it look like Kaede was the culprit."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That required a bit of trickery on the\nmastermind's part..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They prepared their own shot to kill Rantaro\nand switched it with Kaede's shot."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They took Kaede's shot put ball and stowed it\nin the hidden room."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To put it simply...Kaede didn't kill\nRantaro, it was the mastermind!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Monosuke",
+    "Text": "What!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Monotaro",
+    "Text": "Did you!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Monophanie",
+    "Text": "Sayyyyy!?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monodam",
+    "Text": "EVERYONE, CALM-DOWN!\nFATHER-IS-GOING-TO-YELL—"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monotaro",
+    "Text": "What! Monodam, why!?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Monokuma",
+    "Text": "Whoops. I got too worked up and\naccidentally pressed the detonator."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monophanie",
+    "Text": "BLRGLGRBLRBLRGLRBLG..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The mastermind killed Rantaro...but why?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I believe the reason had something to do\nwith the <CLT=cltSTRONG>time limit<CLT=cltNORMAL> motive."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monokuma",
+    "Text": "A time limit is now in effect! If a murder does\nnot occur by nighttime, two days from now..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monokuma",
+    "Text": "then every student forced to participate\nin this killing game will die!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede was keeping us all together, and\nwe refused to kill each other."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To break up the stalemate, the mastermind\nintroduced that motive."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "However, this was a gamble. They didn't\nwant to cause total chaos, after all."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Because that would just end everything.\nThey wanted an exciting killing game..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "K1-B0",
+    "Text": "That motive put pressure on the mastermind\nas well as us."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes. Kaede had a plan to kill the mastermind,\nbut Rantaro was caught in the trap."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "However...her plan ultimately failed. The shot\nput ball that she rolled didn't hit Rantaro."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because it missed, we would've been \nannihilated due to the time limit..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Maki Harukawa",
+    "Text": "But the mastermind wanted to avoid that\nsituation, so they took action."
+  },
+  {
+    "Id": 78,
+    "Speaker": "K1-B0",
+    "Text": "Thanks to the Nanokumas, the mastermind would\nhave known Kaede's intended murder weapon..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "K1-B0",
+    "Text": "So when her plan failed, they would already\nhave another shot put ball prepared."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then, the mastermind manipulated the scene\nto make it look like Kaede succeeded."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "All they had to do was hide Kaede's shot in\nthe hidden room that only they could enter."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Himiko Yumeno",
+    "Text": "S-So...Kaede was executed on false charges!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes...yes, she was.\nShe didn't actually kill anyone."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But she was executed nonetheless."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because the mastermind framed\nher for Rantaro's murder!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And Monokuma played along. He let us believe\nthe mastermind's lie."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We were all fooled, including Kaede. We thought\nshe was the culprit until the very end."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And you want to tell us this game is fair?\nThat there are rules? That's all bullshit!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This game makes no sense at all!"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Maki Harukawa",
+    "Text": "If Monokuma twisted the truth for this\ncase..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Maki Harukawa",
+    "Text": "...then he could've twisted it for the other\ncases as well, making this killing game unfair."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-Then it's not even a killing game anymore.\nIt's just...killing."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I won't forgive them."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll never forgive them for breaking the\nrules and killing Kaede."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So cruel... I'll never forgive them!\nAnd I *will* avenge Kaede!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I swear on her kindess and her love...and\nher grave that I will avenge her!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monokuma",
+    "Text": "Yeah! How dare the mastermind create the\ndetonator that blew up the adorable Monodam!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You're the one that blew him up!\nDon't pass the buck!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "K1-B0",
+    "Text": "Anyway, we know the mastermind is also\nRantaro's killer. Let's figure out who that is."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Maki Harukawa",
+    "Text": "That is, if Monokuma still wants to\ncontinue this class trial..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Monokuma",
+    "Text": "Of course we're gonna keep going!\nLike I said, this killing game will never end!"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, Monokuma. I will end this."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I will reveal the identity of the mastermind\nand end the killing game!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Monophanie",
+    "Text": "U-Um... May I interject? You keep accusing\nthis so-called mastermind, but..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Monophanie",
+    "Text": "..are you sure there's even a mastermind\nat all?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Monotaro",
+    "Text": "Are you sure you bastards aren't imagining it?\nIf the mastermind is real, show 'em to us."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You guys are the ones hiding them!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's possible the mastermind is still in this\nacademy. The Survivor Perk said so."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If they were involved in Rantaro's\nmurder, there's no doubt."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then they must have snuck in during the\n<CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL> and stayed hidden in the aca—"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You just ah'd! \nWhat was that \"ah\" about?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I just realized something..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Say it! Or I'll cast my \"All the Guys \nYou Date Will Be Single Fathers\" curse!"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's...<CLT=cltSTRONG>Kaede's younger twin sister<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Her what?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Maki Harukawa",
+    "Text": "Younger...twin sister?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It was on this Gofer Project participant list.\nShe has a <CLT=cltSTRONG>twin sister<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It seemed sorta weird to me.\n<CLT=cltSTRONG>Junko Enoshima<CLT=cltNORMAL> had a twin, too, right?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "K1-B0",
+    "Text": "Are you saying those same circumstances\napply here, as well?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This killing game was influenced a lot\nby the past one, right?"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So maybe the mastermind's real identity\nwas, too."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The mastermind who snuck into the\nacademy and made us play this sick game..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...Is Kaede's twin sister?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Himiko Yumeno",
+    "Text": "M-Maybe... I guess that's a possibility..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "K1-B0",
+    "Text": "Either way, there's no doubt that the mastermind\nis hiding somewhere in this school."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Monokuma",
+    "Text": "How unfortunate that you couldn't find them\nduring your final investigation."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Monokuma",
+    "Text": "You're not allowed to leave while the trial's in\nsession, so you can't search for them now."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Monotaro",
+    "Text": "You can't leave during a trial unless you\ngotta pee!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Oh! I gotta pee!"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Monophanie",
+    "Text": "We're not falling for that one!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Kaede's twin sister...?\nIs the mastermind still hiding somewhere?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Is she really the mastermind?\nIs it really that simple?"
+  }
+]

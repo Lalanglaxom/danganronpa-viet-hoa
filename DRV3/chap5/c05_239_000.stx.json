@@ -1,0 +1,453 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't believe I overlooked this!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "What do you mean?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There were only two people in the hangar\nat the time the bodies were swapped."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Which means...they were <CLT=cltSTRONG>working together<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Working together...?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The only two people involved in the swap\nwere the <CLT=cltSTRONG>victim...and the culprit<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The culprit was operating the camera and the\nhydraulic press, while the victim lay inside."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If they switched places while the press\nand the camera were stopped..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...then the person who turned the camera and\nthe press back on was the original victim."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To put it simply, both people operated the\npress and camera at different times."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "An impossible trick...unless the victim and\nculprit agreed to <CLT=cltSTRONG>cooperate beforehand<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Himiko Yumeno",
+    "Text": "The victim and culprit cooperated?\nIs that...even possible?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It sounds bizarre, but perhaps\nthat was the whole point."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Commit a crime that was so confusing,\neven Monokuma would be tricked."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monokuma",
+    "Text": "Geez, this culprit's a real jerk."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Monokuma",
+    "Text": "...So, have you realized whodunnit yet?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The culprit of the case..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If my detective work hasn't failed\nme, the culprit is inside that Exisal..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Exisal",
+    "Text": "..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It can only be them."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The would-be victim, before the swap,\nwas clearly Kaito..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Monokuma",
+    "Text": "If the victim and culprit switched places, then\nthe victim at the start of the video didn't die."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Exisal",
+    "Text": "..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Monokuma",
+    "Text": "No, no, that's not it."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monokuma",
+    "Text": "Still, it's pretty ballsy of the victim to\ncooperate with the culprit."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 29,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Who is in the Exisal?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The apparent victim we saw in the video\nwas Kaito. Which means..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kokichi was operating the hydraulic\npress and camera...at first."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the two of them switched while\nthe press was stopped..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...then the culprit who started the hydraulic\npress again and crushed Kokichi..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...must be <CLT=cltSTRONG>Kaito<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So...the person inside that Exisal\nisn't Kokichi..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It has to be Kaito!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What did you say!?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Exisal",
+    "Text": "..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "So the culprit for this case is..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Monokuma",
+    "Text": "Kaito Momota... That is what the Ultimate\nDetective has deduced, right?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kaito is the culprit? What...? You're\njoking, right? You can't be serious..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't want to believe it either...but\nit's the only way any of this makes sense."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "My detective work has led me to the\nconclusion that Kaito is the culprit."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Exisal",
+    "Text": "..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "...Is that true?\nIs Kaito...really in there?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Exisal",
+    "Text": "..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, answer us!\nIf you really are Kaito, then—"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Maki Harukawa",
+    "Text": "I'm the culprit."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Huh?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Maki Harukawa",
+    "Text": "There's just no way that Kaito can\nstill be alive..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because I'm the culprit."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Wait, you? But didn't you say—"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "I saw it with my own eyes."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kokichi drank the antidote that he stole\nfrom Kaito..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "There's no doubt Kaito died. And he died\nbecause of my poison arrow."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But you told us you didn't\nwant to kill Kaito and—"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yes, I never wanted to. I wanted to believe \nthat I didn't kill him."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Maki Harukawa",
+    "Text": "But...the truth speaks differently. In the end,\nI was just running away from the facts."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Himiko Yumeno",
+    "Text": "H-Huh? I don't understand..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Maki, are you...?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Trying to protect Kaito?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If he's the culprit, you're trying\nto help him get away?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Maki Harukawa",
+    "Text": "There was only one antidote, so it's more \nlikely he died from my poison arrow."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Maki Harukawa",
+    "Text": "This is the truth..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Exisal Kokichi",
+    "Text": "It's not decided yet. I could've still killed\nhim with the hydraulic press."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Either way, those are the two options.\nMonokuma knows the answer, riiight?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Monokuma",
+    "Text": "...Huh? Are those the only options?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I guess that's how things turned out..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, that can't be!\nThe person in that Exisal is—"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's not Kaito! \nI saw Kokichi drink the antidote!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "There's no mistake...\nKaito is dead..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "I...killed Kaito..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Maki Harukawa",
+    "Text": "There is absolutely...no doubt.\nThat's...the truth."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Ah, I thought so.\nMaki is trying to protect Kaito."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I understand how she feels,\nbut if Kaito is the culprit..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Why did he agree to\nKokichi's plan?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I can't imagine that Kaito would\ndo something so selfish..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There must be a reason for it.\nI truly believe that..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But I have to get to the bottom of this\nbefore I can uncover that truth..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But Maki...you don't know for certain\nthat Kokichi drank the antidote."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You saw him drink it right in front of you,\nbut you couldn't confirm he actually did it."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So maybe...there's another possibility."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "What...are you talking about?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Maki Harukawa",
+    "Text": "Impossible... That's...impossible..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Maki Harukawa",
+    "Text": "There is no other possibility!\nI killed Kaito!"
+  }
+]

@@ -1,0 +1,273 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "This place is huge! I hope we can find\nall the things we're looking for."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, don't worry, I know where\nthe cameras and sensors are..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'll go get them. You can wait here."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, are you sure?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After he said that, Shuichi walked to the\nback of the warehouse."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I know where the cameras and sensors are.\nI'll go get them, you can wait here."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess I'll wait for Shuichi then..."
+  },
+  {
+    "Id": 7,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 8,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 9,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 10,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "Sensor"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us...\nBut there's nothing displayed right now."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a wooden box..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Are these...iron balls? They look like they're\nfor shot put..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I picked one up to see if it was as heavy\nas it looked...and it was."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The athletes who have to hurl these things\nare pretty impressive..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede? What are you doing?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, Shuichi. Done already?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, I've got the cameras.\nI think three should be enough."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Disposable cameras? Will these work?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's all they had.\nBut they work, it should be fine."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's also photo developing solution here,\nso we don't have to worry about that."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Well, if you're fine with them..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah... Three cameras should be okay."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Also, here's a security sensor..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When this sensor picks up <CLT=cltSTRONG>movement<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "it triggers this receiver to make a <CLT=cltSTRONG>sound<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We should get three of these as well..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "As huge as this warehouse is, I didn't expect\nit to have security sensors in stock."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, do you want me to carry the cameras?\nI can put them in my backpack."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I only have my music sheets and a spare\nvest, so there's still lots of room inside."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright...\nLet's go talk to Miu."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I took the three disposable cameras\nfrom Shuichi—"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suddenly stopped."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Will these cameras really work?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even if we take pictures of the mastermind\nand persuade everyone..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What will we do after that?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The mastermind could just smirk and order\nthe Exisals to attack everyone."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Can we really protect everyone with this plan?\nWill we really be able to escape this place?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede? Is something wrong...?\nWe need to go, before Miu changes her mind."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Shuichi was already at the door of the\nwarehouse, waiting for me."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "...Oh, sorry!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I shoved the things I was holding \ninto my backpack, and ran after him."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A remote-controlled helicopter...\nWhat's this doing in a school warehouse?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a high-jump bar. Cool, I guess..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't matter, though.\nBecause we're getting out of this place."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A gym mat has been placed here.\nIt's probably for P.E. classes or something..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But we haven't had a single P.E. class yet,\nso I'm not sure if we'll ever use this."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Track and field hurdles... I guess it's not\nweird for a school to have these."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But we won't be attending classes here.\nWe're getting out of this place!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "Disposable Camera"
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "Photographic Developer"
+  }
+]

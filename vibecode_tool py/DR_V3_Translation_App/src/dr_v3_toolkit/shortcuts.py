@@ -8,8 +8,8 @@ FILE_PREVIOUS_ACTION = "previous_file"
 FILE_NEXT_ACTION = "next_file"
 FILE_SHORTCUT_ACTIONS = (FILE_PREVIOUS_ACTION, FILE_NEXT_ACTION)
 FILE_SHORTCUT_LABELS = {
-    FILE_PREVIOUS_ACTION: "Previous PO file",
-    FILE_NEXT_ACTION: "Next PO file",
+    FILE_PREVIOUS_ACTION: "Previous JSON file",
+    FILE_NEXT_ACTION: "Next JSON file",
 }
 
 # Legacy constants remain available to callers that only need the defaults.

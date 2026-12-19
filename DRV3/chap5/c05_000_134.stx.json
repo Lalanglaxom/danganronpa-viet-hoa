@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh, the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>'s lab\ndoesn't have bars on the windows..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Is this Monokuma's idea\nof a joke?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "These handcuffs..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So Ryoma's lab isn't just for the <CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltMIND>,\nbut also for the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Here...Ryoma was..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh, the <CLT=cltSTRONG>Ultimate Prisoner<CLT=cltMIND>'s lab\ndoesn't have bars on the windows..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Is this Monokuma's idea\nof a joke?"
+  }
+]

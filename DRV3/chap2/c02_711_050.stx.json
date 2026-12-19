@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Hmmmmmm...\nUghhhhhh..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tenko Chabashira",
+    "Text": "It's useless! I can't remember a thing!\nWhat the heck's the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>!?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Tenko for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Let's discuss this! Maybe we can find out\nsomething new if we talk to each other!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Though I'm not expecting anything good\nfrom a degenerate in the first place!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time thinking about\nthe <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND> with Tenko..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko and I grew a little closer today."
+  }
+]

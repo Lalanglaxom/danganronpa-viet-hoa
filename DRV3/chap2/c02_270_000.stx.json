@@ -1,0 +1,142 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>In scenes where you have to deduce an image,\n<CLT=cltSTRONG>Mind Mine<CLT=cltSYSTEM> will begin!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>In this mode, the objective is to\n<CLT=cltSTRONG>dig up<CLT=cltSYSTEM> the <CLT=cltSTRONG>answer<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>At the beginning, the answer will be\ncompletely <CLT=cltSTRONG>covered by pieces<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Use the <PAD=【Ｌ３】> stick to move the cursor\nand <CLT=cltSTRONG>erase the pieces<CLT=cltSYSTEM> with the <PAD=【○】> button."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Pieces will be erased when\n<CLT=cltSTRONG>two or more of the same color connect<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The <CLT=cltSTRONG>adjacent pieces<CLT=cltSYSTEM> will then <CLT=cltSTRONG>change<CLT=cltSYSTEM> color\nin the following order: <CLT=cltSTRONG>white, pink, yellow, white<CLT=cltSYSTEM>..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you do it right, you can remove\n<CLT=cltSTRONG>all the pieces<CLT=cltSYSTEM> from an object."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The trick is to <CLT=cltSTRONG>predict<CLT=cltSYSTEM> how the\nadjacent pieces will change."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When all the pieces on top of an object are\ngone, you can <CLT=cltSTRONG>select the object<CLT=cltSYSTEM> as the answer."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you <CLT=cltSTRONG>select<CLT=cltSYSTEM> the wrong object,\nyour <CLT=cltSTRONG>Influence Gauge will take damage<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If there's just one piece left, you can press\nthe <PAD=【○】> button repeatedly to break it."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>But that will incur a <CLT=cltSTRONG>time penalty<CLT=cltSYSTEM>,\nso don't just button mash!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>It might sound complicated, but trust me,\nyou'll get it as you play."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Thank you for your understanding."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>In scenes where you have to deduce an image,\n<CLT=cltSTRONG>Mind Mine<CLT=cltSYSTEM> will begin!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>In this mode, the objective is to\n<CLT=cltSTRONG>dig up<CLT=cltSYSTEM> the <CLT=cltSTRONG>answer<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>At the beginning, the answer will be\ncompletely <CLT=cltSTRONG>covered by pieces<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Use the mouse to move the cursor\nand left-click to <CLT=cltSTRONG>erase the pieces<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Pieces will be erased when\n<CLT=cltSTRONG>two or more of the same color connect<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The <CLT=cltSTRONG>adjacent pieces<CLT=cltSYSTEM> will then <CLT=cltSTRONG>change<CLT=cltSYSTEM> color\nin the following order: <CLT=cltSTRONG>white, pink, yellow, white<CLT=cltSYSTEM>..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you do it right, you can remove\n<CLT=cltSTRONG>all the pieces<CLT=cltSYSTEM> from an object."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>The trick is to <CLT=cltSTRONG>predict<CLT=cltSYSTEM> how the\nadjacent pieces will change."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When all the pieces on top of an object are\ngone, you can <CLT=cltSTRONG>select the object<CLT=cltSYSTEM> as the answer."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If you <CLT=cltSTRONG>select<CLT=cltSYSTEM> the wrong object,\nyour <CLT=cltSTRONG>Influence Gauge will take damage<CLT=cltSYSTEM>."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>If there's just one piece left, you can\nrepeatedly left-click on it to break it."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>But that will incur a <CLT=cltSTRONG>time penalty<CLT=cltSYSTEM>,\nso don't just go clicking like crazy!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>It might sound complicated, but trust me,\nyou'll get it as you play."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Thank you for your understanding."
+  }
+]

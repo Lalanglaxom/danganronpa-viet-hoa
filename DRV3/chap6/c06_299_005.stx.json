@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's no use!\nI can't get through to them at all!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ahaha! I told you!\nIt's useless to fight back!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Have you finally realized what the outside\nworld wants?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "The killing games will never end."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it...really over?"
+  },
+  {
+    "Id": 5,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 7,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 9,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 10,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would you like to retry?"
+  }
+]

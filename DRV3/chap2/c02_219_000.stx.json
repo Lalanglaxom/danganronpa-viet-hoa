@@ -1,0 +1,448 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's true that you cannot enter the gym at\nnighttime. But a corpse could."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I am positive that the window was\nhow the culprit moved the body!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "That window's higher than the piranha\ntank, and it's pretty close by..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "The curtains mighta been closed, but the \nwindow was open the whole investigation."
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "That means it was certainly possible to put the\nbody in the piranha tank from the window..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "However, I'm also positive the pane dividing\nthe piranha tank was set up beforehand."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That certainly couldn't be tossed in.\nIt would need to be placed carefully."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Even if the culprit were to throw the body\nfrom outside the window..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The window is far too high.\nIt cannot be reached from the floor."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Ryoma was small...\nGonta coulda chucked him, easy."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yes, but...Gonta wouldn't do that!\nGentlemen not chuck dead bodies!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Being a gentleman has nothing to do with it!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Angie Yonaga",
+    "Text": "I know! They used the ladder in the gym!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Angie Yonaga",
+    "Text": "You tested it out while you were investigating,\nShuichi. That ladder reached the window, right?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Angie Yonaga",
+    "Text": "So the culprit just needed to put the body\nthrough the window to pull it off, right?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No, I don't think that method\nis possible. Because..."
+  },
+  {
+    "Id": 16,
+    "Choice": "0",
+    "Text": "The ladder can't be moved"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think the ladder\ncan be moved."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? The ladder was easy to move.\nWe used it on the stage, remember?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 20,
+    "Choice": "1",
+    "Text": "There was no time to move it"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think there was enough time\nto remove the ladder..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Angie Yonaga",
+    "Text": "Couldn't they have carried out the ladder\nat any point during nighttime?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Angie Yonaga",
+    "Text": "I think the culprit had enough time."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Choice": "2",
+    "Text": "The ladder doesn't reach the window"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Even with a ladder, it would have been\nimpossible in the first place, yes?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The argument that the body was thrown into\nthe tank from the window is wrong altogether."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 30,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The ladder couldn't have been used\nlike that in this crime. I can prove it..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The only reason the ladder reached the\nwindow was because it was on the stage."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If you used the ladder on the pool side,\nit would not quite make it."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The ladder could barely reach the\nwindow when it was on the stage."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And there is nothing on the pool side of\nthe gym as tall as the stage."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Finally, the ladder was found\nin the gym, correct?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If the culprit used the ladder on the pool\nside, we wouldn't have found it in the gym."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Tenko Chabashira",
+    "Text": "And they couldn't have thrown the ladder\nback through the window cuz it's too heavy."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Miu Iruma",
+    "Text": "Then Gonta used his 'tard strength to throw\nthe ladder or the body or...something!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gentlemen not throw dead bodies!\nOr ladders!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The body could not have been thrown\nin to the piranha tank to begin with."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It would need to be placed carefully,\nto prevent the glass pane from shifting."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kokichi Oma",
+    "Text": "Got it, musclehead!? Even if we injected tons\nof steroids into you, it'd be impossible!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Sorry. You're right."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You didn't need to apologize, Gonta..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaito Momota",
+    "Text": "How the culprit moved the body\nfrom the window..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaito Momota",
+    "Text": "Ha! You guys don't even know that!?\nWhat a bunch of dimwits!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Do you have the answer, then?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kaito Momota",
+    "Text": "But of course."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaito Momota",
+    "Text": "Tell 'em, Shuichi!\nBlow 'em all away with the truth!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...I, uh...actually don't know\nthat yet..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What!?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The culprit definitely moved the body\nthrough the window, but I don't know how..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "S-Seriously?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Serves you right! You just made a fool out of\nyourself after acting all high and mighty!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Miu Iruma",
+    "Text": "Dudes just need to shut up and take\ntheir licks!"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What are we gonna do, Shuichi!?\nWe gotta figure this out or we're done for!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, you gotta do something, Shuichi!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I know...I have to do something, but..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I don't know what to do,\nI haven't figured that out yet..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Dammit...am I really\nnot good enough...?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Am I...? Am I no good as\na detective? I-I can't do this, I can't—"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Maki Harukawa",
+    "Text": "I don't think it really matters how the body\ngot into the piranha tank."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta thinks it matter. We won't know\nculprit's trick unless we figure out—"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Maki Harukawa",
+    "Text": "We're getting sidetracked. It doesn't matter\nhow it was done, just who did it."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Maki Harukawa",
+    "Text": "We shouldn't focus on where we found the\nbody."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Maki Harukawa",
+    "Text": "Instead, we need to focus on <CLT=cltSTRONG>where he\nwas killed<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Where he was killed?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wouldn't it be more efficient if we focused\non the murder scene instead?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes...that's it!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We were so caught up in where the\nbody was found..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "when we should have been thinking\nabout where the murder occurred!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kokichi Oma",
+    "Text": "The murder scene would definitely have \nmore clues about the culprit."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kokichi Oma",
+    "Text": "Why didn't anyone realize this yet?\nHa, that's strange."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Perhaps the culprit steered the \nconversation away from that topic."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Th-Then...culprit is someone in this room!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That's important to remember... It's not as\nif everyone here *wants* us to find the truth."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>One of us is trying to\nsabotage this trial..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "Well then, let's discuss the crime scene to\nfigure out who the culprit is."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's not a bad idea for a robot. The \nlast time I heard such a good idea was..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Himiko Yumeno",
+    "Text": "...when Nino told me to move in with her\nunder the bridge to get out of the cold."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himikawa Under the Bridge!?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If we can determine where this all\nstarted, we can determine how it ended."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Yes, it's much too soon to quit.\nThe trial has only just begun!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Thank you, Maki. That was a helpful insight."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "I can't believe you didn't notice that. I guess\nthat's why you're still an apprentice."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  }
+]

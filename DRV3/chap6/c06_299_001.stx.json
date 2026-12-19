@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>It's no use...\nI can't convince them."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "<CLT=cltMIND>At this rate, hope will lose...!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Everyone wants despair, after all."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "The killing games will last forver."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhuhuhu...!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "It can't end here...!"
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "I will never give up!"
+  },
+  {
+    "Id": 8,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "I will never give up!"
+  },
+  {
+    "Id": 10,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 11,
+    "Choice": "Question",
+    "Speaker": "K1-B0",
+    "Text": "Would you like to retry?"
+  }
+]

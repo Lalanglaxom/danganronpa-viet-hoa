@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "The hell do you want!? Why the fuck would\nI hang out with a small fry like you!?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Miu Iruma",
+    "Text": "Eh!? Small fries like you should be salted\nand eaten!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "But...I guess I'll hang out with you since\nyou had the balls to ask!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Miu..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

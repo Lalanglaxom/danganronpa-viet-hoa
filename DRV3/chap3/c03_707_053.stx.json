@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "...Do you need something? I'm busy right now."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "If you can't understand the purpose of the student\ncouncil, at least try not to get in the way."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Keebo?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Spending time with Keebo Event 4"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Keebo..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

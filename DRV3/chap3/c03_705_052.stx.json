@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "Even so, Angie's brainwashing is pretty\nimpressive."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you aren't careful yourself, then you might\nget sucked in too, y'know?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kokichi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you wanna compete, then you have to\nknow the cards in their hands!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "So then, let me teach you the tricks to\nbrainwashing."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi spent some time teaching me about\nbrainwashing, but it seemed like lies..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today,\ndespite my misgivings..."
+  }
+]

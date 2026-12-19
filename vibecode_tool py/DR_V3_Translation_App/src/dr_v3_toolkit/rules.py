@@ -6,9 +6,9 @@ import unicodedata
 from pathlib import Path
 from typing import Iterable
 
-from .discovery import iter_po_files
-from .models import POEntry, POFile, ReplacementChange, ReplacementRule
-from .po_io import load_po, save_po
+from .discovery import iter_json_files
+from .models import JsonEntry, JsonFile, ReplacementChange, ReplacementRule
+from .json_io import load_json, save_json
 from .text_utils import search_replace_pairs
 
 CLT_BLOCK_RE_TEMPLATE = r"(<CLT={clt_id}>)(.*?)(<CLT=cltNORMAL>|$)"
@@ -117,10 +117,10 @@ def rule_to_dict(rule: ReplacementRule) -> dict:
     }
 
 
-def _speaker_matches(entry: POEntry, rule: ReplacementRule) -> bool:
+def _speaker_matches(entry: JsonEntry, rule: ReplacementRule) -> bool:
     if not rule.speaker:
         return True
-    return rule.speaker.upper() in (entry.msgctxt or "").upper()
+    return rule.speaker.upper() in (entry.entry_key or "").upper()
 
 
 _LINE_BREAK_PATTERN = r"(?:\r\n|\r|\n)"
@@ -129,7 +129,7 @@ _HORIZONTAL_OR_LINE_BREAK_PATTERN = rf"(?:[ \t]|{_LINE_BREAK_PATTERN})"
 
 
 def _newline_agnostic_literal_pattern(find: str) -> str:
-    """Return a literal regex that does not let PO line wrapping block a match.
+    """Return a literal regex that does not let JSON line wrapping block a match.
 
     Newlines in either the rule or the translation are ignored between literal
     characters. A horizontal-space character in the rule may also match one
@@ -217,9 +217,9 @@ def _replace_in_scope(text: str, rule: ReplacementRule) -> tuple[str, int]:
     return block_re.sub(repl, text), total
 
 
-def apply_rules_to_entry(entry: POEntry, rules: Iterable[ReplacementRule]) -> tuple[str, list[tuple[ReplacementRule, int, str, str]]]:
+def apply_rules_to_entry(entry: JsonEntry, rules: Iterable[ReplacementRule]) -> tuple[str, list[tuple[ReplacementRule, int, str, str]]]:
     """Apply enabled rules strictly top to bottom, cascading each result."""
-    text = entry.msgstr
+    text = entry.translated_text
     hits: list[tuple[ReplacementRule, int, str, str]] = []
     for rule in (candidate for candidate in rules if candidate.enabled):
         if not _speaker_matches(entry, rule):
@@ -233,12 +233,12 @@ def apply_rules_to_entry(entry: POEntry, rules: Iterable[ReplacementRule]) -> tu
     return text, hits
 
 
-def apply_rules_to_po(po_file: POFile, rules: Iterable[ReplacementRule], file_path: Path | None = None) -> list[ReplacementChange]:
+def apply_rules_to_json(json_file: JsonFile, rules: Iterable[ReplacementRule], file_path: Path | None = None) -> list[ReplacementChange]:
     changes: list[ReplacementChange] = []
-    fpath = file_path or po_file.path or Path("")
+    fpath = file_path or json_file.path or Path("")
     rules_list = list(rules)
-    for entry in po_file.entries:
-        new_msgstr, hits = apply_rules_to_entry(entry, rules_list)
+    for entry in json_file.entries:
+        new_translated_text, hits = apply_rules_to_entry(entry, rules_list)
         if not hits:
             continue
         for rule, count, before, after in hits:
@@ -246,28 +246,28 @@ def apply_rules_to_po(po_file: POFile, rules: Iterable[ReplacementRule], file_pa
                 ReplacementChange(
                     file=fpath,
                     uid=entry.uid,
-                    msgctxt=entry.msgctxt or "",
+                    entry_key=entry.entry_key or "",
                     rule_id=rule.id,
                     before=before,
                     after=after,
                     count=count,
                 )
             )
-        entry.msgstr = new_msgstr
+        entry.translated_text = new_translated_text
     return changes
 
 
 def apply_rules_to_file(path: str | Path, rules: Iterable[ReplacementRule], dry_run: bool = False) -> list[ReplacementChange]:
-    po = load_po(path)
-    changes = apply_rules_to_po(po, rules, Path(path))
+    jdoc = load_json(path)
+    changes = apply_rules_to_json(jdoc, rules, Path(path))
     if changes and not dry_run:
-        save_po(po, path)
+        save_json(jdoc, path)
     return changes
 
 
 def apply_rules_to_path(path: str | Path, rules: Iterable[ReplacementRule], dry_run: bool = False) -> list[ReplacementChange]:
     all_changes: list[ReplacementChange] = []
     rules_list = list(rules)
-    for po_path in iter_po_files(path):
-        all_changes.extend(apply_rules_to_file(po_path, rules_list, dry_run=dry_run))
+    for json_path in iter_json_files(path):
+        all_changes.extend(apply_rules_to_file(json_path, rules_list, dry_run=dry_run))
     return all_changes

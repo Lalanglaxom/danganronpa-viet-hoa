@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Rantaro Amami",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Rantaro Amami",
+    "Text": "Oh, sorry. \nI was just...thinking about something."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Rantaro?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Rantaro Amami",
+    "Text": "You wanna go to the library?\nI feel like reading."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time in the library reading\nbooks with Rantaro..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Rantaro and I grew a little closer today."
+  }
+]

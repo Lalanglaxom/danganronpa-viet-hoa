@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "Ehehehe...\nAlmost...almost there..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "I don't really have time for you, but...I guess\nI can get away from my work for a little bit!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "That oughta be enough time for a two-pump\nchump like you!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Miu..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo? What's wrong? You're not gonna\nhead downstairs?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "...Shuichi, I have a favor to ask of you. This\nhammer disables electronic machines, right?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Are you concerned that it\nwill disable you too?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "Wh-Why, of course I'm curious!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "The outcome will settle once and for all how\nMiu perceived me."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't think it's a good idea to test that.\nRemember the hydraulic press?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Besides, it's supposed to use a lot\nof energy, we shouldn't waste it."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "A waste, huh..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "I see, it would be waste.\nYes, we shouldn't be wasteful."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh. So robots pout, too..."
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  }
+]

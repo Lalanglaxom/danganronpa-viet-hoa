@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Your face looks more dependable..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "To not focus on the past...in a place \nlike this..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I don't get it..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Ryoma for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Yeah, maybe if I spend time you \nas you are now..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "No...if I'm thinking that, I've still got \na ways to go..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Ryoma..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma and I grew a little closer today."
+  }
+]

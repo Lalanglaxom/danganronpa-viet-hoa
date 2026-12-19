@@ -1,0 +1,633 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hm...Kaito's not here either?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, has anyone seen Kaito!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "You seem in a panic.\nOver the Kubs Pad if I'm not mistaken."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Angie Yonaga",
+    "Text": "You're not the only one who got one, Shuichi."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Angie Yonaga",
+    "Text": "We all did."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "We have all been given \"motive videos\".\nHowever, they have been mixed up."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Mixed up?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When I woke up, there was a Kubs Pad in my \nroom, but the video on it wasn't even mine—"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Tsumugi, we should discuss this once\neveryone is here."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, sorry... You're right."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean, once everyone is here?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kaito and Keebo went to gather everyone \nelse so that we may discuss our plans."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Shall we wait for everyone then? Until then,\nI can provide you all with massages—"
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "Thank you for waiting! We gathered everyone\nelse!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "My word...and after I was about to finally \nexperience one of Kirumi's famed massages..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "Wh-What do you mean? Are you also suggesting\nthat I cannot read the air?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "So what is it? Why did you drag us here?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "Didn't I tell you?\nIt's about the Kubs Pads."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Monokuma gave us a new motive.\nWe can't *not* talk about it."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Maki Harukawa",
+    "Text": "That thing that looks like another Monopad?\nThat was a <CLT=cltSTRONG>motive<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Maki, haven't you watched the video on the\nKubs Pad yet!?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "No. I ignored it because I figured it was\nsomething stupid."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's actually really courageous \nin a weird sort of way..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaito Momota",
+    "Text": "You don't have to speak up, but this is\nimportant, so you should at least listen."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kokichi Oma",
+    "Text": "So, what are these videos?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "No doubt they're more <CLT=cltSTRONG>motives<CLT=cltNORMAL> from Monokuma,\nbut why were they all mixed up...?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y-Yeah! Why Gonta get Tsumugi's video—"
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "No! Don't say it, Gonta!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Hm?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Aah...I heard it... I see... \nSo Gonta has my video..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh? Gonta not supposed to say it?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Miu Iruma",
+    "Text": "Who fuckin' cares!? We're gonna exchange 'em\nanyway, right?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "K1-B0",
+    "Text": "No, we cannot exchange them."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What? We can't?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Why not? They're videos of the \n<CLT=cltSTRONG>most important people<CLT=cltNORMAL> in our lives."
+  },
+  {
+    "Id": 36,
+    "Speaker": "K1-B0",
+    "Text": "And that is precisely why we cannot exchange\nthem."
+  },
+  {
+    "Id": 37,
+    "Speaker": "K1-B0",
+    "Text": "Although we do not know why our <CLT=cltSTRONG>motives<CLT=cltNORMAL>\nwere mixed up..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "As long as we don't exchange them, we don't\nhave to see our motives at all."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So it's better to just ignore them..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "K1-B0",
+    "Text": "Yes. At least, that is what I think."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Th-That's true... If we ignore them, then we\nwon't have a <CLT=cltSTRONG>motive<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I'm against that."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Against it? Why? If you see that video, \nit'll turn into a <CLT=cltSTRONG>motive<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "That's why I want to see it."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You do?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaito Momota",
+    "Text": "You were saying something like that before...\nThat you don't plan on surviving."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "It might not matter to you whether \nyou get killed or not, but..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kaito Momota",
+    "Text": "We're different!\nWe all want to live!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaito Momota",
+    "Text": "Wake up already! You're like some zombie\nwandering around with no will to live!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "No will to live, huh? Hmph, if that's \nhow you see me, then so be it."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "But I've got no plans to change my opinion.\nThat's just not cool."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What did you say!?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kokichi Oma",
+    "Text": "Who cares? Ryoma just stated his opinion."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "Actually...I feel the same way as him."
+  },
+  {
+    "Id": 55,
+    "Speaker": "K1-B0",
+    "Text": "Are you...trying to cause trouble again?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kokichi Oma",
+    "Text": "Don't get the wrong idea. I'm not saying\nwe shouldn't care about killing or dying..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kokichi Oma",
+    "Text": "But I think it'd be better if we didn't <CLT=cltSTRONG>cooperate<CLT=cltNORMAL>\nwith each other..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kokichi Oma",
+    "Text": "Actually, we *definitely* shouldn't <CLT=cltSTRONG>cooperate<CLT=cltNORMAL>\nwith each other!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tenko Chabashira",
+    "Text": "We shouldn't cooperate? Why not!?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kokichi Oma",
+    "Text": "Think back to all of Monokuma's actions so far."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Whenever we tried to work together, Monokuma\nwould retaliate with a plan to make us suffer."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kokichi Oma",
+    "Text": "It happened when Kaede wanted us to cooperate,\nand again with these <CLT=cltSTRONG>motive videos<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which means, the more we try to cooperate,\nthe more he'll try to make us suffer."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kirumi Tojo",
+    "Text": "You are saying that if we do not rally together,\nwe will not be made to suffer?"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's why I had no choice but to screw with\nyou guys. But you ingrates didn't even notice."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And you're not lying to us right now?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Whether I'm lying or not, what I'm saying is\nstill true."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, we shouldn't force ourselves to \n<CLT=cltSTRONG>cooperate<CLT=cltNORMAL>. Let's just all do our own thing."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kokichi Oma",
+    "Text": "So, I agree with Ryoma's suggestion."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's *because* we're trying to cooperate\nthat Monokuma is making us suffer...?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But what about...\neverything we went through...?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What was the point of Kaede\nsacrificing herself...?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, I'm warning you all for your sake."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kokichi Oma",
+    "Text": "Let's just exchange our <CLT=cltSTRONG>motive videos<CLT=cltNORMAL>\ninstead of cooperating with each other."
+  },
+  {
+    "Id": 76,
+    "Speaker": "K1-B0",
+    "Text": "...I cannot comprehend that logic."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, now that I've said I won't cooperate, I\ncan't afford to be seen with you losers..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "C'mon, Gonta. Let's go."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What? Gonta, too!?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "We promised to think of a way to get everyone\nto exchange their <CLT=cltSTRONG>motive videos<CLT=cltNORMAL>, remember?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kokichi Oma",
+    "Text": "Anyway, Kirumi, I'll hit you up later when I'm\nfeeling hungry."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "W-Wait! Did Gonta make promise!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Why can't you tell when he's lying, Gonta?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kaito Momota",
+    "Text": "Quit screwing around... \"Our sake\"?\nYeah, right. I've had it with his lies."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Maki Harukawa",
+    "Text": "So are we all done here? Then I'm leaving."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kirumi, bring me my dinner later."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I'm heading out too..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaito Momota",
+    "Text": "Wait up, Ryoma!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't forget. We're all struggling to get out \nof here alive."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kaito Momota",
+    "Text": "So don't get in our way..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I've got no intention of getting in your way.\nI'd never do something so uncool."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Kirumi, could I get you to clean \nmy room later?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You guys are relying on Kirumi too much."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I do not mind... Serving others is the true\ndesire of any maid."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You shouldn't spoil people, though!\nEspecially degenerate males!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Our cooperation is the number one factor \nin our suffering, is it?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... How, I wonder, will this turn out...?\nI will observe with great interest..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Oh, and Kirumi, I shall have you record my\nobservations. I trust you to do it properly."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahaha! Well, I'm certainly not gonna\nhang out with a bunch of chumps like you!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Miu Iruma",
+    "Text": "Guess I'll go back, take a shit, and get some\nsleep! Kirumi, think of an invention for me, okay!?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wow... How much is everyone going \nto depend on Kirumi?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kirumi Tojo",
+    "Text": "My workload has increased significantly...\nThis calls for a more tactical approach."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Tenko Chabashira",
+    "Text": "C'mon, you can't spoil them! They'll just turn\ninto ungrateful leeches!"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...Wait, what's wrong, Himiko?\nAre you hungry?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Then how about we eat together!?\nKirumi, one tripe hot pot please!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Tenko...you're giving her more work..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What's the matter, Himiko?\nYou don't like tripe hot pot?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Angie Yonaga",
+    "Text": "You don't get it, Tenko. Himiko isn't hungry."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Angie Yonaga",
+    "Text": "I know, cuz I have the almighty Atua."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Whatever! Let's just enjoy some tripe hot pot!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Geez, you're so careless, Tenko."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In the end, those of us that stayed behind\nhad tripe hot pot for a quirky take on breakfast."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We also promised not to show each other\nthe <CLT=cltSTRONG>motives<CLT=cltMIND>."
+  },
+  {
+    "Id": 116,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 117,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 118,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 119,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is an oddly-shaped monitor..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like the dining hall rules."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"You may eat any food you\nfind in the dining hall.\""
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Please take responsibility for all utensils and\ndishes used and clean up after yourself.\""
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"The dining hall will be locked\nduring nighttime.\""
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like you could get outside from here...\nbut it's completely blocked..."
+  }
+]

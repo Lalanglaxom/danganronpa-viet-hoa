@@ -1,0 +1,423 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "As I suspected, it's full of stuff\nrelated to magic tricks—"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Whose research lab is this? If it's supposed to\nbe mine, then there should be magical items..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Right?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right...? Why are you asking me?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...they mixed up magic tricks and real\nmagic. But this is a pretty thorough collection."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It seems like there are labs for everyone.\nBut why prepare so many?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What *is* this place...?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Monokuma said that this <CLT=cltSTRONG>Ultimate Academy for \nGifted Juveniles<CLT=cltNORMAL> was made for the 16 of us..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is that really true?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hey... The rooms in the dorms have \nlocks, but this research lab doesn't..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it looks like they're not private."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Are you okay with that, Himiko?\nYour magic tricks might get stolen."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You need skills to perform magic tricks. \nKnowing how they work isn't enough..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But I use real magic, not magic tricks."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's not going to budge\nan inch on that point..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You need skills to perform magic tricks. \nKnowing how they work isn't enough..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But I use real magic, not magic tricks."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's not going to budge\nan inch on that point..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "To think there was a room like this\nbeyond that wall..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I wonder why they went out of their way \nto hide it, though."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Miu and Kaede's research labs were \nopen from the start."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, sorry... It's probably better to...\nnot bring up Kaede just yet, huh?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no, it's fine.\nI'm...okay."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I see... Well, that's a relief.\nI was just plain worried."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know how just yet, \nbut like Kaede said..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Let's survive...and escape this place, \nno matter what."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know how just yet, but..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Let's survive...and escape this place,\njust like Kaede told us to."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 30,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 31,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 32,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 33,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this...?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a huge cauldron, like one a witch\nwould be stirring in a children's book..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't go touching whatever you want...\nThat pot is collecting mana..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Mana...?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't you know? It's a necessary energy \nsource for magic."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, I see. You mean, like ether or life force?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hm, the names are different depending on \nthe school of magic, but I call it mana."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Himiko Yumeno",
+    "Text": "This place is filled with mana.\nIt's perfect for me."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is that so...?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a huge cauldron on the fire...\nWhat kind of magic trick is *this* for?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What a huge saw..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This room can't be locked. So...we don't just\nhave to worry about the tricks being stolen..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi didn't finish her sentence,\nbut I knew what she wanted to say."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's not that I'm thinking the...killings are \ngoing to happen again, but..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Right."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can really feel it now...\nJust how bizarre this situation is..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What a huge saw..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's probably used for the\nsaw-a-person-in-half trick."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this...?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's the magic trick where the person in the\nbox is stabbed by swords, but comes out fine."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's not a trick...\nThat's one of the Space-type spells."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Space-type?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ooh, that sounds like high-ranking magic!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Exactly..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You need a lot of skill for Space-type spells... \nNo average mage can handle them."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Mhm, mhm. So in other words..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You couldn't just be a mage, you'd have to be a \nsage... You'd need the Words of Wisdom for that."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi was somehow able\nto follow all of that..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are several swords stabbed into\na human-sized box."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if there was a person inside, they\nwould come out just fine. That's the trick, I think."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...This is going to be used for magic too.\nI've seen it in a magic show..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is a big cage..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, Himiko. What kind of magic trick \ndo you use the cage for?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's not a trick... \nI'm telling you, it's real magic..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, sorry! I forgot about that."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I use that for a number of spells...\nIt's also good for carrying my familiar."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Familiar...?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, you mean that trick where a dove \ncomes out of your hat?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Er...you mean a magical animal?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Yes, that's right... But my familiar isn't \na dove, it's a tiger cub."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A tiger cub!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It must be so cute! I'm jealous of you, being \nable to pet something fluffy like that whenever."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll admit, even I'm kind of jealous..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a big cage...\nI might fit inside this..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is...a guillotine, right?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I know it's just for a magic trick,\nbut it still kind of creeps me out..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...It's a huge water tank.\nI wonder if this is for a magic trick too."
+  }
+]

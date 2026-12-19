@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh, hehehehehehe...\nThis computer is pretty awesome..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "No matter what I do...it always responds\nvery sensitively..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Miu Iruma",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "Huh!? Fuck that!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Miu Iruma",
+    "Text": "I get way more outta spending time with\nthis computer than with you!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Miu Iruma",
+    "Text": "If you wanna be useful, bring me some\nfood! I haven't eaten since this morning!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I brought Miu some food and got to\nspend time with her as a \"reward.\""
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

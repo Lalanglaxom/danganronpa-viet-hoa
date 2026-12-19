@@ -1,0 +1,878 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I ran a full sprint to the warehouse."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait, Kaede!\nYou shouldn't get so worked up!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I can't help it! We're so close to learning\nthe truth!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "We're gonna find out who the mastermind is!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monophanie",
+    "Text": "Oooh, you came."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monosuke",
+    "Text": "Sure did. I came to see you, toots.\nDehehe... You're as lovely as always."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monophanie",
+    "Text": "Oh Monosuke, you're such a flirt."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monophanie",
+    "Text": "...Ah, may I join you for a drink?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monosuke",
+    "Text": "Drink as much as you want.\nI've got cash to burn."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monophanie",
+    "Text": "Hehe, thank youuu."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monophanie",
+    "Text": "Excuuuuse me! Can we get a bottle here!?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monosuke",
+    "Text": "Hahahahaha! This is great!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, how long are you guys gonna\ndo this for?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Monotaro",
+    "Text": "T-Take these...!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monotaro",
+    "Text": "It's...all the photos. They're...separated in\nenvelopes for each camera."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Monotaro",
+    "Text": "Use them...to take that bastard down!\nI-It's all up to...you...now...!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Monotaro",
+    "Text": "...*dead*"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Monosuke",
+    "Text": "...Pfft, I'm so rich. What's a journalist gonna\ndo about it? Nothin', that's what."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Monosuke",
+    "Text": "By the way, Monophanie...wanna get outta\nhere after your shift ends?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Monophanie",
+    "Text": "Teeheehee...I wanna fancy steak dinner."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monokid",
+    "Text": "What's your name and age? Home district?\nSalary? Do you have another job?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Anyway...it looks like we have the pictures\nnow."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, finally..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "...Kaede! Are those the developed photos!?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The culprit should be in those \nphotos, right?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... How exciting. I wanna see\nthe dumb look on the culprit's face."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Let's take a look!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Let's look at the photos taken by the camera\nnear the front entrance first."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The envelope that says \"Front Entrance\" has\na total of four pictures."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Let's see the first picture..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "This is...when we arrived at the library.\nSo it took a picture then..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, this was right before we found \nRantaro's body."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Tenko Chabashira",
+    "Text": "That's a pretty bad picture of me...but don't\nfocus on it too much, okay?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Rest assured, we do not care."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Alright, let's go to the next one."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Um... This is..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's a picture of us running into the library\nafter we heard Tenko scream."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Maki Harukawa",
+    "Text": "That doesn't help us at all. Hurry up and\nshow us the next picture."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Y-Yeah, okay."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kirumi Tojo",
+    "Text": "This is everyone else who came to the library\nafter the body discovery announcement."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Everyone pictured here, myself included,\nwas on our way to the basement..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "So we got there a bit late."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey! These are all pictures of when \nwe found the body!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "K1-B0",
+    "Text": "There is one more photo of the front\nentrance, correct?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, let's take a look at that one."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? Shuichi?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, sorry...it looks like I tripped one of the\nsensors when I was removing the cameras."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Miu Iruma",
+    "Text": "Kh! What are you saying!?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...this picture doesn't seem to have\nany clues that will help us either..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The camera pointed at the front entrance\nonly snapped these four pictures..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Front Entrance Photos<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 52,
+    "Speaker": "K1-B0",
+    "Text": "Neither Rantaro nor anyone else who could be\nthe culprit are in the photos..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Did they both enter through the back door, \nthen?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Let's examine the photos taken by the\ncamera near the rear entrance, then."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hm... Only two photos were taken by the\ncamera pointed at the rear entrance."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Um, let's see the first picture..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Rantaro!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So Rantaro went in through the rear entrance.\nPerhaps so no one would see him..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "K1-B0",
+    "Text": "I thought it might be possible that he was\nmoved to the library after being murdered..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "K1-B0",
+    "Text": "But that does not appear to be the case."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So that means he was killed in the library \nafter going there of his own will..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "A-Anyway, let's move on to the next one!\nMaybe it'll show the mastermind!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh!?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...sorry...me again. This is from when I\nwas removing the camera..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... What an attention hog!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kirumi Tojo",
+    "Text": "He had no choice... To remove the cameras,\nhe had to be close to the sensors."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's all for the rear entrance.\nJust these two photos."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Rear Entrance Photos<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Culprit not in rear entrance photo\neither?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wh-What does this mean? They're not in\neither the front or rear entrance pictures..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, that's pretty odd. Why isn't there a\npicture of the mastermind entering?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, Shuichi. Don't you think that's weird?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's look at the pictures from the hidden\ndoor camera. That might tell us something..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "O-Oh, yeah..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That camera should've captured the moment\nthe mastermind opened the door."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I hoped that was the case as I removed\nthe photos from the envelope."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There were two photos.\nThe first one was..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh! Rantaro!?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But...if Rantaro was the one who\nmoved the bookcase, then..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kokichi Oma",
+    "Text": "He must've known about the hidden door."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Could the culprit have gone into \nthe hidden door?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "K1-B0",
+    "Text": "Yes, that is a possibility."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "For now, let us see the next picture.\nThere is one remaining, isn't there?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Y-Yeah, here it is."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What!?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? What's Rantaro doing?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "It looks like he's reaching for the camera.\nMaybe he was trying to remove it."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I did notice something while I was\nremoving the camera..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The security sensor for this camera\nwas switched off."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In that case, this photo was likely taken\njust before the sensor was turned off."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But that would mean that Rantaro noticed it...\nHe saw...our hidden camera..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "K1-B0",
+    "Text": "Moving the bookcase triggers the sensor,\nwhich in turn activates the camera, right?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "K1-B0",
+    "Text": "The bookcase appears to have already been\nmoved, so why did the sensor activate...?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Who cares!? What happened to the culprit!?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tenko Chabashira",
+    "Text": "How come they're not in any of the photos!?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kirumi Tojo",
+    "Text": "This last photo must have been taken shortly\nbefore Rantaro was killed..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If so, then the culprit should be pictured \nright behind him in this photo."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then why is the culprit nowhere to be seen?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Hidden Door Photos<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's all the photos..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Maki Harukawa",
+    "Text": "So we gained no new clues...and we still don't\nknow who the culprit is."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-haha! What a fuckin' waste!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Did she really develop all the photos? Maybe she\ngot rid of the ones that showed the culprit?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Monophanie",
+    "Text": "Hmph! How rude. I developed all the film\nthat I was given."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Monophanie",
+    "Text": "I swear by my almighty Daddy that I did."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Monophanie",
+    "Text": "Those are all the photos from the hidden\ncameras, so relax and get to deducing."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kaito Momota",
+    "Text": "These are seriously all the pictures? You gotta \nbe kidding me! The culprit's not in any of em!"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Kaito Momota",
+    "Text": "If the culprit didn't go to the library,\nthen how'd they kill Rantaro!?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... So this must be what they \ncall a perfect crime."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "A perfect crime!?"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw maaan, I've only been slacking off cuz I\nthought those photos would reveal the culprit!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You should've been helping us investigate!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, by the way..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kokichi Oma",
+    "Text": "Rantaro had his Monopad the whole time, didn't\nhe? Do you think anything was in it?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Kirumi Tojo",
+    "Text": "His student handbook did not contain much\nin the way of pertinent information..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I doubt it has anything to do with the case.\nHe simply had his Monopad with him."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I inspected his Monopad, but I didn't\nfind anything suspicious about it."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw man, so it's got nothing to do with the case.\nHow confusing."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kaede, are you okay?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why...? Why aren't they in the pictures?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "If the mastermind had these photos, it would\nhave solved everything..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So...why the hell—!?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Kaede!"
+  },
+  {
+    "Id": 130,
+    "Speaker": "Monokuma",
+    "Text": "Alright! It's time for what you've all been\nwaiting for—the class trial!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Monokuma",
+    "Text": "Please assemble in front of the <CLT=cltSTRONG>Shrine\nof Judgment<CLT=cltNORMAL> in the courtyard!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Monokuma",
+    "Text": "Remember that red door surrounded by\nplants? It's just on the other side."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Monokuma",
+    "Text": "From there, you'll be escorted to a\ndelightful class trial!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhu! See you all there!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "T-Time already...!?"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems we have no choice but to continue\nthis discussion at the class trial."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sigh* I don't want to go..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Me neither... What a pain..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-haha! What, ya scared!? An NPC like\nyou has nothin' to be scared of!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I-It'll be fine... I just...feel like my back is up\nagainst the wall."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "We just need to expose the mastermind\nin this class trial!"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And then everything, including this killing\ngame...will come to an end."
+  },
+  {
+    "Id": 143,
+    "Speaker": "K1-B0",
+    "Text": "Yes, that's right."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Let's find this mastermind! And if it's a man,\nlet's beat him to death!"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Isn't beating them to death going a bit far?"
+  },
+  {
+    "Id": 146,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everyone followed Monokuma's instructions\nand walked toward the courtyard."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede, really, are you okay...?"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Sorry, I didn't mean to worry you.\nI'm just so shocked..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I really thought that everything would be\nresolved once we looked at the photos..."
+  },
+  {
+    "Id": 150,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...I can't give up."
+  },
+  {
+    "Id": 151,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can still expose the mastermind\nin this class trial."
+  },
+  {
+    "Id": 152,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And then everything, even this killing game...\nwill come to an end."
+  },
+  {
+    "Id": 153,
+    "Speaker": "[EMPTY]",
+    "Text": "I'm okay now, Shuichi."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Let's go! It's the red door in the courtyard,\nright?"
+  },
+  {
+    "Id": 155,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Let's hurry, Shuichi! It's the red door in\nthe courtyard."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah... Everyone's gone ahead of us,\nlet's hurry."
+  },
+  {
+    "Id": 157,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 158,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 159,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 160,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 161,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This monitor is displaying the paused\ncountdown for the time limit..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When the countdown stopped, all that obnoxious\nnoise stopped, too."
+  },
+  {
+    "Id": 163,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wonder what would've happened if the\ntime limit had expired..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This shot put ball is pretty heavy."
+  },
+  {
+    "Id": 165,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The athletes who have to hurl these things\nare pretty impressive..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A remote-controlled helicopter...\nWhat's this doing in a school warehouse?"
+  },
+  {
+    "Id": 167,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a high-jump bar."
+  },
+  {
+    "Id": 168,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Not like it matters, though.\nWe have to get out of here."
+  },
+  {
+    "Id": 169,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A gym mat has been placed here."
+  },
+  {
+    "Id": 170,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Not like we'll have a chance to use it,\nthough, since we'll be out of here soon."
+  },
+  {
+    "Id": 171,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Track and field hurdles... I guess it's not\nweird for a school to have these."
+  },
+  {
+    "Id": 172,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But we won't be attending classes here.\nWe're getting out of this place!"
+  },
+  {
+    "Id": 173,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Disposable Camera"
+  },
+  {
+    "Id": 174,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Photographic Developer"
+  }
+]

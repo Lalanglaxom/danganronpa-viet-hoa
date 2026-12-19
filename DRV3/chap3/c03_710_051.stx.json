@@ -1,0 +1,103 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I don't have anything to say...\nI just thought...we could hang out?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess that's a no?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I thought that training with me and\nKaito would bring us closer..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Sure."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Really!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What's with your reaction?\nYou're the one who invited me."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "S-Sorry, I was just surprised.\nI honestly thought you'd reject me."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "...All this time, I assumed I was just going to\ntrain with two idiots, you and Kaito..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "And I thought it'd be faster to give in\nto Kaito's demands..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Not sure how to feel about that."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "Even after hearing that, do you still want\nto hang out with me?"
+  },
+  {
+    "Id": 13,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 14,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 15,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 16,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Maki for a while?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fine, I'll hang out with you. But I think you'll\nend up wasting your time on me."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Maki,\ntalking about nothing..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I grew a little closer today."
+  }
+]

@@ -1,0 +1,682 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>For the second time at the Ultimate Academy,\na body discovery announcement sounded out."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Those who weren't present at the magic\nshow heard it and came running..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What's going on!?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I-I don't know! I don't know what happened!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "We should break the tank, right?\nWe gotta check what's inside."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wha—? Break it?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, break it. It'll take too long to drain it\nby hand."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But what would we even use to break—"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta! Kee-boy! You're up!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "Huh? What do you mean, we're up?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta, throw Kee-boy as hard as you can!\nUse that robot like a battering ram!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "Who are you calling a battering ram!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta throw Keebo! Got it!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Then, I'll help too!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "N-Now wait just a second.\nYou don't need to team up now—"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*crash!!!*"
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "AAAAAAAAAAAAAAHHHHH!!!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The sound was intense. A wall of piranhas\nand water dyed red with blood rushed out."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We watched helplessly as the\narea flooded with water."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After some deliberation, we decided\nto start cleaning everything up."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>However, I made sure not to disturb\nthe scene more than necessary."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With Kirumi's expertise, we were able to\nclean up enough to start investigating."
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "I've...gathered Ryoma's body and belongings...\nin one place."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo looks depressed... He *was* just used\nas a battering ram, so I understand why."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "He's been reduced such that he can be carried \nin one hand... How fleeting and fragile life is..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta put piranhas in bucket."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Piranhas all got big tummies.\nGonta think they full."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Miu Iruma",
+    "Text": "Today, Ryoma is fish food...\nAnd tomorrow, he'll be fish shit."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "D-Don't say such things..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himiko, are you okay?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Maki Harukawa",
+    "Text": "This...wasn't an accident, was it? Does this\nmean...the killing game has started again?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kokichi Oma",
+    "Text": "H-How...!? How...could this happen!?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kokichi Oma",
+    "Text": "We...swore to each other, didn't we? We swore\nwe'd never let the killing game start up again."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kokichi Oma",
+    "Text": "So that was all just a lie!\nYou guys are liars!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kokichi Oma",
+    "Text": "All you liars, apologize to Ryoma! He believed\nthe killing game wouldn't happen anymore!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Your disingenuous tears mark you as \nthe liar right now..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, you figured it out? You've got a pretty\ngood eye there, Kiyo."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monokuma",
+    "Text": "Heyyy guys! How's it feel now that you've\ngot a second murder victim on your hands?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "...Huh? Ryoma's transparent? Has my x-ray\nvision superpower finally awakened—"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Monotaro",
+    "Text": "Father, you don't have superpowers.\nHe's just been reduced to a skeleton."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Monosuke",
+    "Text": "Finally! I've been waiting for the killin' game\nto start up again!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monosuke",
+    "Text": "That means we can put all this borin' crap\non hold and start playin' the blame game!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Monokuma",
+    "Text": "You're rarin' to go, Mono...who are you again?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Monosuke",
+    "Text": "Monosuke! You should at least remember\nyour own kid's name!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monophanie",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Monodam",
+    "Text": "...MONOPHANIE, ARE-YOU-OKAY?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monophanie",
+    "Text": "Five..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Monophanie",
+    "Text": "Four..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Monotaro",
+    "Text": "Hmm? Are you counting, Monophanie?\nWhy are you counting...?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Monophanie",
+    "Text": "Because...three...I'm seriously...two...gonna\npuke...one...NOW!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Monophanie",
+    "Text": "...BLRGHBRGLBLRGHBRGLBLRGH!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Monotaro",
+    "Text": "Ah! She puked again!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Monosuke",
+    "Text": "What the hell are you doing, you failure!?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Monosuke",
+    "Text": "Listen up! We're here to make sure the\nkillin' game goes smoothly, capice?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Monokuma",
+    "Text": "Also, to keep me company. And new mascots\npresent lots of exciting business opportun—"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Monosuke",
+    "Text": "Shut up, you failure!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Monokuma",
+    "Text": "What!? Me too!?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hey, hey! This conversation is fun and all,\nbut we should really get this over with!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Angie Yonaga",
+    "Text": "Don't we need to start investigating or\nsomething?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Alriiight! I'll get the culprit this time for sure!\nHurry up and give us the thingy!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monokuma",
+    "Text": "You mean the Monokuma File, right!?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Monokuma",
+    "Text": "I also investigated the cause of death this\ntime, so read it to your heart's delight."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monosuke",
+    "Text": "Oh! This is sorta unrelated but I got a\ngreat business idea!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monokuma",
+    "Text": "...Yeah, that's totally unrelated."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Monosuke",
+    "Text": "Let's use this Monokuma File to start\na funeral services business!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monosuke",
+    "Text": "Y'know how it gets awkward at funerals when ya\nstart askin' about the cause of death?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monosuke",
+    "Text": "If we pass out Monokuma Files, even the worst\ndeaths will get a giggle outta the attendees!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Monosuke",
+    "Text": "...Well, Pops? Whaddaya think?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Monokuma",
+    "Text": "You're so freakin' cute!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Monosuke",
+    "Text": "...Huh? Cute?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Monokuma",
+    "Text": "The way you pass out the files is just so cute.\nWhy don'tcha come with me over here...?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Monosuke",
+    "Text": "Heeeeee! Pops is gonna lick me all over!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Monotaro",
+    "Text": "Huh? Father's showering Monosuke with all\nhis love."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Monotaro",
+    "Text": "Hmmm... You think maybe Monosuke's right?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Monotaro",
+    "Text": "Maybe Father doesn't like us anymore cuz\nwe're not hostile and threatening enough?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Monophanie",
+    "Text": "...BLRGHBRGLBLRGHBRGLBLRGH!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Monotaro",
+    "Text": "I think maybe I'll follow Monosuke."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "In any event...let us begin the investigation."
+  },
+  {
+    "Id": 81,
+    "Speaker": "K1-B0",
+    "Text": "Investigation... So it's really going to start\nagain."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I can't believe it... One of us killed Ryoma..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Someone among us..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "No more... Gonta no wanna investigate friends...\nNo wanna suspect friends..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then don't do it.\nI'm not going to investigate, either."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Maki Harukawa",
+    "Text": "You'll be fine if you're short a person, and I\ndoubt a child caregiver would be much help."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wait, Maki!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I tried to stop her, but Maki didn't even\nturn around and kept walking."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Miu Iruma",
+    "Text": "The fuck is that bitch's problem!?\nShe's seriously not gonna investigate!?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "K1-B0",
+    "Text": "That seems...rather irresponsible."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She likely assumes someone else will take \ncare of it...and I suppose she isn't wrong."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But why would she say that now?\nShe participated in Rantaro's investigation..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Although, I suppose Maki *has*\nbeen acting strange lately."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I've been told she spends all day in her lab.\nWhat is she doing in there?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, I'll have a talk with Maki later.\nFor now, we should start investigating."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm seriously pissed we gotta do this,\nbut it's our only chance to survive."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yup! I'll do my very best, too!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kokichi Oma",
+    "Text": "Gonta and I have to work especially hard\nso we can regain everyone's trust!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, yes... You right."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kokichi Oma",
+    "Text": "But we don't even need to investigate.\nIt's pretty obvious who the culprit is."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ryoma was murdered during a certain little\nmagical girl's show, right?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh...?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kokichi Oma",
+    "Text": "So I think we need to be a little more suspicious\nof that <CLT=cltSTRONG>little magical girl<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kokichi Oma",
+    "Text": "Buuuut...she's so suspicious that it seems\nnot suspicious."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh...?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kokichi Oma",
+    "Text": "But then again, she's made herself look not\nsuspicious, so now she's super suspicious!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Geez, shaddup already! How dare you toy\nwith Himiko's pure heart!?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kokichi Oma",
+    "Text": "You just said Himiko, didn't you?\nBut I never mentioned her name."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Aaahh!!! Shaddup, shaddup! Himiko would\nnever do something like that!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I know her best! Right, Himiko!?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Tenko Chabashira",
+    "Text": "This is the part where you agree with me!"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "Himiko, can you at least tell us the trick behind\nthe Underwater Escape Act?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Kokichi Oma",
+    "Text": "If we know how the trick works, we can try to\nfigure out how the culprit killed—"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's not possible..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Not possible? Why not?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's no trick to the Underwater Escape.\nCuz it was my magic..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahaha! How long is that donkey-lipped\nmidget gonna keep sayin' that!?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Himiko...in order for us to find the culprit,\nit's plain to see we need your help..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh...my answer won't change,\nno matter what you say."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's no trick to my magic.\nCuz...it's magic."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Kaito Momota",
+    "Text": "How long are you gonna keep that bullshit up?\nListen, if we don't catch the culprit, we're—"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Th-That's enough! If Himiko says it's magic,\nthen it's magic!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Fuaaaahhh! I'll use my <CLT=cltSTRONG>Neo-Aikido<CLT=cltNORMAL> to obliterate\nany degenerate male who bullies Himiko!"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Kaito Momota",
+    "Text": "I-I'm not bullying her.\nIt's her fault she's being so stubborn..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, it's fine if you don't wanna tell us.\nI'll just find out myself."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Kokichi Oma",
+    "Text": "Actually, that sounds pretty fun!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Kirumi Tojo",
+    "Text": "To solve this mystery, we must first learn the\ntrick behind Himiko's Underwater Escape Act..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "K1-B0",
+    "Text": "We have no choice in the matter."
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He's right...we have no choice."
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We have no choice but to find the\nculprit who killed Ryoma."
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This investigation is to save all of our lives...\nbecause we're risking our lives in the class trial!"
+  }
+]

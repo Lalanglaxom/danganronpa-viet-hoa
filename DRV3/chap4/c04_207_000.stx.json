@@ -1,0 +1,273 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The toilet paper wouldn't tear."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because in the Virtual World,\nobjects are unbreakable!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Unbreakable?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee! You're so dumb, Gonta!\nYou didn't even know that?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "If objects can't break in that world, then \ntoilet paper shouldn't be able to tear."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "And since it couldn't tear, it could\nbe used as a rope."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta...not really understand, but..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Sorry, Shuichi! Gonta was wrong!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's okay, Gonta. Don't worry about it."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Killed by toilet paper...\nIt was...a fitting end for her..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "A fitting end...? I do not fully understand\nthat logic."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But if Miu was killed near the chapel, why \nwas the murder weapon by the mansion?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Maybe the culprit tried to get rid of\nit to destroy the evidence."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If the culprit meant to get rid of\nthe evidence, they did a poor job of it."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There was a much better place\nwhere they could have destroyed it."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kokichi Oma",
+    "Text": "If toilet paper was the murder weapon, then\nwhat's the deal with the hammer next to her?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps the culprit prepared a backup\nweapon, just in case?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "No, the culprit didn't bring the hammer."
+  },
+  {
+    "Id": 18,
+    "Speaker": "K1-B0",
+    "Text": "No? But who else but the culprit would\nbring a hammer?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Wait, we already know\nwho brought that hammer..."
+  },
+  {
+    "Id": 20,
+    "Choice": "0",
+    "Text": "The culprit"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The culprit who killed Miu\nbrought the hammer."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? But wasn't Miu killed\nby the toilet paper?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Why did they need the hammer?\nIt seems kind of unnecessary..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Choice": "1",
+    "Text": "Miu Iruma"
+  },
+  {
+    "Id": 26,
+    "Choice": "2",
+    "Text": "Kokichi Oma"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kokichi? Was it you?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kokichi Oma",
+    "Text": "Miu deleted every object that could \npotentially be used as a weapon, right?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kokichi Oma",
+    "Text": "In that case, she must've deleted the hammer.\nAnd I can't bring a hammer that doesn't exist."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't blame you for wanting to suspect me,\nbut don't let your emotions get in the way."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 32,
+    "Choice": "3",
+    "Text": "Monokuma"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma brought it, of course!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "K1-B0",
+    "Text": "While true that the Virtual World was originally\na killing game simulator prepared by Monokuma..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "Miu deleted every dangerous object that\ncould be used as a murder weapon, right?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Monokuma",
+    "Text": "And I worked so hard to prepare those\nthings, too. What a shame..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Miu was pretty thorough. I don't think\nshe would've overlooked a hammer."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "K1-B0",
+    "Text": "Like I said, maybe the culprit brought it\nas a backup murder weapon?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 42,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The person who brought\nthe hammer..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltSTRONG>Miu<CLT=cltNORMAL> was the one who brought the hammer."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Miu bring hammer?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember what she told us..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Miu Iruma",
+    "Text": "I rewrote the program to delete all dangerous\nobjects that could be used as weapons!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, she did say she deleted any\ndangerous objects."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If that were true, she wouldn't have\nmissed something like a hammer."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Meaning that Miu must have left it\non purpose."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Himiko Yumeno",
+    "Text": "On purpose...?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...why she do that?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Miu brought the hammer for sure,\nbut what did she need it for?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>We need to make that clear."
+  }
+]

@@ -1,0 +1,802 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Whoa...\nThis is even nicer than I thought it'd be."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Angie Yonaga",
+    "Text": "Welcome to our magic show!\nWhaddaya think? Isn't it divine!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, it is... I didn't think you would have a real\nstage set up. Did you and Himiko do all this?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Angie Yonaga",
+    "Text": "No, no. This would've been impossible with\njust two people. I got others to help us."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Angie Yonaga",
+    "Text": "Kaito and Keebo helped carry equipment\nfrom Himiko's research lab..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Angie Yonaga",
+    "Text": "I designed the stage but Kirumi sewed the\ncurtains."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Angie Yonaga",
+    "Text": "Everyone is so nice...\nAtua deserves all the credit."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...shouldn't everyone who worked\non it get the credit?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Angie Yonaga",
+    "Text": "Oh, well, I didn't ask you to help because I\ndidn't know what you'd be useful for."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Did you really have to say that?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Angie Yonaga",
+    "Text": "Anyway, just sit tight. Once we're done\npreparing, we'll start right away."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Done preparing? You're not ready yet?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Angie Yonaga",
+    "Text": "The star of the show needs to settle her\nnerves..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The star of the show\nrequires mental preparations?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Himiko Yumeno",
+    "Text": "*shudder*...*tremble*...*quiver*"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's shaking like a leaf!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta so sorry about yesterday...\nGonta not know why he act that way..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta too forceful... Still have long way\nbefore Gonta call himself true gentleman."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I-It's not your fault... It's Kokichi's fault \nfor tricking you."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Even so, I think you need to seriously\nreflect on what you did!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Your gullible mind will eventually lead you\ndown the wrong path in life!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Gonta be more careful next time."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So...what happened to Kokichi?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "After Insect Meet and Greet, Kokichi's mouth\nstart to bubble, then he pass out..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I see...\nHe might not make it to the show, then."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta so sorry about yesterday!\nGonta reflect on what happen!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Those fish in the tank above...\nAre those truly...?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Is it alright to use something so dangerous?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "This is quite a professional-looking set."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "However, considering how unsettled Himiko\nis..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "K1-B0",
+    "Text": "We might not get to witness for ourselves\nthe skill of the <CLT=cltSTRONG>Ultimate Magician<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 31,
+    "Speaker": "K1-B0",
+    "Text": "How unfortunate."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kirumi Tojo",
+    "Text": "We managed to complete the preparations\nin time. I hope everyone enjoys the show."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You helped out too, Kirumi?\nDid you do the sewing?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You complete every task you're given, don't you?\nNo wonder you're the <CLT=cltSTRONG>Ultimate Maid<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But right now, you're just an audience member\nlike everyone else. So let's enjoy the show."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes...I shall do just that."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Today, I will be a member of the audience\nand enjoy this performance."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko are you a bit...nervous?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "J-J-J-Just a little bit!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Certainly doesn't look like\njust a little bit."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Himiko Yumeno",
+    "Text": "C-Cuz...the magic I'll be performing today is the\nExtreme Water Magic, Underwater Escape Act."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-I've never successfully cast it before...\nIt's pretty difficult, so I'm a little nervous."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You've never cast it before?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Himiko Yumeno",
+    "Text": "A-And...today...in order to raise \nthe stakes..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's a time limit..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If I don't escape from the tank within the time\nlimit, piranhas will be dropped in..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'll be pureed."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Pureed!?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is looking a little dangerous..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The water is cloudy, so I can't see very\nclearly...but I do see fish swimming around."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Those are all piranhas, huh?\nThey don't look like normal piranhas..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Those piranhas...were in my research lab.\nAngie said we should use them for the show."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Tenko Chabashira",
+    "Text": "W-Wait, piranhas are way too dangerous..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Tenko..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himiko, please reconsider! They're piranhas!\nThey're nothing like lasagna!"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "N-No need to worry. I'll instantly kill \nall the piranhas...with my magic."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're going to kill them?\nI thought this was an escape trick..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himiko...are you serious?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's...no way I can stop now.\nSince Atua's watching the show and all."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tenko Chabashira",
+    "Text": "There's no such thing as Atua!\nAngie has brainwashed you!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You don't believe in my magic?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Tenko Chabashira",
+    "Text": "W-Well..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I can do it... I'm a skilled young girl...\nCuz...I'm a mage..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She psyched herself up and headed\nstraight to the water tank."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tenko Chabashira",
+    "Text": "..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tenko Chabashira",
+    "Text": "O-Of course...I believe in your magic...\nYou're...my precious friend..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ready, Himiko? Did you say your prayers\nand use the bathroom?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... I said my prayers and went pee."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahahaha!\nThen let's get the show started!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's starting already?\nBut not everyone is here yet..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki, Kokichi, Ryoma...and Kaito\naren't here..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What happened to Kaito?\nI thought he'd be here for sure..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wonder if something happened..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Angie Yonaga",
+    "Text": "Thank you, Atua, for being with us today."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Boo! Booooooo!!!\nYou're supposed to thank us first!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahaha! I present to you the mysterious,\nthe miraculous, <CLT=cltSTRONG>The Amazing Himiko<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Himiko Yumeno",
+    "Text": "N...Nyeh... Th-The magic I will perform \ntoday is the Extreme Water Magic..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Himiko Yumeno",
+    "Text": "U-U-Underwater...Escape Act..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Angie Yonaga",
+    "Text": "If you would please turn your attention\nto the water tank in front of you!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Angie Yonaga",
+    "Text": "When the timer above the stage starts,\nHimiko will enter the water tank."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Angie Yonaga",
+    "Text": "Once she's in the tank, her assistant—me!—will\ndraw the curtain in front of the tank."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Angie Yonaga",
+    "Text": "After 60 seconds have passed on the timer..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Angie Yonaga",
+    "Text": "A separate, suspended tank will open and drop\nin a <CLT=cltSTRONG>school of piranhas<CLT=cltNORMAL>! Oh my goodness!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Angie Yonaga",
+    "Text": "After the piranhas have fallen, and the\ncurtain is opened..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Angie Yonaga",
+    "Text": "If, by some miracle, Himiko has been gobbled\nup, please give a big round of applause!"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Angie Yonaga",
+    "Text": "Juuuust kidding! It's a joke!"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...I'm concerned about Himiko. She is not\nresponding properly to Angie's jokes."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta worry...\nGonta have bad feeling..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Ughhh...Atua...!\nPlease protect Himi—"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...Wait, what am I doing praying to Atua!?\nThat's Angie's schtick!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, I guess you could pray to some other god."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... Well then, let's begin...\nThe Amazing Himiko's Magic Show!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In her typical high-pitched voice, Himiko made\nher announcement and started the timer."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then, she took a breath and\ndove into the water tank!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>*splash!*"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Angie Yonaga",
+    "Text": "Okay! I'm closing the curtain!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie closed the curtains, obscuring\nthe water tank from view."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We stared silently, waiting."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I clenched my fists nervously,\nmy palms damp with sweat..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himiko is still not out..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "She went in mere moments ago."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tenko Chabashira",
+    "Text": "W-Well, do you think she's alright?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Uhh... Gonta starting to worry.\nShould we do something?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Sh-She still hasn't come out!\nAre you sure she's okay!?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "G-Gonta can't take it anymore!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta cried out, leaped out of\nhis seat, and..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Wait...Gonta!?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>ran up onto the stage!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Angie Yonaga",
+    "Text": "Aw, you can't do that! We're still in\nthe middle of the show!"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "B-But...if Gonta do nothing, Himiko get\neaten by piranhas—"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "Um... Less than ten seconds remain..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't care if it ruins the trick, just come \nout! This stress is bad for my heart!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Himikooooooooo!!!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Right when the timer hit zero,\nthe buzzer went off..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And then..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bottom of the suspended tank swung open,\nand the murky water and shadowy shapes inside..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>fell straight into the water tank\nHimiko was swimming in!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Huhhh?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "K1-B0",
+    "Text": "Look! The piranhas!"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Tenko Chabashira",
+    "Text": "H-Hurry! The curtains!\nOpen the curtains already!"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Angie Yonaga",
+    "Text": "Got it. I'm opening it now!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When Angie pulled apart the curtains..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>we witnessed an unbelievable sight."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It took a few moments for all\nof us to even process it."
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But then again, perhaps we\nweren't trying to process it."
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps we didn't want to acknowledge it."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Tenko Chabashira",
+    "Text": "By the way, can I ask you something, Angie?"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmm, what?"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Tenko Chabashira",
+    "Text": "U-Um... When you're alone with Himiko,\nwhat do you guys talk about?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Angie Yonaga",
+    "Text": "Oh, just normal things..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Angie Yonaga",
+    "Text": "Food, sweets, our nails, and how to get\nAtua's bath water at a discounted rate."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Tenko Chabashira",
+    "Text": "That last one's not normal at all!"
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie...can be quite the handful.\nI wonder if Himiko can handle her..."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This is way bigger than I thought.\nI imagined a plain, everyday stage."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I guess all the thoughts in my \nplain old head are just plain...plain."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Angie Yonaga",
+    "Text": "Tenko, you're trembling."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Angie Yonaga",
+    "Text": "I've told you many times that Atua loves\nall His creations."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What do you mean, all his creations!?\nThat's way too much love!"
+  },
+  {
+    "Id": 144,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What about Monokuma, huh?\nDoes Atua love him, too?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Angie Yonaga",
+    "Text": "Of course. So we must love Monokuma,\nso that our love will reach him."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Shaddup already!"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Robots can't feel love! They can't feel any\nemotions at all!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "K1-B0",
+    "Text": "And yet...I felt a strange pain in my chest\nafter you just said that..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Miu Iruma",
+    "Text": "Y'know, lately I've been havin' weird pains in\nmy joints in my lower body."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Isn't that...a symptom of gout?"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-What is this device...!? I've never seen\nsomethin' like this before...!"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Miu Iruma",
+    "Text": "Hnghhh... I'm gettin' excited...\nReally, really excited...!"
+  },
+  {
+    "Id": 153,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko was so nervous she was shaking...\nCan she really pull off this show?"
+  },
+  {
+    "Id": 154,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a ladder here...\nI wonder if it was used to set up the show."
+  },
+  {
+    "Id": 155,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a timer."
+  },
+  {
+    "Id": 156,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Does that mean this magic trick\nwill have a time limit?"
+  },
+  {
+    "Id": 157,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a huge curtain hanging here...\nWhat kind of magic trick is this for?"
+  },
+  {
+    "Id": 158,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A water tank...?"
+  },
+  {
+    "Id": 159,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like there's fish inside.\nIs this part of the trick too?"
+  }
+]

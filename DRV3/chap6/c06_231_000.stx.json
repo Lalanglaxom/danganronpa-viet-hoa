@@ -1,0 +1,1199 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Team Danganronpa?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Chihiro Fujisaki",
+    "Text": "Yeah! The company that makes Danganronpa\nis called <CLT=cltSTRONG>Team Danganronpa<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kiyotaka Ishimaru",
+    "Text": "You guys are behind in your studies!\nThe audience knew the answer right away!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Peko Pekoyama",
+    "Text": "It's in the title credits at the start, too."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm also a part of Team Danganronpa..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We make the finest killing entertainment!\nEveryone enjoys our work oh-so-much!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And our newest project is...\n<CLT=cltSTRONG>Danganronpa V3: Killing Harmony<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monokuma",
+    "Text": "A heart-pounding killing game, brought to\nlife by Ultimate Real Fiction!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Shut up... Shut up!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You created an entire fictional world...to\nmake us do this fictional killing game!?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No matter how many false memories we've\nbeen implanted with, *we* aren't fictional!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monokuma",
+    "Text": "You sure about that?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "E-Either way, I don't wanna do this\nanymore. Let me go home already!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "That's impossible. Didn't I tell you that\nyou have no homes to go back to?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What!? Why not!?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Nagito Komaeda",
+    "Text": "Because you're just like us. You only\nexist within the world of Danganronpa."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Just like you?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "Hmph... Still don't get it? You just need\nto ask yourselves one question..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "WHO THE HELL ARE YOU GUYS!?!?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Who...are we...?"
+  },
+  {
+    "Id": 21,
+    "Choice": "0",
+    "Text": "Real people"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We...are real!\nWe're living, breathing human beings!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "No! You're just like MEEEEEEE!!!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nIt...can't be...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Choice": "1",
+    "Text": "Fictional characters"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Nagito Komaeda",
+    "Text": "Don't you get it?\nIf you're just like us..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Nagito Komaeda",
+    "Text": "Nothing could be more hopeless than that."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nIt...can't be...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 30,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Who...are we...?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We're the same...?\nWe're all...just like you!?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Mikan Tsumiki",
+    "Text": "Yes, that's right.\nYou're all <CLT=cltSTRONG>fictional<CLT=cltNORMAL>, too."
+  },
+  {
+    "Id": 33,
+    "Speaker": "K1-B0",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Makoto Naegi",
+    "Text": "You're just fictional characters \ncreated solely for this killing game."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Teruteru Hanamura",
+    "Text": "Nothin' we can do about it, I'm afraid.\nDanganronpa's that kinda property."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wh-What are you saying...?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-We are not fictional!\nWe're living, breathing people!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Gundham Tanaka",
+    "Text": "Your immaterial existence is a fabrication,\nindependent of your actual flesh and blood."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yep, you're all fictional."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Ibuki Mioda",
+    "Text": "You guys out there beyond the fourth wall\nalready knew that, right!?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You all didn't look like this when you first\ncame to the Ultimate Academy..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Those were your true selves.\nNow you're all just fictional characters."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's the <CLT=cltSTRONG>truth<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That's the truth?\nThen...our real identities..."
+  },
+  {
+    "Id": 45,
+    "Choice": "0",
+    "Text": "Hope's Peak Academy Students"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We're students of\nHope's Peak Academy..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Like I said, Hope's Peak Academy\ndoesn't exist in the real world."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Are we...fictional?\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 49,
+    "Choice": "1",
+    "Text": "Ultimates in hiding"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We...had a fake funeral...\nto escapre the Ultimate Hunt..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Are you still talking about that? We've \nbeen done with that stuff for a while."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Are we...fictional?\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 53,
+    "Choice": "2",
+    "Text": "Normal people"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hurry up and say it already. \nThere's no point in drawing it out."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Are we...fictional?\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 57,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Our true identity..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Nagito Komaeda",
+    "Text": "You're just normal, average, everyday people,\nwith <CLT=cltSTRONG>no Ultimate<CLT=cltNORMAL> talent whatsoever."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Nagito Komaeda",
+    "Text": "When you guys came to this academy for\nthe first time..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Nagito Komaeda",
+    "Text": "You were just boring, everyday high school\nstudents."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Hajime Hinata",
+    "Text": "You were average students with no\ntalent...just like me."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Byakuya Togami",
+    "Text": "But boring, everyday characters \nhave no right to be in Danganronpa..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Byakuya Togami",
+    "Text": "So you were all made more\nsuitable for your new roles."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Sonia Nevermind",
+    "Text": "Everyone remembered thanks to the first\nFlashback Light."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Sonia Nevermind",
+    "Text": "You were all given personalities, talents,\nand upbringings to create your characters."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Sonia Nevermind",
+    "Text": "Much like that delightful documentary,\nMaking a Murderer!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "It was at that point, that the prologue\nof this story began."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Peko Pekoyama",
+    "Text": "Which means your <CLT=cltSTRONG>Ultimate talents<CLT=cltNORMAL> are\nall just fiction..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Maki Harukawa",
+    "Text": "Our talents as well...?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Chiaki Nanami",
+    "Text": "Yep. Your talents are a bunch of lies."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Chiaki Nanami",
+    "Text": "I mean, they suited you to a certain extent,\nbut mostly in a placebo effect sorta way."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Chiaki Nanami",
+    "Text": "Kinda like a form of autosuggestion...\nYou know, like if you do it, it'll all work out."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Hifumi Yamada",
+    "Text": "But it's not just your talents. It's \nyour personalities, families, memories..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "It's all fiction created by the Flashback Light."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Can you really say you're not fictional now?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Hajime Hinata",
+    "Text": "Even if your body is real, your identities,\npersonalities, talents, and past are all fiction."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Makoto Naegi",
+    "Text": "Can you really say none of this is fictional\nnow?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Wait a minute...\nWhat...are you babbling about?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Our identities, personalities, talents,\nand past are all fictional? That's stupid!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Akane Owari",
+    "Text": "It's not stupid!\nIsn't this what you all wanted!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "K1-B0",
+    "Text": "...We wanted this?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Leon Kuwata",
+    "Text": "Yeah, you wouldn't remember, but you \nguys were all from the outside world."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Sayaka Maizono",
+    "Text": "It's not strange at all that you'd want\nto be a part of the show you love."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No way! Are you saying we *wanted* to\nparticipate in this killing game!?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's not possible, how could we ever—"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Chihiro Fujisaki",
+    "Text": "Please, everyone! Take a look at this!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "???",
+    "Text": "Number 154... My name is ●×△□."
+  },
+  {
+    "Id": 90,
+    "Speaker": "???",
+    "Text": "I've always been such a huge fan of Danganronpa\nand...always wanted to be in one..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "???",
+    "Text": "If I were a contestant, I would want\nto be...an Ultimate Detective."
+  },
+  {
+    "Id": 92,
+    "Speaker": "???",
+    "Text": "I know there've been a few in the past, and\nI've always loved those characters..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "???",
+    "Text": "So I would want to be one of them."
+  },
+  {
+    "Id": 94,
+    "Speaker": "???",
+    "Text": "Ah, but, I don't *have* to be a detective.\nI'll be anything to be part of the show."
+  },
+  {
+    "Id": 95,
+    "Speaker": "???",
+    "Text": "And I mean that, anything. I'd do...\nanything to be a part of Danganronpa."
+  },
+  {
+    "Id": 96,
+    "Speaker": "???",
+    "Text": "I promise, if I get selected...\nI will work as hard as I can!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "???",
+    "Text": "I will come up with the best, most gruesome\nmurders, I promise! Everyone will love it!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "???",
+    "Text": "And an Ultimate Detective hasn't been the\nblackened yet, so I'm sure I can do that!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "???",
+    "Text": "I'm also thinking about...the perfect\npunishment for an Ultimate Detective..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What...was that...?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wasn't that you, Shuichi?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No...it can't be!\nI'd never say something like—"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Monokuma",
+    "Text": "You wouldn't say that now, but this is you\n<CLT=cltSTRONG>before you became who you are now<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When we saw your audition tape, we had\na flash of inspiration."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The weakest Ultimate Detective ever...\nWouldn't it be great to see him grow?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Mondo Owada",
+    "Text": "And that's why we made your \ncharacter and had you join the gang."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Celestia Ludenberg",
+    "Text": "The rest of you are no different. \nYou auditioned and were selected as well."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Auditioned...?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Toko Fukawa",
+    "Text": "Y-Yeah... You were all s-so excited \nwhen you w-were selected..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Peko Pekoyama",
+    "Text": "I believe it was...right after you all received\nyour <CLT=cltSTRONG>Ultimate Wardrobe<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "H-Huh? Wh-What am I wearing?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Monophanie",
+    "Text": "Mm-hm! Looking good! Now you look more\nlike Ultimates."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ultimates...? Really?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Monosuke",
+    "Text": "Next up, the memory youse all been\nwaiting for."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Monokid",
+    "Text": "Hell yeah! Get ready! Once the seal is broken,\nwe'll be in the domain of the killing game!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "K-Killing game...?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You mean...we were selected!?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Kaito Momota",
+    "Text": "We got picked!?\nReally!? Alright!"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Wh-Whoa, really!?\nI'm selected for it, too!?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We really...said that?"
+  },
+  {
+    "Id": 123,
+    "Speaker": "K1-B0",
+    "Text": "That's a lie! I have no memory of that!"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Aoi Asahina",
+    "Text": "You just forgot is all. Cuz of the \nFlashback Light we used on you."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Fuyuhiko Kuzuryu",
+    "Text": "The people you used to be are gone.\nYou're fictional characters now."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "Do you finally understand?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Kyoko Kirigiri",
+    "Text": "You are all flesh-and-blood <CLT=cltSTRONG>fictional\ncharacters<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Yasuhiro Hagakure",
+    "Text": "So you got nowhere to return! \nAll that stuff's fiction, too!"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-Then...my friends and family...\nMy whole life before coming here..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Nekomaru Nidai",
+    "Text": "All fiction!\nThat's what a backstory IS!!!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Kiyotaka Ishimaru",
+    "Text": "You can't go back home! \nBecause there is no such place!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "Byakuya Togami",
+    "Text": "Just like how there's no Togami \nCorporation in the real world."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "The only place we fictional characters can\nlive, is in this fictional world."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Mahiru Koizumi",
+    "Text": "Only in this world. <CLT=cltSTRONG>Only in Danganronpa.<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Maki Harukawa",
+    "Text": "Only...in this world?"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yes, the place you're actually trapped inside\nis the Danganronpa world!"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why you guys can't leave this place."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why your only option is\nto continue the killing game here."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're all fictional characters created to \nkill each other. It's what the world wants."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why...there's nowhere to run."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "E-Enough..."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I don't want to know anything else!\nI've had enough!"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah! That reaction...!"
+  },
+  {
+    "Id": 144,
+    "Speaker": "Junko Enoshima",
+    "Text": "Could it be...you fell into despair?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Makoto Naegi",
+    "Text": "It's times like these you need to look \nto your friends for support."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Hifumi Yamada",
+    "Text": "However, all your friends are fictional, too."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh?"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Mikan Tsumiki",
+    "Text": "For example...even Kaito's illness was\ngiven to him as part of his character."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What?"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I was the one who came up with that\nplotline and gave him that virus."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I was also the one who came up with\nthe plotline where you fell for Kaito."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wh-What...are you saying?"
+  },
+  {
+    "Id": 153,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then, what about Tenko!? Was she \nalways defending me because—"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Kazuichi Souda",
+    "Text": "Because that was her character.\nIt's the same for me, too."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Sonia Nevermind",
+    "Text": "A character created to bring excitement\nto the killing game, much like myself."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Teruteru Hanamura",
+    "Text": "So the killing game swelled with excitement.\nEven my pants started to swell, too."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Maki Harukawa",
+    "Text": "Y-You're telling us...this is all a lie?\nEven...my feelings...?"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Maki Harukawa",
+    "Text": "Are you saying even *those* were lies!?"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, if you're going to call fiction\na lie...then yes."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Everything in this world has a writing\ncredit. All our words and actions..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "...are just a bunch of <CLT=cltSTRONG>lies<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Mondo Owada",
+    "Text": "For example...an unbreakable vow of \nbrotherhood is just a simple plotline."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Kiyotaka Ishimaru",
+    "Text": "You said it, bro! However, that was\na splendid plotline!"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Even that thing Kaede said \nthat moved Shuichi's heart..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 166,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I believe in you, so you should definitely \nbelieve in yourself!"
+  },
+  {
+    "Id": 167,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That was a lie! Cuz the real Kaede said..."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'm perfect for a killing game.\nI don't have any faith in humanity."
+  },
+  {
+    "Id": 169,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And who could forget Kaito's inspiring line?"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't forget! The impossible is possible!\nAll you gotta do is make it so!"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That was a lie! Cuz the real Kaito said..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm not just gonna be in Danganronpa, \nI'm gonna kill everybody and win!"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Kaito Momota",
+    "Text": "Once I've got fame and fortune, I don't \ngotta worry about what's impossible."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's aaaaaall fiction! It's aaaaaall a lie!"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Every single thing that has happened \nin this killing game..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "...is a <CLT=cltSTRONG>lie<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 177,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's all...a lie?"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The reason we're all here right now\nis because of them..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Because of them...\nI was able to change."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That's why I was trying to live for them,\ntoo... I was trying so hard to stay positive..."
+  },
+  {
+    "Id": 181,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But...if even that's a lie..."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why...am I here?\nWhy did I even survive this long?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "Hajime Hinata",
+    "Text": "This is fiction.\nThere is no greater meaning."
+  },
+  {
+    "Id": 185,
+    "Speaker": "Izuru Kamukura",
+    "Text": "No greater meaning to death.\nNo greater meaning to life."
+  },
+  {
+    "Id": 186,
+    "Speaker": "Izuru Kamukura",
+    "Text": "It's all fiction. There's no meaning to\nbe found in any of it."
+  },
+  {
+    "Id": 187,
+    "Speaker": "Hiyoko Saionji",
+    "Text": "Bleh! It's so gross I could just barf!"
+  },
+  {
+    "Id": 188,
+    "Speaker": "Yasuhiro Hagakure",
+    "Text": "Well, I guess it makes sense you \nwouldn't believe all this stuff."
+  },
+  {
+    "Id": 189,
+    "Speaker": "Junko Enoshima",
+    "Text": "How 'bout that?\nYou in despair yet?"
+  },
+  {
+    "Id": 190,
+    "Speaker": "Junko Enoshima",
+    "Text": "It will be troublesome for us if you\ndon't despair under our rule!"
+  },
+  {
+    "Id": 191,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 192,
+    "Speaker": "Junko Enoshima",
+    "Text": "Danganronpa's all about despair!"
+  },
+  {
+    "Id": 193,
+    "Speaker": "Junko Enoshima",
+    "Text": "The reason this killing game's so popular... \nWhy it's gone on for 53 seasons..."
+  },
+  {
+    "Id": 194,
+    "Speaker": "Junko Enoshima",
+    "Text": "That reason is despair. \nViewers flock to see your despair."
+  },
+  {
+    "Id": 195,
+    "Speaker": "Junko Enoshima",
+    "Text": "That's why all those people out there\nlook sooo happy! See!?"
+  },
+  {
+    "Id": 196,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...is this?"
+  },
+  {
+    "Id": 197,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Despair...?"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Is this...despair?"
+  },
+  {
+    "Id": 199,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is this what the outside world wants?\nIs this what they want from us?"
+  },
+  {
+    "Id": 200,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 201,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 202,
+    "Speaker": "Monokuma",
+    "Text": "Oh? Don't have the energy to yell?"
+  },
+  {
+    "Id": 203,
+    "Speaker": "Monokuma",
+    "Text": "Well, yelling for help is useless for fictional\ncharacters anyway."
+  },
+  {
+    "Id": 204,
+    "Speaker": "Monokuma",
+    "Text": "It makes the viewers even more depraved and\nobsessed when they feel sorry for you."
+  },
+  {
+    "Id": 205,
+    "Speaker": "Monokuma",
+    "Text": "They watch, knowing that they shouldn't,\njust to revel in the depravity of it all."
+  },
+  {
+    "Id": 206,
+    "Speaker": "Monokuma",
+    "Text": "That depravity is the appeal of death games.\nIt's the appeal of this very killing game..."
+  },
+  {
+    "Id": 207,
+    "Speaker": "Monokuma",
+    "Text": "It's the appeal of Danganronpa itself."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 209,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So what are we supposed to do?"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What was that?"
+  },
+  {
+    "Id": 211,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...are we...supposed to do?\nWhat's gonna happen to us?"
+  },
+  {
+    "Id": 212,
+    "Speaker": "Akane Owari",
+    "Text": "Hm? What're you guys talkin' about?"
+  },
+  {
+    "Id": 213,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Weren't you going to ruin the class trial\nand end the killing games?"
+  },
+  {
+    "Id": 214,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Go ahead and stop it if you can!\nTry and stop a world obsessed with it!"
+  },
+  {
+    "Id": 215,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-There's no way to stop it...\nIt's...impossible..."
+  },
+  {
+    "Id": 216,
+    "Speaker": "Celestia Ludenberg",
+    "Text": "Oh? Are you giving up already?"
+  },
+  {
+    "Id": 217,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's all a lie...isn't it?"
+  },
+  {
+    "Id": 218,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Me... Everyone here... Everyone who died..."
+  },
+  {
+    "Id": 219,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Everything's a lie, right?"
+  },
+  {
+    "Id": 220,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't fight...for a lie, can I?"
+  },
+  {
+    "Id": 221,
+    "Speaker": "Ibuki Mioda",
+    "Text": "Ohhhh? What's the matter?\nAre you in despair?"
+  },
+  {
+    "Id": 222,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No matter how much you grow, Shuichi, you're\nstill weak after all..."
+  },
+  {
+    "Id": 223,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Now that you know it's all lies, you've gone\nback to the weak Ultimate Detective..."
+  },
+  {
+    "Id": 224,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 225,
+    "Speaker": "Junko Enoshima",
+    "Text": "Ahahahaha! This pleases us!\nIt is a despair fit for Danganronpa!"
+  },
+  {
+    "Id": 226,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 227,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, that was surprisingly disappointing...\nBut I guess it's okay! We're still on script!"
+  },
+  {
+    "Id": 228,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everything's a lie..."
+  },
+  {
+    "Id": 229,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everything's meaningless..."
+  },
+  {
+    "Id": 230,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everything we've done, everything\nwe've faced together...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 231,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...All of our feelings...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 232,
+    "Speaker": "[EMPTY]",
+    "Text": "Pitch black lies."
+  },
+  {
+    "Id": 233,
+    "Speaker": "[EMPTY]",
+    "Text": "It doesn't matter how many\nmysteries you solve."
+  },
+  {
+    "Id": 234,
+    "Speaker": "[EMPTY]",
+    "Text": "The mysteries were all fiction\nin the first place. All scripted."
+  },
+  {
+    "Id": 235,
+    "Speaker": "[EMPTY]",
+    "Text": "It's all over."
+  },
+  {
+    "Id": 236,
+    "Speaker": "[EMPTY]",
+    "Text": "It's all just a lie anyway."
+  },
+  {
+    "Id": 237,
+    "Speaker": "[EMPTY]",
+    "Text": "It doesn't matter what you do."
+  },
+  {
+    "Id": 238,
+    "Speaker": "[EMPTY]",
+    "Text": "...It's over now."
+  }
+]

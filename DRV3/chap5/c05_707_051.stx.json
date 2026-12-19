@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "You know...Monokuma hasn't presented us\nwith a motive yet."
+  },
+  {
+    "Id": 1,
+    "Speaker": "K1-B0",
+    "Text": "...What is he plotting?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps he's expecting Kokichi to act on\nhis own without even needing a motive."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "...Maybe we should look for Kokichi."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I spent some time\nlooking for Kokichi..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

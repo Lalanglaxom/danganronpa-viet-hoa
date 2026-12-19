@@ -1,0 +1,343 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Kaede, you like music?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Of course!\nI am the <CLT=cltSTRONG>Ultimate Pianist<CLT=cltNORMAL>, after all!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "U-Um...Gonta like music, too!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ooh, really!? What kind of music do you like?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Bug songs! That Gonta's favorite!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta think Kaede probably like bug songs."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'd rather not talk about bugs...but maybe\nI could talk about crickets or something."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "In Gonta forest, lots of big bugs.\nThey real good singers."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Big bugs scary-looking, but make pretty\nsongs!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I-I don't really wanna hear about bugs! I'm\nsorry Gonta, but I'm gonna change the subject!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "O-Oh, yeah! Um, don't you think music is\ngreat for changing the mood?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hm? Oh, yeah..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Fun music make Gonta happy, too."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "When no can sleep, Gonta take off clothes,\nplay music. Then can sleep all night long."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What!? You sleep naked!?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta learn to sleep naked in forest.\nNo can sleep good in clothes."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Um...I don't think it's very gentlemanly to\nsleep naked."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "H-Huhhhh!? R-Really?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Well, that's just how I imagine a gentleman."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Not good! Gonta want everyone to see him\nas gentleman!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "If Kaede say it not good, Gonta not do it\nanymore!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Anything else you think ungentlemanly?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hm...anything else ungentlemanly..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Please, tell Gonta what you think is most\nimportant to be true gentleman."
+  },
+  {
+    "Id": 25,
+    "Choice": "0",
+    "Text": "Don't talk about bugs..."
+  },
+  {
+    "Id": 26,
+    "Choice": "1",
+    "Text": "Your state of mind?"
+  },
+  {
+    "Id": 27,
+    "Choice": "2",
+    "Text": "Tea?"
+  },
+  {
+    "Id": 28,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 29,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "Um..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Don't talk about bugs..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh!? Gonta no can talk about bugs!?\nWh-Why!?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Because...there are some people who\ndon't like bugs..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Y-You...hate bugs, Kaede!?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I-I like bugs! I told you before that I like\nthem!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But if you talk about bugs to people who don't\nlike them, it might make them uncomfortable."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I just think that's ungentlemanly, that's all!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is Gonta mad...?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...You right. Some people do hate bugs."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, it's very, very unfortunate."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "That why it important to talk about bugs!\nSo people understand why bugs so great!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? R-Really?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta not just gentleman, but entomologist\ntoo!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta do his best to change people's minds\nabout bugs! Like gentleman!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Your state of mind?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "State of mind...?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "When I imagine a gentleman, I see someone\nwho's nice, earnest, and polite..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "To me, a gentleman is someone who sincerely\nhas all those qualities, you know?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yes! Gonta think so, too!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...Gonta not know exactly...what to do..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Well, I suppose..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But Gonta can be nice to people...\nGonta can be serious..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta doing his best...\nGonta doing all he can."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Tea?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hm? Why tea?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "J-Just because...? Whenever I imagine a\ngentleman, they're always drinking tea."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh, Gonta understand! Every gentleman\nGonta know likes tea, too!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Tea must be gentleman drink!\nGonta gotta learn more about it!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh. I feel like I led him in the wrong\ndirection..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Kaede, you okay to talk some more with\nGonta?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta want you to tell him when he's not\nbeing gentleman right!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Y-Yeah, sure..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Gonta's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with him."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Gonta trying to\nfigure out what a gentleman is."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I felt like I was only bringing out more\nof his wild side."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He still has a long way to go before he\nbecomes a gentleman..."
+  }
+]

@@ -1,0 +1,483 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, that's it!\nThe Virtual World is a <CLT=cltSTRONG>loop<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Loop?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Just like in old games, right!?\nLike, for example..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "When a character goes off the left side \nof the screen and reappears on the right."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, exactly. The edges of the Virtual\nWorld are linked together in a continuous loop."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "The Virtual World...loops?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What in the world!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "If that's true, it would explain the way\nthe signboard was swept away."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "It vanished into the wall downstream of the\nriver, came out of that same wall upstream..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "and floated with the current until it\ngot caught on the rocks."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "What was the world like before Miu\nadded the wall...?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Actually, there wasn't a wall on the Y-axis\nat all, and the X-axis was set to loop."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "A-Are you serious? Even if it is a computer\nprogram, isn't that too crazy?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "A looping world... That's more \nextraordinary than even magic..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kokichi Oma",
+    "Text": "But, at least it's not a boring answer. \nIt also explains all the things that happened."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? It doesn't explain \neverything, does it?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Cuz we still don't know why we heard \nthat one sound or Keebo's voice."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, sound doesn't go past\nthe map loading point."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Actually, if we know that the world is a\nloop, we can explain that as well."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh? Really?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, but first we need to be clear\n*where* the loop starts."
+  },
+  {
+    "Id": 21,
+    "Speaker": "K1-B0",
+    "Text": "Where the loop starts..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "K1-B0",
+    "Text": "Doesn't it loop at the walls next to\nthe mansion and chapel...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Not necessarily. If we heard a noise at the\nchapel from inside the mansion, then the loop..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...over there."
+  },
+  {
+    "Id": 25,
+    "Speaker": "K1-B0",
+    "Text": "What? Over there?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "K1-B0",
+    "Text": "If the X-axis loops, wouldn't the loop point\nbe running through the world vertically?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The loop begins in the forest\nwest of the mansion."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "Considering the position of the forest, isn't\nthat an odd location for the loop point to be?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the loop is the chapel?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "Wouldn't the loop point run through the whole\nworld, rather than be confined to one location?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the loop is the roof of the mansion?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "Wouldn't the loop point run through the whole\nworld, rather than be confined to one location?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the loop is the stairs of the mansion?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "Wouldn't the loop point run through the whole\nworld, rather than be confined to one location?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the loop is the mansion?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "K1-B0",
+    "Text": "Wouldn't the loop point run through the whole\nworld, rather than be confined to one location?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The loop begins at the river!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "K1-B0",
+    "Text": "But nothing happened when we crossed\nthe river using the signboard, right?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "When you cross the transition point on the\nmap, you can't see or hear anything..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "K1-B0",
+    "Text": "Isn't it the wall near the mansion and chapel?\nIf that's wrong, please tell me why."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 50,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Where is the looping point?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The <CLT=cltSTRONG>map loading point<CLT=cltNORMAL> was \nwhere the Virtual World looped."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We thought the <CLT=cltSTRONG>loading point<CLT=cltNORMAL> was\nin the middle of the map..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But the loading point was\nactually at the <CLT=cltSTRONG>edges<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "So the wall Miu created wasn't at the \nedges of the world, but rather..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "Her wall was at the center of the world."
+  },
+  {
+    "Id": 56,
+    "Speaker": "K1-B0",
+    "Text": "I see, so the mansion and chapel were near\neach other, with a wall between them..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "K1-B0",
+    "Text": "And any sound emitted near the chapel would\nalso reach the mansion."
+  },
+  {
+    "Id": 58,
+    "Speaker": "K1-B0",
+    "Text": "The wall <CLT=cltSTRONG>only allows non-humans to pass through<CLT=cltNORMAL>,\nso <CLT=cltSTRONG>sound<CLT=cltNORMAL> should be able to pass through easily."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. That's how\nthe Virtual World works!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kokichi Oma",
+    "Text": "Mwa-hahahahahaha!!!\nImpressive, Shuichi!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "For you to get this far! \nYes! Yeeeesss! You are useful, indeed!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaito Momota",
+    "Text": "<CLT=cltSTRONG>\"For you to get this far\"<CLT=cltNORMAL>? What are you, \nsome villain pulling the strings?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nope! Miu pulled the strings here, not me.\nRemember?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "Miu also set this trap."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "It all began when Miu showed us the map."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "Because of the map, we mistakenly thought the\nloading point was at the center..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which, in turn, made the mansion and chapel\nseem farther away from each other."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Maki Harukawa",
+    "Text": "But the structure of the world wasn't\nactually like that."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Maki Harukawa",
+    "Text": "There was a wall along the Y-axis,\nand the X-axis came around in a loop."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "By putting that wall in the center of\nthat world, she cut off the loop..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kokichi Oma",
+    "Text": "So, ever since Miu showed us that map,\nwe were caught in her trap."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kokichi Oma",
+    "Text": "But we solved this mystery, thanks to Shuichi!\nAll hail our savior!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah. If Shuichi wasn't here, then \nwe never would've solved this mystery."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That's right! Good work, Shuichi!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Thanks, Shuichi! You saved us!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah... You're welcome."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "Just because we found out the Virtual World's\nsecret, doesn't mean we can take it easy yet."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kokichi Oma",
+    "Text": "Actually...this culprit hunt just got to\nthe exciting part!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "Even if we know all the tricks, it's pretty\nmeaningless if we don't find the culprit."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kokichi Oma",
+    "Text": "That's how a class trial works, after all!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Kokichi talking like Monokuma again..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch... No matter what you say,\nI'm not gonna believe your lies..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm gonna believe in everyone!\nThat's how I'm gonna reach the truth!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... \nI can't wait to see what happens next."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What is Kokichi's plan here?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>He's definitely prodding\nat Kaito on purpose."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Well, there's no time\nfor distractions like him."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What we have to do is\nfind the culprit who killed Miu."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It doesn't matter how many little\nmysteries we solve, if we can't find the culprit..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>it would all be for nothing."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But I still don't know\nfor sure who it could be."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Who used Miu's own plan\nagainst her to kill her?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Who killed Miu...?"
+  }
+]

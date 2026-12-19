@@ -10,6 +10,7 @@ from .cancel import OperationCancelled, StopFn, check_stop, sleep_with_stop
 from .cleanup import RenameChange, normalize_duplicate_names
 from .discovery import find_backup_for_file
 from .gemini_web import (
+    _TRANSLATE_BODY,
     AllowInvalid,
     DEFAULT_BATCH_RETRIES,
     DEFAULT_CDP_URL,
@@ -20,8 +21,8 @@ from .gemini_web import (
     PromptAlreadySentError,
     WebTranslateFileResult,
     WebTranslateRunResult,
-    discover_untranslated_po_files,
-    translate_po_file_via_web,
+    discover_untranslated_json_files,
+    translate_json_file_via_web,
 )
 
 DEFAULT_CHATGPT_URL = "https://chatgpt.com/"
@@ -31,35 +32,10 @@ PROMPT_EDITOR_SEL = (
 )
 DEFAULT_NO_PROGRESS_TIMEOUT_SECONDS = 60
 
-CHATGPT_TRANSLATE_PROMPT_TEMPLATE = """Translate ONLY the .json entries included below for the Danganronpa project into Vietnamese.
-Use my ChatGPT memory and custom instructions for character-specific tones and terminology if available.
-Ignore all earlier chat context and earlier files. Use ONLY the INPUT ENTRIES in this prompt.
-
-OUTPUT FORMAT — follow exactly:
-- Return one single code block only.
-- For each input entry, output exactly two fields: msgctxt and msgstr.
-- Do not output msgid.
-- Return every requested msgctxt exactly once, in the same order.
-- Do not add explanations, markdown text, summaries, or comments outside the code block.
-
-EXAMPLE OUTPUT:
-```po
-msgctxt "0003 | MAKOTO NAEGI"
-msgstr "Tôi hy vọng chúng ta có thể hòa thuận!"
-```
-
-TRANSLATION RULES:
-* Translate into Vietnamese only.
-* Tags are protected in the input as tokens like ⟦CLT X⟧ and ⟦CLT⟧. Preserve those tokens exactly.
-* The English msgid is the source of truth. Translate by following the English meaning, wording, order, and intent as closely as natural Vietnamese allows.
-* Use Japanese #. comment lines only as secondary context for speaker tone, ambiguity, or terminology. Never let Japanese context override, expand, shorten, or change the English source.
-* Preserve placeholders and all other symbols exactly.
-* Never leave msgstr empty.
-* Do not translate speaker names or msgctxt IDs.
-
-INPUT ENTRIES:
-
-{entries}"""
+CHATGPT_TRANSLATE_PROMPT_TEMPLATE = (
+    "Use my ChatGPT memory and custom instructions for character voices, pronouns and terminology if available.\n\n"
+    + _TRANSLATE_BODY
+)
 
 
 def _is_chatgpt_url(url: str) -> bool:
@@ -81,8 +57,8 @@ def _prompt_looks_placed(expected: str, actual: str) -> bool:
     prefix = normalized_expected[: min(160, len(normalized_expected))]
     if not normalized_actual.startswith(prefix):
         return False
-    if "msgctxt" in expected:
-        return actual.count("msgctxt") >= min(3, expected.count("msgctxt"))
+    if "entry_key" in expected:
+        return actual.count("entry_key") >= min(3, expected.count("entry_key"))
     return True
 
 
@@ -984,31 +960,31 @@ def run_chatgpt_web_path(
                 say(f"Renamed: {change.old} -> {change.new}")
 
     check_stop(stop_requested)
-    po_files = discover_untranslated_po_files(base, max_files=max_files)
-    if not po_files:
+    json_files = discover_untranslated_json_files(base, max_files=max_files)
+    if not json_files:
         return WebTranslateRunResult(renamed_duplicates=renamed_duplicates, files=[])
 
     results: list[WebTranslateFileResult] = []
-    total_files = len(po_files)
+    total_files = len(json_files)
     if progress is not None:
-        progress(0, total_files, po_files[0])
+        progress(0, total_files, json_files[0])
 
     with ChatGPTWebSession(cdp_url=cdp_url) as session:
-        for file_index, po_path in enumerate(po_files, start=1):
+        for file_index, json_path in enumerate(json_files, start=1):
             check_stop(stop_requested)
             backup_created = False
-            if create_missing_backups and not find_backup_for_file(po_path):
-                backup_path = po_path.with_name(f"{po_path.stem} - Copy.json")
+            if create_missing_backups and not find_backup_for_file(json_path):
+                backup_path = json_path.with_name(f"{json_path.stem} - Copy.json")
                 if backup_path.exists():
                     say(f"Copy.json exists, not touched: {backup_path.name}")
                 else:
-                    shutil.copy2(po_path, backup_path)
+                    shutil.copy2(json_path, backup_path)
                     backup_created = True
                     say(f"Created missing backup: {backup_path.name}")
 
-            file_result = translate_po_file_via_web(
+            file_result = translate_json_file_via_web(
                 session,
-                po_path,
+                json_path,
                 max_lines_per_batch=max_lines_per_batch,
                 wait_between_batches=wait_between_batches,
                 allow_invalid=allow_invalid,
@@ -1023,6 +999,6 @@ def run_chatgpt_web_path(
             file_result.backup_created = backup_created
             results.append(file_result)
             if progress is not None:
-                progress(file_index, total_files, po_path)
+                progress(file_index, total_files, json_path)
 
     return WebTranslateRunResult(renamed_duplicates=renamed_duplicates, files=results)

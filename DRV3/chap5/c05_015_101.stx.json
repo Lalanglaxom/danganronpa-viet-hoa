@@ -1,0 +1,123 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "First, we need to charge the Electrohammer..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I shouldn't just stand around, waiting."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to make up for lost time..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There has to be something I can do."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nice job, Mister <CLT=cltSTRONG>Ultimate Detective<CLT=typeNORMAL>.\nThat was a wise call, Shuichi."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kokichi Oma",
+    "Text": "But your talent is useless now."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kokichi Oma",
+    "Text": "The mystery of the killing game, the secret of\nthe outside world, the mastermind's identity..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "They're all solved! We don't need a detective\nanymore! This is the true <CLT=cltSTRONG>ending<CLT=typeNORMAL>!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No, that's not true...\nThere has to be something I can do."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Right, I should scout the area."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It would be a good idea to check out\nthe scene before we execute the plan."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And...I'm worried about Kaito."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He's hurt, and...he's sick..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm sure he doesn't want me to worry\nabout him, but...I have to."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, I'll go."
+  },
+  {
+    "Id": 15,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 16,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 17,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 18,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How many more nights do I have to\nsleep in this bed? I'm so...sick of it!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We're going to use this tomorrow.\nI have to make sure mine charges."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "I feel excellent for the first time in a while!\nMy movements are on point, wouldn't you say!?"
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Keebo for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "I see... You're interested in me because\nI'm in top form today!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "Very well, then!\nI will show you my true personality!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo showed me his best moves."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I couldn't tell if they were any different...\nbut I'll keep that to myself."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo and I grew a little closer today."
+  }
+]

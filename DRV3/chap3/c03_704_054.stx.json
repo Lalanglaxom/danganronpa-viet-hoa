@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Sorry!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta no can spend time with you...\nCuz Gonta member of student council."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi...will you join student council? Please?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "If everyone join...we all can spend time\ntogether with Atua."
+  },
+  {
+    "Id": 4,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 5,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 6,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 7,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Gonta?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Spending time with Gonta Gokuhara Event 5"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Gonta..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Gonta and I grew a little closer today."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "If this killing game is the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>'s\ndoing..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "What's their goal?\nIs it just making us kill each other?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Ryoma for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "If they wanted us for our <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL> talents, \nthen it's strange that they'd try to kill us..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Maybe they hate us so much, they want \nto kill the very concept of <CLT=cltSTRONG>Ultimates<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma and I spent some time\nspeculating about the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ryoma and I grew a little closer today."
+  }
+]

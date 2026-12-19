@@ -1,0 +1,713 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "While investigating the Exisals, I noticed that\nthey have <CLT=cltSTRONG>no locks<CLT=cltNORMAL> on their cockpit hatches."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It should have been possible to get into the\ncockpit, providing they could reach it."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "But that's reckless, absurd, and useless..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Maki Harukawa",
+    "Text": "Jump inside a moving Exisal?\nThat's not really possible."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, I think it is. You would need to be\nquick, agile, athletic, and stealthy..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can think of at least one person\nwho fits that description."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What? Are you implying that it's m—"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Oooh, I see! And since he's a robot, he could\nhave some robo-communication function!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "Huh? Was that...directed at me?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "K1-B0",
+    "Text": "As I've said, my speed, agility, and strength\nare equal to that of a human, if not weaker!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "So I cannot fight an Exisal, and I certainly\ncannot communicate with one!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The selling point of being a robot is \nbeing good in combat, but...poor Keebo..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "...Please don't act like I drew the short straw."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "Stop this pointless conversation, Shuichi.\nIf you want to say something, say it already."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Maki, just to confirm..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "As the Ultimate Assassin, you would be able\nto jump into that Exisal, correct?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Impossible. If I could do that, I would've\nturned the Exisal into scrap on the first day."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe. Unless you were hiding your true\npotential, in which case..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "Stop messing around. Are you telling me to\nprove something I can't do?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you really suspect me that much?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, actually. I'm trying to find a way to\nprove that you *couldn't* be the intruder."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fine then, I'll explain. There was another\nproblem that doesn't involve my talent."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Maki Harukawa",
+    "Text": "You said earlier that the hatch doesn't have\na lock, but that's incorrect."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Maki Harukawa",
+    "Text": "The Exisal's hatch has an <CLT=cltSTRONG>electronic lock<CLT=cltNORMAL>,\nso it can't be opened from the outside."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Himiko Yumeno",
+    "Text": "An electronic lock?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yes, you can't open the hatch from the outside.\nIt's impossible to get into the cockpit."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Maki Harukawa",
+    "Text": "Satisfied now?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...You just made something\nvery clear to me, Maki."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>You do know something after\nall, and you're hiding it from me!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How do you know there's an electronic lock\non the Exisal's hatch?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Because I checked it during\nthe investigation."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That can't be true. I'm the only person\nMonokuma told about those locks."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Just you?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "I see. If that's the case..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then you lied just to confirm if I knew\nabout the electronic lock."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Yes, I did, and I'm sorry."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I thought you were hiding something from\nme, Maki. I was confirming my suspicion."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now, please. Tell us the truth.\nHow do you know about the hatch?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Maki Harukawa",
+    "Text": "When Monokuma explained it to you, I just\nhappened to overhear it. That's all."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're lying, Maki."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You know about the locks because you've\nbeen <CLT=cltSTRONG>inside one of the cockpits<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "So annoying... Do you want to die?\nYou're the one who's lying!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? That's a suspicious thing to say. \nAre you actually the culprit, Maki?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Maki Harukawa",
+    "Text": "Either way, there's an electronic lock so\nyou can't open the hatch from the outside."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Maki Harukawa",
+    "Text": "Because of that, no one could've entered\nthe hangar piloting an Exisal."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It looks like...she's never\ngoing to admit it on her own."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's something important that she's\nprotecting by keeping her mouth shut."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>In that case, I have to\nkeep pushing."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I need to go over each piece of\nevidence and find out what she's hiding!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>It's the only thing I can do!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... Maki's saying it's impossible,\nbut there is a way to open the hatch."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, you mean with your magic, right?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I won't say such a lame thing anymore.\nI can't stay a dreamer forever..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That lock is electronic...\nSo won't an <CLT=cltSTRONG>Electrohammer<CLT=cltNORMAL> work on it?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Himiko Yumeno",
+    "Text": "That would let you stop an Exisal and open\nits hatch."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Of course...my magic is also an option."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A dreamer to the end, huh?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "K1-B0",
+    "Text": "True, with an Electrohammer, that method\nmight be possible..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "K1-B0",
+    "Text": "But the Electrohammers were recharging\nyesterday, so entering an Exisal would be—"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait! Not all of the Electrohammers\nwere being charged!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wait, not all of the Electrohammers\nwere being charged!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I know because I found one."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was a <CLT=cltSTRONG>used Electrohammer<CLT=cltNORMAL> near\nMonokuma and the Exisals."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Was that Electrohammer used \nby the third party!?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Maybe they used it to disable an Exisal!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I think so."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When I saw them last afternoon, there\nwere <CLT=cltSTRONG>four<CLT=cltNORMAL> Exisals."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But this morning, there were only <CLT=cltSTRONG>three<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 72,
+    "Speaker": "K1-B0",
+    "Text": "I noticed that, too. Was the missing Exisal\ntaken by this third party?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Nee-heehee... Shuichi is getting warmer..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Exisal Kokichi",
+    "Text": "How about you say the answer right now?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Who did it? Who is this third party?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The identity of the\nthird party..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The Electrohammer\ngives us a clue."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I saw four Exisals at the scene\nyesterday when I went to meet up with Kaito."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>This morning, when we were trying\nto get into the hangar, there were three."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The culprit must have used the Electrohammer\n<CLT=cltSTRONG>between yesterday afternoon and this morning<CLT=cltMIND>."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>There's only one person among us\nthat I think could do that..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi...\nSo it was you all along..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Oh, c'mooon.\nI'm talking about the third party heeere!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Try to remember..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Someone who didn't have an Electrohammer\nwhen you guys raided the hangar..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Now, who was that again?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe...Keebo...?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "K1-B0",
+    "Text": "No, it wasn't me. I was charging it for\nthe plan this morning."
+  },
+  {
+    "Id": 91,
+    "Speaker": "K1-B0",
+    "Text": "Were there any hammers that weren't\nbeing charged...?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Could it be...Himiko?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's not me! If did that, I wouldn't be\nable to use the hammer for our plan!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Everyone was supposed to bring\ntheir own Electrohammer, remember?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It couldn't be...Tsumugi, could it?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No, it wasn't me. I had my Electrohammer\nthis morning, didn't I?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If I had used it yesterday, it wouldn't\nbe charged this morning, right?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Exisal Kokichi",
+    "Text": "What's wrong, Shuichi?\nAfraid to say it?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Shuichi, do you really think that's the\nright person?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Try to remember..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Someone who didn't have an Electrohammer\nwhen you guys raided the hangar..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Now, who was that again?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 108,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Who disabled the Exisal with the\nElectrohammer and broke into the hangar?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...you're the third party\nwe're looking for, aren't you?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What!? It's Maki!?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What are you saying?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember what Kokichi said..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kokichi Oma",
+    "Text": "But, be careful. The Electrohammer runs\nout of battery pretty quickly."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "So if you use it against an Exisal, it'll run\nout of juice with just one shot, got it?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Electrohammer needs to be recharged for\n24 hours after it runs out of battery."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That hammer was used last afternoon, so\nit couldn't have been used this morning."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, right. When we were all gathered\nin the dining hall this morning..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...where's your Electrohammer?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I don't need it. I'd rather not use a weapon\nI'm unfamiliar with..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Maki Harukawa",
+    "Text": "...This is much better."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A knife? Well...I suppose you know best."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Maki was the only one without an\nElectrohammer, wasn't she?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Knowing that, the Electrohammer I found\ncould only have belonged to Maki."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And that leads me to the conclusion\nthat Maki must be the third party."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She also knows how to assemble the crossbow\nand could have returned it to her lab later."
+  },
+  {
+    "Id": 129,
+    "Speaker": "K1-B0",
+    "Text": "You brought a different crossbow\nthan the one Kaito had, right?"
+  },
+  {
+    "Id": 130,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki took two arrows and her own\ncrossbow from her lab..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...disabled the Exisal with an Electrohammer,\nand infiltrated the hangar."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now we just have to figure out\nwhat happened after—"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why...are you doing this?"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why...are you getting in my way?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Getting in your way? Maki, what are you—"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yes, I'm the third party."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Maki Harukawa",
+    "Text": "I admit to going into the hangar with an \nExisal, and then shooting the crossbow."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Maki Harukawa",
+    "Text": "But I didn't kill anyone!\nI'm not the culprit!"
+  }
+]

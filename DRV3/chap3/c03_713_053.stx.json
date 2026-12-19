@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Angie Yonaga",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Angie Yonaga",
+    "Text": "I don't have time to talk to you.\nI'm praying to Atua."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Angie Yonaga",
+    "Text": "Talk to you later! Bye-onara!"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Angie?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Angie Yonaga",
+    "Text": "Spend time with Angie Yonaga Event 4"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Angie..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie and I grew a little closer today."
+  }
+]

@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems Maki has been standing guard in\nfront of her research lab this whole time."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Does that mean I need to deliver dinner\nto her?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kirumi for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kirumi Tojo",
+    "Text": "She cannot enjoy her meal while standing,\nso I need to bring a table set as well."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...Perhaps I can find one in the warehouse."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I spent some time\nsearching the warehouse..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I grew a little closer today."
+  }
+]

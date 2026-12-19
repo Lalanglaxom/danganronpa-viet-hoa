@@ -1,0 +1,418 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It wouldn't matter where the arrow hit...\nif it were poisoned."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "P-Poison?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I noticed something about the poison in\nmy lab during the investigation."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was just a little less\nin the bottle than before."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If that poison had been applied\nto those arrows..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "they would have been lethal, no matter\nwhere they connected."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "...Maki, do you have a rebuttal?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What's the matter?\nWhy don't you say anything?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't tell me...\nAre you...really the culprit?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Th-There's no way she is!\nCuz...why would she kill Kaito!?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh! I can't understand if\nyou don't explain anything!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...is still fighting."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Fighting?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Do you remember that Maki said <CLT=cltSTRONG>she\nwould do anything to defeat Kokichi<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki is trying to kill Kokichi\nin this class trial."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She wants to kill the mastermind,\na Remnant of Despair!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "Then when Maki said she would\nsacrifice anything, she meant..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>sacrifice<CLT=cltMIND> that Maki\nis talking about must be..."
+  },
+  {
+    "Id": 21,
+    "Choice": "0",
+    "Text": "Maki's life"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki plans to sacrifice her life."
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "Let's assume Maki is really the culprit, and\nwe make the wrong verdict..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "We'll all die because we couldn't point\nto the real culprit..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 26,
+    "Choice": "1",
+    "Text": "Shuichi's life"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki plans to sacrifice...me."
+  },
+  {
+    "Id": 28,
+    "Speaker": "K1-B0",
+    "Text": "...No, there is no reason for only you to\ndie, Shuichi."
+  },
+  {
+    "Id": 29,
+    "Speaker": "K1-B0",
+    "Text": "If we cannot correctly identify the culprit,\neveryone but the culprit will lose their lives."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 31,
+    "Choice": "2",
+    "Text": "Kaito's life"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She intends to give up Kaito's life."
+  },
+  {
+    "Id": 33,
+    "Speaker": "K1-B0",
+    "Text": "Kaito's life...?\nBut Kaito is already..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 35,
+    "Choice": "3",
+    "Text": "All of us"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "K1-B0",
+    "Text": "If we can't choose the correct culprit..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "K1-B0",
+    "Text": "Then everyone but the culprit will be\nkilled..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "K1-B0",
+    "Text": "So...does that mean the culprit...is Shuichi!?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 41,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The sacrifice Maki is talking about..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She plans to sacrifice <CLT=cltSTRONG>all of our lives<CLT=cltNORMAL>\nin order to kill Kokichi..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Sacrifice us?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "K1-B0",
+    "Text": "Then by hiding the truth, Maki was trying\nto get us to arrive at the wrong answer..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "just to kill Kokichi, and the rest of us\nalong with him?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So doesn't that mean that\nMaki's the culprit?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "She knew what happened and\ntried to hide it from us..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But that mischievous plan was ruined\nalllll thanks to Shuichi here."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Too bad, Maki!\nI already predicted this would happen."
+  },
+  {
+    "Id": 51,
+    "Speaker": "K1-B0",
+    "Text": "You knew all along that Maki was the culprit.\nThat's why you've been so calm."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This isn't over."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Hmmm?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe we do have the truth now, but\nthis isn't over."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We have a choice to make. We don't have\nto follow where the evidence leads."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What do you mean?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Does this mean...you're gonna vote for someone\nelse, even if it's not the truth?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "K1-B0",
+    "Text": "Someone else... You mean vote incorrectly\non purpose!?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "K1-B0",
+    "Text": "Someone else... You mean vote incorrectly\non purpose!?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What did you say?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito told me that only I would be able to\ngrasp what lies beyond the truth."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That means finding the truth is not enough.\nWe need to grasp the <CLT=cltSTRONG>hope<CLT=cltNORMAL> just beyond it."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So, Maki...please tell us the truth!\nThe truth that only you know!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Maki Harukawa",
+    "Text": "So Kaito...said that to you."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then...does that mean you guys made up\nbefore he died?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah... When I went to see him yesterday."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Maki Harukawa",
+    "Text": "I see..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Okay, I'll talk about it. Especially since\nit's my responsibility for involving everyone."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Maki Harukawa",
+    "Text": "Shuichi...you're so persistent.\nWere you always like that?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, you think so? Maybe Kaito's charisma\nis starting to rub off on me..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "That guy...could be pretty stubborn."
+  },
+  {
+    "Id": 75,
+    "Speaker": "K1-B0",
+    "Text": "Then...what really happened?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Maki, please tell us."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Please!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Monokuma",
+    "Text": "And so, Maki began telling the truth.\nA truth that would leave us all in shock!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't just start narrating things! \nYou're ruining the mood!"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Well...I guess this turn of events isn't\nexactly boring, either."
+  }
+]

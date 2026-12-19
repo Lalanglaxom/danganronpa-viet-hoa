@@ -1,0 +1,213 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Whoa...look at all those bugs!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Insect specimens lined the entire wall.\nIt was a little—no, very—gross."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "A-Amazing! This paradise!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose I should keep my\nopinion to myself for now..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Amazing! Gonta wonder how many bugs\nthere are."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta so excited he get his own special room!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Who make this room anyway?\nGonta need to say thank you."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, um...\nI suppose it was Monokuma and the Monokubs."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What!? No way... Monokuma?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...no person who likes bug can be bad\nperson."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta sad..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But...no person who likes bug can be bad\nperson."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta sad..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 14,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 15,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 16,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 17,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a ton of insect specimens\non display..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Pretty...! Bugs shine brighter than sparkly\nrocks!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta understand... Person who made these\nsamples must love bugs..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Each sample made with love and care..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Putting love and care into bugs?\nWell, I suppose everyone's different..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...There are a lot of books here.\nThey all seem to be related to insects."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wow...\nThat...is an extraordinary amount of bug cages."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Hm... Lots of larva and eggs.\nAnd they even sleeping in cool place..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They were refrigerated?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "It's okay! Eggs probably hatch if Gonta take\ngood care of them!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Well, do your best, then."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If all these hatch...\nthere'll be bugs all over the academy!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Releasing all these bugs\nin a new world... It's like that Bible story."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Noah's Ark..."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If I remember correctly, the world was destroyed\nby a great flood, and humans and animals began—"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Perhaps that's a little too dramatic."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wow...\nThat...is an extraordinary amount of bug cages."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Lots of larva and eggs.\nAnd they even sleeping in cool place..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "It's okay! Eggs probably hatch if Gonta take\ngood care of them!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Well, do your best, then."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  }
+]

@@ -1,0 +1,1132 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Angie Yonaga",
+    "Text": "Everyone! Gather 'round!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Angie Yonaga",
+    "Text": "We all here? Good! Then let's bow our heads\nand pray to Atua."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Miu Iruma",
+    "Text": "You're a real pain in the ass, ya know that!?\nJust tell us what you fuckin' want!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Angie Yonaga",
+    "Text": "Alrighty then, check this out."
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "That is a peculiar-looking flashlight...\nSo, what of it?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Angie Yonaga",
+    "Text": "Umm, I dunno what it is either.\nI inspected it pretty good..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha, but in the end I couldn't figure\nit out."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You couldn't?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Angie Yonaga",
+    "Text": "So I asked someone for help."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...You don't mean—"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monokuma",
+    "Text": "If somethin' has you worried, just let\nMonokuma take care of it!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monokuma",
+    "Text": "If you don't know something, I'll tell you.\nIf you need help, I'll help you."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monokuma",
+    "Text": "If you don't like something, I'll fix it. So don't\nget rid of it... Please don't get rid of...me."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Very bad when lady who act like that\npreys on you."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Do you know that from \npersonal experience?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Angie Yonaga",
+    "Text": "Tell us, Monokuma. What is this flashlight?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Monokuma",
+    "Text": "Why, that's a <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "A...Flashback Light?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Angie Yonaga",
+    "Text": "Flashback?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Angie Yonaga",
+    "Text": "Light?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monokuma",
+    "Text": "That flashlight doesn't shed light on darkness,\nit sheds light on your <CLT=cltSTRONG>lost memories<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Lost memories...?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Monokuma",
+    "Text": "You guys seemed concerned that you couldn't\nremember how you came to this school..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Monokuma",
+    "Text": "But if you use that <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>, you can\nremember everything!"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What...? With this light?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kaito Momota",
+    "Text": "So it's your fault we don't remember \nwhen we were kidnapped, huh?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kirumi Tojo",
+    "Text": "What did you do to us, and how did you\nsteal our memories away?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monokuma",
+    "Text": "Hmm, maybe if you use the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>,\nyou'll be able to remember that, too."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I don't believe it. No way this flashlight will\nrecover our memories."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Monokuma",
+    "Text": "I bet there were a lot of naysayers and skeptics\nwhen the telephone was invented, too."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Monokuma",
+    "Text": "For your information, the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL> can\ntreat various symptoms of <CLT=cltSTRONG>memory loss<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Monokuma",
+    "Text": "The light it emits stimulates the basal ganglia\nand hippocampus. Not just that, but physical—"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monokuma",
+    "Text": "Phew, I didn't realize how boring it would be\nto explain. Basically, it works like that..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey! Don't just give up on explaining\nafter a single sentence!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "K1-B0",
+    "Text": "So...what should we do?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What should we do...? You mean, should we\nor should we not use the flashlight?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Tenko Chabashira",
+    "Text": "No way! I refuse! It reeks of fishiness!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah. Gonta no can believe flashlight can\nbring back memory."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well, why not ask someone who knows machines?\nWe've got the <CLT=cltSTRONG>Ultimate Inventor<CLT=cltNORMAL> right here."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Miu Iruma",
+    "Text": "You're all a bunch of Ultimate Dumbasses!\nNo fuckin' way that thing can treat amnesia!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Miu Iruma",
+    "Text": "Then again...these aren't exactly <CLT=cltSTRONG>normal\ncircumstances<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "So in such an uncanny environment as this, \ncommon sense has no place."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, I mean, there are those neuralyzer things.\nThe flashy things from Men In Black..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why are you talking about a movie?\nThis is real life."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Y-You're right... Sorry."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kokichi Oma",
+    "Text": "I...don't think we should do it... I'm scared it\nmight cause some weird side effects..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... I'm worried how it will \naffect my magic."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...Has everyone spoken? If we're in accord,\nI will consent as well."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kirumi Tojo",
+    "Text": "What about you, Shuichi? You have not\nsaid anything yet."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? Ah, I—"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Then it's decided! Let's use it!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Who decided that? We were all \nsaying how dangerous it sounds..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez, you guys are way too cautious."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "I mean, I understand why. We're in such \na weird situation, after all."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaito Momota",
+    "Text": "But...we can't win by just running away \nall the time!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...What?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "If you want to win, you've gotta be \na little reckless sometimes."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "If we can't face this danger, there's no way \nwe'll be able to defeat Monokuma."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... Well, aren't you confident? But you've\nno idea *how* we're supposed to win, do you?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, I've got no clue.\nBut still..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kaito Momota",
+    "Text": "If you wanna win, you gotta make a stand \nsomewhere or you'll never move forward."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kaito Momota",
+    "Text": "If we run away, our kids will grow up to be the\nkinda people who run away from things like this!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Huh? What are you talking about?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "If you still wanna run away, then go ahead.\nI won't stop you or blame you."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "Okaaay, fine. Then, let's go—"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Huh? What's wrong, everyone?\nAren't we going?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I'm...staying."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tenko Chabashira",
+    "Text": "After hearing that degenerate's speech,\nrunning away would just frustrate me!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta also stay...\nIs what true gentleman would prolly do."
+  },
+  {
+    "Id": 69,
+    "Speaker": "K1-B0",
+    "Text": "I also agree with Kaito. Our defeat is 100%\nassured unless we stand up to this."
+  },
+  {
+    "Id": 70,
+    "Speaker": "K1-B0",
+    "Text": "That's...how I feel, deep inside.\nJust a whisper—"
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kokichi Oma",
+    "Text": "You hear it in your ghost? I'm pretty sure\nrobots don't have ghosts, though."
+  },
+  {
+    "Id": 72,
+    "Speaker": "K1-B0",
+    "Text": "...Leave me alone."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I shall stay as well. I suspect I will be able \nto observe something most interesting..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Miu Iruma",
+    "Text": "If anything happens to me, y'all better beg my\nfans, the world, and humanity for forgiveness!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaito Momota",
+    "Text": "So what are you gonna do, Shuichi?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I... I'll stay behind too."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'll stay, too! So what if it might cause some\nweird side effects? That's no big deal!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems everyone agrees with Kaito.\nVery well, I shall follow suit."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph, *now* it's decided.\nHurry up and do it."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Angie Yonaga",
+    "Text": "Then I'm gonna turn it on!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah...please."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Angie Yonaga",
+    "Text": "Click!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At the moment that Angie\nflicked on the light..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The world..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Warped..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A lightning bolt in my mind shattered\nmy consciousness like shrapnel."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Like a video in fast-forward, scenes\nplayed out in the back of my head."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When the pieces of my psyche\nhad gathered together again..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...remember..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I remember now!"
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I was...running away.\nI had been running this entire time..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>From...the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Those of us with <CLT=cltSTRONG>Ultimate<CLT=cltMIND> talents\nwere hunted down. I wasn't safe anywhere..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Eventually...I had no place else to run."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I was cornered, and to escape from\nthe <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I threw away my <CLT=cltSTRONG>Ultimate<CLT=cltMIND> talent\nto live as a normal high school student."
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>By erasing my talent and my memories,\nI no longer had any reason to be hunted."
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If I didn't do what I did, I would have\nbeen captured, a fate worse than death."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And so...I chose."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I chose to gamble on a new technology\ndeveloped in a particular <CLT=cltSTRONG>facility<CLT=cltMIND>."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Technology that could put your memories\nto sleep by controlling your brain waves."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I used that to hibernate all\n<CLT=cltSTRONG>memories relating to my talent<CLT=cltMIND>."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I remember everything now!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In order to escape the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>,\nI erased my own memory—"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kaito Momota",
+    "Text": "W-Wait! Did you say \"<CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>\"!?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Miu Iruma",
+    "Text": "You guys, too!?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Miu Iruma",
+    "Text": "So it wasn't just me getting chased down in\nthis <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes, you were not the only one. I...no, we...\nwere being chased as well."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We looked around at one another,\neach of us with the same shocked expression."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What Kirumi said was true..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were all the same. We were all running\nfrom the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "All of us here were being chased by \nthe <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "What on Earth does that mean?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, wait... Can someone tell me what that is?\nI...can't seem to remember."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What is the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kaito Momota",
+    "Text": "Geez, how could you forget something so \nimportant? Alright guys, the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL> is..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? What was it?\nWhy can't I remember?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't either..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suddenly realized..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I could not remember any important\ndetails of the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "K1-B0",
+    "Text": "It's no use, I can't remember either.\nI can only remember being chased..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "K1-B0",
+    "Text": "I can't remember anything else at all."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, no matter how hard I try,\nI can't seem to remember—"
+  },
+  {
+    "Id": 128,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't want to live..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I want to die with everyone else..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What...was that?\n\"I want to die with everyone else\"?"
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I...remember saying that,\nbut why did I say it...?"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm... It's no use. I can't remember either."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Miu Iruma",
+    "Text": "Ugh, this feels gross. Like a shit that won't\nfully squeeze out."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Even if we can't remember, we should \nstill be able to figure something out..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Hm? What you mean?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "If we were all running from the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>,\nthen why are we imprisoned here?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Huh? Why?"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Could the reason be that...we were \ncaught by the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Caught...by the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "K1-B0",
+    "Text": "You mean, we tried to escape by erasing our\nmemories, but they found us anyway..."
+  },
+  {
+    "Id": 142,
+    "Speaker": "K1-B0",
+    "Text": "And subsequently, we were captured as part\nof this <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kaito Momota",
+    "Text": "Then, this killing game is..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Yeah... It might be the work \nof the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If that is so...then I am all the more concerned\nabout this <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Angie Yonaga",
+    "Text": "But, but how disappointing!\nNo one can remember anything!"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahahaha!\nWhat a disappointing disappointment!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Miu Iruma",
+    "Text": "Quit laughin' about this, you little shit!"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It seems losing <CLT=cltSTRONG>him<CLT=cltNORMAL> made a far bigger impact\nthan we expected."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Him?"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Rantaro... He seemed to know more than he\nlet on."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Rantaro Amami",
+    "Text": "Hey, I have a question.\nThis might sound a little weird, but..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Rantaro Amami",
+    "Text": "Does the term <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>\nring a bell for anyone?"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ohhh, I do sorta remember him saying\nsomething like that."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hmmm... Our mild-mannered mystery man\nsaid that, huh...?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But then...why did only Rantaro remember\nthe <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "There is no point discussing that now.\nAfter all, he is already dead."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But if you truly wish to hear his words, \nI could perform a seance for you. Hmhm~♪"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Kaito Momota",
+    "Text": "S-Stop it! Don't bring up weird stuff like that!\nAnd why're you acting girly all of a sudden!?"
+  },
+  {
+    "Id": 160,
+    "Speaker": "Monokuma",
+    "Text": "Yep, death can be real heartless."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Says the root of all evil..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... Looks like you guys safely got\nyour memory back."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Miu Iruma",
+    "Text": "What the hell's goin' on, you stupid-ass bear!?\nThis <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL> makes no goddamn sense!"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Monokuma",
+    "Text": "Looks like your <CLT=cltSTRONG>sealed memories<CLT=cltNORMAL> are more\nstubborn than I thought..."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Monokuma",
+    "Text": "Just one use of the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL> wasn't\nenough to restore all of your memories..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Kokichi Oma",
+    "Text": "You're such a terrible liar. You totally did\nthat on purpose."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Maki Harukawa",
+    "Text": "What connection do you have with the\n<CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... I can't reveal that."
+  },
+  {
+    "Id": 169,
+    "Speaker": "Monokuma",
+    "Text": "Regardless of my true identity, my goal is\ncrystal clear."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Monokuma",
+    "Text": "And that is, to make you guys participate in\nthe killing game! That is my only desire!"
+  },
+  {
+    "Id": 171,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The killing game...\nThat's what it always comes back to..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wh-What!? Killing game!? I will never do that\never again!"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Kaito Momota",
+    "Text": "We just gotta work together. If we cooperate,\nwe'll make it out of here alive."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Kaito Momota",
+    "Text": "Just like a certain <CLT=cltSTRONG>someone<CLT=cltNORMAL> said..."
+  },
+  {
+    "Id": 175,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Kaede."
+  },
+  {
+    "Id": 176,
+    "Speaker": "K1-B0",
+    "Text": "But I believe cooperating with each other is\nthe most logical course of action—"
+  },
+  {
+    "Id": 177,
+    "Speaker": "Kokichi Oma",
+    "Text": "*snore* I'm snooooring!"
+  },
+  {
+    "Id": 178,
+    "Speaker": "K1-B0",
+    "Text": "...Why are you sleeping!?"
+  },
+  {
+    "Id": 179,
+    "Speaker": "Kokichi Oma",
+    "Text": "Whoa! Huh, what!?"
+  },
+  {
+    "Id": 180,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, Kokichi...we're having a serious \nconversation here."
+  },
+  {
+    "Id": 181,
+    "Speaker": "Kokichi Oma",
+    "Text": "And is it written somewhere that I have to\ntake serious conversations seriously?"
+  },
+  {
+    "Id": 182,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch, quit acting so immature!"
+  },
+  {
+    "Id": 183,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? I'm a teenager...so duh, I'm immature.\nAren't you guys forgetting to act your age?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "K1-B0",
+    "Text": "But I don't have a biological age..."
+  },
+  {
+    "Id": 185,
+    "Speaker": "Kokichi Oma",
+    "Text": "Don't worry about it, Keebo. I'm just talking\nto the humans right now!"
+  },
+  {
+    "Id": 186,
+    "Speaker": "K1-B0",
+    "Text": "...Grgh!"
+  },
+  {
+    "Id": 187,
+    "Speaker": "Kokichi Oma",
+    "Text": "What were we talking about again? Something\nabout working together to escape, right?"
+  },
+  {
+    "Id": 188,
+    "Speaker": "Tenko Chabashira",
+    "Text": "So you *were* listening, you horrible\ndegenerate."
+  },
+  {
+    "Id": 189,
+    "Speaker": "Kokichi Oma",
+    "Text": "We don't have to work together, though.\nLet's just ask how we can get out."
+  },
+  {
+    "Id": 190,
+    "Speaker": "Maki Harukawa",
+    "Text": "If we ask Monokuma, he'll say the only way\nis to win the killing game."
+  },
+  {
+    "Id": 191,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, we're not gonna ask Monokuma. We're\ngonna ask the mastermind among us."
+  },
+  {
+    "Id": 192,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 193,
+    "Speaker": "Miu Iruma",
+    "Text": "A-Are you already goin' senile!? I thought we\nagreed that there is no mastermind?"
+  },
+  {
+    "Id": 194,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm, oh yeah. We did, didn't we?"
+  },
+  {
+    "Id": 195,
+    "Speaker": "Kokichi Oma",
+    "Text": "If we tried to sniff out a mastermind again,\nwe'd just repeat Kaede's screwup."
+  },
+  {
+    "Id": 196,
+    "Speaker": "Kaito Momota",
+    "Text": "You'd better quit messing around!"
+  },
+  {
+    "Id": 197,
+    "Speaker": "Kokichi Oma",
+    "Text": "Eh? You think I'm messing around right now?"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw man, you really don't get it. I'm trying\nto get this through to everyone..."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you keep saying all this uplifting stuff about\n<CLT=cltSTRONG>working together<CLT=cltNORMAL> and <CLT=cltSTRONG>cooperating<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 200,
+    "Speaker": "Kokichi Oma",
+    "Text": "...then you can expect to receive some\npainful retaliation. Get it?"
+  },
+  {
+    "Id": 201,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you suggesting, Kokichi?"
+  },
+  {
+    "Id": 202,
+    "Speaker": "Kaito Momota",
+    "Text": "Argh, that's enough!\nI'm gonna slug him!"
+  },
+  {
+    "Id": 203,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aaahh! He's gonna punch me!\nI gotta make a break for it!"
+  },
+  {
+    "Id": 204,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi said his piece and then dashed\nas fast as he could out of the room."
+  },
+  {
+    "Id": 205,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch...damn, he's fast."
+  },
+  {
+    "Id": 206,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Geez...what a strange guy."
+  },
+  {
+    "Id": 207,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "He just provokes people and never says \nanything from the heart."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "He's always messing around and \nmaking fun of those around him."
+  },
+  {
+    "Id": 209,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Hmph! How can he say such insensitive things\nwhen we're trying so hard to survive!"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "It's like he doesn't even want to survive.\nThough, I guess I'm no different."
+  },
+  {
+    "Id": 211,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 212,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Yeah. I don't plan to survive till the end."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ryoma..."
+  },
+  {
+    "Id": 214,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "You not plan to survive?\nWhat that mean?"
+  },
+  {
+    "Id": 215,
+    "Speaker": "Kirumi Tojo",
+    "Text": "He has mentioned that before... That he has\nno reason to live."
+  },
+  {
+    "Id": 216,
+    "Speaker": "Himiko Yumeno",
+    "Text": "He doesn't have a reason to live?"
+  },
+  {
+    "Id": 217,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Poor Ryoma..."
+  },
+  {
+    "Id": 218,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It seems he's got a more tragic past \nthan we could even begin to imagine..."
+  },
+  {
+    "Id": 219,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, but the <CLT=cltSTRONG>Ultimate Tennis Pro<CLT=cltNORMAL> shouldn't \nbe saying such cowardly stuff..."
+  },
+  {
+    "Id": 220,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 221,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Perhaps we should relax over a meal?"
+  },
+  {
+    "Id": 222,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Everyone, could you please tell me your\nfavorite foods and beverages?"
+  },
+  {
+    "Id": 223,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Huh!? You're going to whip something up!?\nKirumi, are you, like, the perfect mom!?"
+  },
+  {
+    "Id": 224,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After we finished the meal that\nKirumi prepared for us..."
+  },
+  {
+    "Id": 225,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>we decided to return to our rooms."
+  }
+]

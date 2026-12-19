@@ -7,7 +7,7 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Iterable
 
-from .models import POEntry
+from .models import JsonEntry
 
 SCHEMA = """
 CREATE TABLE IF NOT EXISTS translation_memory (
@@ -53,11 +53,11 @@ class TranslationMemory:
         )
         self.conn.commit()
 
-    def add_entries(self, entries: Iterable[POEntry]) -> int:
+    def add_entries(self, entries: Iterable[JsonEntry]) -> int:
         count = 0
         for entry in entries:
-            if entry.msgid.strip() and entry.msgstr.strip():
-                self.set(entry.msgid, entry.msgstr, entry.speaker)
+            if entry.source_text.strip() and entry.translated_text.strip():
+                self.set(entry.source_text, entry.translated_text, entry.speaker)
                 count += 1
         return count
 

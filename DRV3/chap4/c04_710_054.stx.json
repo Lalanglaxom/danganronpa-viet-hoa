@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Maki Harukawa",
+    "Text": "...It's sort of strange that Monokuma hasn't\ndone anything to us yet."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "Also the motive <CLT=cltSTRONG>card key<CLT=cltNORMAL> that Kokichi took is\nsomewhere out there..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Maki for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's fine if nothing happens, but...\nMaybe, I'm just overthinking this."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Maki..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I grew a little closer today."
+  }
+]

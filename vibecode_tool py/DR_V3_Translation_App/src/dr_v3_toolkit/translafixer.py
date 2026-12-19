@@ -11,15 +11,15 @@ from difflib import SequenceMatcher
 from pathlib import Path
 from typing import Callable, Iterable
 
-from .discovery import iter_po_files
-from .models import POFile
-from .po_io import save_po
-from .text_index import corpus_signature, get_cached_po, load_po_clone, text_index_generation
+from .discovery import iter_json_files
+from .models import JsonFile
+from .json_io import save_json
+from .text_index import corpus_signature, get_cached_json, load_json_clone, text_index_generation
 
 
 @dataclass(slots=True)
 class TranslafixSourceConflict:
-    msgid: str
+    source_text: str
     first_translation: str
     other_translation: str
     file: Path
@@ -54,7 +54,7 @@ class TranslationSuggestion:
 
 @dataclass(slots=True)
 class ReferenceTranslationConflictEntry:
-    """One reference entry whose msgid has multiple different translations."""
+    """One reference entry whose source_text has multiple different translations."""
 
     key: str
     source: str
@@ -64,7 +64,7 @@ class ReferenceTranslationConflictEntry:
     row: int
     uid: str
     line: int
-    msgctxt: str
+    entry_key: str
     variants: int = 0
 
 
@@ -94,8 +94,8 @@ class TranslafixResult:
     skipped_source_targets: int = 0
 
     @property
-    def ambiguous_msgids(self) -> int:
-        return len({c.msgid for c in self.conflicts})
+    def ambiguous_source_texts(self) -> int:
+        return len({c.source_text for c in self.conflicts})
 
     @property
     def total_matched(self) -> int:
@@ -159,7 +159,7 @@ def _canonical_clt_tag(match: re.Match[str]) -> str:
 def suggestion_match_key(text: str) -> str:
     """Return exact parsed source text used to calculate suggestion percentage.
 
-    Suggestion similarity is intentionally raw after PO parsing: CLT tags, real
+    Suggestion similarity is intentionally raw after JSON parsing: CLT tags, real
     line breaks, whitespace, punctuation, and case all affect the percentage.
     No visible-text cleanup or whitespace normalization is performed here.
     """
@@ -259,20 +259,20 @@ class TranslationSuggestionIndex:
         if candidate.key:
             self.by_first_char[candidate.key[:1].casefold()].append(idx)
 
-    def add_po_file(self, po_file: POFile, path: str | Path | None = None) -> int:
-        """Add translated entries from an already loaded PO file.
+    def add_json_file(self, json_file: JsonFile, path: str | Path | None = None) -> int:
+        """Add translated entries from an already loaded JSON file.
 
-        The GUI uses this to layer the current in-memory PO over the disk-backed
+        The GUI uses this to layer the current in-memory JSON over the disk-backed
         suggestion index, so unsaved edits and freshly saved translations can be
         suggested immediately without reparsing the whole Working-folder set.
         Returns the number of new candidates added after de-duplication.
         """
 
-        source_path = Path(path) if path is not None else (po_file.path or Path("<current-po>"))
+        source_path = Path(path) if path is not None else (json_file.path or Path("<current-JSON>"))
         before = len(self.candidates)
-        for row, entry in enumerate(po_file.entries):
-            source = _norm(entry.msgid)
-            translation = _norm(entry.msgstr)
+        for row, entry in enumerate(json_file.entries):
+            source = _norm(entry.source_text)
+            translation = _norm(entry.translated_text)
             if not source.strip() or not translation.strip():
                 continue
             key = suggestion_match_key(source)
@@ -281,8 +281,8 @@ class TranslationSuggestionIndex:
             self.add(
                 _SuggestionCandidate(
                     key=key,
-                    source=entry.msgid,
-                    translation=entry.msgstr,
+                    source=entry.source_text,
+                    translation=entry.translated_text,
                     speaker=entry.speaker,
                     file=source_path,
                     row=row,
@@ -300,7 +300,7 @@ class TranslationSuggestionIndex:
         exclude_files: Iterable[str | Path] = (),
         log: Callable[[str], None] | None = None,
     ) -> tuple["TranslationSuggestionIndex", TranslafixResult]:
-        source_paths = list(_iter_source_po_files(sources))
+        source_paths = list(_iter_source_json_files(sources))
         excluded = {_resolve(Path(path)) for path in exclude_files}
         excluded_key = tuple(sorted(str(path) for path in excluded))
         cache_key = _corpus_cache_key(source_paths, "suggestions", excluded_key)
@@ -312,22 +312,22 @@ class TranslationSuggestionIndex:
 
         result = TranslafixResult()
         index = cls()
-        for po_path in source_paths:
+        for json_path in source_paths:
             result.source_files += 1
-            result.source_paths.append(po_path)
-            if _resolve(po_path) in excluded:
+            result.source_paths.append(json_path)
+            if _resolve(json_path) in excluded:
                 result.skipped_source_targets += 1
                 continue
             try:
-                po_file = get_cached_po(po_path)
+                json_file = get_cached_json(json_path)
             except Exception as exc:
                 if log is not None:
-                    log(f"ERROR reading suggestion source {po_path}: {exc}")
+                    log(f"ERROR reading suggestion source {json_path}: {exc}")
                 continue
-            for row, entry in enumerate(po_file.entries):
+            for row, entry in enumerate(json_file.entries):
                 result.source_entries += 1
-                source = _norm(entry.msgid)
-                translation = _norm(entry.msgstr)
+                source = _norm(entry.source_text)
+                translation = _norm(entry.translated_text)
                 if not source.strip():
                     continue
                 if not translation.strip():
@@ -340,10 +340,10 @@ class TranslationSuggestionIndex:
                 index.add(
                     _SuggestionCandidate(
                         key=key,
-                        source=entry.msgid,
-                        translation=entry.msgstr,
+                        source=entry.source_text,
+                        translation=entry.translated_text,
                         speaker=entry.speaker,
-                        file=po_path,
+                        file=json_path,
                         row=row,
                         uid=entry.uid,
                         token_count=len(tokens),
@@ -360,7 +360,7 @@ class TranslationSuggestionIndex:
         max_candidates = max(1, max_candidates)
         counts: dict[int, int] = defaultdict(int)
 
-        # Exact msgid matches are always worth scoring first. They are usually the
+        # Exact source_text matches are always worth scoring first. They are usually the
         # best suggestion and this avoids losing them in very large folders full of
         # common words.
         exact_indexes = self.by_key.get(target_key, [])
@@ -476,7 +476,7 @@ def _norm(text: str) -> str:
     return unicodedata.normalize("NFC", text or "")
 
 
-def msgid_match_key(text: str) -> str:
+def source_text_match_key(text: str) -> str:
     """Return the Translafixer comparison key for original text.
 
     CLT tags are layout/control markers, not real English text. Matching ignores
@@ -487,11 +487,11 @@ def msgid_match_key(text: str) -> str:
     return re.sub(r"\s+", " ", stripped).strip()
 
 
-def reference_duplicate_msgid_key(text: str) -> str:
+def reference_duplicate_source_text_key(text: str) -> str:
     """Return the exact raw source text used by the duplicate views.
 
     No whitespace, line-break, Unicode, or CLT normalization is applied. This
-    makes source grouping byte-for-text exact after PO parsing: a line break, a
+    makes source grouping byte-for-text exact after JSON parsing: a line break, a
     space, or any CLT spelling/layout difference creates a different group.
     """
     return text or ""
@@ -501,7 +501,7 @@ def _resolve(path: Path) -> Path:
     return path.expanduser().resolve(strict=False)
 
 
-def iter_source_po_files(sources: str | Path | Iterable[str | Path]) -> Iterable[Path]:
+def iter_source_json_files(sources: str | Path | Iterable[str | Path]) -> Iterable[Path]:
     """Yield unique source .json files from files and/or folders.
 
     Explicit .json files are accepted even when named ``- Copy.json`` because choosing
@@ -518,7 +518,7 @@ def iter_source_po_files(sources: str | Path | Iterable[str | Path]) -> Iterable
         p = Path(item).expanduser()
         candidates: Iterable[Path]
         if p.is_dir():
-            candidates = iter_po_files(p, include_copy=False)
+            candidates = iter_json_files(p, include_copy=False)
         elif p.is_file() and p.suffix.lower() == ".json":
             candidates = [p]
         else:
@@ -532,14 +532,14 @@ def iter_source_po_files(sources: str | Path | Iterable[str | Path]) -> Iterable
             yield Path(candidate)
 
 
-def collect_source_po_files(sources: str | Path | Iterable[str | Path]) -> list[Path]:
+def collect_source_json_files(sources: str | Path | Iterable[str | Path]) -> list[Path]:
     """Return source .json files from selected files/folders as a concrete list."""
-    return list(iter_source_po_files(sources))
+    return list(iter_source_json_files(sources))
 
 
-def _iter_source_po_files(sources: str | Path | Iterable[str | Path]) -> Iterable[Path]:
+def _iter_source_json_files(sources: str | Path | Iterable[str | Path]) -> Iterable[Path]:
     # Backward-compatible internal alias.
-    yield from iter_source_po_files(sources)
+    yield from iter_source_json_files(sources)
 
 
 def build_translation_map(
@@ -547,17 +547,17 @@ def build_translation_map(
     *,
     include_empty: bool = False,
 ) -> tuple[dict[str, str], TranslafixResult]:
-    """Build msgid -> msgstr from selected correct translation files.
+    """Build source_text -> translated_text from selected correct translation files.
 
-    Matching intentionally uses the original text (msgid), not file name or context.
-    Empty source msgstr values are always ignored so Translafixer cannot blank out
+    Matching intentionally uses the original text (source_text), not file name or context.
+    Empty source translated_text values are always ignored so Translafixer cannot blank out
     target translations. ``include_empty`` is accepted only for compatibility and
-    is intentionally ignored. If the same msgid has different non-empty
-    translations in the source files, that msgid is marked ambiguous and removed
+    is intentionally ignored. If the same source_text has different non-empty
+    translations in the source files, that source_text is marked ambiguous and removed
     from the usable map so the fixer does not write a wrong translation into
     another context.
     """
-    source_paths = list(_iter_source_po_files(source_files))
+    source_paths = list(_iter_source_json_files(source_files))
     cache_key = _corpus_cache_key(source_paths, "translation-map")
     with _AGGREGATE_CACHE_LOCK:
         cached = _TRANSLATION_MAP_CACHE.get(cache_key)
@@ -569,36 +569,36 @@ def build_translation_map(
     translations: dict[str, str] = {}
     ambiguous: set[str] = set()
 
-    for po_path in source_paths:
+    for json_path in source_paths:
         result.source_files += 1
-        result.source_paths.append(po_path)
-        po_file = get_cached_po(po_path)
-        for entry in po_file.entries:
+        result.source_paths.append(json_path)
+        json_file = get_cached_json(json_path)
+        for entry in json_file.entries:
             result.source_entries += 1
-            msgid = msgid_match_key(entry.msgid)
-            msgstr = _norm(entry.msgstr)
-            if not msgid:
+            source_text = source_text_match_key(entry.source_text)
+            translated_text = _norm(entry.translated_text)
+            if not source_text:
                 continue
-            if not msgstr.strip():
+            if not translated_text.strip():
                 result.empty_source_entries += 1
                 continue
-            if msgid in ambiguous:
+            if source_text in ambiguous:
                 continue
-            existing = translations.get(msgid)
+            existing = translations.get(source_text)
             if existing is None:
-                translations[msgid] = msgstr
+                translations[source_text] = translated_text
                 continue
-            if existing == msgstr:
+            if existing == translated_text:
                 result.duplicate_same += 1
                 continue
-            ambiguous.add(msgid)
-            translations.pop(msgid, None)
+            ambiguous.add(source_text)
+            translations.pop(source_text, None)
             result.conflicts.append(
                 TranslafixSourceConflict(
-                    msgid=msgid,
+                    source_text=source_text,
                     first_translation=existing,
-                    other_translation=msgstr,
-                    file=po_path,
+                    other_translation=translated_text,
+                    file=json_path,
                     line=entry.line,
                 )
             )
@@ -622,11 +622,11 @@ def _find_reference_duplicate_source_entries(
 
     When ``only_conflicts`` is true, only duplicate source groups with different
     translations are returned. When false, every duplicate source group is
-    returned, even when all translations are identical. Empty msgstr rows are
+    returned, even when all translations are identical. Empty translated_text rows are
     included by default so missing translations can be fixed from nearby
     duplicates, but groups where every translation is empty are skipped.
     """
-    source_paths = list(_iter_source_po_files(reference_files))
+    source_paths = list(_iter_source_json_files(reference_files))
     cache_key = _corpus_cache_key(source_paths, "duplicates", include_empty, only_conflicts)
     with _AGGREGATE_CACHE_LOCK:
         cached = _DUPLICATE_SCAN_CACHE.get(cache_key)
@@ -637,16 +637,16 @@ def _find_reference_duplicate_source_entries(
     result = TranslafixResult()
     grouped: dict[str, list[ReferenceTranslationConflictEntry]] = defaultdict(list)
 
-    for po_path in source_paths:
+    for json_path in source_paths:
         result.source_files += 1
-        result.source_paths.append(po_path)
-        po_file = get_cached_po(po_path)
-        for row, entry in enumerate(po_file.entries):
+        result.source_paths.append(json_path)
+        json_file = get_cached_json(json_path)
+        for row, entry in enumerate(json_file.entries):
             result.source_entries += 1
-            key = reference_duplicate_msgid_key(entry.msgid)
+            key = reference_duplicate_source_text_key(entry.source_text)
             if not key:
                 continue
-            translation = entry.msgstr or ""
+            translation = entry.translated_text or ""
             if not translation.strip():
                 result.empty_source_entries += 1
                 if not include_empty:
@@ -654,14 +654,14 @@ def _find_reference_duplicate_source_entries(
             grouped[key].append(
                 ReferenceTranslationConflictEntry(
                     key=key,
-                    source=entry.msgid,
-                    translation=entry.msgstr,
+                    source=entry.source_text,
+                    translation=entry.translated_text,
                     speaker=entry.speaker,
-                    file=po_path,
+                    file=json_path,
                     row=row,
                     uid=entry.uid,
                     line=entry.line,
-                    msgctxt=entry.msgctxt or "",
+                    entry_key=entry.entry_key or "",
                 )
             )
 
@@ -690,7 +690,7 @@ def _find_reference_duplicate_source_entries(
             for entry in entries:
                 result.conflicts.append(
                     TranslafixSourceConflict(
-                        msgid=entry.key,
+                        source_text=entry.key,
                         first_translation="",
                         other_translation=entry.translation,
                         file=entry.file,
@@ -712,10 +712,10 @@ def find_reference_translation_conflicts(
     *,
     include_empty: bool = True,
 ) -> tuple[list[ReferenceTranslationConflictEntry], TranslafixResult]:
-    """Return reference entries where the same msgid has different translations.
+    """Return reference entries where the same source_text has different translations.
 
     Grouping and translation comparison are raw. Line breaks, whitespace,
-    Unicode form, and CLT tags are all significant. Empty msgstr values are
+    Unicode form, and CLT tags are all significant. Empty translated_text values are
     included by default unless every entry in the duplicate group is empty.
     """
     return _find_reference_duplicate_source_entries(
@@ -749,28 +749,28 @@ def apply_translafix(
     stop_requested: Callable[[], bool] | None = None,
     progress: Callable[[int, int, Path], None] | None = None,
 ) -> TranslafixResult:
-    """Rewrite target msgstr values when target msgid exists in source files.
+    """Rewrite target translated_text values when target source_text exists in source files.
 
-    Selected source files supply known-good translations. Empty source msgstr values
+    Selected source files supply known-good translations. Empty source translated_text values
     are always skipped, even if ``include_empty`` is passed by old callers, so the
     fixer never copies blank translations over real target text. The target folder
     is scanned recursively and every non-Copy .json file is updated by matching
-    original msgid. If a selected source file also lives inside the target folder,
+    original source_text. If a selected source file also lives inside the target folder,
     it is skipped so the fixer never rewrites its own source material.
     """
     translations, result = build_translation_map(source_files)
     if log is not None:
-        log(f"Source files: {result.source_files} | usable msgid translations: {result.usable_translations}")
+        log(f"Source files: {result.source_files} | usable source_text translations: {result.usable_translations}")
         if result.conflicts:
-            log(f"Ambiguous source msgid skipped: {result.ambiguous_msgids}")
+            log(f"Ambiguous source source_text skipped: {result.ambiguous_source_texts}")
 
     source_resolved = {_resolve(path) for path in result.source_paths}
     target_paths = []
-    for po_path in iter_po_files(target_folder):
-        if _resolve(po_path) in source_resolved:
+    for json_path in iter_json_files(target_folder):
+        if _resolve(json_path) in source_resolved:
             result.skipped_source_targets += 1
             continue
-        target_paths.append(po_path)
+        target_paths.append(json_path)
     result.target_files = len(target_paths)
 
     if log is not None and result.skipped_source_targets:
@@ -780,47 +780,47 @@ def apply_translafix(
     if progress is not None and target_paths:
         progress(0, total_targets, target_paths[0])
 
-    for file_index, po_path in enumerate(target_paths, start=1):
+    for file_index, json_path in enumerate(target_paths, start=1):
         if stop_requested is not None and stop_requested():
             break
 
-        file_result = TranslafixFileResult(file=po_path)
+        file_result = TranslafixFileResult(file=json_path)
         result.files.append(file_result)
         try:
-            po_file = load_po_clone(po_path)
+            json_file = load_json_clone(json_path)
             changed = False
-            for entry in po_file.entries:
+            for entry in json_file.entries:
                 if stop_requested is not None and stop_requested():
                     break
-                msgid = msgid_match_key(entry.msgid)
-                if msgid not in translations:
+                source_text = source_text_match_key(entry.source_text)
+                if source_text not in translations:
                     continue
                 file_result.matched += 1
-                replacement = translations[msgid]
-                if _norm(entry.msgstr) == replacement:
+                replacement = translations[source_text]
+                if _norm(entry.translated_text) == replacement:
                     file_result.unchanged += 1
                     continue
-                entry.msgstr = replacement
+                entry.translated_text = replacement
                 file_result.changed += 1
                 changed = True
 
             if changed and not dry_run:
                 if create_backup:
-                    backup_path = po_path.with_name(po_path.name + ".translafixer.bak")
+                    backup_path = json_path.with_name(json_path.name + ".translafixer.bak")
                     if not backup_path.exists():
-                        shutil.copy2(po_path, backup_path)
+                        shutil.copy2(json_path, backup_path)
                     file_result.backup_path = backup_path
-                save_po(po_file, po_path)
+                save_json(json_file, json_path)
 
             if log is not None and (file_result.changed or file_result.matched):
                 action = "would change" if dry_run else "changed"
-                log(f"{po_path}: matched={file_result.matched} | {action}={file_result.changed} | unchanged={file_result.unchanged}")
+                log(f"{json_path}: matched={file_result.matched} | {action}={file_result.changed} | unchanged={file_result.unchanged}")
         except Exception as exc:
             file_result.error = str(exc)
             if log is not None:
-                log(f"ERROR {po_path}: {exc}")
+                log(f"ERROR {json_path}: {exc}")
         finally:
             if progress is not None:
-                progress(file_index, total_targets, po_path)
+                progress(file_index, total_targets, json_path)
 
     return result

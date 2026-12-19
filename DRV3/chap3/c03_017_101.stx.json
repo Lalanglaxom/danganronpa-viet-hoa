@@ -1,0 +1,343 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*ding dong ding dong!*"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The intercom? This early in the morning?\nI wonder who it could be..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "L-Let's hurry and stop Angie, so we \ncan put an end to all this spooky stuff!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "If things get any scarier, I'll seriously \ndie from a heart attack!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "I can't believe someone your age would hide\nin bed because they're afraid of ghosts..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "W-Well, y'know... This is...uh, just how \nmy body is. Can't do anything about it..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "So you can stand to be around assassins,\nbut ghosts are where you draw the line?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Maki Harukawa",
+    "Text": "I've been told that I'm scarier than any\nghost."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? I'm not scared of you at all."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Didn't I tell you? You're just a weak coward.\nAnd you just started your training."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "You, of all people, don't get to call me weak."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "Sh-Shut up!\nLet's go and stop Angie!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Let's bring Kaito to Angie before he\npasses out in terror."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This early in the morning?\nI wonder who it could be..."
+  },
+  {
+    "Id": 18,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 19,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 20,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 21,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "What's with that face...?\nYou look like you just woke up."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I *did* just wake up.\nThe announcement was just a minute ago."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Maki Harukawa",
+    "Text": "You wake up to *that*?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Maki Harukawa",
+    "Text": "If you rely on that announcement as your alarm\nclock, you'll start getting used to this place."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, I suppose that's true..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaito Momota",
+    "Text": "It's fine. Let's just go stop the ritual."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Kaito?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaito Momota",
+    "Text": "I heard from Maki Roll. It seems like Angie's\ngonna do the ritual."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Maki Harukawa",
+    "Text": "Maki Roll...? Don't give me such a weird\nnickname."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You brought Kaito here, Maki?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Is that weird? We need a backup plan in\ncase the straightforward approach fails."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Maki Harukawa",
+    "Text": "Who better than Kaito for a...less than\nstraightforward approach?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But, Kaito...are you feeling okay?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaito Momota",
+    "Text": "Heh, we don't have time to be worrying \nabout me."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaito Momota",
+    "Text": "We gotta put a stop to this ridiculous\n\"<CLT=cltSTRONG>resurrecting the dead<CLT=cltNORMAL>\" crap..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaito Momota",
+    "Text": "And then...we can finally drop that topic.\nOr else...I'm not gonna last..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Not gonna last?\nKaito...are you..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Scared?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it's just that I remember that you\ndon't like talking about ghosts and stuff..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now that I think about it, you've\nbeen acting strange ever since..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "we started talking about\n<CLT=cltSTRONG>resurrecting the dead<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kaito Momota",
+    "Text": "D-D-Don't be stupid!\nTh-There's no way!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah. So I was right."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wait... You mean the reason you didn't come\nto training is because you were scared?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "I-It's not that I'm scared...\nThat's just how my body is."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm fine when it comes to cramped areas, space,\nand zero gravity, but...ghost stories..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaito Momota",
+    "Text": "Since I was a kid, whenever I hear them...\nI start to feel sick..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito was looking more and more pale\nas he spoke..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaito Momota",
+    "Text": "Cuz of that...I haven't been able to eat or \nsleep since all this crap started..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So that's what happened..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "So...let's hurry and stop Angie, so we \ncan put an end to all this spooky stuff!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaito Momota",
+    "Text": "If things get any scarier, I'll seriously \ndie from a heart attack!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-Why are you looking at me like that?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "Unbelievable... You always act like you're\nnot afraid of anything."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "Sh-Shut up!\nLet's...just go stop Angie already!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "C'mon, bro! C'mon, Maki Roll!\nHurry up!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Maki Harukawa",
+    "Text": "Seriously...don't call me Maki Roll."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Anyway...let's go to Angie's lab."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a normal bed.\nIt was pretty comfortable."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Do they plan for us to wear this forever?\nIt makes it easier to tell us apart, I suppose..."
+  }
+]

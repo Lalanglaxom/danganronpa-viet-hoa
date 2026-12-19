@@ -1,0 +1,183 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Miu was going to <CLT=cltSTRONG>meet up<CLT=cltNORMAL> with\nsomeone in the Virtual World..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "Mm-hm, with me! I was supposed to meet \nup with Miu on the roof of the mansion."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What? Is that true!?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "I overheard them talking about it at the chapel."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kokichi Oma",
+    "Text": "By the way, *Miu* asked to meet up with me\nbefore we went into the Virtual World..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kokichi Oma",
+    "Text": "I totally forgot where we were supposed to\nmeet, so good thing Kee-boy spied on us."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Wait, so Miu called Kokichi out?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "If Miu brought the hammer... I wonder \nwhat she was planning to do with it?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Kokichi's already figured it out.\nShe was planning to..."
+  },
+  {
+    "Id": 9,
+    "Choice": "0",
+    "Text": "Kill Kokichi"
+  },
+  {
+    "Id": 10,
+    "Choice": "1",
+    "Text": "Make Kokichi kill someone"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She gave the hammer to Kokichi...\nand asked him to kill for her...?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Maki Harukawa",
+    "Text": "What are you saying? If you can't answer\ncorrectly, then don't say anything useless."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 14,
+    "Choice": "2",
+    "Text": "Plan a murder with Kokichi"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps she was going to plot\na murder with Kokichi as a partner."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kokichi Oma",
+    "Text": "Any plan made by Miu would be boring, \nso that would be a no-go for me!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kokichi Oma",
+    "Text": "It'd totally be different if it was me though. I'd\nplan out an awesome-and-not-boring crime!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey! Don't say things like that!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 20,
+    "Choice": "3",
+    "Text": "Confess her love for Kokichi"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She was going to confess her love for Kokichi...\nand use the hammer if he turned her down..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Confessions on the rooftop or under a \ntree are stereotypical, but I admire them..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But, um...I think this situation \nmay have been a bit different..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kokichi Oma",
+    "Text": "No, seriously...what was she trying to do?\nShuichi, maybe you can tell me?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 28,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Miu asked to meet up with Kokichi\nso she could use the hammer..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "She was trying to kill Kokichi."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "She was what!?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yep. She plotted to meet up with me and\nthen kill me with the hammer..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you want to prove this, you'll need\nto figure out Miu's plan, okay?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Miu's plan, huh?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I'm sure if I analyze the clues we've\nfound, I can figure something out."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Alright, let's do it!"
+  }
+]

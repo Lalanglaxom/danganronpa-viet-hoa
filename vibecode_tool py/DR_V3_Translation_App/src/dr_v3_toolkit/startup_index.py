@@ -5,7 +5,7 @@ from __future__ import annotations
 from collections.abc import Mapping
 from pathlib import Path
 
-from .discovery import iter_po_files
+from .discovery import iter_json_files
 from .dr_options import DR_FILE_OPTION_KEYS
 
 _EXTRA_PATH_FLAGS = (
@@ -14,7 +14,7 @@ _EXTRA_PATH_FLAGS = (
     "linewrap_include_extra_path",
     "search_include_extra_path",
     "translafixer_include_extra_path",
-    "po_viewer_include_extra_path",
+    "json_viewer_include_extra_path",
     "gemini_web_include_extra_path",
 )
 
@@ -55,13 +55,13 @@ def configured_index_roots(config: Mapping[str, object]) -> list[Path]:
     return roots
 
 
-def configured_po_files(config: Mapping[str, object]) -> list[Path]:
-    """Collect unique non-copy PO files from all startup index roots."""
+def configured_json_files(config: Mapping[str, object]) -> list[Path]:
+    """Collect unique non-copy JSON files from all startup index roots."""
 
     files: list[Path] = []
     seen: set[str] = set()
     for root in configured_index_roots(config):
-        for path in iter_po_files(root):
+        for path in iter_json_files(root):
             key = _path_key(path)
             if key in seen:
                 continue

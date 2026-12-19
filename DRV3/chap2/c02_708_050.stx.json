@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I wonder what Monokuma plans to do next."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kirumi for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kirumi Tojo",
+    "Text": "No, there is no point thinking about it."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Anyway, I found a vacuum cleaner,\nso I have decided to use it at once."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time gawking at\nKirumi's beautiful cleaning techniques."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I grew a little closer today."
+  }
+]

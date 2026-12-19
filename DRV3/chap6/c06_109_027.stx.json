@@ -1,0 +1,423 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It leads to the hidden room!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The girls bathroom and the hidden room\nin the library are connected..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The library isn't the only way to get in and\nout of the hidden room..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hidden room had this secret\npassageway leading out of it."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And that passageway connects to the\ngirls bathroom on the first floor."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But this passageway..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>wasn't on Rantaro's Survivor Perk map."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This passageway was <CLT=cltSTRONG>hidden<CLT=cltMIND>,\neven from him."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A hidden passageway that only the\nmastermind knows about."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A passageway connected to\nthe girls bathroom..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Hidden Room Passageway<CLT=cltSYSTEM>\" has been added\nto the Truth Bullets section of your Monopad."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Once more...I shall reveal the secret behind\nmy escape from the sealed room."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, please do."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Right after you guys left this room, there was\na huge explosion and I got flipped over..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "When I came to my senses...it looked like this."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm surprised you weren't hurt..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Since I've been using my magic a lot lately..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "A magical backlash must have happened\nand the way out got buried in rubble."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Even I, the wise and powerful Himiko, panicked\na little bit when I saw I was trapped in here."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What happened after that?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I banged on the walls and the floor and yelled\nfor help. Calmly and rationally, of course..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I'm sure."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then, I happened to find that hidden \npathway and that's how I got out..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then I ran into Keebo and he told me you were \nin one of the classrooms on the 2nd floor..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So I rushed over there..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see...so that's what happened.\nI understand now."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Well? Was I...useful?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It seems Himiko is still\nconcerned about that..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Himiko Yumeno",
+    "Text": "W-Well? Was I...useful?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Himiko Yumeno",
+    "Text": "After all, I am the <CLT=cltSTRONG>Ultimate Mage<CLT=cltNORMAL>!\nHiii hee hee hee!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't go back yet."
+  },
+  {
+    "Id": 35,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 36,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 37,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 38,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Rubble blocks the way into\nthe library."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So you *have* to go through the hidden\npassageway to get out of the hidden room."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Motherkuma is lying on the ground,\nlikely due to the explosion."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it...broken?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Mother Monokuma",
+    "Text": "...I'm busted."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Mother Monokuma",
+    "Text": "Ahhh... It's over. I can't go on..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Mother Monokuma",
+    "Text": "I can't birth Monokumas anymore...\nI wanted to birth more and more and more..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Birth Monokumas, huh?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey... Is it true that you can\nmake spare Monokumas?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Mother Monokuma",
+    "Text": "O-Of course it's true..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Mother Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Mother Monokuma",
+    "Text": "Fine... Since this is the end for me, I guess\nI'll say it.."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Mother Monokuma",
+    "Text": "I have a built-in voiceprint authentication\nsystem..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Mother Monokuma",
+    "Text": "I can't birth Monokumas unless the designated\nperson specifically says the word \"birth\"..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>\"Designated person\"?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Mother Monokuma",
+    "Text": "It's to ensure that my Monokumas are birthed\ninto a welcoming environment, y'know?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "W-Wait a minute, this \"designated person\"...\nDo you mean the mastermind?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Only the mastermind's voice command\nwill make you create a spare Monokuma?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Mother Monokuma",
+    "Text": "Puhu...puhuhu... Th-That hint was...on the\nhouse, so to speak..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Mother Monokuma",
+    "Text": "Ah-hahahaha! All glory to the killing game—!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "H-Hey!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Mother Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It seems like...it's really broken this time."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That was an important clue."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Motherkuma creates spare Monokumas after\nreceiving the mastermind's voice command."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Motherkuma isn't moving at all.\nShe's really broken."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "Still...we got an important clue."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Motherkuma \"births\" a spare Monokuma\nwith the mastermind's voice command."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That passageway was a vital clue, in that it\nled us here. There's nothing to check there."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should probably get out of here."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If the entrance to the bathroom were blocked\nby rubble, we'd be completely trapped."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko, let's go. I have a good\nidea of what's going on here."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? Something wrong?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "J-Just tell it to me straight...like a man."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Tell you what?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Himiko Yumeno",
+    "Text": "The hidden pathway I found...\nIs it a useful clue?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-I want to be useful for my friends."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But I can't help much in investigations,\ncan I? I couldn't find the mastermind..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, you're worried about that..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko, not only were you *useful*, you\nmay have cracked the case wide open."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Really!? If I found such an amazing clue,\nthat's proof I'm no ordinary person!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hiii hee hee hee!\nI'm terrified of my own magical power!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "R-Right...\nLet's get out of here."
+  }
+]

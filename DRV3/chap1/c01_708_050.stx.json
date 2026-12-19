@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Government-certified <CLT=cltSTRONG>Ultimates<CLT=typeNORMAL> now find\nthemselves forced to murder one another..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Perhaps...this is an act of terrorism."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I spend time with Kirumi?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...But I cannot imagine Monokuma having any\nsort of political agenda."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I may be brooding on this more than\nnecessary. I should calm myself."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time taking a walk in the\ncourtyard with Kirumi..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kirumi and I grew a little closer today."
+  }
+]

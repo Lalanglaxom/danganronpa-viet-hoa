@@ -22,18 +22,18 @@ def add_spaces_after_ellipsis_sandwiched(target_folder: str):
                 lines = f.readlines()
             
             changed = False
-            in_msgstr = False
+            in_translated_text = False
             
             for i, line in enumerate(lines):
                 # Turn off replacement if we hit an English string or context tag
-                if line.startswith('msgid') or line.startswith('msgctxt'):
-                    in_msgstr = False
+                if line.startswith('source_text') or line.startswith('entry_key'):
+                    in_translated_text = False
                 # Turn on replacement if we hit a Vietnamese translated string
-                elif line.startswith('msgstr'):
-                    in_msgstr = True
+                elif line.startswith('translated_text'):
+                    in_translated_text = True
                     
-                # Only modify lines if we are inside the msgstr section
-                if in_msgstr:
+                # Only modify lines if we are inside the translated_text section
+                if in_translated_text:
                     new_line = pattern.sub(r'... ', line)
                     if new_line != line:
                         lines[i] = new_line

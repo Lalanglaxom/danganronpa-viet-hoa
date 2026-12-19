@@ -1,0 +1,188 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "*cough, cough!*"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hidden door...is completely destroyed!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "...The door is open. We can finally enter."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-The mastermind's hiding in there!\nNo doubt about it!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But...is it okay to just go in there? \nWhat if we get attacked or something?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Then we'll just have to strike back."
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "I would join you, but I need to hold off\nthe Exisals here..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "Shuichi, it's all up to you. Please catch\nthe mastermind, no matter what."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "O-Okay...got it."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The mastermind is in here...?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That certainly is possible.\nWe should be careful."
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "I would join you, but I need to hold off\nthe Exisals here..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "Shuichi, it's all up to you. Please catch\nthe mastermind, no matter what."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "L-Let's go! I'll repel the mastermind \nwith my magic!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You don't have to tell me. I'm not going to\nkill... I'm just going to get revenge."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's weird... Sometimes, you're just like him,\nyou know?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "With Keebo's attack just now, the mastermind\nwas defeated! We win! Part 3 is over!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We shouldn't count on things ending\nthat easily..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Let's go through the door."
+  },
+  {
+    "Id": 19,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 20,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 21,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 22,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate the hidden room."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate the hidden room."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate the hidden room."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are so many things to investigate...\nI don't have time to be distracted by this."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright...let's go."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Maki Harukawa",
+    "Text": "I'll go in first... I'm the only one who can\nfight if anything happens."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh, yeah... Please."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Led by Maki, we walked through\nthe hidden door..."
+  }
+]

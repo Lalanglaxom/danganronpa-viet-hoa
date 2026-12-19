@@ -1,0 +1,718 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "K1-B0",
+    "Text": "Oh, Shuichi! Can you come with me?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is something wrong?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "I found something strange in the bathroom!\nPlease, hurry!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He shouted quickly and\nran into the bathroom."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you talking about, Keebo?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "Now that we're out of the bathroom, we\ncan get a lot more thinking done!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "R-Right..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "We're out of time..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "Let's head to the trial grounds. We need\nto settle our business with Kokichi."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Keebo was looking for you, y'know?\nHurry and get to the bathroom."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'm not gonna ask what you're going to do\nwith a robot in a bathroom..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What's on Himiko's mind...?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You and Keebo both look more refreshed now."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Refreshing each other in the boys bathroom...\nEven now, you can't help yourselves, huh?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is all Himiko's imagination, but I don't\neven want to touch that right now."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-It's time... I'll go on ahead, then."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is it so easy for you to\nbelieve Kaito is dead?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey...it's almost time for the class trial to\nstart, right? Was no one able to find Kokichi?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I wonder...\nI haven't heard from anyone."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I wonder where he went off to..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Did he disappear?\nHe can't still be in the hangar..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Or...under there..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Shuichi...do you think the one who \ndied was Kokichi?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I mean...your face says you want to think that."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But I think that's just plain impossible."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kokichi's been manipulating us all \nfrom the start..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I can't believe someone like that \ncould be killed by Kaito."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah! Of course, I don't mean to compliment\nKokichi or make fun of Kaito or anything!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I know.\nYou're probably right."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi has a good point."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I still don't have enough clues to\nconclude that Kokichi died."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I'm certain that one of\nthem must have."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Kokichi's Disappearance<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't mean to compliment Kokichi or\nsay anything bad about Kaito..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But Kokichi's been manipulating us \nthe whole time, y'know?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I can't believe someone like that \ncould be killed by Kaito."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It's...already starting."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "All of us... That means Kokichi will come too."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still some things I\nshould investigate here."
+  },
+  {
+    "Id": 46,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 47,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 48,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 49,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like a machine used to paint Exisals.\nIt smells kinda like paint thinner..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use. No matter how many times\nI investigate, I can't find more clues."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like a car wash.\nI imagine it's for cleaning the Exisals."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...There isn't anything suspicious about it."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "Hydraulic Press Up"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a lot of blood\naround the hydraulic press..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If we use this to lift up the hydraulic press,\nwe should be able to check the body..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But the power cord has been cut.\nThe press won't move."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In that case...we won't be able\nto check the body."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It will be difficult to do\nany kind of close inspection..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should be able to press the button\nto raise the press, but..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>the power cord is cut."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With no power, the press itself\nwon't move."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm certain that this was\ndone intentionally."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This must be the work of the culprit..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In that case...we won't be able\nto check the body."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In addition to the control buttons,\nthere's an \"Emergency Stop\" button."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The press would have been stopped\ninstantly if you used this..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well...if the culprit were planning this murder,\nthey'd have no use for it."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What concerns me more...\nis the <CLT=cltSTRONG>safety function<CLT=cltMIND>."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's right...this hydraulic press should\nhave had a safety function."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If the infrared sensor detects a living\nthing, the press stops automatically."
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well...it didn't stop when\nKeebo tried before..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If the sensor detected a person, the safety\nshould have stopped the press automatically."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Stop automatically, huh...?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's all that stands out to me right now.\nBut I should keep looking."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The Exisal is completely still,\nstanding in its storage space"
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If Kokichi is still alive, he could\nactivate it with the remote..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...that remote control Kokichi\nhas for the Exisals..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is it, exactly? Does he have that\nbecause he's the mastermind?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's all that stands out to me right now.\nBut I should keep looking."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "Exisal Green"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "Exisal Pink"
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "Exisal Yellow"
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "Exisal Blue"
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's an Exisal right in the middle\nof the hangar..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hatch is open as well.\nThe cockpit is exposed."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So this is how it looks on the inside.\nIt's small, but big enough for one person."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But only the Monokubs can disable\nthe hatch's electronic lock."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So only they can control the Exisals."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, on the other hand..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If you could disable the lock...\nyou could control the Exisal."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's all that stands out to me right now.\nBut I should keep looking."
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use.\nThere are no clues here."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a panel that controls the alarm system\nand electric barrier."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't see any reason to turn\nthem back on, though..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A sleeve is sticking out of the press.\nIt's definitely...Kaito's coat sleeve."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like...the left sleeve sticking\nout of the hydraulic press."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Only the sleeve is sticking out.\nNo part of the victim's body is visible..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Were they crushed completely?\nSo that only the sleeve remains?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Looking closely, the sleeve has\na single, small hole in it."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A small hole in the sleeve...\nWhat could have caused this?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No matter how many times I investigate...\nthat's about all I know."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't check the body, so I don't\nhave many clues to work with."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a faint trail of blood leading to\nthe press. A swipe pattern, as if dragged..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks as if it's coming\nfrom the bathroom."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This bloodstain suggests something was\ndragged from the bathroom to the press..."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I should inspect this closely..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's no use...\nNothing seems particularly suspicious."
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should head to the <CLT=cltSTRONG>Shrine of Judgment<CLT=cltMIND>\nin the courtyard."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhu... It's about that time."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Monokuma",
+    "Text": "That's right! It's time for the class trial,\nwhere <CLT=cltSTRONG>hope<CLT=typeNORMAL> and <CLT=cltSTRONG>despair<CLT=typeNORMAL> meet head-on!"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Monokuma",
+    "Text": "Please proceed to the Shrine of Judgment in\nthe courtyard, and head to the trial grounds."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Monokuma",
+    "Text": "Everyone needs to be there, got it!?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Monokuma",
+    "Text": "Anyone who's absent will be swiftly and\npermanently punished!"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Monokuma",
+    "Text": "Ah-hahahahaha! I wonder what kinda\ndespair awaits you this time?"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "\"Everyone\" needs to be there..."
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means...Kokichi or Kaito...\nWhoever is alive will be there."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Shuichi Saihara",
+    "Text": "At the trial...we'll know who the victim is."
+  }
+]

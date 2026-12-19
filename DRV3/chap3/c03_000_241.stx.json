@@ -1,0 +1,444 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is OUTLAW RUN,\nA driving game."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess it isn't ready to play yet..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is OUTLAW RUN,\nA driving game."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 8,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 9,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 10,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>OUTLAW RUN\nDriver's Manual"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Run over the targets with style\nand try to get the high score!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Get a bunch in a row, combos are stylin'!\nMonodam is a bonus and Monokid is a boost!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This has nothing to do with driving at all."
+  },
+  {
+    "Id": 16,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 17,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>TREASURE HUNTER! Monolith...\nIt's a game where you look for treasure..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess it isn't ready to play yet..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>TREASURE HUNTER! Monolith...\nIt's a game where you look for treasure..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll play it for a little while...?"
+  },
+  {
+    "Id": 22,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 23,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 24,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>TREASURE HUNTER! Monolith\nTreasure Hunting Guide"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Connect two or more of the same color!\nUncover the hidden salmon fossils!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Try to find the rare Monokub statues!\nDig them up whenever you see one!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Are salmon fossils treasure...?"
+  },
+  {
+    "Id": 30,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 31,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>SALMON FISHING!\nIt's a game where you fish for salmon."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 34,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 35,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 36,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>SALMON FISHING!\nSalmon Night"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>On this night, the salmon come left and right.\nUse your Monokuma Eye to find them."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Fish for the color Monokuma desires.\nIn Monodam a bonus, but beware the mines."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That was quite the poetic explanation..."
+  },
+  {
+    "Id": 42,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 43,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 46,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 47,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 48,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 54,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 55,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 58,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 59,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 60,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 66,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 67,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 70,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 71,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 72,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 78,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 79,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>These monitors are everywhere...\nI'm tired of seeing them."
+  }
+]

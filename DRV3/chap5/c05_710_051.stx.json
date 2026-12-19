@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Maki Harukawa",
+    "Text": "I wonder..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why were the <CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL> documents\nin Kaito's research lab?"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Should I hang out with Maki for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "Monokuma must've put them there for a reason...\nI have a bad feeling about this..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey, is there anything else we missed...?\nWe should check again."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I investigated Kaito's\nlab one more time..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki and I grew a little closer today."
+  }
+]

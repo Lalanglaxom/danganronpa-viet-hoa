@@ -1,0 +1,268 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Good morning, Kaito."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh... Hey, bro!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Perfect timing.\nCan I get your opinion on something?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? For what?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, it's about our training..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "Like I said before, my training is based\non a systematic method."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "But, I feel like something's missing..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You do...?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We've only done sit-ups and\npush-ups so far..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "Even if I don't need it myself, \nin order for you two to grow..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaito Momota",
+    "Text": "I feel like we should add something like martial\narts or some kind of mental training..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now that you mention it,\nI do have a practice sword..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh! Good idea! Practicing with those\nwill be a great training exercise."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright! Let's not wait till night! We're gonna\ndo this special training as soon as possible!"
+  },
+  {
+    "Id": 14,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 15,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 16,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 17,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Would you like to go with Kaito?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I'm actually okay..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey! You were the one who suggested it!\nChanging your mind is really unmanly, y'know!?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "B-But, I don't know if it's a good idea to\nswing a sword around, even a fake one..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, yeah...that's true.\nIn that case..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaito Momota",
+    "Text": "Let's do zen meditation...\nWe'll meditate on what we should do."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, let's go to breakfast for now.\nI'll go on ahead."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Zen meditation in the courtyard?\nThat might be tough on the legs..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, I got it."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaito Momota",
+    "Text": "It's decided! I'll bring Maki Roll, so let's \nmeet at the usual place!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kaito Momota",
+    "Text": "But first, breakfast.\nI'll see ya there!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaito Momota",
+    "Text": "We'll meditate on what we should do.\nBut let's eat first."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaito Momota",
+    "Text": "I'll go on ahead. Don't be late, bro!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Heyyyy! Come ouuuut!"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Where you hiding! Come talk to Gonta!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta? What's wrong?\nAre you looking for someone?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh! Good morning, Shuichi!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta not looking for person.\nGonta looking for tiny bug."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yes, I was wondering about that.\nHave you found any?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Well...Gonta no can find him."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta see him lots of times, so Gonta\npretty sure it not mistake..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But Gonta happy Shuichi love bugs so much!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?\nAh, um, I don't like bugs *that* much..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "What!? You hate bugs, Shuichi!?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No! I love them, Gonta!\nI said that before, right?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Oh yeah. You good person, so of course\nyou like bugs."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Alright! Gonta go find tiny bug for Shuichi!\nNo matter what it take!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Look forward to it!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...I still get chills thinking about\nthe <CLT=cltSTRONG>Insect Meet and Greet<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I used the item, the vine suddenly\nwithered... How does that work?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Pool Entranc Zelda Gimmick Plant"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So this is the key to the gate..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Casino Door Hexagon Wrench Gimmick(Closed)"
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Casino Door Hexagon Wrench Gimmick(Open)"
+  }
+]

@@ -1,0 +1,1503 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everyone was in the dining hall...\nbesides Kokichi and Kaito."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But mentally, they weren't really there.\nThe life had gone out of their eyes."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Everyone here looks terrible."
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "Really? Even I look terrible?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well...your face always looks like that."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What are we talking about...?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We're discussing how we wanna die, right?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I wanna go without suffering...\nMaki...can you do something about that?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "Sure...but before that, take a look at this."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is that...a Flashback Light?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "Even in such a dire situation, robophobia\nstill persists..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "I will not let Kokichi's <CLT=cltSTRONG>despair<CLT=cltNORMAL> win in the\nend..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "As students of Hope's Peak Academy, we\nmust unite and fight back against despair!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't stop me...I just wanna die."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Tenko...probably wouldn't be mad\nif I chose to die in this situation..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If we don't stop Kokichi—a <CLT=cltSTRONG>Remnant of Despair<CLT=cltNORMAL>—\nthen this despair will never end..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But something like that would be a cinch \nfor my magic! It's overflowing with <CLT=cltSTRONG>hope<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Himiko Yumeno",
+    "Text": "After you've undone the alarm system \nand electric barrier, then leave it to me!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The Flashback Light... But now that \nwe've learned everything..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There's...no point to it..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "How did I forget I was a student \nof Hope's Peak Academy...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "K1-B0",
+    "Text": "I suspect that Kokichi was very deliberate\nabout erasing our memories..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "K1-B0",
+    "Text": "Because we've gained newfound power now\nthat we remember Hope's Peak Academy."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hm, Kokichi was afraid of us awakening \nthe power of <CLT=cltSTRONG>hope<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Let's do it, Shuichi! Let's rescue Kaito\nand stop Kokichi!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Let's do it, Shuichi! Let's rescue Kaito\nand stop Kokichi!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is that...a Flashback Light?\nWhy does Maki have it?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should ask Maki about this."
+  },
+  {
+    "Id": 31,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 32,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 33,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 34,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is that...a Flashback Light?\nWhy does Maki have it?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Dining Hall Rules\""
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"You may eat any food you\nfind in the dining hall.\""
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"Please take responsibility for all utensils and\ndishes used and clean up after yourself.\""
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"The dining hall will be locked\nduring nighttime.\""
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is that...a Flashback Light?\nWhy does Maki have it?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should ask Maki about this."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...why do you have that?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Maki Harukawa",
+    "Text": "It was on top of the table when I went to\nthe dining hall this morning."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was just...sitting there?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Kokichi probably just put it there..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "To...confirm the truth, perhaps?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "If we use that Flashback Light, we may recover\nmemories that corroborate his story..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So we're supposed to use the <CLT=cltSTRONG>Flashback Light<CLT=typeNORMAL>\nto confirm the <CLT=cltSTRONG>truth<CLT=typeNORMAL> Kokichi told us..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We don't need to confirm anything...\nWe saw...the outside world for ourselves.."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do you want to die...comfortably?\nI can help you, but..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Maki Harukawa",
+    "Text": "We should check this Flashback Light first."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Why do we have to do that?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's the only thing we can do right now."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Maki Harukawa",
+    "Text": "If we're going to die, then we might as well do\nanything we can. We'll have no regrets that way."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Maki Harukawa",
+    "Text": "And...even if it is dangerous, it wouldn't\nmatter anymore, right?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Maki Harukawa",
+    "Text": "Either way, there's nothing for us to lose...\nWe don't have any hope left."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Maki Harukawa",
+    "Text": "So, let's do what we can."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, okay... Things won't end up any worse\nthan they already are."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So when you kill me...will it be like \nI'm falling asleep?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Then it's decided. Keebo, Shuichi...are you\nfine with that?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "K1-B0",
+    "Text": "Yes... Very well, then."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And thus it was decided,\nfairly painlessly."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A Flashback Light suddenly appeared.\nNothing could be more obvious and suspicious."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But because our spirits were already\nbroken, we had nothing to lose anyway..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Maki Harukawa",
+    "Text": "Okay...I'm going to turn it on."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki switched on the <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And at that moment..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The world—"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Flipped upside-down—"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Turned inside-out—"
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's... That's it!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remember!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Everything...is...connected..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And we...had forgotten..."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We had forgotten that\n<CLT=cltSTRONG>everything is connected<CLT=cltMIND>!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It all started at <CLT=cltSTRONG>that academy<CLT=cltMIND>..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A government-backed school that nurtured\nthe most talented students in various subjects..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSTRONG>Hope's Peak Academy<CLT=cltMIND>."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And the event that tore that school\napart...changed the world."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The biggest, most awful, most tragic\nevent in human history.\n"
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It triggered a wave of terrorism and war across\nthe world. Humanity's true <CLT=cltSTRONG>despair<CLT=cltMIND>."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Half the world was destroyed as a\nresult of the terrible violence."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And that tragedy was caused by\na single high school girl."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Despair<CLT=cltMIND>, Junko Enoshima."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She used whatever means necessary\nto paint the world in despair."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The killing game of the 78th class of\nHope's Peak Academy was the same way."
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Trapped by the <CLT=cltSTRONG>Ultimate Despair<CLT=cltMIND>,\nforced into a killing game..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But after <CLT=cltSTRONG>Junko Enoshima<CLT=cltMIND> died..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>the case was closed, and the world\nbegan to slowly recover."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But Junko's disciples, the <CLT=cltSTRONG>Remnants of Despair<CLT=cltMIND>,\nweren't done sowing chaos."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Future Foundation<CLT=cltMIND> fought against them,\ntrying to restore order."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>war between hope and despair<CLT=cltMIND>\ngrew more and more extreme..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The fight raged on, but came\nto a sudden end."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And...right then...\nIt was from then on that we remembered..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was the beginning of <CLT=cltSTRONG>our truth<CLT=cltMIND>!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>One day, terrible despair suddenly\nrained from the sky..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A countless number of meteorites fell upon\nthe world, carrying an unknown virus."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Emboldened by the <CLT=cltSTRONG>overwhelming despair<CLT=cltMIND>, the\n<CLT=cltSTRONG>Remnants<CLT=cltMIND> cried, \"Humanity deserves damnation!\""
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The Future Foundation was overwhelmed by the\nrenewed despair and quickly lost influence."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But then..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Makoto Naegi, together with the former\nmembers of the Future Foundation..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>started the <CLT=cltSTRONG>\"Gofer Project\"<CLT=cltMIND>\nat Hope's Peak Academy."
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>\"Only genius can overcome nature.\nAnd only hope can overcome despair...\""
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>\"Our young geniuses must escape this Earth,\nto become the seeds of the future...\""
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>\"That is the only hope for humanity.\""
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With those principles, the <CLT=cltSTRONG>Gofer Project<CLT=cltMIND> began,\nand 16 Hope's Peak students were selected."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We...were those 16 students."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's it! We weren't all attending\ndifferent high schools..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were all attending the rebuilt\nHope's Peak Academy!"
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were the students that applied after\nlearning Hope's Peak was rebuilt."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And the new Hope's Peak was\nlike the last, in that..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>it accepted applications for talented students,\nand cultivated <CLT=cltSTRONG>Ultimate<CLT=cltMIND> talents..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hope's Peak Academy was a large school,\nso we were all in separate classes..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But we were all students of \nHope's Peak Academy."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>From the candidates, the 16 of us were\nselected for the <CLT=cltSTRONG>Gofer Project<CLT=cltMIND> because.."
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...No, we weren't \"selected.\""
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were the only ones left."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The mysterious virus from the meteorites\nhad spread rapidly around the world..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The entire world was on the brink\nof extinction."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hope had almost triumphed...but cruel despair\ncame roaring back to overtake the world."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...we just happened to be immune to the virus..."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That was the reason why we were chosen\nfor the <CLT=cltSTRONG>Gofer Project<CLT=cltMIND>."
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I finally...remembered."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSTRONG>That world<CLT=cltMIND>...<CLT=cltSTRONG>this world<CLT=cltMIND>...\nIt's all connected!"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Everyone! Did you all remember!?"
+  },
+  {
+    "Id": 130,
+    "Speaker": "K1-B0",
+    "Text": "Yes! I can vividly recall <CLT=cltSTRONG>everything<CLT=typeNORMAL> now!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Y-Yeah... Why... How...could we forget \nsomething so important."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We were students of Hope's Peak Academy!"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We were the <CLT=cltSTRONG>symbols of hope<CLT=typeNORMAL> entrusted\nwith the survival of humanity!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Maki Harukawa",
+    "Text": "Except for...one person."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kokichi Oma...the mastermind behind this killing\ngame...his organization's real identity..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Maki Harukawa",
+    "Text": "They were the <CLT=cltSTRONG>Remnants of Despair<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. The cult organization out to\ndestroy the <CLT=cltSTRONG>Gofer Project<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Kokichi is the leader, that means he\ncontrols the <CLT=cltSTRONG>Remnants of Despair<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Out of all of us...he is the closest to the\n<CLT=cltSTRONG>Ultimate Despair<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's so obvious... A killing game like this \ncould only be done by the <CLT=cltSTRONG>Remnants of Despair<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Class trials... Monokuma... The students \nof Hope's Peak Academy..."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's all just like Junko Enoshima's \nkilling game."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Only someone who worships the Ultimate \nDespair would replicate that killing game."
+  },
+  {
+    "Id": 144,
+    "Speaker": "K1-B0",
+    "Text": "Which means that this killing game is just\nlike the one that came before..."
+  },
+  {
+    "Id": 145,
+    "Speaker": "K1-B0",
+    "Text": "It's a battle between hope and despair."
+  },
+  {
+    "Id": 146,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A killing game that mires hope\nin dark despair."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Maki Harukawa",
+    "Text": "Wait...hold on."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Maki Harukawa",
+    "Text": "If this was such an important killing game,\nthen why did Kokichi abandon it?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's also something the <CLT=cltSTRONG>Remnants of Despair<CLT=typeNORMAL>\nwould do. They admire Junko Enoshima, right?"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "He made an elaborate plan to cause us to \ndespair, but he got <CLT=cltSTRONG>bored<CLT=typeNORMAL> of that plan..."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wanting to feel the despair of your plan being \nruined... That's the <CLT=cltSTRONG>Ultimate Despair<CLT=typeNORMAL> for you."
+  },
+  {
+    "Id": 152,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What's wrong, Maki?"
+  },
+  {
+    "Id": 154,
+    "Speaker": "Maki Harukawa",
+    "Text": "Nothing... I'm just not convinced..."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's probably...fine, though.\nIt's not a big deal."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Are you sure?"
+  },
+  {
+    "Id": 157,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We finally learned the truth, but we \nstill can't do anything..."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Even if we get out of this academy, the outside\nworld is still destroyed."
+  },
+  {
+    "Id": 159,
+    "Speaker": "Himiko Yumeno",
+    "Text": "There's...no hope left for us."
+  },
+  {
+    "Id": 160,
+    "Speaker": "K1-B0",
+    "Text": "No! We just need to become that hope!"
+  },
+  {
+    "Id": 161,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? What's with you all of a sudden?"
+  },
+  {
+    "Id": 162,
+    "Speaker": "K1-B0",
+    "Text": "If all hope is lost, then it's up to us to become\nthat hope!"
+  },
+  {
+    "Id": 163,
+    "Speaker": "K1-B0",
+    "Text": "After all, we're students of Hope's Peak\nAcademy, aren't we!?"
+  },
+  {
+    "Id": 164,
+    "Speaker": "K1-B0",
+    "Text": "We're all that's left of the 16 who survived the\nbattle between hope and despair!"
+  },
+  {
+    "Id": 165,
+    "Speaker": "K1-B0",
+    "Text": "If we give up now, everyone who fought on the\nside of <CLT=cltSTRONG>hope<CLT=typeNORMAL> will have fought for nothing!"
+  },
+  {
+    "Id": 166,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fought for...nothing..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "K1-B0",
+    "Text": "That's...what my inner voice is telling me."
+  },
+  {
+    "Id": 168,
+    "Speaker": "K1-B0",
+    "Text": "That no matter what, I cannot abandon <CLT=cltSTRONG>hope<CLT=typeNORMAL>.\nI cannot give up..."
+  },
+  {
+    "Id": 169,
+    "Speaker": "K1-B0",
+    "Text": "Yes, that's what it's urging me to do."
+  },
+  {
+    "Id": 170,
+    "Speaker": "K1-B0",
+    "Text": "So I will not despair! Even if it's only a little,\nI will move forward with <CLT=cltSTRONG>hope<CLT=typeNORMAL>!"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Keebo..."
+  },
+  {
+    "Id": 172,
+    "Speaker": "K1-B0",
+    "Text": "Right now, there is no use in thinking about\nwhether our lives have meaning or not..."
+  },
+  {
+    "Id": 173,
+    "Speaker": "K1-B0",
+    "Text": "Because as long as we're alive, we still have the\npower to decide that meaning for ourselves..."
+  },
+  {
+    "Id": 174,
+    "Speaker": "K1-B0",
+    "Text": "That's what I believe <CLT=cltSTRONG>hope<CLT=typeNORMAL> is!"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's what <CLT=cltSTRONG>hope<CLT=typeNORMAL> is...\nI see... Yeah, you're right..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We're the students of the new <CLT=cltSTRONG>Hope's Peak\nAcademy<CLT=cltNORMAL>, rebuilt as the symbol of hope..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If we—the students of Hope's Peak—give up, \nthe world really will be plunged into despair!"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I got it! In the end, it's all about willpower!\nI'm gonna live till the end and never give up!"
+  },
+  {
+    "Id": 179,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We won't be able to do anything \nin that destroyed world..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But making the impossible possible \nis what magic is all about!"
+  },
+  {
+    "Id": 181,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's a pain, but it'll be worth it! I'll live!\nI'll live for a hundred million more years!"
+  },
+  {
+    "Id": 182,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You guys..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...You're right. Let's do it."
+  },
+  {
+    "Id": 184,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's fight, together!\nAgainst despair!"
+  },
+  {
+    "Id": 185,
+    "Speaker": "K1-B0",
+    "Text": "Yes! As long as we stand together, without\ngiving in to despair, we will find a new hope!"
+  },
+  {
+    "Id": 186,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We all stood in unison."
+  },
+  {
+    "Id": 187,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We each felt the power of <CLT=cltSTRONG>hope<CLT=cltMIND> coursing\nthrough us, driving our bodies."
+  },
+  {
+    "Id": 188,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The hope born in this academy,\na tree of life with roots down deep..."
+  },
+  {
+    "Id": 189,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It was supporting each and every\none of us."
+  },
+  {
+    "Id": 190,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... Motivation is rushing through \nmy entire body."
+  },
+  {
+    "Id": 191,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Hiii hee hee hee! \nThis is the power of <CLT=cltSTRONG>hope<CLT=typeNORMAL>!"
+  },
+  {
+    "Id": 192,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "With a laugh like that, you sound less like \na mage and more like a wicked witch."
+  },
+  {
+    "Id": 193,
+    "Speaker": "K1-B0",
+    "Text": "Kokichi may have left that <CLT=cltSTRONG>Flashback Light<CLT=typeNORMAL>\nto make us give up..."
+  },
+  {
+    "Id": 194,
+    "Speaker": "K1-B0",
+    "Text": "But if that was his plan, it failed."
+  },
+  {
+    "Id": 195,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's true...it does seem as though\nKokichi's plan went wrong somewhere."
+  },
+  {
+    "Id": 196,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The only person who can give us\n<CLT=cltSTRONG>Flashback Lights<CLT=cltMIND>...is Kokichi."
+  },
+  {
+    "Id": 197,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, so...what's our plan now?\nWhat are we going to do about Kokichi?"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Himiko Yumeno",
+    "Text": "We've gotta stop You-Know-Who, the <CLT=cltSTRONG>Remnant\nof Despair<CLT=typeNORMAL>, or this despair will never end."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Maki Harukawa",
+    "Text": "We have to...save Kaito, too."
+  },
+  {
+    "Id": 200,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, of course!"
+  },
+  {
+    "Id": 201,
+    "Speaker": "Himiko Yumeno",
+    "Text": "He's so stupidly positive. He's just the kind\nof guy we need at a time like this."
+  },
+  {
+    "Id": 202,
+    "Speaker": "K1-B0",
+    "Text": "With Kaito by our side encouraging us, then\neven if we are the only people left..."
+  },
+  {
+    "Id": 203,
+    "Speaker": "K1-B0",
+    "Text": "...I think we can still find a new hope."
+  },
+  {
+    "Id": 204,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Yeah...that's exactly right."
+  },
+  {
+    "Id": 205,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I knew that...even in a situation like this,\nhe'd think of something!"
+  },
+  {
+    "Id": 206,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The problem is...where *are* Kokichi and Kaito?"
+  },
+  {
+    "Id": 207,
+    "Speaker": "Maki Harukawa",
+    "Text": "They're in the Exisal hangar."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Both of them?"
+  },
+  {
+    "Id": 209,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi did say that Kaito would be\ntrapped in there, but..."
+  },
+  {
+    "Id": 210,
+    "Speaker": "Maki Harukawa",
+    "Text": "By chance... I happened to see Kokichi leaving\nthe hangar during nighttime yesterday."
+  },
+  {
+    "Id": 211,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "By chance? Really?"
+  },
+  {
+    "Id": 212,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I bet the truth is you were worried about \nKaito and were watching the hangar all day."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 214,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Looks like that was the case."
+  },
+  {
+    "Id": 215,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's not like I was worried about Kaito or\nanything. I just...had nothing else to do."
+  },
+  {
+    "Id": 216,
+    "Speaker": "Maki Harukawa",
+    "Text": "Also...I'm used to watching others, so it\nwasn't any trouble."
+  },
+  {
+    "Id": 217,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's important for assassins to watch their\ntargets, and think of ways to kill them—"
+  },
+  {
+    "Id": 218,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Stop, stop. We were just getting mushy,\nbut you had to make it all bloody instead."
+  },
+  {
+    "Id": 219,
+    "Speaker": "K1-B0",
+    "Text": "We know they're in the Exisal hangar, but how\ndo we get them out?"
+  },
+  {
+    "Id": 220,
+    "Speaker": "K1-B0",
+    "Text": "The hangar has an alarm system that will go\noff if anyone approaches the shutter."
+  },
+  {
+    "Id": 221,
+    "Speaker": "K1-B0",
+    "Text": "On top of that, Kokichi has the alarm remote\nkey to shut off that alarm system."
+  },
+  {
+    "Id": 222,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "And there's also an electric barrier, right?\nYou'd need to do something about that, too."
+  },
+  {
+    "Id": 223,
+    "Speaker": "K1-B0",
+    "Text": "Yes, but...even approaching the control panel\nwill set off the alarm, too..."
+  },
+  {
+    "Id": 224,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh... So many problems right from the start.\nWhat should we do?"
+  },
+  {
+    "Id": 225,
+    "Speaker": "Maki Harukawa",
+    "Text": "It'll be fine. I think I know how to stop the\nalarm system and the electric barrier."
+  },
+  {
+    "Id": 226,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Does she...have an idea?"
+  },
+  {
+    "Id": 227,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How do you plan to get past the\nalarm system and barrier?"
+  },
+  {
+    "Id": 228,
+    "Speaker": "Maki Harukawa",
+    "Text": "With the Electrohammer."
+  },
+  {
+    "Id": 229,
+    "Speaker": "Maki Harukawa",
+    "Text": "If you hit the control panel with it, it should\ndisable the electric barrier."
+  },
+  {
+    "Id": 230,
+    "Speaker": "Maki Harukawa",
+    "Text": "We did the same thing to the electronic lock \non the exit to the outside world."
+  },
+  {
+    "Id": 231,
+    "Speaker": "K1-B0",
+    "Text": "But...it won't work the same way on the\nalarm system, will it?"
+  },
+  {
+    "Id": 232,
+    "Speaker": "K1-B0",
+    "Text": "The alarm will go off before we can even get\nclose enough to use the Electrohammer..."
+  },
+  {
+    "Id": 233,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then, we'll use this."
+  },
+  {
+    "Id": 234,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, is that...?"
+  },
+  {
+    "Id": 235,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... It's not *exactly* a bomb, though.\nEven if it is called an <CLT=cltSTRONG>Electrobomb<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 236,
+    "Speaker": "Kokichi Oma",
+    "Text": "It jams electronic signals by scattering particles\nthat interfere with electromagnetic waves."
+  },
+  {
+    "Id": 237,
+    "Speaker": "Kokichi Oma",
+    "Text": "For two hours, any and all electronic devices\nwithin 50 yards will be completely disabled."
+  },
+  {
+    "Id": 238,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's perfect for any secret activities, too,\nsince it doesn't leave any debris behind."
+  },
+  {
+    "Id": 239,
+    "Speaker": "Kokichi Oma",
+    "Text": "This invention is extraordinary! But I only\nhave three of them..."
+  },
+  {
+    "Id": 240,
+    "Speaker": "Kokichi Oma",
+    "Text": "So I need to use them carefully. You guys will\nhave to settle for the Electrohammers."
+  },
+  {
+    "Id": 241,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wh-Why do you have that, Maki? There were\nonly three and I thought Kokichi had them—"
+  },
+  {
+    "Id": 242,
+    "Speaker": "Maki Harukawa",
+    "Text": "I stole it from his pocket."
+  },
+  {
+    "Id": 243,
+    "Speaker": "Maki Harukawa",
+    "Text": "...During that time."
+  },
+  {
+    "Id": 244,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh, as expected! Your kleptomania\nand terrifying glare are both first-class!"
+  },
+  {
+    "Id": 245,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 246,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Th-The terrifying glare part was a joke...\nSo...can you stop glaring at me so terrifyingly...?"
+  },
+  {
+    "Id": 247,
+    "Speaker": "K1-B0",
+    "Text": "Nice work, Maki! We can use that Electrobomb\nto get inside the hangar!"
+  },
+  {
+    "Id": 248,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Not only that, it will disable all communication."
+  },
+  {
+    "Id": 249,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That *should* include the remote control\nKokichi uses for the Exisals."
+  },
+  {
+    "Id": 250,
+    "Speaker": "K1-B0",
+    "Text": "If we use the Electrobomb in front of the\nshutter, it should affect the entire hangar."
+  },
+  {
+    "Id": 251,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then Kokichi'll be as good as butt naked! All\nhe'll be able to do is hold his crotch and run!"
+  },
+  {
+    "Id": 252,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But he might still be able to control an\nExisal from inside..."
+  },
+  {
+    "Id": 253,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Butt naked!?"
+  },
+  {
+    "Id": 254,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "No, I'm pretty sure he'll be clothed."
+  },
+  {
+    "Id": 255,
+    "Speaker": "K1-B0",
+    "Text": "Then we should bring the Electrohammers\nas a precaution against the Exisals."
+  },
+  {
+    "Id": 256,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeeeh, dang... I just left mine sitting \naround without charging it."
+  },
+  {
+    "Id": 257,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...sorry, but I did too..."
+  },
+  {
+    "Id": 258,
+    "Speaker": "K1-B0",
+    "Text": "It takes 24 hours to charge an Electrohammer,\nso we'll have to wait until tomorrow morning."
+  },
+  {
+    "Id": 259,
+    "Speaker": "Maki Harukawa",
+    "Text": "...We're going to wait until tomorrow\nmorning? What about the hangar?"
+  },
+  {
+    "Id": 260,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...we don't really have a choice, do we?\nWithout the Electrohammers, it's impossible."
+  },
+  {
+    "Id": 261,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...I know that you don't want to wait\na single minute more than necessary..."
+  },
+  {
+    "Id": 262,
+    "Speaker": "Shuichi Saihara",
+    "Text": "but we shouldn't try this until tomorrow.\nWhen everyone is ready."
+  },
+  {
+    "Id": 263,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 264,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fine, that's what we'll do then... This time,\nwe'll definitely kill him."
+  },
+  {
+    "Id": 265,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kill...?"
+  },
+  {
+    "Id": 266,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, Maki, you can't! Even if he's a\n<CLT=cltSTRONG>Remnant of Despair<CLT=cltNORMAL>, that doesn't—"
+  },
+  {
+    "Id": 267,
+    "Speaker": "Maki Harukawa",
+    "Text": "But if we kill him, then everything will end.\nWe have no other choice."
+  },
+  {
+    "Id": 268,
+    "Speaker": "Maki Harukawa",
+    "Text": "For that reason...I will kill him."
+  },
+  {
+    "Id": 269,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But you can't..."
+  },
+  {
+    "Id": 270,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I understand how you feel, Maki...\nBut we'd feel bad after we killed him."
+  },
+  {
+    "Id": 271,
+    "Speaker": "K1-B0",
+    "Text": "It would be no different than the killing game\nthat has caused us so much suffering."
+  },
+  {
+    "Id": 272,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah. That's the sort of thing the \n<CLT=cltSTRONG>Remnants of Despair<CLT=typeNORMAL> or Kira would do."
+  },
+  {
+    "Id": 273,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But...Kaito said that killing is wrong...remember?"
+  },
+  {
+    "Id": 274,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So...we can't..."
+  },
+  {
+    "Id": 275,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 276,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Fine. If everyone thinks that way, then\nI'll listen to you guys."
+  },
+  {
+    "Id": 277,
+    "Speaker": "Maki Harukawa",
+    "Text": "But if it seems like anything dangerous is\ngoing to happen, then I'll definitely kill him."
+  },
+  {
+    "Id": 278,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "W-Wow, Maki's actually reliable...?"
+  },
+  {
+    "Id": 279,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, she's dangerous. There's nothing more\ndangerous than a heated Maki Roll."
+  },
+  {
+    "Id": 280,
+    "Speaker": "Himiko Yumeno",
+    "Text": "If a Maki Roll gets too heated, you could\nburn your tongue!"
+  },
+  {
+    "Id": 281,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 282,
+    "Speaker": "Himiko Yumeno",
+    "Text": "D-Did you...see those eyes? They were like\na predator looking at its prey."
+  },
+  {
+    "Id": 283,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, you may have deserved that, Himiko..."
+  },
+  {
+    "Id": 284,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...it's true that this is\nquite...unexpected."
+  },
+  {
+    "Id": 285,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't think we'd be able to stand\ntogether as one again."
+  },
+  {
+    "Id": 286,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's...thanks to Maki."
+  },
+  {
+    "Id": 287,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>While we were sedentary, feeling sorry\nfor ourselves, she was planning..."
+  },
+  {
+    "Id": 288,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose it might also\nbe thanks to Kaito..."
+  },
+  {
+    "Id": 289,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Because Kaito was worried about her,\nshe promised to work hard to do her best..."
+  },
+  {
+    "Id": 290,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, of course, if I pointed that out,\nshe'd ask me if I wanted to die again."
+  },
+  {
+    "Id": 291,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What are *you* looking at?"
+  },
+  {
+    "Id": 292,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah! S-Sorry..."
+  },
+  {
+    "Id": 293,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 294,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Let's do our best. Then the three of us...\ncan train together again."
+  },
+  {
+    "Id": 295,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah...right."
+  },
+  {
+    "Id": 296,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 297,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We finalized our plan to get into\nthe Exisal hangar tomorrow morning."
+  },
+  {
+    "Id": 298,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Until then, we would wait for the Electrohammers\nto recharge and finish preparations."
+  },
+  {
+    "Id": 299,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We split up, focused and determined."
+  }
+]

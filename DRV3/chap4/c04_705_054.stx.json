@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "I bumped into Kaito, and he ended up giving\nme a lecture."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "He told me to think of a way to escape..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kokichi Oma",
+    "Text": "But the only idea I can think of is becoming the\nblackened myself. That'd entertain everyone."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kokichi Oma",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 4,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 5,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 6,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 7,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What should I do? Should I hang out with\nKokichi, even though he's like this?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee, I'm lying!\nDon't give me such a scary face!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kokichi Oma",
+    "Text": "Here, you want some bubble gum? It's my last\none, but I'll give it if you reeeally want it!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Kokichi..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today,\ndespite my misgivings..."
+  }
+]

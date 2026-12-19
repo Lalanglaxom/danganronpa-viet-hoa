@@ -1,0 +1,417 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? What are *you* doing here, Kirumi?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kirumi Tojo",
+    "Text": "We all agreed to investigate with at least\none other person present, yes?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As she spoke, she glanced toward Maki."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...so you're staying with Maki."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "That's good thinking! Hey, once we're done \nwith the trial, can I get a massage?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kirumi Tojo",
+    "Text": "But, of course... Since you are here, Shuichi,\nmay I ask you a question?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The time of death was not provided, so I am\nquestioning everyone in order to determine it."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kirumi Tojo",
+    "Text": "When was the last time you saw Ryoma alive?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right before I was kidnapped by Gonta\nyesterday...around six in the evening."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "The last time I saw him was way before then.\nI didn't see him at all yesterday, actually."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Then you are fine, Kaito. What's important is\nthe last time someone witnessed him alive."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The last time someone witnessed\nRyoma alive..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Gonta was the last one to see him alive,\nat <CLT=cltSTRONG>around 8 p.m. yesterday<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Ryoma managed to avoid being captured by\nhim by using his <CLT=cltSTRONG>Shukuchi Method<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So Ryoma was still running around\nafter I got captured..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Furthermore, 30 minutes earlier, Miu saw\nRyoma as she was fleeing from Gonta."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case, Gonta's testimony\nis highly credible."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes... We at least know that Ryoma was alive\n<CLT=cltSTRONG>yesterday until around 8 p.m.<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Witnessing Ryoma<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Gonta was the last one to see him alive,\nat <CLT=cltSTRONG>around 8 p.m. yesterday<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kirumi Tojo",
+    "Text": "So we at least know that Ryoma was alive\r\n<CLT=cltSTRONG>yesterday until around 8 p.m.<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Gonta was the last one to see him alive,\nat <CLT=cltSTRONG>around 8 p.m. yesterday<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki...what are you doing here?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Earlier...you said that you weren't going to help\nus investigate. Were you serious about that?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Maki Harukawa",
+    "Text": "You'll be fine, even if I don't help, right?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're the detective, not me. Or do you\nthink you can't solve this case on your own?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Th-That's completely different, this is—"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaito Momota",
+    "Text": "Hahaha! That's pretty harsh!\nBut my sidekick is working his ass off!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Sidekick?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "Yup! Shuichi's my sidekick now!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "Shouldn't it be...the other way around?\nThe dumb one should be the sidekick."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaito Momota",
+    "Text": "Th-The dumb one? I'm more of a scientist type\nof guy...so this stuff really isn't my thing."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Wouldn't being a scientist be helpful\nfor an investigation?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaito Momota",
+    "Text": "More importantly...why have you been here\nthe whole time? Is there a reason?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why do you care?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because it's been bothering me..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You've been in here ever since\nthis room opened up."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Almost as if...you're keeping watch.\nMaking sure no one else enters."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Maki Harukawa",
+    "Text": "Is this...an interrogation?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no, that's not what I'm trying to do...\nI just want you to talk to me, Maki."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If this has nothing to do with the case,\nplease, tell me so."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's true that you don't have to help\nus if you don't want to."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But you should at least cooperate\nwith our investigation..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because all our lives are on the line."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Maki Harukawa",
+    "Text": "Even if I did cooperate, I wouldn't be\nany help."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Maki Harukawa",
+    "Text": "Mostly because...I've been in here for the\nlast several days."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Maki Harukawa",
+    "Text": "I've only gone back to my dorm at night\nto shower. Including last night."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then I can ask you this...\nDid you see Gonta at all last night?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Gonta was searching the grounds last night,\ntrying to capture all of us."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "How were you able to avoid being caught?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Maki Harukawa",
+    "Text": "Gonta did stop by, but I managed to\nchase him off somehow."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "All I did was tell him..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "\"If you lay a hand on me, you'll choke to\r\ndeath on your own tongue.\" That's all."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "So Gonta got scared off by that? Well, \nI guess he would hold back against a girl."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As I listened to Maki's testimony,\na question grew in my mind..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why did Maki not want to\nleave so badly?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What reason did she have for that?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Maki Harukawa",
+    "Text": "Are we done here? You're wasting your time\ntalking to me. I don't know anything."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kaito Momota",
+    "Text": "Okay, I'm done here."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? You are?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, her alibi is a little shaky, but I \ndon't think she killed Ryoma."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kaito Momota",
+    "Text": "That's what my instincts are telling me."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kaito Momota",
+    "Text": "But if you remember anything, be sure \nto tell Shuichi, okay?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaito Momota",
+    "Text": "He's my sidekick, y'know?\nHe's pretty good."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>In the end, the only thing we were able to get\nout of Maki was that she was here the whole time."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But no one else can verify that testimony.\nThat might be a problem later..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Maki Alone<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I can't help you. I don't know anything."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, I know."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaito Momota",
+    "Text": "But if you remember anything, be sure \nto tell Shuichi, okay?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kaito Momota",
+    "Text": "He's my sidekick, y'know?\nHe's pretty good."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kaito Momota",
+    "Text": "Kaito Momota's Lab"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kaito Momota",
+    "Text": "Lab A"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kaito Momota",
+    "Text": "Lab B"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kaito Momota",
+    "Text": "4F"
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  }
+]

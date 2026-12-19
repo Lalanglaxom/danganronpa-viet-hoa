@@ -1,0 +1,708 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Hmm, so this is Himiko's research lab.\nWhat were we gonna investigate, again?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The trick that Himiko used in her magic show.\n...I need to figure out how it worked."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, you say that, but what if it was\nreal <CLT=cltSTRONG>magic<CLT=cltNORMAL>, with no tricks or mechanisms?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Well, that would be a problem."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it's not just about\nthe trick..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I need to ask that guy some questions."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaito Momota",
+    "Text": "Even if it's to solve this case,\nrevealing Himiko's tricks is..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, it makes things...kinda boring."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Kaito, are you the type who wants \nto believe in magic?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ooh! Kaito believes in Himiko's <CLT=cltSTRONG>magic<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaito Momota",
+    "Text": "That's not what I mean."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaito Momota",
+    "Text": "I was just thinking that her tricks are\nlike <CLT=cltSTRONG>magic<CLT=cltNORMAL> that brings smiles to people."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah, yeah. I guess you could think about it \nthat way..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Besides, it's just like my dream to go to space!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "I believe I can travel across the Milky Way!\nI believe I will meet aliens!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaito Momota",
+    "Text": "Flying around space with thoughts like that\nis the true spirit of adventure!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Aah, so it's like that..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kokichi Oma",
+    "Text": "Kaito, that's..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kokichi Oma",
+    "Text": "...the stupidest thing I've ever heard! Your\nidealistic dreams won't help this situation!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey! Who you callin' stupid!?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, n-no need to yell..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "I know it's not actually <CLT=cltSTRONG>magic<CLT=cltNORMAL>.\nAnyway, let's just start the investigation!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey, Shuichi.\nDid you wanna ask me something?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'll tell you aaaanything you wanna know.\nYou are my favorite, after all."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When he says that, it sounds like he means\nthe opposite. It makes me nervous..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I do, actually. It's about when we\nwere kidnapped by Gonta yesterday."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You snuck into our rooms to\nsteal our <CLT=cltSTRONG>motive videos<CLT=cltNORMAL>, right?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But is that *all* you were doing?\nYou came back pretty late."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kokichi Oma",
+    "Text": "I see... You wanna know my alibi for nightime\nyesterday. That's a good question to ask."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kokichi Oma",
+    "Text": "The gym is off-limits during nighttime, so Ryoma\nwas probably killed before or after..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kokichi Oma",
+    "Text": "Which makes nighttime yesterday so suspicious,\nsince everyone was doing their own thing."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaito Momota",
+    "Text": "And what were you doing then?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "It'd be easier if I just explained, step by step,\nwhat happened while I was out last night."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kokichi Oma",
+    "Text": "After you regained consciousness, Shuichi,\nGonta brought Himiko and Angie..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kokichi Oma",
+    "Text": "That was about five minutes before 9 p.m."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kokichi Oma",
+    "Text": "Right after that, I left Gonta's lab\nand headed toward the dorms."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kokichi Oma",
+    "Text": "I thought I'd be back in an hour—the start of\nnighttime—but something happened..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Something happened?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kokichi Oma",
+    "Text": "Right when I got to the entrance hall,\nKirumi spotted me."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kokichi Oma",
+    "Text": "That was right after I left Gonta's lab...\nso it was right around 9 p.m."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kokichi Oma",
+    "Text": "She started throwing questions at me left\nand right, asking if I was up to no good."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kokichi Oma",
+    "Text": "Then she started criticizing my behavior, and\nlecturing me on my manners and relationships..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kokichi Oma",
+    "Text": "Can you believe that? I mean, who does she\nthink she is—my mom or something!?"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Didn't you ask Kirumi to\n\"be your mom\" earlier?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kokichi Oma",
+    "Text": "She just kept talking...then finally let me go\nat 10:00 p.m., when nighttime rolled around."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...A whole hour?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, only the first half hour was a lecture,\nthen we played tag for the other half."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kokichi Oma",
+    "Text": "She was starting to bore me so I turned\naround to leave, and then..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Stop right there... Our conversation is not\nover yet."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't gotta listen to you! You're not worthy of\nlecturing the <CLT=cltSTRONG>Ultimate Supreme Leader<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kokichi Oma",
+    "Text": "C'mon, Miss Maid! Catch me if you can!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Is that...a request?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kokichi Oma",
+    "Text": "And then...I guess Kirumi decided to take\ntag super seriously..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kokichi Oma",
+    "Text": "I tried my best, but in the end, she caught\nme a little before 10 p.m."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kokichi Oma",
+    "Text": "Then she started lecturing me again, and\nlet me go when nighttime started."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaito Momota",
+    "Text": "So do your alibis still hold up, even when\nshe was chasing you around?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kokichi Oma",
+    "Text": "We ran into each other a bunch of times,\nso yeah, they should hold up."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then from 9:00 p.m. until nighttime,\nboth Kokichi and Kirumi have alibis."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kokichi Oma",
+    "Text": "After Kirumi let me go, I finally went to the\ndorms and collected everyone's videos."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kokichi Oma",
+    "Text": "But by the time I returned to Gonta's lab,\nit was already 11 p.m."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then from ten to eleven,\nhe doesn't have an alibi!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh yeah... I did see something odd while\nKirumi was lecturing me."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Something odd?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kokichi Oma",
+    "Text": "I saw a half-naked girl, wandering around\nthe courtyard in her underwear."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kokichi Oma",
+    "Text": "It was too dark for me to make out who it\nwas, but I saw her walk around for a bit."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "I wonder who it was..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A girl in her underwear?\nWhat the hell is he talking about?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Kokichi's Account<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kokichi Oma",
+    "Text": "By the way...you didn't get captured by Gonta\nyesterday, did you Kaito?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kokichi Oma",
+    "Text": "Where were you? And what were you doing?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kaito Momota",
+    "Text": "I was running around the whole time. I hid in \nbathrooms, bedrooms, all over the school..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hmmm, I see."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hm? You wanna hear my alibi for nighttime\nyesterday again?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kokichi Oma",
+    "Text": "For you, Shuichi, I'll tell you as many times\nas you want! You're my favorite, after all!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kokichi Oma",
+    "Text": "It'd be easier if I just explained, step by step,\nwhat happened while I was out last night."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kokichi Oma",
+    "Text": "After you regained consciousness, Shuichi,\nGonta brought Himiko and Angie..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "That was about five minutes before 9 p.m."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kokichi Oma",
+    "Text": "Right after that, I left Gonta's lab\nand headed toward the dorms."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "I thought I'd be back in an hour—the start of\nnighttime—but something happened..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kokichi Oma",
+    "Text": "Right when I got to the entrance hall,\nKirumi spotted me."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kokichi Oma",
+    "Text": "That was right after I left Gonta's lab...\nso it was right around 9 p.m."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kokichi Oma",
+    "Text": "She started throwing questions at me left\nand right, asking if I was up to no good."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kokichi Oma",
+    "Text": "She just kept talking...then finally let me go\nat 10:00 p.m., when nighttime rolled around."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then from 9:00 p.m. until nighttime,\nboth Kokichi and Kirumi have alibis."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kokichi Oma",
+    "Text": "I finally went to the dorms and collected\neveryone's videos."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kokichi Oma",
+    "Text": "But by the time I returned to Gonta's lab,\nit was already 11 p.m."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then from ten to eleven...\nhe has no alibi."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh yeah... I did see something odd while\nKirumi was lecturing me."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kokichi Oma",
+    "Text": "I saw a half-naked girl, wandering around\nthe courtyard in her underwear."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kokichi Oma",
+    "Text": "It was too dark for me to make out who it\nwas, but I saw her walk around for a bit."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kokichi Oma",
+    "Text": "I wonder who it was..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you doing here, Tsumugi?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Well, I'm investigating. I know I'm plain,\nbut it's plain to see I'm investigating."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...is that so?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kaito Momota",
+    "Text": "So? Did you find any clues?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm...still thinking about that."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think...you can uncover clues\njust by thinking about them..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm, no... In fact, I still haven't \nfound anything."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kaito Momota",
+    "Text": "Then get to it!\nLooking around is how you find clues!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But, I think leaving that guy alone \nis just plain bad..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi gave Kokichi a\nmeaningful glance."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So, I've decided to plainly keep an eye \non him."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That way, even plain old me can help out."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I think leaving that guy alone \nis just plain bad."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So I'm going to plainly keep an eye on him."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "It doesn't really matter, but not saying his \nname makes him sound like an evil wizard."
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 109,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 110,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 111,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 112,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a huge water tank. It looks like the\none that was used in Himiko's show..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Kaito Momota",
+    "Text": "It looks like the same tank Himiko used in \nthe show. I guess this one was a backup."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Kaito Momota",
+    "Text": "That's what Himiko told me and Keebo \nwhen we carried the tank out of here..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then perhaps if we investigate *this* tank,\nwe can learn the secret of the trick..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Encouraged, I began walking\naround the tank."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I was looking for anything that\ncould be a switch or mechanism..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm? What's this?"
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a segment of the tank near the top\nthat opens up. But why open up there?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, wait.\nPerhaps it isn't random..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This segment...*had*\nto open up here."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Water Tank Trick<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a huge water tank."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND> It looks like the one that was used\nin Himiko's show. Perhaps this is a spare."
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a segment of the tank near the top\nthat opens up. But why open up there?"
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, wait.\nPerhaps it isn't random..."
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This segment...*had*\nto open up here."
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What a huge saw..."
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's probably used for the\nsaw-a-person-in-half trick."
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Is this used for magic tricks too?\nI've seen it in magic shows before..."
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This has...nothing to do with the case."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are several swords stabbed into\na human-sized box."
+  },
+  {
+    "Id": 137,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if there was a person inside, they\nwould come out just fine. That's the trick, I think."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This has...nothing to do with the case."
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a big cage...\nI might fit inside this..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This has...nothing to do with the case."
+  }
+]

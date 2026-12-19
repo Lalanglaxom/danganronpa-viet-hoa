@@ -1,0 +1,737 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu! Surprised? What a twist, huh?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "E-Even I didn't see that coming!\nAll my little cubs have been destroyed!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Waaaaah! So sad! All that cuteness gone\nto waste!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "K1-B0",
+    "Text": "What are you talking about!?\nYou're the one responsible for this!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "K1-B0",
+    "Text": "Wh-Why would you do such a thing to\nyour own children!?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monokuma",
+    "Text": "Cuz lately they've been acting all\nbuddy-buddy and neglecting me."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monokuma",
+    "Text": "Gah! I'm never gonna get the hang of this\nwhole \"parenting\" thing!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "K1-B0",
+    "Text": "Th-That's...why?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Maki Harukawa",
+    "Text": "Doesn't matter now.\nWe don't have the time to give him attention."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokuma",
+    "Text": "Anyway, I'm gonna walk away quietly and\ngo mourn my dead kids! Later!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sob*...*sob*..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Waaaaaaaaaaaah!\nGooontaaa!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Dammit!\nWhy did it turn out like this!?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey, Kokichi...why don't you tell us now?\nWhat is the <CLT=cltSTRONG>secret of the outside world<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "If we don't know it, then we won't be\nable to understand or accept it."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I...can't accept it either, Kokichi!\nWhat is the <CLT=cltSTRONG>secret of the outside world<CLT=cltNORMAL>!?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "What kind of secret would\npush Gonta that far!?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Kokichi, if you really cared for Gonta,\nexplain yourself to everyone and-"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't...want to..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You what?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't want to, stupidhead!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kokichi!?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-hahahaha! Oh man, did you fall for all\nthat fake crying!?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kokichi Oma",
+    "Text": "You're so dumb!\nI would never cry for Gonta!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "F-Fake...crying?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kokichi Oma",
+    "Text": "If I said the <CLT=cltSTRONG>actual truth<CLT=cltNORMAL> back there,\nGonta would've been reeeeal mad!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kokichi Oma",
+    "Text": "That would've interfered with the game,\nso I simply lied to calm him down."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kokichi Oma",
+    "Text": "...See? \nAs long as you lie for a good purpose, right?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "What!?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean, <CLT=cltSTRONG>what really happened<CLT=cltNORMAL>?\nWhy did you make him do that!?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kokichi Oma",
+    "Text": "Obviously, so it wouldn't be boring!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What are you...?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kokichi Oma",
+    "Text": "I gave Gonta an incentive, cuz I thought\nit'd liven up the game."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kokichi Oma",
+    "Text": "C'mon, think about it."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kokichi Oma",
+    "Text": "If I actually wanted to <CLT=cltSTRONG>save everyone<CLT=cltNORMAL>,\nlike what Gonta did..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kokichi Oma",
+    "Text": "I wouldn't have betrayed Gonta.\nYou should've realized that."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Th-Then...why did Gonta—"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee...nee-heeheeheehee..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kokichi Oma",
+    "Text": "Who cares about that idiot!?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kokichi Oma",
+    "Text": "I wanna enjoy this game filled with suspicion\nand betrayal from the bottom of my heart!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi gave us one of\nhis creepy smiles."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I saw it, I finally saw Kokichi\nfor what he really is."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Malice."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>His entire body, nothing\nbut raw and unfettered malice."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kokichi Oma",
+    "Text": "I *am* the supreme leader of evil, so it's\nobvious my personality would be twisted."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kokichi Oma",
+    "Text": "The more you suffer, the more I enjoy it."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kokichi Oma",
+    "Text": "There are people in this world who spread grief\nand misery for no reason than the thrill of it!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kokichi Oma",
+    "Text": "And I'm one of those people. Nothing pleases me\nmore than inflicting pain on others!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kaito Momota",
+    "Text": "S-Seriously...\nWho the hell do you think you are?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Maki Harukawa",
+    "Text": "So...for your own entertainment,\nyou sacrificed Miu and Gonta?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kokichi Oma",
+    "Text": "What's so bad about that? \nYou kill people for money...right, Maki Roll?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Maki Harukawa",
+    "Text": "Someone like you has no right to call\nme Maki Roll..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you want to die?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee...you look so much better with\na scowl on your face, Maki Roll."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kokichi Oma",
+    "Text": "But hey, you guys are just waaay too trusting.\nIf only you had suspected me more, then..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kokichi Oma",
+    "Text": "...Ah-hahahaha! Miu and Gonta wouldn't\nhave died such meaningless deaths!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "M-Meaningless deaths!?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito screamed and\nsprinted up to Kokichi like a bullet..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>WHAM!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A dull thud resounded\nthrough our skulls."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oops, sorry! I tried to dodge you...but\nI punched you instead."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-You...!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kokichi Oma",
+    "Text": "By the way, Kaito, is it just me...?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kokichi Oma",
+    "Text": "Or are you waaay slower?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaito Momota",
+    "Text": "Ah..."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kokichi Oma",
+    "Text": "Maybe, just maybe...Kaito is hiding something\nfrom us, too."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Maki Harukawa",
+    "Text": "Kaito! Are you okay!?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito kept coming at him,\nand Maki glared at Kokichi with piercing eyes."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Maki Harukawa",
+    "Text": "For someone who claims to be bad at fighting,\nyou were pretty agile just now."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha! And you believed a lie like that!?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Maki Harukawa",
+    "Text": "You...really want to die, don't you!?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, did I finally provoke you enough?\nIs it cuz of Kaito?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, Maki!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kokichi Oma",
+    "Text": "What am I thinking? Maki wouldn't lose\nher cool for a guy like Kaito."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kokichi Oma",
+    "Text": "He's waaaay too pathetic.\nHe's all bark and no bite."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kokichi Oma",
+    "Text": "Let's face it. The Ultimate Astronaut \nis just a trainee anywa—"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi never got to finish\nhis provocation."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No one cared what he had to say\nanymore. They all rushed to Kaito's side."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kaito, are you hurt!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "K1-B0",
+    "Text": "Can you stand? Do you need to lean\non my shoulder?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Himiko Yumeno",
+    "Text": "S-Sorry! My MP's at zero, so I can't \nuse any recovery magic!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey...why are you all so worried \nabout this pathetic gu—"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Pathetic? Look at yourself, Kokichi."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kokichi Oma",
+    "Text": "...What?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito always has us by his side, see?\nBut no one wants to be around you."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're alone, Kokichi.\nAnd you always will be."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha! You're talking about friends?\nFriends don't make this game more entert—"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Kokichi Oma",
+    "Text": "Geez, boooring.\nI'm no longer interested."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Kokichi Oma",
+    "Text": "I don't care anymore...\nBut, I will tell you this..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kokichi Oma",
+    "Text": "The one who will win this game\n...is me."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi spat out those words,\nthen left the room."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kaito Momota",
+    "Text": "Guh... Haaah..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito, are you okay?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kaito Momota",
+    "Text": "Grh... Uuugh..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hey, Kaito...?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Maki Harukawa",
+    "Text": "You don't look well... It didn't seem like\nhe punched you that hard, but..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Did you hit your head or something?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kaito Momota",
+    "Text": "I-I'm okay... It's fine..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't push yourself.\nYou should lie down and-"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kaito Momota",
+    "Text": "I s-said I'm...fine..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito tried to get up, but..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Kaito Momota",
+    "Text": "Urgh!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito doubled over, his\nknees gave out, and he collapsed hard..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kaito Momota",
+    "Text": "*cough*"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kaito Momota",
+    "Text": "*cough, cough*"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Maki Harukawa",
+    "Text": "K-Kaito!?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Blood!? Why!?\nWhat's the matter, Kaito!?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kaito Momota",
+    "Text": "C'mon... Don't freak out over this..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kaito Momota",
+    "Text": "It's nothing...\nMy...cold just got worse is all..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "K1-B0",
+    "Text": "I didn't know that coughing up blood was\na cold symptom!"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kaito Momota",
+    "Text": "You're a robot and you don't know that?\nI'm saying it's fine... Just chill..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Kaito Momota",
+    "Text": "I just...coughed too much and cut my\nthroat or something... I dunno..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As he spoke, he somehow\ngot to his feet..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-Yeah, that's it...\nI just need a drink of water..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Kaito Momota",
+    "Text": "Sorry, but...\nI'm...gonna head back to my room..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Okay, I'll go with—"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't follow me!!!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Kaito Momota",
+    "Text": "I can walk on my own.\nI don't need your help...<CLT=cltSTRONG>Shuichi<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito staggered off."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I'll go with him.\nIt would be bad if he collapses on the way."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Right... We'll leave it to you then."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Himiko Yumeno",
+    "Text": "D-Don't worry about it, Shuichi.\nKaito was just...stressed out, is all."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why...?"
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why...did it end up like this?"
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I thought... I thought I could help...\nI wanted us all to survive..."
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And I wanted it so damn bad, I kept\nfighting for it, fighting for the truth..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And this is what I get!?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>By trying to survive, we're\njust playing the stupid game..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Just like Kokichi."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Damn it!"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Kokichi Oma",
+    "Text": "..."
+  },
+  {
+    "Id": 142,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's almost time..."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, it's almost time.\nThis should be enough..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Kokichi Oma",
+    "Text": "I'll end it."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Kokichi Oma",
+    "Text": "Now is the time..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Kokichi Oma",
+    "Text": "...I'll end this killing game."
+  }
+]

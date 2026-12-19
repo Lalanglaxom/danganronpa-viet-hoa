@@ -9,42 +9,42 @@ from pathlib import Path
 from typing import Callable, Iterable
 
 from .app_links import build_entry_url
-from .discovery import SegmentFiles, find_backup_for_file, find_segments, iter_po_files
-from .models import POEntry, POFile, ValidationIssue
-from .po_io import load_po
+from .discovery import SegmentFiles, find_backup_for_file, find_segments, iter_json_files
+from .models import JsonEntry, JsonFile, ValidationIssue
+from .json_io import load_json
 from .text_utils import clt_tags, generic_tags, has_bad_unicode, order_number, placeholders_by_type, visible_text
 
 LEVEL_ORDER = {"ERROR": 0, "WARN": 1, "STRUCT": 2, "INFO": 3}
 
 
-def _issue(level: str, check: str, detail: str, file: Path | None = None, entry: POEntry | None = None) -> ValidationIssue:
+def _issue(level: str, check: str, detail: str, file: Path | None = None, entry: JsonEntry | None = None) -> ValidationIssue:
     return ValidationIssue(
         level=level,
         check=check,
         detail=detail,
         file=file,
-        msgctxt=entry.msgctxt if entry else None,
+        entry_key=entry.entry_key if entry else None,
         line=entry.line if entry else 0,
     )
 
 
-def _entry_map(po: POFile) -> dict[str, POEntry]:
-    return {e.msgctxt: e for e in po.entries if e.msgctxt is not None}
+def _entry_map(jdoc: JsonFile) -> dict[str, JsonEntry]:
+    return {e.entry_key: e for e in jdoc.entries if e.entry_key is not None}
 
 
-def _entry_order(po: POFile) -> list[str]:
-    return [e.msgctxt or "" for e in po.entries]
+def _entry_order(jdoc: JsonFile) -> list[str]:
+    return [e.entry_key or "" for e in jdoc.entries]
 
 
-def validate_po_pair(work_path: str | Path, copy_path: str | Path | None = None) -> list[ValidationIssue]:
+def validate_json_pair(work_path: str | Path, copy_path: str | Path | None = None) -> list[ValidationIssue]:
     work_path = Path(work_path)
     copy_path = Path(copy_path) if copy_path else find_backup_for_file(work_path)
     issues: list[ValidationIssue] = []
 
     try:
-        work = load_po(work_path)
+        work = load_json(work_path)
     except Exception as exc:
-        return [_issue("ERROR", "parse", f"Cannot parse working PO: {exc}", work_path)]
+        return [_issue("ERROR", "parse", f"Cannot parse working JSON: {exc}", work_path)]
 
     for parse_issue in work.issues:
         issues.append(_issue(parse_issue.level, "parse", parse_issue.message, work_path))
@@ -54,7 +54,7 @@ def validate_po_pair(work_path: str | Path, copy_path: str | Path | None = None)
         copy = None
     else:
         try:
-            copy = load_po(copy_path)
+            copy = load_json(copy_path)
         except Exception as exc:
             copy = None
             issues.append(_issue("ERROR", "parse", f"Cannot parse Copy.json: {exc}", copy_path))
@@ -68,7 +68,7 @@ def validate_po_pair(work_path: str | Path, copy_path: str | Path | None = None)
     return sorted(issues, key=lambda x: (LEVEL_ORDER.get(x.level, 9), x.check, x.line, x.detail))
 
 
-def _validate_pair_structure(copy: POFile, work: POFile, work_path: Path) -> list[ValidationIssue]:
+def _validate_pair_structure(copy: JsonFile, work: JsonFile, work_path: Path) -> list[ValidationIssue]:
     issues: list[ValidationIssue] = []
     copy_map = _entry_map(copy)
     work_map = _entry_map(work)
@@ -100,12 +100,12 @@ def _validate_pair_structure(copy: POFile, work: POFile, work_path: Path) -> lis
     for key in sorted(copy_keys & work_keys):
         c = copy_map[key]
         w = work_map[key]
-        if _normalize_msgid(c.msgid) != _normalize_msgid(w.msgid):
+        if _normalize_source_text(c.source_text) != _normalize_source_text(w.source_text):
             issues.append(
                 _issue(
                     "ERROR",
                     "source_changed",
-                    f'English source changed for "{key}"\nCopy: {c.msgid[:160]!r}\nWork: {w.msgid[:160]!r}',
+                    f'English source changed for "{key}"\nCopy: {c.source_text[:160]!r}\nWork: {w.source_text[:160]!r}',
                     work_path,
                     w,
                 )
@@ -113,7 +113,7 @@ def _validate_pair_structure(copy: POFile, work: POFile, work_path: Path) -> lis
     return issues
 
 
-def _normalize_msgid(text: str) -> str:
+def _normalize_source_text(text: str) -> str:
     text = text.replace("\\n", " ").replace("\n", " ")
     text = re.sub(r"\s+", " ", text).strip().lower()
     return re.sub(r"[.,?!\-]+$", "", text).strip()
@@ -139,7 +139,7 @@ def _short(text: str, limit: int = 140) -> str:
 
 
 def _validate_duplicate_sentence_translations(
-    entries: Iterable[POEntry],
+    entries: Iterable[JsonEntry],
     path: Path,
     *,
     check_name: str,
@@ -147,26 +147,26 @@ def _validate_duplicate_sentence_translations(
 ) -> list[ValidationIssue]:
     """Detect same source sentence translated differently.
 
-    Uses normalized visible msgid text so duplicates are caught even if line breaks,
+    Uses normalized visible source_text text so duplicates are caught even if line breaks,
     CLT tags, bracket tags, or spacing differ.
     """
     issues: list[ValidationIssue] = []
-    repeated: dict[str, list[POEntry]] = defaultdict(list)
+    repeated: dict[str, list[JsonEntry]] = defaultdict(list)
     for e in entries:
-        src_key = _normalize_duplicate_sentence(e.msgid)
-        if src_key and e.msgstr.strip():
+        src_key = _normalize_duplicate_sentence(e.source_text)
+        if src_key and e.translated_text.strip():
             repeated[src_key].append(e)
 
     for _src_key, group in repeated.items():
-        translations: dict[str, list[POEntry]] = defaultdict(list)
+        translations: dict[str, list[JsonEntry]] = defaultdict(list)
         for e in group:
-            trans_key = _normalize_duplicate_translation(e.msgstr)
+            trans_key = _normalize_duplicate_translation(e.translated_text)
             if trans_key:
                 translations[trans_key].append(e)
         if len(translations) <= 1:
             continue
 
-        source_preview = _short(group[0].msgid, 180)
+        source_preview = _short(group[0].source_text, 180)
         samples: list[str] = []
         for _translation_key, t_entries in list(translations.items())[:8]:
             sample_entry = t_entries[0]
@@ -176,11 +176,11 @@ def _validate_duplicate_sentence_translations(
                 if global_where:
                     where_parts.append(global_where)
                 else:
-                    where_parts.append(f"line {x.line} {x.msgctxt or x.uid}".strip())
+                    where_parts.append(f"line {x.line} {x.entry_key or x.uid}".strip())
             if len(t_entries) > 3:
                 where_parts.append(f"+{len(t_entries) - 3} more")
-            samples.append(f"{_short(sample_entry.msgstr, 120)!r} -> {', '.join(where_parts)}")
-        detail = f"Same msgid has different msgstr. msgid={source_preview!r}. " + " | ".join(samples)
+            samples.append(f"{_short(sample_entry.translated_text, 120)!r} -> {', '.join(where_parts)}")
+        detail = f"Same source_text has different translated_text. source_text={source_preview!r}. " + " | ".join(samples)
 
         # Add one issue for the first entry of each different translation so the
         # HTML report can jump/filter to every conflicting variant without
@@ -191,16 +191,16 @@ def _validate_duplicate_sentence_translations(
     return issues
 
 
-def _validate_single_file(po: POFile, path: Path) -> list[ValidationIssue]:
+def _validate_single_file(jdoc: JsonFile, path: Path) -> list[ValidationIssue]:
     issues: list[ValidationIssue] = []
-    dupes = po.duplicate_contexts()
+    dupes = jdoc.duplicate_contexts()
     for ctx, entries in dupes.items():
         lines = ", ".join(str(e.line) for e in entries)
-        issues.append(_issue("ERROR", "duplicate_msgctxt", f'duplicate msgctxt "{ctx}" at lines {lines}', path, entries[-1]))
+        issues.append(_issue("ERROR", "duplicate_entry_key", f'duplicate entry_key "{ctx}" at lines {lines}', path, entries[-1]))
 
-    orders: dict[int, POEntry] = {}
-    for e in po.entries:
-        num = order_number(e.msgctxt)
+    orders: dict[int, JsonEntry] = {}
+    for e in jdoc.entries:
+        num = order_number(e.entry_key)
         if num is None:
             continue
         if num in orders:
@@ -208,61 +208,61 @@ def _validate_single_file(po: POFile, path: Path) -> list[ValidationIssue]:
         else:
             orders[num] = e
 
-    untranslated = [e for e in po.entries if not e.msgstr.strip()]
+    untranslated = [e for e in jdoc.entries if not e.translated_text.strip()]
     if untranslated:
-        preview = ", ".join((e.msgctxt or e.uid) for e in untranslated[:20])
+        preview = ", ".join((e.entry_key or e.uid) for e in untranslated[:20])
         suffix = " ..." if len(untranslated) > 20 else ""
         issues.append(_issue("WARN", "untranslated", f"{len(untranslated)} untranslated entries: {preview}{suffix}", path))
 
-    for e in po.entries:
-        if not e.msgstr:
+    for e in jdoc.entries:
+        if not e.translated_text:
             continue
-        issues.extend(_validate_entry(e, path, po))
+        issues.extend(_validate_entry(e, path, jdoc))
 
-    issues.extend(_validate_duplicate_sentence_translations(po.entries, path, check_name="duplicate_sentence_translation"))
+    issues.extend(_validate_duplicate_sentence_translations(jdoc.entries, path, check_name="duplicate_sentence_translation"))
 
     return issues
 
 
-def _validate_entry(entry: POEntry, path: Path, po: POFile) -> list[ValidationIssue]:
+def _validate_entry(entry: JsonEntry, path: Path, jdoc: JsonFile) -> list[ValidationIssue]:
     issues: list[ValidationIssue] = []
 
-    if entry.msgid.strip() and entry.msgid.strip() == entry.msgstr.strip():
-        issues.append(_issue("INFO", "copy_of_source", "msgstr is identical to msgid", path, entry))
+    if entry.source_text.strip() and entry.source_text.strip() == entry.translated_text.strip():
+        issues.append(_issue("INFO", "copy_of_source", "translated_text is identical to source_text", path, entry))
 
-    src_clt = clt_tags(entry.msgid)
-    tgt_clt = clt_tags(entry.msgstr)
+    src_clt = clt_tags(entry.source_text)
+    tgt_clt = clt_tags(entry.translated_text)
     if src_clt != tgt_clt:
         issues.append(_issue("ERROR", "clt_tag_integrity", f"CLT tags differ. source={src_clt!r}, translation={tgt_clt!r}", path, entry))
 
-    src_tags = generic_tags(entry.msgid)
-    tgt_tags = generic_tags(entry.msgstr)
+    src_tags = generic_tags(entry.source_text)
+    tgt_tags = generic_tags(entry.translated_text)
     if src_tags != tgt_tags:
         issues.append(_issue("WARN", "generic_tag_integrity", f"Generic tags differ. source={src_tags!r}, translation={tgt_tags!r}", path, entry))
 
-    for label, src_tokens in placeholders_by_type(entry.msgid).items():
-        tgt_tokens = placeholders_by_type(entry.msgstr)[label]
+    for label, src_tokens in placeholders_by_type(entry.source_text).items():
+        tgt_tokens = placeholders_by_type(entry.translated_text)[label]
         if sorted(src_tokens) != sorted(tgt_tokens):
             issues.append(_issue("ERROR", "placeholder_integrity", f"{label} placeholders differ. source={src_tokens!r}, translation={tgt_tokens!r}", path, entry))
 
-    if entry.msgstr != unicodedata.normalize("NFC", entry.msgstr):
-        issues.append(_issue("WARN", "unicode_nfc", "msgstr is not NFC-normalized", path, entry))
+    if entry.translated_text != unicodedata.normalize("NFC", entry.translated_text):
+        issues.append(_issue("WARN", "unicode_nfc", "translated_text is not NFC-normalized", path, entry))
 
-    bad_unicode = has_bad_unicode(entry.msgstr)
+    bad_unicode = has_bad_unicode(entry.translated_text)
     if bad_unicode:
         issues.append(_issue("WARN", "unicode_control", ", ".join(bad_unicode), path, entry))
 
-    suspicious = _suspicious_whitespace(entry.msgstr)
+    suspicious = _suspicious_whitespace(entry.translated_text)
     for detail in suspicious:
         issues.append(_issue("WARN", "whitespace", detail, path, entry))
 
-    has_choice_react = any("CHOICE/RE:ACT" in (x.msgctxt or "") for x in po.entries)
-    if has_choice_react and entry.msgid.count("\n") != entry.msgstr.count("\n") and entry.msgid.count("\n") > 0:
+    has_choice_react = any("CHOICE/RE:ACT" in (x.entry_key or "") for x in jdoc.entries)
+    if has_choice_react and entry.source_text.count("\n") != entry.translated_text.count("\n") and entry.source_text.count("\n") > 0:
         issues.append(
             _issue(
                 "STRUCT",
                 "line_count_match",
-                f"msgid has {entry.msgid.count('\n')} newline separators; msgstr has {entry.msgstr.count('\n')}",
+                f"source_text has {entry.source_text.count('\n')} newline separators; translated_text has {entry.translated_text.count('\n')}",
                 path,
                 entry,
             )
@@ -286,26 +286,26 @@ def _suspicious_whitespace(text: str) -> list[str]:
         if ch in text:
             issues.append(f"contains {name}")
     if text != text.strip():
-        issues.append("leading or trailing whitespace in msgstr")
+        issues.append("leading or trailing whitespace in translated_text")
     if "  " in text:
         issues.append("contains double spaces")
     return issues
 
 
 def _append_cross_file_duplicate_sentence_translation_issues(results: dict[Path, list[ValidationIssue]]) -> None:
-    """Add folder-level duplicate msgid/different msgstr warnings across PO files."""
+    """Add folder-level duplicate source_text/different translated_text warnings across JSON files."""
     if len(results) <= 1:
         return
 
-    repeated: dict[str, list[tuple[Path, POEntry]]] = defaultdict(list)
+    repeated: dict[str, list[tuple[Path, JsonEntry]]] = defaultdict(list)
     for path in list(results):
         try:
-            po = load_po(path)
+            jdoc = load_json(path)
         except Exception:
             continue
-        for entry in po.entries:
-            src_key = _normalize_duplicate_sentence(entry.msgid)
-            if src_key and entry.msgstr.strip():
+        for entry in jdoc.entries:
+            src_key = _normalize_duplicate_sentence(entry.source_text)
+            if src_key and entry.translated_text.strip():
                 repeated[src_key].append((path, entry))
 
     for _src_key, group in repeated.items():
@@ -313,25 +313,25 @@ def _append_cross_file_duplicate_sentence_translation_issues(results: dict[Path,
         if len(involved_files) <= 1:
             continue
 
-        translations: dict[str, list[tuple[Path, POEntry]]] = defaultdict(list)
+        translations: dict[str, list[tuple[Path, JsonEntry]]] = defaultdict(list)
         for path, entry in group:
-            trans_key = _normalize_duplicate_translation(entry.msgstr)
+            trans_key = _normalize_duplicate_translation(entry.translated_text)
             if trans_key:
                 translations[trans_key].append((path, entry))
         if len(translations) <= 1:
             continue
 
-        source_preview = _short(group[0][1].msgid, 180)
+        source_preview = _short(group[0][1].source_text, 180)
         samples: list[str] = []
         for _translation_key, t_items in list(translations.items())[:10]:
             sample_path, sample_entry = t_items[0]
             where_parts: list[str] = []
             for path, entry in t_items[:4]:
-                where_parts.append(f"{path.name}: line {entry.line} {entry.msgctxt or entry.uid}".strip())
+                where_parts.append(f"{path.name}: line {entry.line} {entry.entry_key or entry.uid}".strip())
             if len(t_items) > 4:
                 where_parts.append(f"+{len(t_items) - 4} more")
-            samples.append(f"{_short(sample_entry.msgstr, 120)!r} -> {', '.join(where_parts)}")
-        detail = f"Same msgid has different msgstr across files. msgid={source_preview!r}. " + " | ".join(samples)
+            samples.append(f"{_short(sample_entry.translated_text, 120)!r} -> {', '.join(where_parts)}")
+        detail = f"Same source_text has different translated_text across files. source_text={source_preview!r}. " + " | ".join(samples)
 
         # Put one issue on the first entry of each translation variant.
         for t_items in translations.values():
@@ -356,7 +356,7 @@ def validate_path(
     if p.is_file():
         if progress is not None:
             progress(0, 1, p)
-        results[p] = validate_po_pair(p)
+        results[p] = validate_json_pair(p)
         if progress is not None:
             progress(1, 1, p)
         return results
@@ -365,20 +365,20 @@ def validate_path(
     if segments:
         total = len(segments)
         if progress is not None:
-            progress(0, total, segments[0].work_po)
+            progress(0, total, segments[0].work_json)
         for index, seg in enumerate(segments, start=1):
-            results[seg.work_po] = validate_po_pair(seg.work_po, seg.copy_po)
+            results[seg.work_json] = validate_json_pair(seg.work_json, seg.copy_json)
             if progress is not None:
-                progress(index, total, seg.work_po)
+                progress(index, total, seg.work_json)
     else:
-        po_files = list(iter_po_files(p))
-        total = len(po_files)
-        if progress is not None and po_files:
-            progress(0, total, po_files[0])
-        for index, po_path in enumerate(po_files, start=1):
-            results[po_path] = validate_po_pair(po_path)
+        json_files = list(iter_json_files(p))
+        total = len(json_files)
+        if progress is not None and json_files:
+            progress(0, total, json_files[0])
+        for index, json_path in enumerate(json_files, start=1):
+            results[json_path] = validate_json_pair(json_path)
             if progress is not None:
-                progress(index, total, po_path)
+                progress(index, total, json_path)
 
     _append_cross_file_duplicate_sentence_translation_issues(results)
     return results
@@ -386,7 +386,7 @@ def validate_path(
 
 def format_text_report(results: dict[Path, list[ValidationIssue]], root: str | Path | None = None) -> str:
     root_path = Path(root).resolve() if root else None
-    lines = ["=" * 72, "PO VALIDATION REPORT", f"Generated: {datetime.now():%Y-%m-%d %H:%M:%S}", "=" * 72]
+    lines = ["=" * 72, "JSON VALIDATION REPORT", f"Generated: {datetime.now():%Y-%m-%d %H:%M:%S}", "=" * 72]
     total = {"ERROR": 0, "WARN": 0, "STRUCT": 0, "INFO": 0}
     for path, issues in sorted(results.items(), key=lambda x: str(x[0])):
         display = str(path)
@@ -400,7 +400,7 @@ def format_text_report(results: dict[Path, list[ValidationIssue]], root: str | P
         for issue in issues:
             total[issue.level] = total.get(issue.level, 0) + 1
             loc = f" line {issue.line}" if issue.line else ""
-            ctx = f" {issue.msgctxt}" if issue.msgctxt else ""
+            ctx = f" {issue.entry_key}" if issue.entry_key else ""
             lines.append(f"  {issue.level:<6} [{issue.check}]{loc}{ctx}: {issue.detail}")
     lines.extend(["", "=" * 72, "SUMMARY"])
     lines.append(f"Files checked: {len(results)}")
@@ -499,7 +499,7 @@ def build_html_report(results: dict[Path, list[ValidationIssue]], root: str | Pa
             for i in issues:
                 level = i.level.upper()
                 check = i.check
-                context = i.msgctxt or ""
+                context = i.entry_key or ""
                 line_text = f"line {i.line}" if i.line else ""
                 searchable = " ".join([display, level, check, context, line_text, i.detail]).casefold()
                 open_url = build_entry_url(path, context=context, line=i.line)
@@ -512,7 +512,7 @@ def build_html_report(results: dict[Path, list[ValidationIssue]], root: str | Pa
                     f'<div class="issue-head"><b>{html.escape(level)} [{html.escape(check)}]</b> '
                     f'<span class="line">{html.escape(line_text)}</span> '
                     f'<span class="ctx">{html.escape(context)}</span>'
-                    f'<a class="open-entry" href="{html.escape(open_url, quote=True)}" title="Open this entry in DR PO Toolkit">Open in app</a></div>'
+                    f'<a class="open-entry" href="{html.escape(open_url, quote=True)}" title="Open this entry in DR JSON Toolkit">Open in app</a></div>'
                     f'<div class="detail">{html.escape(i.detail)}</div>'
                     f'</div>'
                 )
@@ -527,7 +527,7 @@ def build_html_report(results: dict[Path, list[ValidationIssue]], root: str | Pa
         )
 
     return f"""<!doctype html>
-<html><head><meta charset="utf-8"><title>PO Validation Report</title>
+<html><head><meta charset="utf-8"><title>JSON Validation Report</title>
 <style>
 :root{{--bg:#f6f7fb;--ink:#1d1d24;--muted:#666;--panel:#fff;--line:#ddd;--red:#d43c31;--yellow:#d69d00;--green:#168a48;--blue:#2b65d9}}
 *{{box-sizing:border-box}}
@@ -556,13 +556,13 @@ h2{{font-size:15px;margin:0 0 8px;word-break:break-word}}
 @media(max-width:900px){{.filters{{grid-template-columns:1fr 1fr}}}}
 </style></head><body>
 <div class="toolbar">
-  <h1>PO Validation Report</h1>
+  <h1>JSON Validation Report</h1>
   <div class="summary">{summary_cards}</div>
   <div class="filters">
     <select id="levelFilter">{''.join(level_options)}</select>
     <select id="checkFilter">{''.join(check_options)}</select>
     <input id="fileFilter" placeholder="Filter file name/path">
-    <input id="contextFilter" placeholder="Filter msgctxt/context">
+    <input id="contextFilter" placeholder="Filter entry_key/context">
     <input id="textFilter" placeholder="Filter detail/text">
     <label><input id="showOk" type="checkbox" checked> Show OK files</label>
     <button id="clearFilters" type="button">Clear filters</button>

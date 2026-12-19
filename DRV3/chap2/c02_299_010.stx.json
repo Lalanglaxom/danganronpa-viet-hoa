@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "Hm? Done debating already?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "Tag! You're it, Shuichi!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monokuma",
+    "Text": "Remember when I said anyone who didn't\nvote would receive death?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monokuma",
+    "Text": "What kinda bear would I be if I didn't\nkeep my promises!? Bye-bye, Shuichi!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhu...!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it...really over?"
+  },
+  {
+    "Id": 6,
+    "Choice": "0",
+    "Text": "Retry"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 8,
+    "Choice": "1",
+    "Text": "Make preparations and retry"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I can't let it end like this!"
+  },
+  {
+    "Id": 10,
+    "Choice": "2",
+    "Text": "Quit"
+  },
+  {
+    "Id": 11,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "Would you like to retry?"
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "Gahhh, I can't focus! And if I can't focus,\nI can't stay on top of my inventions!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "You get it!? My focus can shape the\ncourse of history!"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?\nEven though it might not be safe to ask..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "It's pointless for me to keep workin', so I'll\ntake a break and spend time with you!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Miu..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

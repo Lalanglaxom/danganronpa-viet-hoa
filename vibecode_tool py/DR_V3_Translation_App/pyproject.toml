@@ -3,9 +3,9 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "dr-po-toolkit"
+name = "dr-JSON-toolkit"
 version = "0.2.0"
-description = "Refactored base for Danganronpa PO translation workflow"
+description = "Refactored base for Danganronpa JSON translation workflow"
 requires-python = ">=3.10"
 dependencies = ["PyQt6>=6.6"]
 
@@ -14,8 +14,8 @@ gemini = ["google-genai>=1.53.0,<3.0.0"]
 packaging = ["pyinstaller>=6.0"]
 
 [project.scripts]
-dr-po = "dr_v3_toolkit.cli:main"
-dr-po-gui = "dr_v3_toolkit.gui:main"
+dr-JSON = "dr_v3_toolkit.cli:main"
+dr-JSON-gui = "dr_v3_toolkit.gui:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

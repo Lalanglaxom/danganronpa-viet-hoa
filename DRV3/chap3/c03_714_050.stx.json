@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "Y'know, if I did die, my funeral would be way\nmore awesome than that shitty memory!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "The whole country...no, the whole world\nwould mourn my passing!"
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Spend time together"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "Never mind"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>What would you like to do with Miu?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "You wanna lose your virginity before you\ndie!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-haha! Too bad! It's gonna take more\nthan what you're packin' to satisfy me!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Miu..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

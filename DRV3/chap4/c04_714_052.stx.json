@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "Don't be impatient! I gotta prepare a little\nmore before I can save you guys..."
+  },
+  {
+    "Id": 1,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 2,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 3,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 4,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Miu Iruma",
+    "Text": "Are you tellin' me you can't wait!?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-haha! Fuckin' virgins don't know how\nto be patient!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time with Miu..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

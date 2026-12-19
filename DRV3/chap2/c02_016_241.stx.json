@@ -1,0 +1,909 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is OUTLAW RUN,\nA driving game."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess it isn't ready to play yet..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is OUTLAW RUN,\nA driving game."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 8,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 9,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 10,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>OUTLAW RUN\nDriver's Manual"
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Run over the targets with style\nand try to get the high score!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Get a bunch in a row, combos are stylin'!\nMonodam is a bonus and Monokid is a boost!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This has nothing to do with driving at all."
+  },
+  {
+    "Id": 16,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 17,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>TREASURE HUNTER! Monolith...\nIt's a game where you look for treasure..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I guess it isn't ready to play yet..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>TREASURE HUNTER! Monolith...\nIt's a game where you look for treasure..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll play it for a little while...?"
+  },
+  {
+    "Id": 22,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 23,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 24,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>TREASURE HUNTER! Monolith\nTreasure Hunting Guide"
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Connect two or more of the same color!\nUncover the hidden salmon fossils!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Try to find the rare Monokub statues!\nDig them up whenever you see one!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Are salmon fossils treasure...?"
+  },
+  {
+    "Id": 30,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 31,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>SALMON FISHING!\nIt's a game where you fish for salmon."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 34,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 35,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 36,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>SALMON FISHING!\nSalmon Night"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>On this night, the salmon come left and right.\nUse your Monokuma Eye to find them."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Fish for the color Monokuma desires.\nIn Monodam a bonus, but beware the mines."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That was quite the poetic explanation..."
+  },
+  {
+    "Id": 42,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 43,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 46,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 47,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 48,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 54,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 55,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 58,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 59,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 60,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 66,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 67,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>MonoMono Slot...\nIt looks like a slot machine game."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe I'll try this one..."
+  },
+  {
+    "Id": 70,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 71,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 72,
+    "Choice": "2",
+    "Text": "Read the rules"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>MonoMono Slot\nHow to Win at Slots"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Insert as many coins as you'd like.\nThen, spin the slots!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>You have a 100% chance of winning if you\nnever stop! Spin spin spin forever!"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that was nonsense."
+  },
+  {
+    "Id": 78,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 79,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to play the game?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like I can't play this right now..."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kokichi Oma",
+    "Text": "Wait up, Shuichi!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Kokichi?\nAnd...Kiyo and Ryoma?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Miu Iruma",
+    "Text": "Looks like this pubeless virgin was\neavesdropping on us."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... As an evil supreme leader, I can't\npass up the chance to watch you win a jackpot!"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ryoma and I have just arrived as well."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "This place is pretty suspicious...\nWe'd better investigate it thoroughly."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well, well? We can play some secret game\nwith Shuichi's medal, can't we?"
+  },
+  {
+    "Id": 95,
+    "Speaker": "Monokuma",
+    "Text": "What? Who came up with that rule?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Miu Iruma",
+    "Text": "You, duh-doy!? Who else could it be!?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "Monokuma",
+    "Text": "But it wasn't me."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Miu Iruma",
+    "Text": "Qu-Quit fuckin' around!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Monokuma",
+    "Text": "I'm not playing dumb! I never tell a lie!\nCuz bears do not lie!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "That's not very persuasive..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Monokuma",
+    "Text": "First of all, that medal is just a special knick-\nknack I made for the Monokubs."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Monokuma",
+    "Text": "There's no reason for you guys to have it.\nStick in a slot machine if you want."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So we can use it even though it's\nsupposed to be a special item?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Miu Iruma",
+    "Text": "Whaaaaaat!? You mean I got fake info!?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kokichi Oma",
+    "Text": "Typical useless Miu... You *would* get jerked\naround by fake info like that."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Miu Iruma",
+    "Text": "Hnghhhh!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well, it's fine if it was just fake info.\nIt's not the reason I came here, anyway..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh!? What are you guys doing here?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, Kaito?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Kokichi Oma",
+    "Text": "Why're you here, Kaito? I thought you swore\noff gambling forever."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kaito Momota",
+    "Text": "H-Hold up! Why do you think I came here \nto gamble!?"
+  },
+  {
+    "Id": 112,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Would one come here for some \nother reason?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kaito Momota",
+    "Text": "No, you're wrong!\nI didn't come here to gamble!"
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kaito Momota",
+    "Text": "I just don't understand why the instincts of\nKaito Momota, Luminary of the Stars, were off!"
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kokichi Oma",
+    "Text": "So you're positive you'll win it this time?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kokichi Oma",
+    "Text": "Kaito, it's good to be confident, but not when\nyou're wrong about everything all the time."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Kaito Momota",
+    "Text": "Huuuh!? You take that back!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't you dare underestimate the instincts of\nKaito Momota! I challenge you, Kokichi!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... I accept your challenge."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "He's so easily manipulated..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kehehe... So simple. Like a moth to a flame."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito, Kokichi, Korekiyo,\nRyoma, and I..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The five of us each used our coins\nand competed at the slots."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'd been roped into it before I even\nrealized it... Ah, who cares?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Miu Iruma",
+    "Text": "Wait, why am I gettin' shoved aside!?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "Kaito Momota",
+    "Text": "You might rig the slot machines so it \nwouldn't be a fair match."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Miu Iruma",
+    "Text": "Wha—!? N-N-No fuckin' way I'd ever do that!"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph... It's written all over your face \nthat you would."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Kokichi Oma",
+    "Text": "Well then, let's start!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The competition was over in a heartbeat."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Kaito Momota",
+    "Text": "Wh-What? Why? But I'm...Kaito Momota, \nLuminary of the Stars!"
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito lost in a landslide."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Kokichi Oma",
+    "Text": "Whooooaaa! That was so awesome, Ryoma!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Winning at something like this isn't \nanything to brag about."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Against all odds, Ryoma won\nin a landslide."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kokichi Oma",
+    "Text": "Hey, do you have some sort of trick?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Nothing like that. \nI've just got a knack for it, I guess."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Kaito Momota",
+    "Text": "What, you mean you're lucky!?\nThat's just superstition!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I cannot ignore that comment. Do not \nrelegate luck to the realm of superstition."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ooohh! My Kokich-ey senses are tingling!\nKiyo's about to give an anthropology lecture!"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "For example, it is said that certain words or\nphrases will \"jinx\" a difficult challenge."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This is deeply connected to the Japanese\nconcept of \"kotodama,\" the power of words."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Miu Iruma",
+    "Text": "Like saying \"green\" if you want me to go\nharder or \"red\" if you want me to stop!?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Please be silent..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Miu Iruma",
+    "Text": "Wh-What...? I'm just tryin' to lighten up the\nmood..."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kotodama is a belief that words contain \npower that can influence reality itself."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Speaking positive words leads to fortune,\nand negative words lead to misfortune."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, like when you rephrase a sentence so\nit doesn't sound as unlucky."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes. When someone facing a challenge hears\nnegative words, they might feel it is unlucky."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That feeling of misfortune may then affect \ntheir focus or motivation, yes?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see... In that case, perhaps the belief in\nsuperstition is what affects them."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I don't let silly things like that affect me..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I win simply because I'm confident \nin my skills. That's all it takes."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Yes...and words have the power to grant \nor rob someone of such confidence."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Words are powerful. Truth or lies may both be \nfired as powerfully as a bullet from a gun."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Kaito Momota",
+    "Text": "I-I see...\nI guess you can't underestimate luck."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, Ryoma... Didn't you have any \npre-game rituals or something?"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well, now that you mention it..."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "When I was playing a match, if I entered the\ncourt with my right foot, it'd go well."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "So I did the same thing with this\nslot machine here..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph, but that's it."
+  },
+  {
+    "Id": 163,
+    "Speaker": "Miu Iruma",
+    "Text": "Hehehe! I bet your racket bends to the\nright, too!"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Please be silent...forever."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Miu Iruma",
+    "Text": "St-Stop glaring at me...\nIt was just a joke..."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright!\nThen I'll give it a try!"
+  },
+  {
+    "Id": 167,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... You're so gullible, Kaito."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 169,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Kaito..."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ryoma wins agaaaiin! Too baaad!"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Miu Iruma",
+    "Text": "Bwah-hahaha! Serves you right! Why don'tcha\ngive it a tug with your other hand!?"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Luck alone doesn't produce results \nas consistent as these, Ryoma."
+  },
+  {
+    "Id": 173,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well, of course. If I was just lucky, \nI wouldn't be undefeated on the court."
+  },
+  {
+    "Id": 174,
+    "Speaker": "Kokichi Oma",
+    "Text": "Y'know, Kaito... You don't have any\nskills when it comes to gambling!"
+  },
+  {
+    "Id": 175,
+    "Speaker": "Kaito Momota",
+    "Text": "Sh-Shut up! My skills are suited\nfor the universe!"
+  },
+  {
+    "Id": 176,
+    "Speaker": "Kaito Momota",
+    "Text": "That's why they don't work on gambling! \nI can't waste them on that!"
+  },
+  {
+    "Id": 177,
+    "Speaker": "Kaito Momota",
+    "Text": "That's why I don't gamble anymore!"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, I think that's for the best..."
+  },
+  {
+    "Id": 179,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I took a very depressed Kaito back\nto his room, then returned to mine."
+  }
+]

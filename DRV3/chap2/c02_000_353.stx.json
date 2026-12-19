@@ -1,0 +1,568 @@
+[
+  {
+    "Id": 0,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 1,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 2,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 3,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's just a monitor. Even if I investigate,\nI don't think I'll find anything suspicious..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maybe...I'll try one more time.\nI feel like I can do it this time..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>\"EXIT\" is written here,\nas conspicuously as possible."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They said there was an exit...\nbut is that really true?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "Dammit... This is it for me..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "[EMPTY]",
+    "Text": "Where is the exit...?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's try it."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone, be careful!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "DAMN IT!!!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's get pumped!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's do it!"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "Still...got a ways to go..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "Follow me."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "Be careful."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "It's not over yet!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "I guess I'm up..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "Hm!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "Looks like it's no good..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "I wonder where the exit is..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "Are you okay?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "You guys are incredible!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's go!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "Sorry...everyone..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "Gentleman no lose!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "Gonta handle this!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone okay?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "Gonta do his best!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "Ah-haha...I'm not gonna make it."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's have more fun!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's do this!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "Are you guys still alive?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's have fun with this!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "Alley-oop!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "So this is the end..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "How do you fare?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "This may prove difficult..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "Where, I wonder, is the exit?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "I shall go..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "Hah..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "I miscalculated..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's find the exit!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone alright!?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "We have to do this."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me, everyone!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "I am a failure...as a maid..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "I will do my best."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "I will do it for everyone's sake."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone alright?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "Let us proceed."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "Ha!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "I couldn't do it..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do it...with magic!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "Gotta do my best!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "Where's the exit?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "I guess I'll go..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "Nyeh!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "Tsk..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's get it over with..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "Where's the exit?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "This place is trouble."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's go."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "Fu!"
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "I'm sorry! I couldn't do it!"
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "HAAAIYAAAAAAAHHH!!!!!"
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "Sneak attack!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "I will protect you!"
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do it!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "Ha!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "Nooooooooooooooo!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "I'm gonna try my best!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "I wonder where the exit is."
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "Time to do my best!"
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "Umph!"
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "Nyahahaha! Bye-onara!"
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "Gimme strength!"
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "Ohhhh!"
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "How divine!"
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "Atua's on my side."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "Hi-yup!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "Ahhhhhh!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "I fuckin' ruuuuule!"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "You shitheads still alive!?"
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "Bring it on!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "Fine. I'll fuckin' do it."
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "Yup!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "I can't...lose here..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "Good job, everyone!"
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "Follow me!"
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do my best!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll get us out of here!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "Dammit... This is it for me..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "Where is the exit...?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's try it."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone, be careful!"
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  }
+]

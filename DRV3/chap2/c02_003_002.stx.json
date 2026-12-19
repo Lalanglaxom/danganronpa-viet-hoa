@@ -1,0 +1,557 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "So you finally decided to raise your head."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Up till yesterday, you were always walking\naround staring at your feet, right?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Even when you had to look up, you used your hat \nto block out what you didn't want to see..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't deny that..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "This world can be too big and bright for eyes \nthat have spent too long staring down."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "So be careful. Don't let your eyes \ndeceive you..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...you're right.\nThanks."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Hmph...sorry for the unsolicited advice."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "What's wrong? Your job right now is \nto find out what that junk is for, right?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "You're way too busy to waste time \ntalking to me."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "I thought that statue was strange...\nBut who coulda guessed it'd do that?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Shuichi, there anything Gonta can do?\nPlease say so!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, I knew you'd come to check this area.\nThat dragon statue seems pretty sketchy."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "What, I wonder, does Monokuma wish \nfor us to do...?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I cannot fathom the reason he would give us \nthose items and make us search the school..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Hm, now that I think of it, the school \nregulations did mention searching the school."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "\"With minimal restrictions, you are free to \nexplore the campus at your discretion\"..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This rule is indirectly urging us \nto search the school."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Yes, I suppose that is true..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "What will come of our search...?\nAnd how will everyone react to it?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I shall closely observe each of them\nas well... Kehehe..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "What will come of our search...?\nAnd how will everyone react to it?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I shall closely observe each of them\nas well... Kehehe..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Oh? It was a hidden passage...?\nMy, how elaborate."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Have you recovered from your injury?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Injury...?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kirumi Tojo",
+    "Text": "When Kaito struck you last night."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yeah, I'm fine.\nIt didn't bruise or anything, see?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Good. Should it begin to hurt again, please let\nme know."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Though I cannot perform surgeries, I can make\nuse of the medical supplies in the warehouse."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You have medical experience, too, Kirumi?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kirumi Tojo",
+    "Text": "A true maid must be able to adapt to any\nsituation. Besides..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I, too, intend to fulfill Kaede's request. So I will\nvaliantly perform any task, trivial or otherwise."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kirumi..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It sounds like everyone has taken\nKaede's final wish to heart."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Even if Kaede is no longer with us...\n<CLT=cltSTRONG>Kaede's wish<CLT=cltMIND> will never vanish!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I, too, intend to fulfill Kaede's request. So I will\nvaliantly perform any task, trivial or otherwise."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I feel stagnant air drifting from this damaged\nwall..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kirumi Tojo",
+    "Text": "As if no one has set foot beyond this point\nfor quite some time..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Maki Harukawa",
+    "Text": "...You look better now."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Maki Harukawa",
+    "Text": "I didn't think you'd get over Kaede's death\nso quickly."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...We don't have time to be standing around."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "...How heartless. Guess you two weren't as\nclose as you looked."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's not true, it's because of the wish Kaede\ngave me that I have to keep moving..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I made a promise...that I won't give up."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Do you have time to stop? Hurry up and find\na use for all that junk."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Angie Yonaga",
+    "Text": "O Atua, who art in heaven...\nPlease allow Rantaro into thy kingdom..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, sorry, you were praying..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Angie Yonaga",
+    "Text": "Cuz everyone's so sad over Kaede, they've\nforgotten about Rantaro."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Angie Yonaga",
+    "Text": "So I'm gonna keep praying for him."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No, it's not that we forgot!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Angie Yonaga",
+    "Text": "It's okay. It's easier for me to earn points\nif I pray."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Angie Yonaga",
+    "Text": "It's a shortcut to a platinum membership!"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Her religion...has a point system?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Angie Yonaga",
+    "Text": "O Atua, who art in heaven...\nPlease allow Rantaro into thy kingdom..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Angie Yonaga",
+    "Text": "Shuichi, we've been waiting for you!\nHurry, hurry! We're all ready!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hurry? Hurry for what?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Miu Iruma",
+    "Text": "Go on, try to solve the puzzle! You're\nclearly a pro at playing with yourself!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Miu Iruma",
+    "Text": "Did you bust your boy-cherry, virgin!?\nHow's it feel to walk right now!?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wish I could have heard Kaede\nplay the piano in this classroom..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>From the look of this door...\nThis must be an <CLT=cltSTRONG>Ultimate Research Lab<CLT=cltMIND>."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, let's go inside."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Now this is a strange door...\nThis might be an <CLT=cltSTRONG>Ultimate Research Lab<CLT=cltMIND>."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Based on the design, could it be the\n<CLT=cltSTRONG>Ultimate Entomologist's Lab<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Stairs... It looks like I can\ngo to the 3rd floor from here."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They're a little scary...but I'll try it."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Part of the wall is gone!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Kokichi Oma",
+    "Text": "Whoa, that's so cool! We can get past this wall\nnow! Alright then, chaaaaarge!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "W-Wait! Charging in is dangerous!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kirumi Tojo",
+    "Text": "..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Kirumi, what's wrong?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Nothing, but I feel stagnant air drifting from\nthis damaged wall..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Kirumi Tojo",
+    "Text": "As if no one has set foot beyond this point\nfor quite some time..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Nobody's been here for a long time?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Exactly how long is a\n<CLT=cltSTRONG>long time<CLT=cltMIND>?"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this...? A treasure chest?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Angie Yonaga",
+    "Text": "Yahoo! We've found a treasure chest!\nWhy don't you open it, Shuichi?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Really? I should open it?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Angie Yonaga",
+    "Text": "I believe this treasure chest is saying you\nshould open it, Shuichi!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm getting the sense that she thinks\nit's dangerous and wants *me* to open it."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Alright, fine."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With sweaty palms, I cautiously\nopened the chest, and..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this...? A flashlight?\nNo, it can't be just a flashlight..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Angie Yonaga",
+    "Text": "Maybe try turning it on?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, that's too dangerous.\nWe should inspect it—"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hm? It'll be okay. Even the flashlight is\nsaying, \"Turn me on!\""
+  },
+  {
+    "Id": 91,
+    "Speaker": "Angie Yonaga",
+    "Text": "\"Turn me on!\" \"Hurry up and turn me on,\nShuichi!\" It's begging you."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, i-if you're so eager,\nwhy don't *you* flip the switch, Angie?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Angie Yonaga",
+    "Text": "..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Angie Yonaga",
+    "Text": "Then I'll meet you halfway and inspect this\nflashlight myself."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "*That's* meeting me halfway?\nAnd how are you going to inspect it?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Angie Yonaga",
+    "Text": "..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Angie Yonaga",
+    "Text": "You're right. At times like this, we just\ngotta go for it!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie snatched the flashlight from me."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Angie Yonaga",
+    "Text": "Let's meet at the gym, Shuichi! I'll go get\nthe others, you just hurry over!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?\nWhy are we meeting in the gym?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Angie Yonaga",
+    "Text": "You'll get it once you arrive!\nBye-onara!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...And there she goes..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't know what she's planning...\nbut I might as well do as she says."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Meeting me halfway, huh?"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Angie Yonaga",
+    "Text": "Once you understand, I'll come teach you!\nBye-onara!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie snatched the flashlight from me\nand ran off with a bounce in her step."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wait, inspect it? How!?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The treasure chest is empty.\nThat flashlight was the only thing inside."
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  }
+]

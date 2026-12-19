@@ -1,0 +1,88 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kokichi Oma",
+    "Text": "Good mooorning, Shuichi!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kokichi Oma",
+    "Text": "Nee-heehee... I make sure to never miss\na morning greeting."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kokichi Oma",
+    "Text": "Greetings are an important part of any\nrelationship, even for an evil organization."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kokichi for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yeah, sure. Welp, change of plans, Gonta.\nSee ya later!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Huh...? But what about strategy meeting?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kokichi Oma",
+    "Text": "Oh, don't worry!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kokichi Oma",
+    "Text": "I already thought of a plan to get everyone\nto show their <CLT=cltSTRONG>motives<CLT=cltNORMAL> to each other!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Really!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kokichi Oma",
+    "Text": "But I'll need your cooperation, Gonta,\nso I'm counting on you."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "O-Okay! Leave it to Gonta!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could those two be planning...?\nI have a bad feeling about this..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time convincing Kokichi\nnot to do anything stupid."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi and I grew a little closer today."
+  }
+]

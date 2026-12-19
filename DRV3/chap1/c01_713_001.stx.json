@@ -1,0 +1,263 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! Thanks for inviting me, Kaede!\nSo you, too, felt our destinies intertwine!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Our destinies? That's going a bit too far."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Angie Yonaga",
+    "Text": "Huhhh? How so? I can't help feeling so\nfascinated by you, Kaede."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Hearing Angie say that makes me worry she'll\nsacrifice me in some way."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hm, hm? Can you hear Atua's voice, Kaede?\nDoes He divinely inspire you, too?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? Atua's voice?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Angie Yonaga",
+    "Text": "As I've said, when I sculpt sculptures or paint\npaintings, my body becomes Atua's vessel."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Angie Yonaga",
+    "Text": "He fills me with His divine inspiration.\nOhhhhhhhhh!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Angie Yonaga",
+    "Text": "And then, through me, He immaculately\nconceives all the art my body creates."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Angie Yonaga",
+    "Text": "So when you play the piano, you're feeling\nAtua's divine inspiration too, right?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "No, not at all..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Angie Yonaga",
+    "Text": "Oh? Really? Then how do you play the\npiano?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hey, how do you do it?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Angie Yonaga",
+    "Text": "How do you do it without Atua?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I don't do anything too special. I just read\nthe score in front of me and play."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Of course, I'm not *just* playing the score.\nI also interpret the piece in my own way."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Angie Yonaga",
+    "Text": "Your way? Not Atua's?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, *my* interpretation."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmm... Hmmm... So what you're saying is, you\njust haven't been introduced to Atua, right?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I don't need to be introduced.\nI can live without Atua."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmm... Be careful what you say, Kaede..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Angie Yonaga",
+    "Text": "Otherwise, you will be punished over your\nnext three lifetimes!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Angie Yonaga",
+    "Text": "But you still have time to act now!\nYou just need to believe in Atua."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This sounds like an infomercial..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua has spoken... You will earn two points\nif you meet Atua right now!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's definitely like an infomercial!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Angie Yonaga",
+    "Text": "You wanna meet Him, right Kaede? If you do,\nyou'll probably make much prettier music."
+  },
+  {
+    "Id": 27,
+    "Choice": "0",
+    "Text": "I can manage on my own"
+  },
+  {
+    "Id": 28,
+    "Choice": "1",
+    "Text": "I'm good for now"
+  },
+  {
+    "Id": 29,
+    "Choice": "2",
+    "Text": "I'll find faith on my own"
+  },
+  {
+    "Id": 30,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 31,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Um...what should I say?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I can manage on my own."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Angie Yonaga",
+    "Text": "On your own? It would be much faster to\nask Atua."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But if it's not something I do on my own, I\ncan't be proud of my own performance."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I want to enjoy music and deliver that\nfeeling to everyone by myself."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'm good for now."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Angie Yonaga",
+    "Text": "Mm-hm, mm-hm... Well, if you're satisfied\nthen I guess that's that."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But I also think it's weird to ask Atua for\nhelp."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "There'd be no point in playing if it's not my\nown performance."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'll find faith on my own."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! You're so funny, Kaede.\nThere's no need to look anywhere else."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Angie Yonaga",
+    "Text": "Atua is the one true god. There are no\nother gods before Him."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Angie is...s-sorta scaring me right now..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Angie Yonaga",
+    "Text": "You might think there are other gods cuz Atua\ncan change His form to suit people's needs."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That is one convenient god..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "A-Anyway, I don't need a god right now!\nI'll perform music my own way."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Angie Yonaga",
+    "Text": "Hmmm... So you have no desire to accept\nAtua into your heart. How unfortunate."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Angie Yonaga",
+    "Text": "But if you change your mind, let me know!\nAtua and I will be waiting for you, Kaede!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Angie's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with her."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Angie, I returned\nto my room."
+  }
+]

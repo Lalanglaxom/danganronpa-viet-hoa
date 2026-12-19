@@ -21,8 +21,8 @@ def _show_startup_error(message: str) -> None:
             import ctypes
             ctypes.windll.user32.MessageBoxW(
                 None,
-                f"DR PO Toolkit cannot start.\n\n{message[:1800]}\n\nLog:\n{log_path}",
-                "DR PO Toolkit startup error",
+                f"DR JSON Toolkit cannot start.\n\n{message[:1800]}\n\nLog:\n{log_path}",
+                "DR JSON Toolkit startup error",
                 0x10,
             )
             return

@@ -1,0 +1,143 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*ding dong...ding dong...*"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The doorbell?\nIs it Kaito or Maki looking for me?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Who could be here at this hour?"
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "Hey there, Poo-ichi!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Miu Iruma",
+    "Text": "No? What about Goo-ichi? Spoo-ichi?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Miu Iruma",
+    "Text": "Well, whatever! Pick any nickname you want!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "M-Miu? What are you doing here?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Miu Iruma",
+    "Text": "I figured me and the twins could swing by and\npay your virgin ass a visit! Got a boner yet!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What are you doing here?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Miu Iruma",
+    "Text": "What am I doing here?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Miu Iruma",
+    "Text": "Ch-Cheer up! Thanks to me, you get to\nleave this confining place!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We can escape?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Miu Iruma",
+    "Text": "Just come to the computer room on the\n4th floor of the academy!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Miu Iruma",
+    "Text": "But there's no rush, so if you wanna rub one\nout while you think about me, you got time."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Miu Iruma",
+    "Text": "Hah-hahaha! But you better bring the\ncrusty tissues afterward!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Despite what she's saying, she doesn't\nsound all that serious..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But I shouldn't just ignore her."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The computer room on the 4th floor..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's usually for when something bad\nhappens... I hope it stays off."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bed is starting to feel more comfortable,\nI just might prefer it over futons..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So many identical uniforms\nin my closet..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That kind of preparation must mean\nthat they were targeting us."
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "<CLT=cltSTRONG>Resurrecting the dead<CLT=cltNORMAL>...\n<CLT=cltSTRONG>Messages from the dead<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "Heh, hehehehehe...\nEveryone's goin' nuts now..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "O-Of course...th-there's no way I'd ever\nbelieve that k-kinda unscientific bullshit..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Despite her tough words, she spent\nmost of the day clinging to me..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

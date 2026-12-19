@@ -1,0 +1,373 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>Ultimate Tennis Pro's lab<CLT=cltMIND>...\nIf I'm right, then..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>the handcuffs that were found in the\ntank came from here."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And if the handcuffs came from here...\nthat means the culprit was here as well."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They may have left a trace\nof evidence..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This room...is a little different from when we\nwere here before. It feels...off."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "What's the matter, Shuichi?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, nothing...\nAnyway, let's figure out the handcuffs."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We should take care of\nthat problem first..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "So, where should we go—"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaito Momota",
+    "Text": "Oof!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As he came out of the shower room,\nKaito tripped and fell to the ground."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaito Momota",
+    "Text": "The hell!? Something's caught on my leg!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it looks like a cable..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaito Momota",
+    "Text": "Is this for the tennis net? Man, whoever \nleft this here shoulda put it in the corner."
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wait... The tennis net?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see...\nSo that's why this room felt odd."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should investigate this in detail."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "So you think the handcuffs in the tank \nwere from here, right?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "Let's check it out."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kaito Momota",
+    "Text": "Someone shoulda moved that to the corner.\nIt's dangerous just lying there..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaito Momota",
+    "Text": "I can't believe <CLT=cltSTRONG>the famous<CLT=cltNORMAL> Ryoma Hoshi was\nwandering around with no will to live..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kaito Momota",
+    "Text": "It pissed me off so much, I ended up \nbeing too hard on him."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kaito Momota",
+    "Text": "But regretting that now won't help.\nThere's nothing I can do..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 25,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 26,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 27,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 28,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The reason I thought this room felt off\nis because of the net.\n"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The reason I thought this room felt off \nis because of the net."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was it like this the last\ntime I came here...?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito...you said that this cable is for\nhanging up the tennis net, right?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah, that's right..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaito Momota",
+    "Text": "It's the cable that keeps the net up."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's it. The reason I thought this room felt\noff is because of the net.\n"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "When I came here last time, the tennis\nnet was up."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But now, the cable has been removed."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaito Momota",
+    "Text": "So, like, someone took the cable off?\nWhy would they do that?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito, can you help me?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I want to measure how long this cable is."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaito Momota",
+    "Text": "No need. It's just about 50 feet long."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh, I was in the tennis club till middle school,\nso I know how long the cable is."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You were in the tennis club?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaito Momota",
+    "Text": "That's why...it pissed me off so much\nthat Ryoma was acting like that..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Did you...know Ryoma from before?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kaito Momota",
+    "Text": "I never met him, but I heard a lot about him."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaito Momota",
+    "Text": "I mean, these days, there's no one who's \nplayed tennis that hasn't heard of him."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "He's been a tennis legend since middle school.\nHe was like a hero to every tennis kid."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaito Momota",
+    "Text": "And then...once I finally got to meet him,\nhe became a coward..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaito Momota",
+    "Text": "That pissed me off so much, I ended up\nbeing too hard on him."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaito Momota",
+    "Text": "But regretting that now won't help.\nThere's nothing I can do..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "So what's suspicious about the length of the \ncable? Did something about it bother you?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, nothing specific... I was just checking."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kaito Momota",
+    "Text": "Hmm, so detectives get bothered \nby small details, huh?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Kaito Momota",
+    "Text": "Like an overbearing mother-in-law\nnitpicking a young wife!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is *that* analogy?"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Tennis Net Cable<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This cable is used to hang up the tennis\nnet. But because it was removed..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>the net is just lying on the floor."
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The reason I thought this room felt off \nis because of the net."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The last time I was here,\nthe net was hung up."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But now the cable is removed...\nand someone intentionally removed it."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But why would they do that?"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So the cable is about 50 feet long.\nI'll make sure to remember that."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Alright...I've searched the whole area now.\nI should move on to the next one."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are still other places\nleft to search."
+  }
+]

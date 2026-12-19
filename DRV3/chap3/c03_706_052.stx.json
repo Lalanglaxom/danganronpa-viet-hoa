@@ -1,0 +1,63 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "With seances, one can also summon gods,\nanimal spirits, even astral projections."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Things like ouiji boards and the Japanese\ngame known as kokkuri are kinds of seances."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Kokkuri is said to summon the spirit of\na fox to answer the participants' questions..."
+  },
+  {
+    "Id": 3,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 4,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 5,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 6,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Kiyo for a while?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "That said, answers from these basic seances are\noften simply the participants' subconscious."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL> is different...\nWith it, we can truly speak with the dead!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Well? Would you like to try?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I listened to Kiyo talk endlessly\nabout seances..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo and I grew a little closer today."
+  }
+]

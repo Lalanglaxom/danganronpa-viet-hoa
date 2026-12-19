@@ -1,0 +1,108 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monotaro",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monotaro",
+    "Text": "Um... This is an official announcement\nfrom...uh...what's this place called again?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monotaro",
+    "Text": "..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monotaro",
+    "Text": "Huh? What time is it right now? I forgot..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monotaro",
+    "Text": "Actually...have I always been alone?\nI...forgot that, too."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monotaro",
+    "Text": "Ugh...I can't remember... I feel like...I used\nto have someone very important to me..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monotaro",
+    "Text": "Wahhhhhhhhhhhhhh!!!\nI...I can't remember!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monophanie",
+    "Text": "I knew it... He's helpless without me."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monophanie",
+    "Text": "*sniffle*... Poor Monotaro."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Alright, time to go to training.\nKaito and Maki should be in the courtyard."
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 13,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 14,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's usually for when something bad\nhappens... I hope it stays off."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The bed is starting to feel more comfortable,\nI just might prefer it over futons..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They went through all this just for a\nkilling game? What is their objective...?"
+  }
+]

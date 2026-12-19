@@ -1,0 +1,58 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This...is a bathroom. It doesn't look\nlike it's been used in a long time."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I suppose that makes sense, I'm sure I'm\nthe first person to be in here in a while...\n"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Monokuma and the Monokubs certainly\ndon't need to use the bathroom."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But then...why is there a bathroom\nhere in the first place?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If they were under the impression we would\nnever be here, why make a bathroom?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Does that mean...I was wrong?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well, there's nothing that concerns\nme here, so I'll go back."
+  },
+  {
+    "Id": 7,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 8,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 9,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 10,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  }
+]

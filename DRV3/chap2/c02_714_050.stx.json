@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Miu Iruma",
+    "Text": "What the fuck is up with that <CLT=cltSTRONG>Flashback\nLight<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "You can't just mess with someone's memory\nusing light..."
+  },
+  {
+    "Id": 2,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 3,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 4,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 5,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Should I hang out with Miu for a while?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Miu Iruma",
+    "Text": "If Monokuma can do it, then the gorgeous girl\ngenius, Miu Iruma, can do it too!"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "I'm gonna make one myself!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spent some time helping Miu\nmake a <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I somehow ended up growing\na little closer to Miu..."
+  }
+]

@@ -1,0 +1,930 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't think Himiko used the crossbow.\nMore accurately...she <CLT=cltSTRONG>couldn't use it<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Couldn't use it? Why not?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The crossbow inside this case was <CLT=cltSTRONG>disassembled<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito and I learned how to assemble the\ncrossbow from Maki, so we could have done it."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I don't believe someone without the\nproper training could have assembled it."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Well...what if Maki taught Himiko how \nto assemble the crossbow?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Sh-She didn't teach me that!\nRight, Maki!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What's wrong?\nAre you...mad about before?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Himiko Yumeno",
+    "Text": "S-Sorry...I thought they were gonna\nsuspect me, so...I lied."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Exisal Kokichi",
+    "Text": "I really have to question your morals if\nyou're blaming Maki for your lie, Himiko!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't think you're allowed to\nsay something like that..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'm sorry, Maki...\nPlease...can you tell them the truth?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Maki Harukawa",
+    "Text": "Fine... I'm not going to lie."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "I didn't teach Himiko how to assemble the\ncrossbow. She couldn't have used it."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Himiko Yumeno",
+    "Text": "See! I told you!\nIt's just like I said!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Everyone who suspected me\nneeds to apologize right now!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "She changed back so fast...\nI think I might have whiplash now..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "Then...why did you bring the crossbow\nto the hangar, Himiko?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I...was asked to."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Asked to...?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Perhaps the person\nwho asked was..."
+  },
+  {
+    "Id": 23,
+    "Choice": "0",
+    "Text": "Kokichi Oma"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was Kokichi, right?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What!? Like I'd ever do \nsomething Kokichi asked me!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Kokichi doesn't even know how\nto assemble the crossbow, right?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 28,
+    "Choice": "1",
+    "Text": "Kaito Momota"
+  },
+  {
+    "Id": 29,
+    "Choice": "2",
+    "Text": "Maki Harukawa"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was Maki, right?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Maki Harukawa",
+    "Text": "Huh? Why would I ask for such a thing?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 33,
+    "Choice": "3",
+    "Text": "Keebo"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was Keebo, right?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "K1-B0",
+    "Text": "Huh...? I only saw her carrying it...\nI never asked her to carry it."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Keebo wouldn't be able to build it,\nso I think that's not right..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I was just asked to...\nI'm telling the truth..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Please, Shuichi...\nCan you explain it to everyone?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 42,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The person who asked Himiko\nto bring the crossbow..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Was it...<CLT=cltSTRONG>Kaito<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? Kaito?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Only Kaito or Kokichi would have asked\nfor a crossbow to be brought to the hangar."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Because Kaito knows how to assemble the\ncrossbow, he certainly could have used it."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Knowing that...I can't imagine that\nanyone else would have asked Himiko."
+  },
+  {
+    "Id": 48,
+    "Speaker": "K1-B0",
+    "Text": "I do not think she would bring it at Kokichi's\nrequest..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Of course not!\nWhy would I ever listen to Kokichi?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Cuz I know you like meeee."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nuh-uh! I hate you!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Exisal Kokichi",
+    "Text": "But I like you."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey! Don't play with Himiko's heart!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But to think that Kaito\nasked Himiko to do that..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Maybe Kaito is trying to keep the\npromise we made yesterday..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't you worry!\nI'll do something about all this!"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaito Momota",
+    "Text": "That's a promise!"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "All you guys are working so hard,\nso I can't just sit back and relax!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "K1-B0",
+    "Text": "But why were you keeping that\na secret, Himiko?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Well, Kaito...sorta asked me to keep\nit a secret..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Then Kaito died and...I got scared.\nI thought I was gonna be next."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Exisal Kokichi",
+    "Text": "You're the worst for trying to pin the\nblame on Maki just for that reason!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Maki, teach this dumb monkey the \ntrue terror of human beings!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't bully the person you like!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "This is way beyond bullying a \ngrade school crush..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko, when exactly did Kaito ask you\nto do this?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Ummm... I think it was around\nevening yesterday."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I was so nervous about fighting\nKokichi, I couldn't get to sleep..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So I took a walk near the hangar, and\nthat's when Kaito called out to me."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I got startled, and wet myself a little, \nand then he asked me to get him a crossbow."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...that one part was, uh...\nYou know what? Never mind."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So if Kaito asked for a crossbow, does \nthat mean he was going to kill Kokichi?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, he said it was to disable Kokichi.\nI wouldn't have helped him otherwise."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I trusted Kaito and took a crossbow\nfrom Maki's lab."
+  },
+  {
+    "Id": 76,
+    "Speaker": "K1-B0",
+    "Text": "That's when I witnessed Himiko."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "But then what did Kaito do\nafter he had the crossbow?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I dunno. I just handed him the crossbow\nthen went right back to the dorms."
+  },
+  {
+    "Id": 79,
+    "Speaker": "K1-B0",
+    "Text": "Presumably, Kaito tried to attack Kokichi,\nonly to be disarmed of the crossbow..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "K1-B0",
+    "Text": "and then, Kokichi returned fire and shot Kaito.\nThat sequence of events seems logical."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, it happened a little differently.\nBoth Kaito and Kokichi shot the crossbow."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>And there's proof of that..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": ")"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maybe the bloodstain was Kokichi's..."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "We can't tell whose blood is whose.\nNone of us can do forensics stuff."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Maybe if we could've seen some\nwounds, we could make a guess..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": ")"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "After Kaito shot the crossbow, Kokichi\ntook it from him and shot back..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "K1-B0",
+    "Text": "That's purely speculation."
+  },
+  {
+    "Id": 91,
+    "Speaker": "K1-B0",
+    "Text": "We could confirm it if Kokichi showed himself.\nBut since he won't come out of the Exisal..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": ")"
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There were three arrows in the bathroom,\nperhaps Kaito shot one of them..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "K1-B0",
+    "Text": "However, it is also possible that Kokichi\nshot all three arrows."
+  },
+  {
+    "Id": 96,
+    "Speaker": "K1-B0",
+    "Text": "Without a body to check for injuries, the\nnumber of arrows doesn't really help us..."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 98,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well? Weren't you going\nto say something?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 100,
+    "Speaker": "K1-B0",
+    "Text": "I don't think that's a proper justification for\nclaiming that Kaito shot the crossbow..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "K1-B0",
+    "Text": "Kaito's clothes had an arrow hole, so it's more\nplausible to think that Kokichi shot him."
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 103,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "What evidence shows that Kaito shot\nKokichi with the crossbow?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember that when we found Kokichi's clothes,\nthere were <CLT=cltSTRONG>holes<CLT=cltNORMAL> in the back and sleeve."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The same kind of hole that was found\non Kaito's coat."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So Kokichi was shot by the crossbow, too?"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then it was Kaito who shot him, right?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "Exisal Kokichi",
+    "Text": "Hmmm, I'm not suuure.\nI don't remember anything like thaaat."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You don't remember whether\nor not you were shot...?"
+  },
+  {
+    "Id": 110,
+    "Speaker": "K1-B0",
+    "Text": "There is no doubt that they shot each other\nwith the crossbow, but—"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Maki Harukawa",
+    "Text": "It doesn't matter."
+  },
+  {
+    "Id": 112,
+    "Speaker": "K1-B0",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Maki Harukawa",
+    "Text": "It doesn't matter what happened in between.\nIn the end, Kokichi killed Kaito."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Maki's been acting\nstrangely..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>But why?\nDoes she know something?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>If so...what does she know?"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Maybe Maki's right. It doesn't matter\nwhat happened in the middle."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Cuz in the end, there's no mistake\nthat Kokichi killed Kaito."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then, let's hurry up and vote—"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, it's too soon. There are still mysteries—"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Maki Harukawa",
+    "Text": "Who cares about that? We already know\nwho the culprit is."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Monokuma",
+    "Text": "You sure about that?"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What? Now he's joining in?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Monokuma",
+    "Text": "As the one running this trial, it bothers me\nwhen anyone says mysteries don't matter."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Monokuma",
+    "Text": "It affects the overall entertainment value, so I\nencourage you to reaaaally think about things."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Monokuma",
+    "Text": "After all, there should be some mysteries\nthat still matter..."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Monokuma",
+    "Text": "For example, <CLT=cltSTRONG>is Kokichi really inside that\nExisal<CLT=cltNORMAL>? Stuff like that..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Exisal Kokichi",
+    "Text": "..."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Maki Harukawa",
+    "Text": "What are you saying? We already \nfinished that discussion awhile ago."
+  },
+  {
+    "Id": 133,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Kokichi's gotta still be alive, since\nthe killing game's still going."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Himiko Yumeno",
+    "Text": "His voice is even coming from \nthe Exisal and everything."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Monokuma",
+    "Text": "But we heard it speak in Kaito's voice\nearlier, didn't we?"
+  },
+  {
+    "Id": 136,
+    "Speaker": "Exisal Kaito",
+    "Text": "Yeah, don't rely on that. After all,\nthis Exisal has a voice changer."
+  },
+  {
+    "Id": 137,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...It what?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "Exisal Kaito",
+    "Text": "Hah! Cuz of that, nobody realizes\nI'm pretending to be Kokichi!"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Exisal Kaito",
+    "Text": "But no more!\nSorry for the wait, guys!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Exisal Kaito",
+    "Text": "The Luminary of the Stars has arrived! \nThis time for real!"
+  },
+  {
+    "Id": 141,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-What? What's going on?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Exisal Kaito",
+    "Text": "I told you, I'm Kaito. I was just \npretending to be Kokichi is all."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Exisal Kaito",
+    "Text": "There's a bit of a situation going\non, so I didn't really have a choice..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Exisal Kaito",
+    "Text": "Sorry about tricking you guys\nlike that. My bad!"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? So Kaito's in there after all!?"
+  },
+  {
+    "Id": 146,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Don't be stupid. How many times\nare you going to be tricked by him?"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Maki Harukawa",
+    "Text": "That's Kokichi pretending to be Kaito."
+  },
+  {
+    "Id": 148,
+    "Speaker": "Exisal Kaito",
+    "Text": "Hey now, Maki Roll.\nDon't you believe me?"
+  },
+  {
+    "Id": 149,
+    "Speaker": "Maki Harukawa",
+    "Text": "Don't...*ever*...call me that!"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Exisal Kaito",
+    "Text": "Whoa there! Chill!\nYou really think I'm Kokichi?"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Exisal Kaito",
+    "Text": "I mean, I guess I understand. Sorry I can't\nreally get outta this thing right now."
+  },
+  {
+    "Id": 152,
+    "Speaker": "K1-B0",
+    "Text": "Why not?"
+  },
+  {
+    "Id": 153,
+    "Speaker": "Exisal Kaito",
+    "Text": "I can't move cuz of the injury I got\nfrom Kokichi..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Exisal Kaito",
+    "Text": "It's so bad, I can't even stand.\nThat's why I'm in this Exisal."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I-Is that so...?"
+  },
+  {
+    "Id": 156,
+    "Speaker": "Exisal Kaito",
+    "Text": "But if you guys don't believe me,\nthen we can't move on..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Exisal Kaito",
+    "Text": "So, you're up, Shuichi!"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What!? Me!?"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Exisal Kaito",
+    "Text": "Explain to everyone how I wasn't\nthe one that died!"
+  },
+  {
+    "Id": 160,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Kaito is alive after all..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...maybe...that's just what I\nwant to believe. Is it really true?"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>What story does the evidence tell?"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Does that story end with Kaito\nor Kokichi being the victim?"
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I need to give a well-reasoned\nanswer to that question, and soon."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...I can't look away from the truth."
+  },
+  {
+    "Id": 167,
+    "Choice": "0",
+    "Text": "Kokichi Oma"
+  },
+  {
+    "Id": 168,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Most of the evidence we have now...\nshows that Kaito is the victim!"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Exisal Kaito",
+    "Text": "Hm? What's the matter, Shuichi?\nYou just gotta say it with confidence!"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I can't look away from the truth!\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 171,
+    "Choice": "1",
+    "Text": "Kaito Momota"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 173,
+    "Speaker": "Exisal Kaito",
+    "Text": "Hm? What's the matter, Shuichi?\nYou just gotta say it with confidence!"
+  },
+  {
+    "Id": 174,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I can't look away from the truth!\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 175,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The victim of this case is..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I'm trying, I really am, but I can't\nthink of anyone other than Kaito..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Most of the evidence we have\npoints to Kaito..."
+  },
+  {
+    "Id": 178,
+    "Speaker": "Exisal Kaito",
+    "Text": "Hey, what's the matter, Shuichi?"
+  },
+  {
+    "Id": 179,
+    "Speaker": "Exisal Kaito",
+    "Text": "Just hurry up and tell everyone\nwhy I'm not dead! Should be easy!"
+  },
+  {
+    "Id": 180,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...I won't. Because you're not Kaito."
+  },
+  {
+    "Id": 181,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito is already dead!"
+  },
+  {
+    "Id": 182,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhuhu! Good, good! This is already\nmore entertaining!"
+  },
+  {
+    "Id": 183,
+    "Speaker": "Monokuma",
+    "Text": "Now, the Ultimate Academy is proud to present\nits very own <CLT=cltSTRONG>morphenomenal trial grounds<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 184,
+    "Speaker": "Monokuma",
+    "Text": "Alright! Let's give it everything we've got!"
+  }
+]

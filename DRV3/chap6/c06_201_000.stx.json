@@ -1,0 +1,885 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Monokuma",
+    "Text": "I'd like to begin by asking Shuichi a question,\nsince this class trial was his idea..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Monokuma",
+    "Text": "What, exactly, is the <CLT=cltSTRONG>point<CLT=cltNORMAL> of this\nclass trial?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Monotaro",
+    "Text": "Yeah! Why are we having a class trial\nif no one died!?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Monotaro",
+    "Text": "Whoa! My voice was way louder than I\nexpected! I might be on a roll today!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Monokid",
+    "Text": "Hey, I'm no slouch at bein' a loudmouth\neither!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Monophanie",
+    "Text": "Me too!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Monosuke",
+    "Text": "Monodam's voice is super soft, though.\nEveryone cool with him gettin' blown up!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Monodam",
+    "Text": "YOU-SAID-THAT-THE-KILLING-GAME-WOULD-END-\nIF-YOU-EXPOSED-THE-TRUTH-AT-THE-CLASS-TRIAL."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monodam",
+    "Text": "SO, YOU-BASTARDS... WHAT-IS-THE-\nPURPOSE-OF-THIS-CLASS-TRIAL?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokuma",
+    "Text": "Oh! That's a good question!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monotaro",
+    "Text": "But his voice was quiet!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monophanie",
+    "Text": "Does voice volume not matter at all!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The purpose of this class trial..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, I'll give you an answer.\nThe reason I called for this trial is..."
+  },
+  {
+    "Id": 14,
+    "Choice": "0",
+    "Text": "To stop Keebo and Monokuma's fight"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...No, that's not the problem.\nI uncovered a lot of evidence investigating the academy."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Monophanie",
+    "Text": "Hey! Say something already!"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 18,
+    "Choice": "1",
+    "Text": "To continue the killing game"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...\nThis class trial will *end* the killing game!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monodam",
+    "Text": "WHAT-IS-THE-PURPOSE-OF-THIS?\nANSWER-ME..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 22,
+    "Choice": "2",
+    "Text": "Retry a past case"
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Monosuke",
+    "Text": "...Why so quiet!?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 26,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The purpose of this class trial is..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I wish to <CLT=cltSTRONG>retry a past case<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Monokid",
+    "Text": "A retrial!?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "For which case?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The first one—the <CLT=cltSTRONG>murder of Rantaro Amami<CLT=cltNORMAL>.\nI've found new evidence relevant to the case."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In light of that evidence, I demand a retrial!"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monokuma",
+    "Text": "What's the point of a retrial? The result of\nthe first class trial has already been settled."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Monotaro",
+    "Text": "Yeah, yeah!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What if our vote...was <CLT=cltSTRONG>wrong<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh? Wrong!?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Maki Harukawa",
+    "Text": "Monokuma said the blackened for\nthat incident was Kaede..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "K1-B0",
+    "Text": "Are you saying he was wrong!?"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Monokid",
+    "Text": "Wh-Wh-Wha-Whaaaat!?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monophanie",
+    "Text": "Monokid, your reactions are too extreme!\nIt's making the rest of us look bad."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Monosuke",
+    "Text": "O-Oh shit! He's already got the detonator!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To test the validity of our vote,\nwe're going to retry the entire case."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If Monokuma was wrong...the validity of\nthese trials would be in question."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The entire killing game wouldn't\nmake sense anymore!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Monokuma",
+    "Text": "I see... You think you can destroy the game\nby calling out my failure as the gamemaster."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You shouldn't have a problem with this\nif you have nothing to hide, Monokuma."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... So in the end, the first case\nhas become the focal point yet again..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monokuma",
+    "Text": "What a twist! What an interesting twist!\nOkay, let's do this!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Maki Harukawa",
+    "Text": "So what is this new truth?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are several...but before we go any\nfurther, I want to discuss <CLT=cltSTRONG>Rantaro's talent<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 51,
+    "Speaker": "K1-B0",
+    "Text": "Did you learn what his talent was?"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Rantaro's Ultimate talent was\na mystery, but now I know..."
+  },
+  {
+    "Id": 53,
+    "Choice": "0",
+    "Text": "Ultimate Victim"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro was...\nthe Ultimate Victim."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What kind of sad talent is that!?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 57,
+    "Choice": "1",
+    "Text": "Ultimate Survivor"
+  },
+  {
+    "Id": 58,
+    "Choice": "2",
+    "Text": "Ultimate Mastermind"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro was...\nthe Ultimate Mastermind!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Himiko Yumeno",
+    "Text": "No, we both saw that video."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Besides, if he was the mastermind, the\nkilling game woulda been over forever ago."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 63,
+    "Choice": "3",
+    "Text": "Ultimate Quizmaster"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro was...\nthe Ultimate...Quizmaster."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh?\nWas my guess right?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But seriously, though.\nWe both saw that video, remember?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Shuichi, remember the video in his room!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nI screwed up, they think I'm a fraud... \n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 71,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Rantaro's Ultimate Talent..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He...was the <CLT=cltSTRONG>Ultimate Survivor<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Maki Harukawa",
+    "Text": "Ultimate...Survivor?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I saw it, too. He said so in his video."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Rantaro Amami",
+    "Text": "Well, the truth is...this isn't\nyour first killing game."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Rantaro Amami",
+    "Text": "You're the Ultimate Survivor.\nYou survived the last killing game."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Rantaro Amami",
+    "Text": "That's why you get this perk—the Survivor Perk."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro became the Ultimate Survivor after\nsurviving a past killing game."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "After his memory was wiped...he participated\nin the killing game once again."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "So this wasn't Rantaro's first killing game?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "K1-B0",
+    "Text": "But why did he participate in a second\nkilling game!?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm not sure yet..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But after I learned that Rantaro was the\nUltimate Survivor, I deduced his objective."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Rantaro's objective?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The reason he went to the library before he was\nkilled, and why he knew about the <CLT=cltSTRONG>hidden door<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Didn't he just happen to randomly \nnotice the hidden door?"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's what I thought at the time, but\nit appears that assumption was false."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There was an actual <CLT=cltSTRONG>reason<CLT=cltNORMAL> Rantaro knew\nabout the door."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Yes, that reason is..."
+  },
+  {
+    "Id": 90,
+    "Choice": "0",
+    "Text": "Kaede told him"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>No...there's no evidence of that..."
+  },
+  {
+    "Id": 92,
+    "Speaker": "K1-B0",
+    "Text": "Is there a reason...?"
+  },
+  {
+    "Id": 93,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps Rantaro knew all along..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 95,
+    "Choice": "1",
+    "Text": "He investigated the library"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Maybe he noticed the door while\nsearching the room, just like I did."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>...No, he should have known\nabout the door before doing that."
+  },
+  {
+    "Id": 98,
+    "Speaker": "K1-B0",
+    "Text": "The only ones who noticed the hidden\ndoor were Shuichi and Rantaro, right?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "K1-B0",
+    "Text": "I can't imagine he found it on his own\nwithout someone else telling him..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 101,
+    "Choice": "2",
+    "Text": "Survivor Perk"
+  },
+  {
+    "Id": 102,
+    "Choice": "3",
+    "Text": "Coincidence"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Himiko is right.\nIt was just a coincidence."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Toldja."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Monosuke",
+    "Text": "...Man, you kept us waiting for *that* reveal!?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Himiko Yumeno",
+    "Text": "With the Glow spell, I coulda found\nthe hidden door, but..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Unfortunately, Mages don't get that spell."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Everyone's staring at me...\nI screwed up, they think I'm a fraud...\n<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 111,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The reason why Rantaro knew\nabout that door..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Rantaro was given this Monopad as a\nkind of \"<CLT=cltSTRONG>Survivor Perk<CLT=cltNORMAL>\"..."
+  },
+  {
+    "Id": 113,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It has a map of the entire academy, including\nareas that had not yet been unlocked."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course, that includes the <CLT=cltSTRONG>hidden room<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 115,
+    "Speaker": "K1-B0",
+    "Text": "To think Rantaro was given that as\na Survivor Perk..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Maki Harukawa",
+    "Text": "He found out about the hidden room\nwith this map?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Monopad also contained a video\nRantaro recorded for himself."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Maki Harukawa",
+    "Text": "If the mastermind ever needed a spare\nMonokuma, they would head to the hidden room."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The message was what inspired him to go to the\nlibrary, to investigate the hidden room."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Monokuma",
+    "Text": "A time limit is now in effect! If a murder does\nnot occur by nighttime, two days from now..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Monokuma",
+    "Text": "then every student forced to participate\nin this killing game will die!"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Monokuma",
+    "Text": "Mauled to shreds by countless Monokumas\nfrom the rumored Monokuma-making machine!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "K1-B0",
+    "Text": "The mastermind would've gone to that room to\nmass produce Monokuma once time ran out..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "K1-B0",
+    "Text": "So, in order to figure out who the mastermind\nwas..."
+  },
+  {
+    "Id": 125,
+    "Speaker": "K1-B0",
+    "Text": "Rantaro went to the hidden room at the back\nof the library just before time ran out."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. Rantaro must have come to the\nsame conclusion that Kaede and I did."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It sure is ironic that the Ultimate Survivor\ndied because of Kaede's trap."
+  },
+  {
+    "Id": 128,
+    "Speaker": "K1-B0",
+    "Text": "But if Rantaro had a clue like that, why\ndidn't he come to us with it?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I assume because he didn't trust us.\nThe killing game had just started, after all."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What he said in his video message\ncertainly didn't help either."
+  },
+  {
+    "Id": 131,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He told himself to only share this information\nwith people he could trust."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Maki Harukawa",
+    "Text": "He didn't have any recollection of \nfilming this message, right?"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Maki Harukawa",
+    "Text": "That means he must've had trouble\nbelieving it as well."
+  },
+  {
+    "Id": 134,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It was probably confusing to him, too.\nThat's why he didn't consult us."
+  },
+  {
+    "Id": 135,
+    "Speaker": "Rantaro Amami",
+    "Text": "..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Why the long face?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Rantaro Amami",
+    "Text": "It's nothing..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Rantaro Amami",
+    "Text": "I figure no one would listen to some guy\nwho can't even remember his own talent, right?"
+  },
+  {
+    "Id": 139,
+    "Speaker": "Rantaro Amami",
+    "Text": "This is exactly what Monokuma wants us to\ndo... So what else is part of his plan?"
+  },
+  {
+    "Id": 140,
+    "Speaker": "Rantaro Amami",
+    "Text": "Is my memory part of it too?\nIf it is, then..."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Rantaro Amami",
+    "Text": "...can I even trust myself?"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He didn't know if he could trust that video,\nor trust us, or even trust himself..."
+  },
+  {
+    "Id": 143,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He must have been...so lost..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But with the time limit approaching,\nhe decided to take a chance."
+  },
+  {
+    "Id": 145,
+    "Speaker": "Rantaro Amami",
+    "Text": "There's no need for that, because I'm going\nto end this game."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Rantaro Amami",
+    "Text": "I've already decided."
+  },
+  {
+    "Id": 147,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You're...going to end this game?"
+  },
+  {
+    "Id": 148,
+    "Speaker": "Rantaro Amami",
+    "Text": "It's not about outfoxing everyone in this\nkilling game, it's about ending the game itself."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Rantaro Amami",
+    "Text": "That's the real goal."
+  },
+  {
+    "Id": 150,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Can you...even accomplish such a feat?"
+  },
+  {
+    "Id": 151,
+    "Speaker": "Rantaro Amami",
+    "Text": "I wouldn't be saying this if\nI didn't think I could."
+  },
+  {
+    "Id": 152,
+    "Speaker": "K1-B0",
+    "Text": "So he went to the library alone, without\ntelling anyone..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Himiko Yumeno",
+    "Text": "And then he got killed by Kaede's trap..."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The only people who knew about the hidden\ndoor at that time were Rantaro and I..."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I had Kaede with me and I thought I could trust\nher. So I told her about the hidden room..."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That was the difference between me and\nRantaro, I suppose. I had Kaede..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Monokuma",
+    "Text": "And Kaede's the one who killed him!"
+  },
+  {
+    "Id": 158,
+    "Speaker": "Monosuke",
+    "Text": "What a snake!"
+  },
+  {
+    "Id": 159,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Monotaro",
+    "Text": "Hey, so...what're you guys talkin' about?\nIs this somethin' I forgot?"
+  },
+  {
+    "Id": 161,
+    "Speaker": "Monophanie",
+    "Text": "I don't know anything about what\nthey're saying."
+  },
+  {
+    "Id": 162,
+    "Speaker": "Monodam",
+    "Text": "IS-THIS-SOMETHING-THAT-TRANSPIRED...\nBEFORE-WE-WERE-BORN?"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Monokuma",
+    "Text": "So what's your point?"
+  },
+  {
+    "Id": 164,
+    "Speaker": "Monokuma",
+    "Text": "You know who Rantaro was and why he did what\nhe did... But it's pointless now, isn't it?"
+  },
+  {
+    "Id": 165,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, it's not pointless."
+  },
+  {
+    "Id": 166,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Now that we know this new information, if we\nlook back at Rantaro's case..."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...we can find a <CLT=cltSTRONG>new truth<CLT=cltNORMAL> that we missed\nat the time."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Monokuma",
+    "Text": "...A new truth?"
+  },
+  {
+    "Id": 169,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't really get it, but we just need\nto look at Rantaro's case again, right?"
+  },
+  {
+    "Id": 170,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then let's do it."
+  },
+  {
+    "Id": 171,
+    "Speaker": "K1-B0",
+    "Text": "Yes! Let's do this together!"
+  },
+  {
+    "Id": 172,
+    "Speaker": "Himiko Yumeno",
+    "Text": "With my vast magical powers, I'll turn\nMonokuma into an omnibus!"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't really get that either, but I\nguess we're gonna republish Monokuma!"
+  },
+  {
+    "Id": 174,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>I'm not too sure either...\nBut the real battle is just beginning."
+  },
+  {
+    "Id": 175,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>We'll prove that the result was wrong,\nand corner the mastermind together!"
+  }
+]

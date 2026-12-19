@@ -1,0 +1,2238 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The second body discovery\nannouncement played..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It didn't take long for everyone\nto come running."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaito Momota",
+    "Text": "T-Tenko! S-Seriously!?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Wh-What is this? How did this happen?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "T-Tenko...! Gonta so sorry...\nGonta no could protect you!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Shuichi, explain the situation."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "I thought you were conducting the seance.\nWhat happened?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-I don't know...\nWhat's...happening...?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monotaro",
+    "Text": "I'm surprised, too! I never thought a murder\nwould happen during an investigation!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monotaro",
+    "Text": "U-Um, I guess for now...you should maybe\nstart the investigation right away!?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Before that, I would like to confirm \nsomething..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The culprit who killed Angie may be a different\nculprit from the one who killed Tenko, yes?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "What happens in the event there are two murders\nby two people? What if there are two blackened?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Will we need to find them both at \nthe class trial?"
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "Now that you mention it, that's a good\npoint. What would happen in that scenario?"
+  },
+  {
+    "Id": 17,
+    "Speaker": "Monotaro",
+    "Text": "Huh? Wh-What would happen?\nMonodam...what would happen?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Monodam",
+    "Text": "WH-WHAT-WOULD-HAPPEN...?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Monophanie",
+    "Text": "Why do you look lost, too, Monodam!? I thought\nyou were gonna run things instead of Daddy!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monodam",
+    "Text": "I...I-NEVER-EXPECTED-SOMETHING-LIKE-\nTHIS-TO-HAPPEN..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Monodam",
+    "Text": "I-DON'T-KNOW-WHAT-TO-DO!\nREALLY! I-DON'T-KNOW!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kokichi Oma",
+    "Text": "Aw maaan, they're all disorganized."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Kokichi Oma",
+    "Text": "If you can't decide the class trial's objective,\nthen we won't know what to investigate."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Monotaro",
+    "Text": "F-Father always knows what to do!\nWe should ask him for help!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Monophanie",
+    "Text": "Have you already forgotten!? Daddy's\nin no condition to help us!"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Monophanie",
+    "Text": "Ughhh... It's all our fault that Daddy ended up\nlike that..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Monotaro",
+    "Text": "Huh? It's all your fault, Monophanie?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Monophanie",
+    "Text": "Daddyyyyy! Heeeelp! We don't know what\nto do on our own!"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Monotaro",
+    "Text": "We gotta use the power of love! That oughta\nsnap him back to normal!"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Monodam",
+    "Text": "TH-THAT...WON'T-WORK. FATHER-IS-JUST-\nAN-EMPTY-SHELL-NOW."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Monophanie",
+    "Text": "That's not true! Anything is possible with\nthe power of love!"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Monotaro",
+    "Text": "You don't understand that cuz you've\nnever been loved before, Monodam!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Monophanie",
+    "Text": "Daddyyyyy! I love you, so please go back\nto normal!"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Monotaro",
+    "Text": "I wanna see you, Fatherrrr!\nI love you with all my heart!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "???",
+    "Text": "Aw, you're makin' me blush."
+  },
+  {
+    "Id": 39,
+    "Speaker": "Monokuma",
+    "Text": "I'm baaaack! Were you good while I was away?"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Monokuma",
+    "Text": "Thank you so much, my adorable, darling\ncubs!"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Monokuma",
+    "Text": "With you running the academy, I was able\nto fully enjoy my relaxing vacation!"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Monotaro",
+    "Text": "Heeheehee! Oh, that tickles! Father's\nintense love is getting me all soaked!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Monophanie",
+    "Text": "Daddy, your tongue feels amazing!\nThis better not awaken anything in me!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Monodam",
+    "Text": "NOOOOOOOOOOOO..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Monokuma",
+    "Text": "Man, that vacation was just what I needed.\nIt's important to take time off to relax."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monokuma",
+    "Text": "Normally, most companies won't even let\nyou take time off to go on vacation..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Monokuma",
+    "Text": "But I was able to do it! The secret is to just\nleave whether you get permission or not!"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monotaro",
+    "Text": "Huh? Wait, so then...who's this baldie then?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Monokuma",
+    "Text": "Oh, just a part-timer I got to cover me\nwhile I was gone."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Monokuma",
+    "Text": "Here's your pay, like we agreed on!\nNow take it and get outta here!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh? I thought you were supposed \nto be relaxed."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 54,
+    "Speaker": "Monokuma",
+    "Text": "Now that that nuisance is outta the way...\nWhat were you guys talkin' about again?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Monokuma",
+    "Text": "Ah, that's right. What happens to your votes\nif there are two blackened candidates?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Monokuma",
+    "Text": "Well, I have an answer for that!\nIt's first come, first served!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Shuichi Saihara",
+    "Text": "First come, first served?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Monokuma",
+    "Text": "The blackened who killed the first victim\nto be discovered will be your target."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Monokuma",
+    "Text": "In other words, if the blackened who killed\nAngie isn't the same one who killed Tenko..."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Monokuma",
+    "Text": "Then only Angie's killer will be considered\nthe blackened."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monokuma",
+    "Text": "Basically, Tenko's killer <CLT=cltSTRONG>wasted a kill<CLT=cltNORMAL>, and\nTenko herself is a <CLT=cltSTRONG>waste of a victim<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monokuma",
+    "Text": "Oh, I'll add this to the school regulations,\nso you can review it later."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Monokuma",
+    "Text": "I also updated the Monokuma File. Do your\nbest to investigate this murder, too."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Monokuma File 3<CLT=cltSYSTEM>\" has been updated in the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monotaro",
+    "Text": "Boy, everything is going so smoothly now\nthat Father's running things again!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Monotaro",
+    "Text": "Leaders gotta be able to take decisive\naction! Indecision is just the worst!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monophanie",
+    "Text": "Daddyyyy, you're glowing!\nYou're glowing like a lamp!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Monokuma",
+    "Text": "There's nothing better than being praised\nby my cute cubs."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Monokuma",
+    "Text": "There's nothing better than spending time\nwith my cute cubs."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Monokuma",
+    "Text": "For as long as you live, I will never let\nany of you go."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Monotaro",
+    "Text": "He just left us behind while he was saying\nhe'd never let us go!"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Monophanie",
+    "Text": "That's why he's so amazing!\nPlease lick me some more, Daddy!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "U-Umm...so to make sense of all that..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "K1-B0",
+    "Text": "If both murders have different culprits, then\nour vote will determine Angie's killer."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Maki Harukawa",
+    "Text": "But we don't even know if there is a different\nculprit, do we?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "True...we should investigate Tenko's \ndeath as well, just in case."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kokichi Oma",
+    "Text": "Ah-haha! Finally, things are heating up!\nI'm getting so excited!"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Miu Iruma",
+    "Text": "Gahhhh! You fuckin' psycho!"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kaito Momota",
+    "Text": "Shuichi...this is bad."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kaito Momota",
+    "Text": "This is...unquestionably bad.\nI can't believe Tenko was killed."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kaito Momota",
+    "Text": "Everyone's upset and confused...\nAnd I'm in no shape to help right now..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kaito Momota",
+    "Text": "So...this is where you need to step up."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kaito Momota",
+    "Text": "Listen, Shuichi..."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kaito Momota",
+    "Text": "The impossible is possible,\nall you gotta do is make it so."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yeah..."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright...then let's check the \nMonokuma File first."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The victim is Tenko Chabashira,\nthe <CLT=cltSTRONG>Ultimate Aikido Master<CLT=cltMIND>..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The body was found in the middle\nempty room on the 4th floor."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The time of death is\napproximately 11 a.m."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The only visible injury is a stab\nwound to the back of the neck."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A stab wound on her neck...\nThe same as Angie's cause of death."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kokichi Oma",
+    "Text": "It doesn't look like a coincidence. \nMaybe...it's Angie's curse."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kaito Momota",
+    "Text": "C-Curse...?"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Maki Harukawa",
+    "Text": "God, not again..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kaito Momota",
+    "Text": "C-C-Cuuurse!?"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Maki Harukawa",
+    "Text": "H-Hey!?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kaito Momota",
+    "Text": "W-Wha—!? Curse!?"
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaito, calm down!"
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kaito Momota",
+    "Text": "N-No way there's a curse!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kaito Momota",
+    "Text": "Don't screw around!!!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're the one who's screwing around!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do you want to die!?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*slam!!!*"
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A dull sound reverberated through the room."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Kaito...are you okay?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Kaito Momota",
+    "Text": "My bad, Shuichi...I'm starting to feel bad...\nbut for a different reason."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm gonna get some fresh air, so...\nI'll leave this to you and Maki Roll..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito left the room, still a\nbit wobbly..."
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "Um... Should we resume the investigation?\nTime is of the essence..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "True... We haven't time to mourn Tenko's \ndeath, as our own lives are at risk..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Th-That's true, but...Angie and then Tenko..."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A-And to think...earlier, I was suspicious \nof Tenko..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm sorry...Tenko!"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "It all Gonta's fault...!\nGonta fail to protect friends again!"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko's death caught us all off guard...\nEveryone is panicking."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I have to keep it together.\nI have to work harder."
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Because I'm...a detective."
+  },
+  {
+    "Id": 126,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's too dark in here... We can't investigate,\neven if we wanted to."
+  },
+  {
+    "Id": 127,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta bring candles from other room to\nmake this room bright, okay?"
+  },
+  {
+    "Id": 128,
+    "Speaker": "K1-B0",
+    "Text": "No, that won't be necessary."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Miu Iruma",
+    "Text": "Yeah...that's not necessary at all."
+  },
+  {
+    "Id": 130,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Huh? Why?"
+  },
+  {
+    "Id": 131,
+    "Speaker": "Miu Iruma",
+    "Text": "Show 'em, Keebo! Show 'em your new power!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>New power?"
+  },
+  {
+    "Id": 133,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "His eyes lit up!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "Miu Iruma",
+    "Text": "I, Miu Iruma, the gorgeous girl genius, have\ninstalled a new function in Keebo!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "K1-B0",
+    "Text": "Just leave it to me. I will become the\nguiding light that shines on you all."
+  },
+  {
+    "Id": 136,
+    "Speaker": "Miu Iruma",
+    "Text": "Mwah-hahahahaha! Shine on, shine on!\nShine on, you crazy fuckin' diamond!"
+  },
+  {
+    "Id": 137,
+    "Speaker": "Kokichi Oma",
+    "Text": "Maaan...what a lame function. You should've\nmade him, like...a Transformer or something..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "Maki Harukawa",
+    "Text": "But it's bright now, so we should hurry\nand investigate."
+  },
+  {
+    "Id": 139,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, you're right."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Keebo's Flashlight Function<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 141,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "First Angie...then Tenko!"
+  },
+  {
+    "Id": 142,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta so ashamed...!\nWhy Gonta no could protect friends!?"
+  },
+  {
+    "Id": 143,
+    "Speaker": "Kokichi Oma",
+    "Text": "Maaan...what a lame function. You should've\nmade him, like...a Transformer or something..."
+  },
+  {
+    "Id": 144,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Why...? Why...did this...?"
+  },
+  {
+    "Id": 145,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kiyo, I know the murder was pretty shocking..."
+  },
+  {
+    "Id": 146,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Of course...I am shocked about that as well...\nBut why did the seance fail?"
+  },
+  {
+    "Id": 147,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "We performed all of the steps flawlessly...!"
+  },
+  {
+    "Id": 148,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He seems more concerned by that\nthan the murder..."
+  },
+  {
+    "Id": 149,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Oh! If we perform <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>\nagain and summon Tenko's spirit this time—"
+  },
+  {
+    "Id": 150,
+    "Speaker": "Maki Harukawa",
+    "Text": "Cut the crap. Just tell me what happened\nduring the seance."
+  },
+  {
+    "Id": 151,
+    "Speaker": "Maki Harukawa",
+    "Text": "Both you and Shuichi were present, right?\nDid she get killed during the seance?"
+  },
+  {
+    "Id": 152,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "True... It may be best to move past what \nhappened, to know why the seance failed..."
+  },
+  {
+    "Id": 153,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Whatever, just hurry up."
+  },
+  {
+    "Id": 154,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "At the time, in order to begin the seance,\nwe had Tenko, the spiritual medium..."
+  },
+  {
+    "Id": 155,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...position herself as a turtle within the magic\ncircle, so her head touched the marker stone."
+  },
+  {
+    "Id": 156,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Then Shuichi and Kokichi placed \nthe cage over Tenko..."
+  },
+  {
+    "Id": 157,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And after that, I placed the white cloth\nover the cage..."
+  },
+  {
+    "Id": 158,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Then all four of us placed the wooden \nstatue of the Dog God atop the cage."
+  },
+  {
+    "Id": 159,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Afterwards, we stood in the four corners of the\nroom. Kokichi and Shuichi blew out the candles."
+  },
+  {
+    "Id": 160,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Finally, we all sang <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL> song.\nThe seance should've been complete, but..."
+  },
+  {
+    "Id": 161,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, now that you mention it, I remember hearing\na strange sound during the song..."
+  },
+  {
+    "Id": 162,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*thunk!*"
+  },
+  {
+    "Id": 163,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It is a mystery to me as well. I thought \nsomeone may have tripped, perhaps..."
+  },
+  {
+    "Id": 164,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That was a pretty loud sound for someone\ntripping... Perhaps Kiyo knows something."
+  },
+  {
+    "Id": 165,
+    "Speaker": "Maki Harukawa",
+    "Text": "And then what happened?"
+  },
+  {
+    "Id": 166,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Ah...we called out to her, but no reply came. \nI had Shuichi and Kokichi relight the candles."
+  },
+  {
+    "Id": 167,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And then we removed all the items from within\nthe magic circle in the opposite order."
+  },
+  {
+    "Id": 168,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "First, all four of us removed the \nDog God statue..."
+  },
+  {
+    "Id": 169,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Next, I took off the white cloth.\nAnd then..."
+  },
+  {
+    "Id": 170,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Himiko ran over to the cage,\nand the moment she lifted it—"
+  },
+  {
+    "Id": 171,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Then it sounds like Tenko was definitely\nkilled during the seance."
+  },
+  {
+    "Id": 172,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But would it not be difficult in such darkness?\nBesides, she was inside the cage, yes?"
+  },
+  {
+    "Id": 173,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then when was she killed?"
+  },
+  {
+    "Id": 174,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, that is a problem."
+  },
+  {
+    "Id": 175,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "There is another problem..."
+  },
+  {
+    "Id": 176,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And that is, whyever did the seance fail?\nI simply cannot figure it out..."
+  },
+  {
+    "Id": 177,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Maybe someone moved from their corner?\nDid someone else sneak in here?"
+  },
+  {
+    "Id": 178,
+    "Speaker": "Maki Harukawa",
+    "Text": "Obviously, since this seance was clearly a sham."
+  },
+  {
+    "Id": 179,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "..."
+  },
+  {
+    "Id": 180,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki never was one to pull her punches."
+  },
+  {
+    "Id": 181,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Sound During Seance<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 182,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I cannot understand...\nI have no idea why the seance failed..."
+  },
+  {
+    "Id": 183,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Are you still saying that?"
+  },
+  {
+    "Id": 184,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Why don't we think over the seance once more?\nI wish to know why it failed."
+  },
+  {
+    "Id": 185,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, well, perhaps we will find more clues."
+  },
+  {
+    "Id": 186,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "At the time, in order to begin the seance,\nwe had Tenko, the spiritual medium..."
+  },
+  {
+    "Id": 187,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "...position herself as a turtle within \nthe magic circle."
+  },
+  {
+    "Id": 188,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "A marker stone was placed on the floor,\nso her forehead would rest upon it."
+  },
+  {
+    "Id": 189,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Then Shuichi and Kokichi placed \nthe cage over Tenko..."
+  },
+  {
+    "Id": 190,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And after that, I placed the white cloth\nover the cage..."
+  },
+  {
+    "Id": 191,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Then all four of us placed the wooden \nstatue of the Dog God atop the cage."
+  },
+  {
+    "Id": 192,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Afterwards, we stood in the four corners of the\nroom. Kokichi and Shuichi blew out the candles."
+  },
+  {
+    "Id": 193,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Finally, we all sang <CLT=cltSTRONG>The Caged Child<CLT=cltNORMAL>'s song.\nThe seance should've been complete, but..."
+  },
+  {
+    "Id": 194,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The was that strange sound I heard during\nthe seance. I wonder what that was..."
+  },
+  {
+    "Id": 195,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*thunk!*"
+  },
+  {
+    "Id": 196,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It is a mystery to me as well. I thought \nsomeone may have tripped, perhaps..."
+  },
+  {
+    "Id": 197,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That was a pretty loud sound for\nsomeone tripping. Are you sure, Kiyo?"
+  },
+  {
+    "Id": 198,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "We called out to her, but no reply came, so\nI had Shuichi and Kokichi relight the candles."
+  },
+  {
+    "Id": 199,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "And then we removed all the items from within\nthe magic circle in the opposite order."
+  },
+  {
+    "Id": 200,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "First, all four of us removed the \nDog God statue..."
+  },
+  {
+    "Id": 201,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Next, I took off the white cloth.\nAnd then..."
+  },
+  {
+    "Id": 202,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Himiko ran over to the cage,\nand the moment she lifted it..."
+  },
+  {
+    "Id": 203,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Then it sounds like Tenko was definitely\nkilled during the seance."
+  },
+  {
+    "Id": 204,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "But it would be difficult in such darkness.\nBesides, she was inside the cage."
+  },
+  {
+    "Id": 205,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The question is, when exactly\nwas Tenko killed?"
+  },
+  {
+    "Id": 206,
+    "Speaker": "K1-B0",
+    "Text": "Leave it to me... I will become the\nguiding light that shines on you all."
+  },
+  {
+    "Id": 207,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 208,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Himiko! Hey, Himiko! Be strong, Himiko!"
+  },
+  {
+    "Id": 209,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Gonta... If you shake Himiko that much,\nshe's going to break!"
+  },
+  {
+    "Id": 210,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "But she not talking!\nIt's like Himiko not even here!"
+  },
+  {
+    "Id": 211,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "She must have been really shocked\nover Tenko...let's leave her be for now..."
+  },
+  {
+    "Id": 212,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "O-Okay..."
+  },
+  {
+    "Id": 213,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 214,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Himiko..."
+  },
+  {
+    "Id": 215,
+    "Speaker": "Himiko Yumeno",
+    "Text": "..."
+  },
+  {
+    "Id": 216,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do these floorboards seem a little unstable to\nyou? They're tough to walk on."
+  },
+  {
+    "Id": 217,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The floorboards aren't nailed down, they're\njust lying on top of crosspieces."
+  },
+  {
+    "Id": 218,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's what Gonta told me. That's probably\nthe reason they're a little unstable."
+  },
+  {
+    "Id": 219,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hmmm... They've only been laid on top.\nThat's why they're unstable."
+  },
+  {
+    "Id": 220,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, the boards are fairly thick and sturdy.\nI can't imagine they'd come loose easily."
+  },
+  {
+    "Id": 221,
+    "Speaker": "Maki Harukawa",
+    "Text": "But if someone wanted to remove a floorboard,\nthey could easily do so, right?"
+  },
+  {
+    "Id": 222,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I suppose."
+  },
+  {
+    "Id": 223,
+    "Speaker": "Maki Harukawa",
+    "Text": "The floorboards have just been laid on top of\ncrosspieces... That's why they're unstable."
+  },
+  {
+    "Id": 224,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, the boards are fairly thick and sturdy.\nI can't imagine they'd come loose easily."
+  },
+  {
+    "Id": 225,
+    "Speaker": "Maki Harukawa",
+    "Text": "But if someone wanted to remove a floorboard,\nthey could easily do so, right?"
+  },
+  {
+    "Id": 226,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I suppose."
+  },
+  {
+    "Id": 227,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I-I...said things...that made Tenko look \nsuspicious...and now this..."
+  },
+  {
+    "Id": 228,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "*sniffle* I'm sorry Tenko!"
+  },
+  {
+    "Id": 229,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Cry later."
+  },
+  {
+    "Id": 230,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Huh...?"
+  },
+  {
+    "Id": 231,
+    "Speaker": "Maki Harukawa",
+    "Text": "Crying won't bring Tenko back...and if we don't\ninvestigate thoroughly, we'll die too."
+  },
+  {
+    "Id": 232,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I need to find the truth and pin down the\nculprit. For Tenko...and all of us."
+  },
+  {
+    "Id": 233,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "..."
+  },
+  {
+    "Id": 234,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're right. Tenko would want us to\nfigure it out so she'd have no regrets..."
+  },
+  {
+    "Id": 235,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That...would be the best way to apologize."
+  },
+  {
+    "Id": 236,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'm going to plainly do my best.\nFor Tenko, too..."
+  },
+  {
+    "Id": 237,
+    "Speaker": "Miu Iruma",
+    "Text": "This investi-bation is over and shut! And it's all\nthanks to me, for givin' Keebo his new function!"
+  },
+  {
+    "Id": 238,
+    "Speaker": "Miu Iruma",
+    "Text": "Now then, Cunt Fu's killer is obviously..."
+  },
+  {
+    "Id": 239,
+    "Speaker": "Miu Iruma",
+    "Text": "...one of you stupid assholes who signed up\nto do this bullshit seance in the first place!"
+  },
+  {
+    "Id": 240,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, no, not necessarily—"
+  },
+  {
+    "Id": 241,
+    "Speaker": "Miu Iruma",
+    "Text": "Huh? Seriously? This seance was clearly\nset up to lure her in and kill her."
+  },
+  {
+    "Id": 242,
+    "Speaker": "Miu Iruma",
+    "Text": "How could someone who wasn't in the room\nkill her?"
+  },
+  {
+    "Id": 243,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So you believe that Tenko was\nkilled during the seance?"
+  },
+  {
+    "Id": 244,
+    "Speaker": "Miu Iruma",
+    "Text": "There's no other possiblity, shit-for-brains!\nGod, you don't even know THAT!?"
+  },
+  {
+    "Id": 245,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It is true that Tenko was alive\nbefore the seance began..."
+  },
+  {
+    "Id": 246,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "This is the point of no return, Tenko.\nAfter this point, you mustn't speak."
+  },
+  {
+    "Id": 247,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The next time you open your mouth,\nit will be Angie speaking through you."
+  },
+  {
+    "Id": 248,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Understood. I will not say a word until\nthe seance is over!"
+  },
+  {
+    "Id": 249,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko answered Kiyo, so at that point\nshe was most certainly alive."
+  },
+  {
+    "Id": 250,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But when the candles were relit..."
+  },
+  {
+    "Id": 251,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She had already been killed."
+  },
+  {
+    "Id": 252,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That means she was killed in the dark.\nI'm positive."
+  },
+  {
+    "Id": 253,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What time exactly was Tenko killed\nafter the candles were blown out?"
+  },
+  {
+    "Id": 254,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That may be an important point\nof this case."
+  },
+  {
+    "Id": 255,
+    "Speaker": "Miu Iruma",
+    "Text": "This investi-bation is over and shut! And it's all\nthanks to me, for givin' Keebo his new function!"
+  },
+  {
+    "Id": 256,
+    "Speaker": "Miu Iruma",
+    "Text": "Now then, Cunt Fu's killer is obviously..."
+  },
+  {
+    "Id": 257,
+    "Speaker": "Miu Iruma",
+    "Text": "...one of you stupid assholes who signed up\nto do this bullshit seance in the first place!"
+  },
+  {
+    "Id": 258,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something I still have to\ninvestigate here..."
+  },
+  {
+    "Id": 259,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 260,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 261,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 262,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 263,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When I came to the hallway..."
+  },
+  {
+    "Id": 264,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...a scene more surprising than I could\never imagine unfolded."
+  },
+  {
+    "Id": 265,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Candles hung on the walls...\nThey're the only source of light in the room."
+  },
+  {
+    "Id": 266,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are no windows in this room,\nso without the candles, it was pitch black."
+  },
+  {
+    "Id": 267,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But how did the culprit kill Tenko\nin complete darkness?"
+  },
+  {
+    "Id": 268,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Candles hung on the walls..."
+  },
+  {
+    "Id": 269,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They're the only source of light in the room."
+  },
+  {
+    "Id": 270,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are no windows in this room,\nso without the candles, it was pitch black."
+  },
+  {
+    "Id": 271,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But how did the culprit kill Tenko\nin complete darkness?"
+  },
+  {
+    "Id": 272,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It seems these floorboards have been layed on\ntop of <CLT=cltSTRONG>crosspieces<CLT=cltMIND>..."
+  },
+  {
+    "Id": 273,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's probably why they feel\na little unstable."
+  },
+  {
+    "Id": 274,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But they're fairly thick and sturdy,\nI can't imagine they'd come loose easily."
+  },
+  {
+    "Id": 275,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Ah, this floorboard is loose!"
+  },
+  {
+    "Id": 276,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's the one right under Tenko..."
+  },
+  {
+    "Id": 277,
+    "Speaker": "Maki Harukawa",
+    "Text": "Why is this floorboard loose?"
+  },
+  {
+    "Id": 278,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It wasn't like this before...it must have\ncome loose during the seance."
+  },
+  {
+    "Id": 279,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Why would it come loose during the seance?"
+  },
+  {
+    "Id": 280,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A floorboard this thick and heavy wouldn't\nhave come loose easily."
+  },
+  {
+    "Id": 281,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Then...someone must have loosened it\non purpose."
+  },
+  {
+    "Id": 282,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Loose Floorboard<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 283,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This floorboard is loose.\nAnd it's the one right under Tenko..."
+  },
+  {
+    "Id": 284,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It wasn't like this before. I'm positive it\nmust have happened during the seance."
+  },
+  {
+    "Id": 285,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But a floorboard this thick and heavy wouldn't\nhave come loose easily."
+  },
+  {
+    "Id": 286,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That must mean someone\nloosened it on purpose."
+  },
+  {
+    "Id": 287,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small opening in the\ncorner of the room!"
+  },
+  {
+    "Id": 288,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't look big enough for a person\nto get through, but still..."
+  },
+  {
+    "Id": 289,
+    "Speaker": "Maki Harukawa",
+    "Text": "...A hole? Looks like there's space under\nhere, too. Oh, hold on..."
+  },
+  {
+    "Id": 290,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I can see something below. It looks like\nsomething dropped down there."
+  },
+  {
+    "Id": 291,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What? Something dropped down there?"
+  },
+  {
+    "Id": 292,
+    "Speaker": "Maki Harukawa",
+    "Text": "After we check everywhere else, why don't we\ngo under the floor and see for ourselves?"
+  },
+  {
+    "Id": 293,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right. Let's do it."
+  },
+  {
+    "Id": 294,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Hole In the Corner<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 295,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small opening in the\ncorner of the room!"
+  },
+  {
+    "Id": 296,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a space under the floor,\nand something is down there..."
+  },
+  {
+    "Id": 297,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But before I check under the floor,\nI should finish looking around up here."
+  },
+  {
+    "Id": 298,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a small opening in the\ncorner of the room!"
+  },
+  {
+    "Id": 299,
+    "Speaker": "[EMPTY]",
+    "Text": "It doesn't look big enough for a person\nto get through, but still..."
+  },
+  {
+    "Id": 300,
+    "Speaker": "Maki Harukawa",
+    "Text": "...A hole? Looks like there's space under\nhere, too. Oh, hold on..."
+  },
+  {
+    "Id": 301,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I can see something below. It looks like\nsomething dropped down there."
+  },
+  {
+    "Id": 302,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What? Something dropped down there?"
+  },
+  {
+    "Id": 303,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was something dropped from here?"
+  },
+  {
+    "Id": 304,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Hole In the Corner<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 305,
+    "Speaker": "Maki Harukawa",
+    "Text": "After we check everywhere else, why don't we\ngo under the floor and see for ourselves?"
+  },
+  {
+    "Id": 306,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right. Let's do it."
+  },
+  {
+    "Id": 307,
+    "Speaker": "Maki Harukawa",
+    "Text": "It seems pretty dark down there...\nWhat should we use for light?"
+  },
+  {
+    "Id": 308,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's bring a candle. With Keebo's light from\nup here, that should be fine."
+  },
+  {
+    "Id": 309,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then I'll go get a candle. Remove that\nfloorboard so we can go down."
+  },
+  {
+    "Id": 310,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Okay, got it."
+  },
+  {
+    "Id": 311,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I pulled off some of the floorboards near\nthe hole and took the candle from Maki."
+  },
+  {
+    "Id": 312,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then, we carefully made our way through\nthe hole and under the floor."
+  },
+  {
+    "Id": 313,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Maki, we've finished investigating up here.\nPerhaps we should check under the floor?"
+  },
+  {
+    "Id": 314,
+    "Speaker": "Maki Harukawa",
+    "Text": "It seems pretty dark down there...\nWhat should we use for light?"
+  },
+  {
+    "Id": 315,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's bring a candle. With Keebo's light from\nup here, that should be fine."
+  },
+  {
+    "Id": 316,
+    "Speaker": "Maki Harukawa",
+    "Text": "Then I'll go get a candle. Remove that\nfloorboard so we can go down."
+  },
+  {
+    "Id": 317,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Okay, got it."
+  },
+  {
+    "Id": 318,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I pulled off some of the floorboards near\nthe hole and took the candle from Maki."
+  },
+  {
+    "Id": 319,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Then, we carefully made our way through\nthe hole and under the floor."
+  },
+  {
+    "Id": 320,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the magic circle Kiyo drew on the floor.\nWell, at least it *was*..."
+  },
+  {
+    "Id": 321,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "It's been completely stomped over.\nI suppose it was unavoidable."
+  },
+  {
+    "Id": 322,
+    "Speaker": "Maki Harukawa",
+    "Text": "Was this...drawn with salt?"
+  },
+  {
+    "Id": 323,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Whenever I perform a seance,\nI always use salt."
+  },
+  {
+    "Id": 324,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Are you feeling alright? You sound\nridiculous."
+  },
+  {
+    "Id": 325,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "R-Ridiculous? I have performed many successful\nseances! Why, I've even had spirits enter my bo—"
+  },
+  {
+    "Id": 326,
+    "Speaker": "Maki Harukawa",
+    "Text": "Shut up. I don't want to hear about your\nstupid delusions."
+  },
+  {
+    "Id": 327,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki really doesn't beat around the bush.\nIt's kind of refreshing, actually."
+  },
+  {
+    "Id": 328,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In any case, with all these footprints,\nI can't make out the original circle..."
+  },
+  {
+    "Id": 329,
+    "Speaker": "Maki Harukawa",
+    "Text": "We'll find out in Kiyo's lab. It should be\nwritten in the <CLT=cltSTRONG>Caged Dog Village<CLT=cltNORMAL> document."
+  },
+  {
+    "Id": 330,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Isn't that right, Kiyo?"
+  },
+  {
+    "Id": 331,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "..."
+  },
+  {
+    "Id": 332,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He seems depressed.\nI suppose that makes sense."
+  },
+  {
+    "Id": 333,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Magic Circle Korekiyo Drew<CLT=cltSYSTEM>\" has been added\nto the Truth Bullets section of your Monopad."
+  },
+  {
+    "Id": 334,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the magic circle Kiyo drew on the floor."
+  },
+  {
+    "Id": 335,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He drew it in salt, so the original drawing\nhas been stepped all over by now..."
+  },
+  {
+    "Id": 336,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You can't even make out the\noriginal circle anymore."
+  },
+  {
+    "Id": 337,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I know it was drawn in the <CLT=cltSTRONG>Caged Dog Village<CLT=cltMIND>\ndocument in the <CLT=cltSTRONG>Ultimate Anthropologist's<CLT=cltMIND> lab."
+  },
+  {
+    "Id": 338,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the cage used in the seance."
+  },
+  {
+    "Id": 339,
+    "Speaker": "Maki Harukawa",
+    "Text": "It looks to be around three feet high and\nfive feet wide."
+  },
+  {
+    "Id": 340,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's a pretty large iron cage."
+  },
+  {
+    "Id": 341,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Big enough for a person to fit inside."
+  },
+  {
+    "Id": 342,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>During the seance, Kokichi and I covered\nTenko with the cage..."
+  },
+  {
+    "Id": 343,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were supposed to remove it as well."
+  },
+  {
+    "Id": 344,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it was Himiko who rushed in and\nremoved the cage first."
+  },
+  {
+    "Id": 345,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Hey, look at this."
+  },
+  {
+    "Id": 346,
+    "Speaker": "Maki Harukawa",
+    "Text": "A bloodstain on the bottom of the cage.\nProbably Tenko's blood, yeah?"
+  },
+  {
+    "Id": 347,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, I imagine so. This spatter must have\nbeen made when she was killed."
+  },
+  {
+    "Id": 348,
+    "Speaker": "Maki Harukawa",
+    "Text": "Which means Tenko was killed while she\nwas inside the cage."
+  },
+  {
+    "Id": 349,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I think you're right. Tenko went under\nthe cage before the seance..."
+  },
+  {
+    "Id": 350,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...but when the cage was lifted after the\nseance, she was already dead."
+  },
+  {
+    "Id": 351,
+    "Speaker": "Maki Harukawa",
+    "Text": "If she was stabbed right when the cage was\nlifted, that would explain this bloodstain, right?"
+  },
+  {
+    "Id": 352,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Hm..."
+  },
+  {
+    "Id": 353,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps she wasn't killed during the seance,\nbut the exact moment the cage was lifted."
+  },
+  {
+    "Id": 354,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is a possibility..."
+  },
+  {
+    "Id": 355,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Iron Cage<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 356,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the cage used in the seance."
+  },
+  {
+    "Id": 357,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's pretty big. About three feet\nhigh and one and a half feet wide."
+  },
+  {
+    "Id": 358,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>During the seance, Kokichi and I covered\nTenko with the cage..."
+  },
+  {
+    "Id": 359,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We were supposed to remove it as well,\nbut Himiko rushed in first."
+  },
+  {
+    "Id": 360,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The blood spatter on the underside of the\ncage...likely from when Tenko was killed."
+  },
+  {
+    "Id": 361,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Which means Tenko was killed when she\nwas still inside the cage."
+  },
+  {
+    "Id": 362,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it is possible that she was stabbed\nquickly, right when the cage opened."
+  },
+  {
+    "Id": 363,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the wooden dog statue used in the\nseance. I believe it's called the <CLT=cltSTRONG>Dog God<CLT=cltMIND>."
+  },
+  {
+    "Id": 364,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>During the seance, this wooden statue\nwas on top of the cage..."
+  },
+  {
+    "Id": 365,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It took four of us to remove it."
+  },
+  {
+    "Id": 366,
+    "Speaker": "Maki Harukawa",
+    "Text": "This wooden statue is pretty heavy..."
+  },
+  {
+    "Id": 367,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kiyo said it was about 175 pounds.\nThat's about the weight of two girls..."
+  },
+  {
+    "Id": 368,
+    "Speaker": "Maki Harukawa",
+    "Text": "...What do *you* know about girls? Have you\neven touched a woman besides your mother?"
+  },
+  {
+    "Id": 369,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-What?"
+  },
+  {
+    "Id": 370,
+    "Speaker": "Maki Harukawa",
+    "Text": "...I'm kidding. Anyway..."
+  },
+  {
+    "Id": 371,
+    "Speaker": "Maki Harukawa",
+    "Text": "If this heavy thing was on top of the cage, then\nTenko wouldn't have been able to get out easily."
+  },
+  {
+    "Id": 372,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...you're right about that."
+  },
+  {
+    "Id": 373,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...That didn't sound like\nyou were kidding earlier."
+  },
+  {
+    "Id": 374,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Dog Statue<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 375,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the wooden dog statue used in the\nseance. I believe it's called the <CLT=cltSTRONG>Dog God<CLT=cltMIND>."
+  },
+  {
+    "Id": 376,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>During the seance, this wooden statue was\non top of the cage, and later removed by..."
+  },
+  {
+    "Id": 377,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo, Kokichi, Himiko, and Me."
+  },
+  {
+    "Id": 378,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo said that it weighs about 175 pounds."
+  },
+  {
+    "Id": 379,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With something that heavy on top of the\ncage, it's unlikely Tenko could get out easily."
+  },
+  {
+    "Id": 380,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a rock next to Tenko's body.\nThis must be..."
+  },
+  {
+    "Id": 381,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Please rest your forehead upon this\nstone marker I've placed here."
+  },
+  {
+    "Id": 382,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's just a stone I brought from the courtyard.\nAre you sure it'll work?"
+  },
+  {
+    "Id": 383,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Certainly. It is merely needed as a \nmarker for her forehead to rest upon."
+  },
+  {
+    "Id": 384,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Um...like this?"
+  },
+  {
+    "Id": 385,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko had her forehead on\nthis rock, hunched over..."
+  },
+  {
+    "Id": 386,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She had to make herself small\nto fit inside the cage."
+  },
+  {
+    "Id": 387,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Marker Stone<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 388,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a rock next to Tenko's body."
+  },
+  {
+    "Id": 389,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko had her forehead on\nthis rock, hunched over..."
+  },
+  {
+    "Id": 390,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo mentioned something about being\nlike a turtle inside the cage..."
+  },
+  {
+    "Id": 391,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the white sheet we used\nfor the seance."
+  },
+  {
+    "Id": 392,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This was placed on top of\nthe cage..."
+  },
+  {
+    "Id": 393,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo was the one who removed it."
+  },
+  {
+    "Id": 394,
+    "Speaker": "Maki Harukawa",
+    "Text": "This cloth is pretty thick..."
+  },
+  {
+    "Id": 395,
+    "Speaker": "Maki Harukawa",
+    "Text": "It's similar to a window curtain, but it's\ncompletely opaque. And on the back..."
+  },
+  {
+    "Id": 396,
+    "Speaker": "Maki Harukawa",
+    "Text": "Look, there's a bloodstain on it, right around\nthe middle of the sheet."
+  },
+  {
+    "Id": 397,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But no hole in the fabric..."
+  },
+  {
+    "Id": 398,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Which means Tenko wasn't stabbed\nthrough this cloth."
+  },
+  {
+    "Id": 399,
+    "Speaker": "Maki Harukawa",
+    "Text": "...She was stabbed while underneath the cloth."
+  },
+  {
+    "Id": 400,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>White Sheet<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 401,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's the white sheet we used\nfor the seance."
+  },
+  {
+    "Id": 402,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The one who placed it on top of\nthe cage and removed it was..."
+  },
+  {
+    "Id": 403,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kiyo."
+  },
+  {
+    "Id": 404,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The sheet is quite thick. It's like the\nwindow curtains that don't let any light in."
+  },
+  {
+    "Id": 405,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's also blood on the sheet,\njust about in the center."
+  },
+  {
+    "Id": 406,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But with no hole in the fabric, I don't\nbelieve Tenko was killed through this..."
+  },
+  {
+    "Id": 407,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She must have been stabbed\nfrom *underneath* the fabric."
+  },
+  {
+    "Id": 408,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko's dead body...\nShe took her last breath crouched over like this."
+  },
+  {
+    "Id": 409,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>According to the Monokuma File, her only\ninjury is the stab wound to her neck."
+  },
+  {
+    "Id": 410,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This wound was fatal..."
+  },
+  {
+    "Id": 411,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This must have caused instant death.\nI didn't hear a scream during the seance..."
+  },
+  {
+    "Id": 412,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, wait..."
+  },
+  {
+    "Id": 413,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Understood. I will not say a word until\nthe seance is over!"
+  },
+  {
+    "Id": 414,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Would Tenko really keep her\nmouth shut, despite the pain?"
+  },
+  {
+    "Id": 415,
+    "Speaker": "Maki Harukawa",
+    "Text": "Her death might not have been instant, but she\ncouldn't have gone far before she bled out."
+  },
+  {
+    "Id": 416,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What do you mean?"
+  },
+  {
+    "Id": 417,
+    "Speaker": "Maki Harukawa",
+    "Text": "You were concerned about that, right?"
+  },
+  {
+    "Id": 418,
+    "Speaker": "Maki Harukawa",
+    "Text": "With a wound this deep, the victim is too\nshocked to do anything except die."
+  },
+  {
+    "Id": 419,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...You're speaking from experience?"
+  },
+  {
+    "Id": 420,
+    "Speaker": "Maki Harukawa",
+    "Text": "...Of course. Quick deaths are my speciality."
+  },
+  {
+    "Id": 421,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Well then...that makes sense."
+  },
+  {
+    "Id": 422,
+    "Speaker": "Maki Harukawa",
+    "Text": "The real question is...what was she killed with?\nI don't see a murder weapon around..."
+  },
+  {
+    "Id": 423,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You're right, I don't see an obvious\nmurder weapon. That could be a clue."
+  },
+  {
+    "Id": 424,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Tenko's Last Moments<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 425,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko's dead body...\nShe took her last breath crouched over like this."
+  },
+  {
+    "Id": 426,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>According to the Monokuma File, her only\ninjury is the stab wound to her neck."
+  },
+  {
+    "Id": 427,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This wound was fatal..."
+  },
+  {
+    "Id": 428,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Maki says that she might not\nhave died instantly."
+  },
+  {
+    "Id": 429,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'm positive she wouldn't have had long,\nbut perhaps a few seconds to move around."
+  },
+  {
+    "Id": 430,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you for being here, Maki.\nYou're a huge help."
+  },
+  {
+    "Id": 431,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The biggest unanswered question...\nis the murder weapon."
+  },
+  {
+    "Id": 432,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Where that weapon went will be\nkey to solving this case."
+  },
+  {
+    "Id": 433,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us.\nThere's nothing on the screen."
+  },
+  {
+    "Id": 434,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But just seeing it makes me feel sick..."
+  },
+  {
+    "Id": 435,
+    "Speaker": "Maki Harukawa",
+    "Text": "..."
+  },
+  {
+    "Id": 436,
+    "Speaker": "Maki Harukawa",
+    "Text": "...We've only been investigating this room.\nYou sure that's wise?"
+  },
+  {
+    "Id": 437,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What do you mean?"
+  },
+  {
+    "Id": 438,
+    "Speaker": "Maki Harukawa",
+    "Text": "If Angie and Tenko have different killers, then\nthe blackened we need to vote for is..."
+  },
+  {
+    "Id": 439,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The culprit for the first murder.\n<CLT=cltSTRONG>The culprit who killed Angie<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 440,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's what Monokuma said..."
+  },
+  {
+    "Id": 441,
+    "Speaker": "Maki Harukawa",
+    "Text": "So instead of investigating Tenko's death,\nshouldn't we be investigating Angie's?"
+  },
+  {
+    "Id": 442,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-Yes, of course..."
+  },
+  {
+    "Id": 443,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But this is bigger than the killing game.\nFor the sake of the two who died..."
+  },
+  {
+    "Id": 444,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I need to reveal the truth\nof *both* their deaths."
+  },
+  {
+    "Id": 445,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well, I understand why you feel that way..."
+  },
+  {
+    "Id": 446,
+    "Speaker": "Maki Harukawa",
+    "Text": "But...if you plan on investigating the other crime\nscene again, we should probably hurry."
+  }
+]

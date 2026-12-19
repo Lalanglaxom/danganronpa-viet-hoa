@@ -1,0 +1,378 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, I'll explain everything.\nFirst, take a look at the card reader."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As Shuichi said that, he moved the bookcase\nto reveal the hidden door."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I peeked into the gap of the card reader."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The dust is gone!"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right. I checked it right after nighttime\nstarted yesterday, and the dust was there."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But this morning, it was gone."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So that means...someone entered this door\nduring nighttime?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That got me thinking.\nThis may sound far-fetched, but..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps Monokuma's revival is related\nto this door somehow."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "How so?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Remember what the Monokubs said?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monosuke",
+    "Text": "This school...has a machine somewhere that\ncan make a whole lotta Pops."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monosuke",
+    "Text": "Just activate that machine, and you can have\nas many spare Pops as you wa—"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Um...so there's a machine that can build\nspare Monokumas?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would explain why we saw Monokuma\nalive and well in the morning..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Shuichi Saihara",
+    "Text": "At nighttime, <CLT=cltSTRONG>someone<CLT=cltNORMAL> went through\nthis door and activated the machine."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And then there's what Monokuma\njust told us..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Monokuma",
+    "Text": "A time limit is now in effect! If a murder does\nnot occur by <CLT=cltSTRONG>nighttime, two days from now<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Monokuma",
+    "Text": "then every student forced to participate\nin this killing game will die!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The way he phrased it seemed peculiar.\nWhy not just say \"everyone will die\"?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "He went out of his way to specify that\nstudents \"forced to participate\" will die."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? But why?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "My deduction is that one of us <CLT=cltSTRONG>volunteered\nto participate<CLT=cltNORMAL> and wasn't <CLT=cltSTRONG>forced<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would mean that they would avoid\nexecution without breaking any rules."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Perhaps that's why Monokuma\nsaid it that way."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And that person is the one in our group\nwho's <CLT=cltSTRONG>cooperating with Monokuma<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know if Monokuma is *that* strict with\nrules, but if he is trying to protect someone..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...that would imply that they're doing more\nthan just cooperating with Monokuma."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I believe that if one of us can create spare\nMonokumas..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They are the <CLT=cltSTRONG>mastermind<CLT=cltNORMAL>\nof this killing game."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So, the person who's responsible for all our\nsuffering...is one of us?"
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course, this is just what I've deduced,\nbut it is entirely possible."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's why I didn't want to talk about\nthis in front of everyone..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If we told them now, they might all try to\nfind the mastermind, and be led to murder."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's why...I could only tell you, Kaede."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The mastermind...\nThe one controlling Monokuma..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't believe the person responsible for\nour suffering could be among us..."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's hard to accept, but if it's true..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I can't forgive them..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So...what do you plan to do now, Shuichi?\nWe're gonna find this mastermind, right?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm...thinking of taking the risk,\njust before time expires."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I believe the mastermind will come here just\nbefore time is up, and I can expose them."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Wait, how do you know they'll come here\nright before time's up?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm extrapolating from something\nMonokuma told us earlier..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monokuma",
+    "Text": "Mauled to shreds by countless Monokumas\nfrom the rumored Monokuma-making machine!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Shuichi Saihara",
+    "Text": "To produce a large number of Monokumas,\nthe mastermind would have to come here."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "They would have to get into the hidden\nroom to activate the machine."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Of course, none of this is certain.\nThere's a chance the mastermind won't show."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Like I said...it's a risk."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But I'm willing to take it. It's better than\njust sitting around, waiting to die."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'll take that risk with you!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, but...Kaede, this is just *my* deduction,\nit's possible that I'm wrong..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, I know.\nBut I've made up my mind."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You told me about this, so that must mean\nyou trust me, right, Shuichi?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Then...I'll trust you, too."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "...I mean, I don't have a good idea of my own\nso obviously I'll help you with yours."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Okay, then! Let's expose the mastermind\ntogether, Shuichi!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you, Kaede.\nYou...have a way of encouraging me."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I never expected this to happen, though..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I can't believe our enemy is within our group,\nhiding in plain sight."
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Yeah."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Now that we know this, I should stop saying\n<CLT=cltSTRONG>everyone<CLT=cltNORMAL> needs to work together..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "But whoever the mastermind is, we'll expose\nthem and help everyone else escape!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And when this is all behind us, we're gonna\nstay good friends! That's a promise, okay!?"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...R-Right."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After we re-applied the dust to the card \nreader, I left Shuichi..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...and returned to my room."
+  },
+  {
+    "Id": 71,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 72,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 73,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 74,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  }
+]

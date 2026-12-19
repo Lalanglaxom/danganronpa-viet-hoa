@@ -1,0 +1,628 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "It's not possible to use the sliding door."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Miu Iruma",
+    "Text": "You sayin' I'm wrong!? You got a\nlotta ass to be contradictin' me!"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "...Did you mean to say \"sass\"?\nI, um...think you left out an \"s\"..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The sliding door <CLT=cltSTRONG>always jams<CLT=cltNORMAL>.\nYou're only able to open it a crack."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The only part of your body that would be\nable to go through is your arm!"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And there was no indication of the door\nbeing forced. There was dust on the track."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "In other words, the chance they\ncame out the sliding door is zero."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Miu Iruma",
+    "Text": "I-I see... So I made a mistake...\nHow rare..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kokichi Oma",
+    "Text": "It's not that rare for you to make a mistake.\nYour entire existence is a mistake."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Miu Iruma",
+    "Text": "Y-You vicious little...!"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "If Gonta couldn't use the sliding door,\nthen in order to get to the library..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaito Momota",
+    "Text": "He'd have to go through the Game Room.\nBut I didn't see him at all."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "See? Gonta tell you he not culprit!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Kirumi Tojo",
+    "Text": "No, we cannot confirm that just yet."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "...Eh?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Kirumi Tojo",
+    "Text": "My apologies, Gonta. I do not mean to put \nyou on the spot like this, but..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Because I promised to do my best,\nI will fulfill that responsibility."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "A-Are you saying Gonta could still be\nthe culprit?"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kirumi Tojo",
+    "Text": "There is the possibility that Gonta killed \nRantaro from the A/V Room."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "From the A/V Room? How...?"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Angie Yonaga",
+    "Text": "Oh-ho! I didn't know that was a possibility."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Not only could he have killed Rantaro from\nthe A/V Room, but also..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...he would not appear in any of the pictures\nfrom the cameras placed in the library."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Whoa, perfect!\nBut wait, then how did Gonta kill him?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Miu Iruma",
+    "Text": "Well...it's obvious to *this* glamorous girl\ngenius, but maybe explain for these dimwits?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Kirumi Tojo",
+    "Text": "First, I will explain the layouts of both\nthe A/V Room and the library."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The sliding door in the A/V Room faces\nthe rear door of the library."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Because of this, it is possible for Gonta to\nhave killed Rantaro while he was in the A/V Room."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Angie Yonaga",
+    "Text": "Ummm... But how, though?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kirumi Tojo",
+    "Text": "In order for the murder to take place, the \nrear door of the library must be opened."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Ah, wait a sec... \nIsn't that impossible?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "The A/V Room's sliding door doesn't open, \nso you can't get into the hallway."
+  },
+  {
+    "Id": 32,
+    "Speaker": "K1-B0",
+    "Text": "If you cannot enter the hallway, how would\nyou open the rear door to the library?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Although you cannot fit your whole body \nthrough the sliding door, <CLT=cltSTRONG>an arm<CLT=cltNORMAL> would suffice."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It would be possible if you used a\n<CLT=cltSTRONG>particular item<CLT=cltNORMAL> in the A/V Room."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>A particular item in the A/V room...?"
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ummm... Do you mean...that one thing?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kirumi Tojo",
+    "Text": "I don't understand what you're referring to.\nPlease state your opinion more clearly."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If an arm could fit...then surely something\nlonger and slimmer could fit too, yes?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Is it the speaker? Maybe they used sound\nsomehow...?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "K1-B0",
+    "Text": "That...seems impossible..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "K1-B0",
+    "Text": "But with a thin rod, you could reach through\nthe sliding door to open the rear door."
+  },
+  {
+    "Id": 43,
+    "Speaker": "K1-B0",
+    "Text": "Was something that convenient readily\navailable, though...?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "The projector, maybe? They somehow\nused the image it projected...?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "That...seems impossible..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "But with a thin rod, you could reach through\nthe sliding door to open the rear door."
+  },
+  {
+    "Id": 48,
+    "Speaker": "K1-B0",
+    "Text": "Was something that convenient readily\navailable, though...?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ummm... Maybe you could use a monitor\nto, uh..."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Kirumi Tojo",
+    "Text": "That would be impossible, as the monitors\nare permanent fixtures."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If an arm could fit...then surely something\nlonger and slimmer could fit too, yes?"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Well, Gonta's strong enough to carry a\nsofa, so..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Do you honestly think a sofa could fit through\nthe opening?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It would be possible to open the door if\nthe item in question was slimmer."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Maybe Gonta forced open the sliding door\nwith his brute strength?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No... There's no evidence the\ndoor was opened completely."
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "But...that doesn't mean it didn't open\nat all. Something thin may have fit."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I think Kirumi is talking about\nsomething from the A/V Room..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "How about using the stereo?\nHe could've used it like, ummm..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "K1-B0",
+    "Text": "That...seems impossible..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "K1-B0",
+    "Text": "But with a thin rod, you could reach through\nthe sliding door to open the rear door."
+  },
+  {
+    "Id": 66,
+    "Speaker": "K1-B0",
+    "Text": "Was something that convenient readily\navailable, though...?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What if you somehow connect the posters\nto make a pole that would reach the door?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kirumi Tojo",
+    "Text": "That would be wide and long enough...\nBut it would not be durable enough."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Kirumi Tojo",
+    "Text": "There is a far superior alternative\nin that room, though..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see... I was thinking along those\nlines, but Kirumi has a point..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Kaede, do you remember what caught\nour attention during the investigation?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 74,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Is it the speaker? Maybe they used sound\nsomehow...?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "K1-B0",
+    "Text": "That...seems impossible..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "K1-B0",
+    "Text": "But with a thin rod, you could reach through\nthe sliding door to open the rear door."
+  },
+  {
+    "Id": 77,
+    "Speaker": "K1-B0",
+    "Text": "Was something that convenient readily\navailable, though...?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ummm..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Do you have something you wish to say?\nIf so, please say it with clarity."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>Everyone's staring at me... \nThey all think less of me now...<CLT=cltNORMAL>"
+  },
+  {
+    "Id": 82,
+    "Choice": "Question",
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What item could have been used to open\nthe rear entrance to the library?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Is it...the <CLT=cltSTRONG>projector screen<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Kirumi Tojo",
+    "Text": "That is correct. You can make a long pole\nif you roll up the screen."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It would be possible to reach the library \ndoor with it."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Kirumi Tojo",
+    "Text": "If you use the rolled-up screen to reach the \nlibrary's rear door..."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Kirumi Tojo",
+    "Text": "...then you can open it."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Kirumi Tojo",
+    "Text": "The screen itself is quite heavy, but...that\nwould not have been a problem for Gonta."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yeah... No problem for Gonta."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Oh my... How honest."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Himiko Yumeno",
+    "Text": "But if you opened the library door, \nthe camera would take your picture."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A-Actually, the camera wouldn't be triggered\njust by opening the door."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "Shuichi and Kaede's pictures were\nlike that as well."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "The shutter only went off once someone\nset foot into the room."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Kaito Momota",
+    "Text": "Okay, so it was possible to open the \nlibrary door, but where does that get us?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "Kaito Momota",
+    "Text": "Gonta still couldn't have gotten from\nthe A/V Room to the library."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Gonta did not enter the library. He killed\nRantaro while he was still in the A/V Room."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>If Gonta killed Rantaro in the library\nwhile he was still in the A/V Room, then..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So does that mean...Gonta <CLT=cltSTRONG>threw<CLT=cltNORMAL> the \nshot put ball?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wait! Wait, I say! Why would anyone do\nsomething so crazy like throw a—"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...Wait, that's actually not crazy at all!\nThrowing a shot put ball is totally normal!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Yes, the act of <CLT=cltSTRONG>throwing<CLT=cltNORMAL> a shot put ball\ncould lead one to use it as a weapon."
+  },
+  {
+    "Id": 103,
+    "Speaker": "K1-B0",
+    "Text": "Even if a person couldn't fit through the\nspace, a shot put ball certainly would."
+  },
+  {
+    "Id": 104,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Rantaro's body was across from the A/V Room's\nsliding door, as well."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Kirumi Tojo",
+    "Text": "As long as the rear door of the library was\nopen, he would have been able to hit the victim."
+  },
+  {
+    "Id": 106,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "That's quite the distance, though."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And that shot put ball was pretty heavy..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kirumi Tojo",
+    "Text": "Did you forget already? Gonta easily picked up\nthe heavy manhole cover."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kirumi Tojo",
+    "Text": "It would definitely be feasible for him\nto <CLT=cltSTRONG>throw<CLT=cltNORMAL> a shot put ball at his target."
+  },
+  {
+    "Id": 110,
+    "Speaker": "Kokichi Oma",
+    "Text": "Yup! A walking, talking Roomba can't compare \nto a mighty beast like Gonta!"
+  },
+  {
+    "Id": 111,
+    "Speaker": "K1-B0",
+    "Text": "That Roomba remark...is probably not about\nme, as I have a variety of custodial functions."
+  },
+  {
+    "Id": 112,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Well, Gonta!? Can you throw a shot put \nball from that distance!?"
+  },
+  {
+    "Id": 113,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Yes, probably..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You're too honest, Gonta."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Angie Yonaga",
+    "Text": "Nyahahaha! You're so cool, Gonta.\nYou could be the Ultimate Shot Putter."
+  },
+  {
+    "Id": 116,
+    "Speaker": "Miu Iruma",
+    "Text": "Well, I've heard enough.\nGonta's the culprit!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Wait! Gonta never hurt anyone!\nNot even insect!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "Gonta Gokuhara",
+    "Text": "Gonta telling truth!\nGentlemen never tell lies!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "Ryoma Hoshi",
+    "Text": "Well...there you have it.\nWhat do you guys think?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Korekiyo Shinguji",
+    "Text": "I would like to believe him...\nbut without evidence, we cannot."
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>If everyone is wrong, we'll never find\nthe mastermind!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>I can't let that happen!"
+  },
+  {
+    "Id": 124,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "<CLT=cltMIND>I need to do my best to guide everyone\nto the right answer!"
+  }
+]

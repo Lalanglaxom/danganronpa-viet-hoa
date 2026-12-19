@@ -1,0 +1,318 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is amazing...\nIt's like an event venue!"
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That must mean this is the\n<CLT=cltSTRONG>Ultimate Cosplayer<CLT=cltMIND>'s lab."
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Umm...even with all these materials and \ntools, if it's by myself..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I see...\nCosplay is fun to do with others, right?"
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "There's no point doing it by myself..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, Shuichi! Do you want to give it a try!?\nCome on, try cosplaying with me!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "M-Me!?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, I think it's just plain fun \nto become fictional characters."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "To become a completely different person and\nfeel like you're part of a different world..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Doesn't that sound interesting?\nDon't you want to live in a fictional world?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, but...I'm investigating right now..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then, let's do it later.\nLet me know when you feel up to it."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'll help you become your favorite character,\nwhether it's from an anime, manga, or game."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "However, even if you're just trying it out, \nyou gotta cosplay with love!"
+  },
+  {
+    "Id": 14,
+    "Speaker": "Shuichi Saihara",
+    "Text": "R-Right..."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I think it's just plain fun to\nbecome fictional characters."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I'll help you become your favorite character,\nwhether it's from an anime, manga, or game."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "However, even if you're just trying it out, \nyou gotta cosplay with love!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "R-Right..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 20,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 21,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 22,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 23,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us,\nbut why is it so...gaudy?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And it's not just the monitor,\nit's this entire academy."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is going on here...?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a set for photoshoots, huh?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are a bunch of backdrops here.\nThis is an incredible setup..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This looks like a bar...\nIs this a set too?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Well, what do you know...it's just like \nthe real thing."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi spoke cheerily and sat down\nat the table in front of the counter."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Hey, Shuichi, are you thirsty? I can make you\none of my signature cocktails if you'd like."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "A signature cocktail?"
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, it seems like all the drinks here\nare top-quality stuff."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I used to make them a lot at my part-time job.\nDon't worry. It'll be non-alcoholic, of course."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, okay...\nI'll take one."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*clink, clink*"
+  },
+  {
+    "Id": 38,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "How would you like it?\nA little stronger, maybe?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Ah, sure..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*clink, clink*"
+  },
+  {
+    "Id": 41,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wow, you're good at this, aren't you?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Yeah, before I got sponsors for my \ncosplaying, I worked a bunch of jobs."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I used to say to my customers..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "\"I'm in a bit of financial trouble.\nIf only someone could help me out...\""
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What is this feeling...?\nI suddenly feel charitable!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>*clink, clink*"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Okay, it's ready."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Thank you."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What kind of part time job did she\nhave, anyway? Mixing drinks like this...?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With those thoughts swirling around my\nhead, I drank the drink Tsumugi handed to me."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Please come again."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yes, thank you. I'll be back."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a pretty realistic bar set...\nThere's liquid in the bottles, too."
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tsumugi said she'd worked in a\nplace like this before."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What kind of part time job did she\nhave, anyway? Mixing drinks like this...?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is another set for photoshoots...\nIt has quite the gothic feel."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A sewing machine and work table.\nPerhaps a space to make and repair costumes?"
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "Alright, I've finished investigating all\nthe items this time."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito should be waiting in the dining\nhall. I should gather everyone there."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I spoke with everyone and told them\nto gather at the dining hall."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After a time, everyone had\ngathered in the dining hall."
+  }
+]

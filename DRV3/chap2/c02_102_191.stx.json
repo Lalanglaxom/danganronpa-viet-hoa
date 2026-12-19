@@ -1,0 +1,658 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "We can't stay here forever.\nLet's go investigate other spots."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "We don't have time to be lazing around!\nIsn't that right, sidekick!?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, you're right."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaito Momota",
+    "Text": "Hmm, so this is the pool...\nIt's not much like a school pool."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "So that window we investigated above the stage\nin the gym connects to here, right?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "The culprit probably got in and out from here! \nAlright! Investigate every nook and cranny!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...You're not gonna do it yourself?"
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "So that window we investigated above the stage\nin the gym connects to here, right?"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaito Momota",
+    "Text": "The culprit probably got in and out from here! \nAlright! Investigate every nook and cranny!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I think there are still things\nto investigate here..."
+  },
+  {
+    "Id": 10,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 11,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 12,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 13,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 14,
+    "Speaker": "[EMPTY]",
+    "Text": "I came all the way here...\nI should look everywhere."
+  },
+  {
+    "Id": 15,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>They really are everywhere...\nThey want us to know we're under their control."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it doesn't have any surveillance\nequipment to spy on us."
+  },
+  {
+    "Id": 18,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This doesn't look like a normal school pool...\nmore like a pool at a resort."
+  },
+  {
+    "Id": 19,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is deep, but it isn't filled\nup all the way. Still, plenty of water to swim in."
+  },
+  {
+    "Id": 20,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The water level hasn't changed...\nbut I can see something floating in it."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the pool's equipment shed.\nI'll take a look inside, just in case."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh? Is that...?"
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>An electric air pump?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I see... You could easily fill a large\ninner tube with this."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There doesn't seem to be anything else\nworth inspecting."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is the pool's tool shed.\nOver there..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>is an electric air pump. You could\nfill a large inner tube with that easily."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There doesn't seem to be anything else\nworth inspecting."
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You can see the gym's window over there..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Kaito Momota",
+    "Text": "That's the window we investigated from \non top of the stage in the gym."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaito Momota",
+    "Text": "I mean...it's pretty high up. You wouldn't be \nable to reach it with just a ladder."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I agree... The ladder only barely reached\nthe window, and it was on the stage."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaito Momota",
+    "Text": "If that's the case, then it might've been hard\nfor someone to have gone through there..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, you might be right."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The window over there is the gym\nwindow. It's really high up..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It doesn't seem like you could reach it\nfrom here, even with a ladder."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It would be difficult for someone\nto go in and out from there."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's the window to the shower room\nin Ryoma's lab."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a large diving board.\nIt looks like something you'd find at a resort..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Nothing about it has changed."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some pool rules are posted here.\nThere's one that I find peculiar..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are also some specifications\nwritten here..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is 82 feet in length\nand is 39 feet wide..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The poolside is 13 feet on each end,\nand the left and right sides are 8 feet each..."
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something bothering me\nabout the pool rules. They say..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Monokuma",
+    "Text": "Oh! No jumping into the pool!\nEspecially at nighttime!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaito Momota",
+    "Text": "Whoa! Where'd you come from!?"
+  },
+  {
+    "Id": 48,
+    "Speaker": "Monokuma",
+    "Text": "I mean, jumping itself is fine. If you wanna\njump in front of a car or a train, that's on you."
+  },
+  {
+    "Id": 49,
+    "Speaker": "Monokuma",
+    "Text": "But the pool is off-limits at nighttime.\nSee? \"<CLT=cltSTRONG>No swimming at nighttime<CLT=cltNORMAL>.\""
+  },
+  {
+    "Id": 50,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That would be a violation, right?"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Monokuma",
+    "Text": "If anyone violates a school regulation, a\ncampus-wide siren will blare..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Monokuma",
+    "Text": "And then that person will be rrrrrripped\napart by the Exisals!"
+  },
+  {
+    "Id": 53,
+    "Speaker": "Kaito Momota",
+    "Text": "Y-You'd go that far?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Monokuma",
+    "Text": "Well, so far the siren hasn't gone off.\nSo no one's needed to be ripped apart..."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Monokuma",
+    "Text": "...yet. Puhuhu."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Since that's the case...can we assume no\none was in the gym or pool at nighttime?"
+  },
+  {
+    "Id": 57,
+    "Speaker": "Monokuma",
+    "Text": "...Well, at the very least, no one alive."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No swimming at nighttime...\nThat just might play into this case."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Pool Rules<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something bothering me\nabout the pool rules. They say..."
+  },
+  {
+    "Id": 61,
+    "Speaker": "Monokuma",
+    "Text": "No jumping in the pool!\nI repeat, no jumping in the pool!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "Monokuma",
+    "Text": "Especially at nighttime!\nEspecially at nighttime!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "Kaito Momota",
+    "Text": "Whoa! He's back!"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Monokuma",
+    "Text": "If anyone violates a school regulation...\nIf anyone violates a school regulation..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Monokuma",
+    "Text": "A campus-wide siren will blare...\nA campus-wide siren will blare..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Monokuma",
+    "Text": "And then that person!\nAnd then that person!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Monokuma",
+    "Text": "Will be ripped apart!\nWill be ripped apart!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Monokuma",
+    "Text": "By the Exisals!\nBy the Exisals!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Kaito Momota",
+    "Text": "Shut up already! We get it!\nNo need to repeat yourself!"
+  },
+  {
+    "Id": 70,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No sirens have gone off...\nAnd no one has been \"ripped apart\"..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Can we then assume that no one\nwas in the gym or pool at nighttime?"
+  },
+  {
+    "Id": 72,
+    "Speaker": "Monokuma",
+    "Text": "...Well, at the very least, no one alive.\n...Well, at the very least, no one alive."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No swimming at nighttime...\nThat just might play into this case."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's something else I have to investigate."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's an inner tube floating in the pool!\nIt looks like a big, sturdy, rubber one."
+  },
+  {
+    "Id": 76,
+    "Speaker": "Kaito Momota",
+    "Text": "Let me guess...some idiots didn't clean up \nafter themselves."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Monotaro",
+    "Text": "Don't look at us."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Monotaro",
+    "Text": "I don't like water. I prefer juice."
+  },
+  {
+    "Id": 79,
+    "Speaker": "Monophanie",
+    "Text": "We get heavier when our cotton absorbs\nwater. It makes losing weight a nightmare!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "Monodam",
+    "Text": "I...WANT-TO-PLAY-IN-THE-WATER-WITH-\nEVERYONE. IT-SOUNDS...FUN."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Monotaro",
+    "Text": "Y'know...Monodam might be on to something.\nI kinda wanna go in the pool now."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Monophanie",
+    "Text": "Yeah! Who cares about losing weight!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Monosuke",
+    "Text": "Idiots! We're not here to play! We're here to\nsmack these bastards into the pits of hell!"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monosuke",
+    "Text": "We're the Monokubs! The meanest, nastiest,\ncruelest mascots around!"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monosuke",
+    "Text": "If ya don't get it, I'll throw y'all into the\npool myself!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "Monophanie",
+    "Text": "Ahhhhh! Please doooon't!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monodam",
+    "Text": "MONOSUKE, PLEASE-STOP...\nCAN'T-WE-ALL-JUST-GET-ALONG?"
+  },
+  {
+    "Id": 88,
+    "Speaker": "Monosuke",
+    "Text": "Y-You sayin' that if we don't get along,\nI'll end up like Monokid...?"
+  },
+  {
+    "Id": 89,
+    "Speaker": "Monodam",
+    "Text": "..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Kaito Momota",
+    "Text": "So then...it was one of us that put the \ninner tube there, not the Monokubs?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, it doesn't matter. The inner tube \nprobably isn't related to the case."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Isn't related to the case?\nIf it were just for playing around, then..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>why is there a rope tied to it?\nWhat could that be for?"
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is intriguing..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's an inner tube floating in the pool.\nIt looks like a big, sturdy, rubber one."
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there's a rope tied to it...\nWhat could that be for?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is intriguing..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Huh? There's something else\nfloating in the pool..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It looks like...a little piece of fabric."
+  },
+  {
+    "Id": 100,
+    "Speaker": "Kaito Momota",
+    "Text": "It's just trash, right?\nNothing to be worried about."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Kaito Momota",
+    "Text": "We're looking for the culprit!\nWe don't have time to pick up trash!"
+  },
+  {
+    "Id": 102,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yes, but..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps it's just my intuition,\nbut it does bother me."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I should learn to trust it sometimes.\nMy intuition as the <CLT=cltSTRONG>Ultimate Detective<CLT=cltMIND>..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Black Piece of Fabric<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a little piece of fabric\nfloating in the pool..."
+  },
+  {
+    "Id": 108,
+    "Speaker": "Kaito Momota",
+    "Text": "Does that little piece of trash really bother\nyou that much?"
+  },
+  {
+    "Id": 109,
+    "Speaker": "Kaito Momota",
+    "Text": "Listen up! We're looking for the culprit!\nWe don't have time to pick up trash!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, yes, but..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps it's just my intuition,\nbut it does bother me."
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This building is the school building. That \nmust mean that that window goes somewhere."
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Most of the windows are blocked off,\nbut that one looks normal..."
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What room has that window...?\nThat's a point of interest."
+  },
+  {
+    "Id": 115,
+    "Speaker": "Kaito Momota",
+    "Text": "Hey, Shuichi... Does this pool really have \nanything to do with the case?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "Kaito Momota",
+    "Text": "We got all psyched up about it, but it doesn't\nseem like there were any clues here..."
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, that inner tube is still bothering me..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know what it tells us,\nbut I feel like it's related to this case."
+  },
+  {
+    "Id": 119,
+    "Speaker": "Kaito Momota",
+    "Text": "But, y'know...if that inner tube *is* related to\nthe case, the culprit is pretty careless..."
+  },
+  {
+    "Id": 120,
+    "Speaker": "Kaito Momota",
+    "Text": "If it was related to the case, \nwhy didn't they clean it up?"
+  },
+  {
+    "Id": 121,
+    "Speaker": "Kaito Momota",
+    "Text": "Just leaving it sitting out like that... \ndon't you think that's straight-up careless?"
+  },
+  {
+    "Id": 122,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No...even if they wanted to put it away,\nthey couldn't."
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There's no pole or anything around here that\nyou could use to get the inner tube."
+  },
+  {
+    "Id": 124,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The water level is so low, you couldn't grab the\ntube even if you did manage to bring it closer."
+  },
+  {
+    "Id": 125,
+    "Speaker": "Kaito Momota",
+    "Text": "Then why not just jump in and fish it out \nby hand?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "Kaito Momota",
+    "Text": "Oh! That's right! They couldn't get \nin the water!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Couldn't get in the water...\nYes, I suppose you could think of it that way."
+  },
+  {
+    "Id": 128,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, we can't stay here forever, right?\nLet's go check out the other places."
+  },
+  {
+    "Id": 129,
+    "Speaker": "Kaito Momota",
+    "Text": "There's no time to waste!\nIsn't that right, sidekick!?"
+  },
+  {
+    "Id": 130,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah, sure."
+  }
+]

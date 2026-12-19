@@ -1,0 +1,728 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The wall...next to the boiler..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could it be?\nPerhaps it's just a prank..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "K1-B0",
+    "Text": "How is your investigation going? Will you be\nable to end the killing game your way?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, it's going...fine...\nI really just started..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Shuichi Saihara",
+    "Text": "There are a lot of areas in this\nacademy we haven't investigated."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "Areas that you can't investigate...\nHmm..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "...Rantaro's lab is also inaccessible, thanks\nto Monokuma's ridiculous rule."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's right, I'm concerned about that, too...\nIf only there were some way to get in—"
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "I will help you."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Help me?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "K1-B0",
+    "Text": "By destroying the door to his research lab\nso you can enter it."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I-If you could...that would really help..."
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "Then please head to his lab and I will meet\nyou there."
+  },
+  {
+    "Id": 13,
+    "Speaker": "K1-B0",
+    "Text": "But be careful."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "Monokuma will be after you for conducting\nan investigation without his permission."
+  },
+  {
+    "Id": 15,
+    "Speaker": "K1-B0",
+    "Text": "The Exisals may not kill you outright, but\nthey will definitely try to stop you."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Right..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "K1-B0",
+    "Text": "If things get dangerous, call me and I will\ndeal with the Exisals."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You're going...to help me, Keebo?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "I am not your enemy. That is why I am\nhelping you with your investigation."
+  },
+  {
+    "Id": 20,
+    "Speaker": "K1-B0",
+    "Text": "But only until the time limit expires at dawn."
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Only until the time limit, huh...?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose he's still hellbent on\ndestroying this academy."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Still...\nYou've changed, Keebo..."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is it because of this situation, or because\nhe can't hear his <CLT=cltSTRONG>inner voice<CLT=cltNORMAL>...?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Right now...I should focus on Rantaro."
+  },
+  {
+    "Id": 26,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>He died before revealing his <CLT=cltSTRONG>Ultimate<CLT=cltMIND> talent,\nbut he seemed to know more than we did..."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Rantaro Amami",
+    "Text": "Hey, I have a question.\nThis might sound a little weird, but..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "Rantaro Amami",
+    "Text": "Does the term <CLT=cltSTRONG>Ultimate Hunt<CLT=cltNORMAL>\nring a bell for anyone?"
+  },
+  {
+    "Id": 29,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Before we even remembered that event,\nhe knew about the <CLT=cltSTRONG>Ultimate Hunt<CLT=cltMIND>."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But why?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There might be a clue somewhere that\nwill lead us to the mastermind..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I'm going to do everything I can...\nNo giving up..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I won't give up on <CLT=cltSTRONG>hope<CLT=cltMIND>...\nI need to keep <CLT=cltSTRONG>hope<CLT=cltMIND> alive..."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And to do that...I need to\nget inside Rantaro's lab."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Congratulations! You've unlocked the Keebo Gun!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Hold <PAD=【○】> or <PAD=【Ｒ１】> near an Exisal to\nfill up energy."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When the energy is filled to the max,\nKeebo will come to save you!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Use it as you need it!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The wall next to the boiler...\nI should investigate."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo looks like he's taking a lot of damage...\nIs he alright?"
+  },
+  {
+    "Id": 41,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 42,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 43,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 44,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The wall...next to the boiler..."
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could it be?\nPerhaps it's just a prank..."
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's no time for investigating\nthe basement right now..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Around here...?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This area used to be covered in grass."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it's been completely removed...\nIt shouldn't be hard to find it now."
+  },
+  {
+    "Id": 51,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Ah!"
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I let out a gasp when\nI saw <CLT=cltSTRONG>it<CLT=cltMIND>."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Shuichi Saihara",
+    "Text": "\"twins b\"?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Is this the second message?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What could this possibly mean?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If it was written by Kokichi,\nlike the other message..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Are they meant to be read together?"
+  },
+  {
+    "Id": 58,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case...it seems as though\nthe message is incomplete..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>\"<CLT=cltSTRONG>Two Mysterious Messages<CLT=cltSYSTEM>\" has been added to the\nTruth Bullets section of your Monopad."
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if this is incomplete, what was\nKokichi trying to do by telling us—"
+  },
+  {
+    "Id": 61,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Wh-!? A-Again!?"
+  },
+  {
+    "Id": 62,
+    "Speaker": "???",
+    "Text": "Shuichi Saihara..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "???",
+    "Text": "Do you have your <CLT=cltSTRONG>Ultimate<CLT=cltNORMAL>\nmemory back?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Yes."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Headmaster",
+    "Text": "As the Headmaster of Hope's Peak Academy,\nI want to ask you..."
+  },
+  {
+    "Id": 67,
+    "Speaker": "Headmaster",
+    "Text": "...to please cooperate with the Gofer Project."
+  },
+  {
+    "Id": 68,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I..."
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Headmaster",
+    "Text": "I do feel bad about this..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "Headmaster",
+    "Text": "I know how much you all wanted to run, \neven if it meant no longer being <CLT=cltSTRONG>Ultimates<CLT=typeNORMAL>..."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Headmaster",
+    "Text": "Those of you who have to live on like this\nmight be the real victims here..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "Headmaster",
+    "Text": "But the only people who can go through with this\nproject are you 16 who haven't been infected..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "Headmaster",
+    "Text": "The fate of humanity...rests on \nyour shoulders."
+  },
+  {
+    "Id": 75,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The fate...of humanity?"
+  },
+  {
+    "Id": 76,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 77,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What's the point?"
+  },
+  {
+    "Id": 78,
+    "Speaker": "Headmaster",
+    "Text": "Huh?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Even if this ridiculous mission is a success,\nand we all survive..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...what's the point?"
+  },
+  {
+    "Id": 81,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Why try so hard to save the seeds of humanity?"
+  },
+  {
+    "Id": 82,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...I don't understand."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Headmaster",
+    "Text": "Perhaps...you'll be the ones who will\ncreate that point."
+  },
+  {
+    "Id": 84,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Huh?"
+  },
+  {
+    "Id": 85,
+    "Speaker": "Headmaster",
+    "Text": "It's true that this situation you're all \nbeing forced into is harsh."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Headmaster",
+    "Text": "So harsh...that you think it'd be better \nto just die."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Headmaster",
+    "Text": "But I still want you all to live."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Headmaster",
+    "Text": "For those of us who want to live, but can't...\nyou 16 who *can* live are..."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Headmaster",
+    "Text": "...<CLT=cltSTRONG>Hope<CLT=typeNORMAL> itself."
+  },
+  {
+    "Id": 91,
+    "Speaker": "Headmaster",
+    "Text": "So please... I don't want to see you \ngive up <CLT=cltSTRONG>\"hope\"<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 92,
+    "Speaker": "Headmaster",
+    "Text": "I want you to keep <CLT=cltSTRONG>hope<CLT=typeNORMAL> alive..."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...my head..."
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I...remembered something again..."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Shuichi Saihara",
+    "Text": "We were at Hope's Peak...\nAnd we participated in the Gofer Project—"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At that moment, I heard something\ncrumbling above me..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Shuichi Saihara",
+    "Text": "*pant, pant* Ugh... Ah..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "K1-B0",
+    "Text": "Shuichi, what's wrong? Are you alright?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "K-Keebo..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I'm...okay..."
+  },
+  {
+    "Id": 102,
+    "Speaker": "K1-B0",
+    "Text": "I'm sorry... I experienced a sudden flashback\nand my hands slipped..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, did you remember, too, Keebo?"
+  },
+  {
+    "Id": 104,
+    "Speaker": "K1-B0",
+    "Text": "Yes. We were at Hope's Peak Academy, about\nto sign on for the Gofer Project."
+  },
+  {
+    "Id": 105,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...What is Monokuma thinking,\nhaving us remember that *now*...?"
+  },
+  {
+    "Id": 106,
+    "Speaker": "K1-B0",
+    "Text": "He's probably trying to make us feel\n<CLT=cltSTRONG>despair<CLT=typeNORMAL> again."
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Despair?"
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>No, but...these memories..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "K1-B0",
+    "Text": "\"twins b\"...? Shuichi, what do you make\nof this message?"
+  },
+  {
+    "Id": 111,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I found a will in Kokichi's room...\none that mentioned a \"second message.\""
+  },
+  {
+    "Id": 112,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So I went to look for it."
+  },
+  {
+    "Id": 113,
+    "Speaker": "K1-B0",
+    "Text": "...So Kokichi entrusted us with his will."
+  },
+  {
+    "Id": 114,
+    "Speaker": "K1-B0",
+    "Text": "And a second message as well..."
+  },
+  {
+    "Id": 115,
+    "Speaker": "K1-B0",
+    "Text": "Could this message he left be related to\nthat message he wrote on the ground?"
+  },
+  {
+    "Id": 116,
+    "Speaker": "K1-B0",
+    "Text": "Do you think he tried to add to that\nmessage...in order to tell us something?"
+  },
+  {
+    "Id": 117,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I don't know, the will \ndidn't say..."
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If he was going to add more,\nthe message was incomplete."
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if this is incomplete, what was\nKokichi trying to do by telling us?"
+  },
+  {
+    "Id": 120,
+    "Speaker": "Shuichi Saihara",
+    "Text": "\"twins b\"..."
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If it was written by Kokichi,\nlike the other message..."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Are they meant to be read together?"
+  },
+  {
+    "Id": 123,
+    "Speaker": "Shuichi Saihara",
+    "Text": "In that case...it seems as though\nthe message is incomplete..."
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But if this is incomplete, what was\nKokichi trying to do by telling us?"
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The wall next to the boiler...\nI should investigate."
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo looks like he's taking a lot of damage...\nIs he alright?"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The wall next to the boiler...\nI should investigate."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Keebo looks like he's taking a lot of damage...\nIs he alright?"
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It says \"This world is mine. Kokichi Oma.\""
+  },
+  {
+    "Id": 130,
+    "Speaker": "K1-B0",
+    "Text": "That message Kokichi wrote..."
+  },
+  {
+    "Id": 131,
+    "Speaker": "K1-B0",
+    "Text": "It's something he fabricated to trick us into\nthinking he was the <CLT=cltSTRONG>mastermind<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 132,
+    "Speaker": "Shuichi Saihara",
+    "Text": "That's true, but..."
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was that...really his intention?"
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It says \"This world is mine. Kokichi Oma.\""
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>When Gonta first found it,\nit was an incomplete jumble of letters."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Eventually, it had more added to it..."
+  },
+  {
+    "Id": 137,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>And in the end..."
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It made the message, \"This world is mine. Kokichi Oma.\""
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kokichi wrote that in an attempt to make\nus believe he was the <CLT=cltSTRONG>mastermind<CLT=cltMIND>..."
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Was that...really his intention?"
+  },
+  {
+    "Id": 141,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Congratulations! You've unlocked the Keebo Gun!"
+  },
+  {
+    "Id": 142,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Hold left-click near an Exisal to\nfill up energy."
+  },
+  {
+    "Id": 143,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>When the energy is filled to the max,\nKeebo will come to save you!"
+  },
+  {
+    "Id": 144,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Use it as you need it!"
+  }
+]

@@ -1,0 +1,508 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaito Momota",
+    "Text": "..."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito still won't look me in the eyes..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Talking to him is going to be awkward."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Himiko Yumeno",
+    "Text": "How about you give me a piggyback ride \non the way back down the stairs?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>She's still saying that?"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Maki Harukawa",
+    "Text": "They made us climb all those stairs, just for\na room that looks like a playground..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Maki Harukawa",
+    "Text": "I feel like this was a huge waste of time, but\nlet's look around for anything useful."
+  },
+  {
+    "Id": 8,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I'll investigate around here a little more."
+  },
+  {
+    "Id": 9,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 10,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 11,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 12,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This is amazing...\nIt looks like the cockpit of a spaceship."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaito Momota",
+    "Text": "It's pretty cool! Perfect for \nmy research lab!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Himiko Yumeno",
+    "Text": "You can operate this? I mean, it's probably\njust a simulator, but..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah...I've never seen this machine, \nbut I've trained with something like it..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaito Momota",
+    "Text": "Well, I guess it'll all work out!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Himiko Yumeno",
+    "Text": "What reckless confidence... I don't ever \nwanna be in any vehicle you're driving."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaito Momota",
+    "Text": "But, wow. Is this really a simulator?\nI feel like it's too elaborate..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Kaito Momota",
+    "Text": "Nah, no way it's real.\nI mean, what would it even operate?"
+  },
+  {
+    "Id": 21,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At that moment..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "Hey. Come look at this."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Something wrong?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Maki Harukawa",
+    "Text": "I found this in the back..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "What is this? A file?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The Gofer Project!?"
+  },
+  {
+    "Id": 27,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Countries from all over the world worked\ntogether to create a meteorite defense plan."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But none of us can remember the\ndetails of that."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So this file has information\nabout the project...?"
+  },
+  {
+    "Id": 30,
+    "Speaker": "Himiko Yumeno",
+    "Text": "So what does it say!?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "H-Hold on, I'll read it..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Let's see..."
+  },
+  {
+    "Id": 33,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The Gofer Project."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>The last hope to save humanity from the\ndisaster raining down from space."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>Burdened with this imperative project are\n<CLT=cltSTRONG>boys and girls of exceptional talent<CLT=cltMIND>."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Shuichi Saihara",
+    "Text": "<CLT=cltMIND>That is the purpose of the Gofer Project."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaito Momota",
+    "Text": "W-Well...what about the rest of it?\nWhat's it say!?"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Don't tease us! Just say it already!"
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The rest of it is blacked out,\nI can't read any further."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Nyeh!? What did you say!?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaito Momota",
+    "Text": "Did Monokuma do this!?\nDammit, he's just screwing with us!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Maki Harukawa",
+    "Text": "Do you think this part about <CLT=cltSTRONG>boys and girls\nof exceptional talent<CLT=cltNORMAL>..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Maki Harukawa",
+    "Text": "...is referring to us?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And what could the <CLT=cltSTRONG>seeds of future hope<CLT=cltNORMAL> mean?"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And what's this about the <CLT=cltSTRONG>new world<CLT=cltNORMAL>?"
+  },
+  {
+    "Id": 47,
+    "Speaker": "Maki Harukawa",
+    "Text": "This is like...Noah's Ark."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Kaito Momota",
+    "Text": "Huh? Noah's Ark?"
+  },
+  {
+    "Id": 49,
+    "Speaker": "Maki Harukawa",
+    "Text": "Well...Noah's Ark was built with gofer wood."
+  },
+  {
+    "Id": 50,
+    "Speaker": "Kaito Momota",
+    "Text": "What? O-Oh yeah! You're right!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "Maki Harukawa",
+    "Text": "Of course, it's just a story from the Bible.\nBut to choose that name in particular..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It does seem related..."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But how is all of this related\nto the academy? To us?"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Kaito Momota",
+    "Text": "Tch, none of that makes any sense."
+  },
+  {
+    "Id": 55,
+    "Speaker": "Maki Harukawa",
+    "Text": "If we find the next <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>, we might\nbe able to remember something about it..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Now that you mention it...where is it?\nIt doesn't seem like it's in this lab..."
+  },
+  {
+    "Id": 57,
+    "Speaker": "Kaito Momota",
+    "Text": "So it must be somewhere else!\nWe gotta go look for it first."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Maki Harukawa",
+    "Text": "You're right... This place is useless to us now."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Kaito Momota",
+    "Text": "I'm gonna pretend I didn't hear that...\nCuz we gotta find the <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>!"
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>A <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>...\nOur last hope."
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But it's something that\nMonokuma created..."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I don't want to depend on something\nthat Monokuma has touched."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But there's nothing we can do.\nThere's no other way to restore our memories."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It looks like the cockpit of a spaceship...\nOf course, it's just a simulator."
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>What really bothers me is what I\nfound in Maki's lab..."
+  },
+  {
+    "Id": 66,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This document contains information\non the Gofer Project."
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The Gofer Project."
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The last hope to save humanity from the\ndisaster raining down from space."
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Burdened with this imperative project are\n<CLT=cltSTRONG>boys and girls of exceptional talent<CLT=cltMIND>."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>As the <CLT=cltSTRONG>seeds of future hope<CLT=cltMIND>,\nthey will find a <CLT=cltSTRONG>new world<CLT=cltMIND>..."
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That is the purpose of\nthe Gofer Project."
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The rest of it is blacked out,\nI can't read any further."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The <CLT=cltSTRONG>\"boys and girls of exceptional talent\"<CLT=cltMIND>...\nIs that us?"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND><CLT=cltSTRONG>Seeds of future hope<CLT=cltMIND>?\n<CLT=cltSTRONG>Find a new world<CLT=cltMIND>...?"
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's like...Noah's Ark."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>How is this related to the Ultimate Academy?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a large machine, perhaps\nfor a planetarium."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>You can project stars on the\nceiling with this. It's quite the facility."
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a window...\nI can see the school and the courtyard."
+  },
+  {
+    "Id": 80,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's pretty high up... But I guess that's \nobvious from how tall that staircase is."
+  },
+  {
+    "Id": 81,
+    "Speaker": "Maki Harukawa",
+    "Text": "Looks like this is the top floor."
+  },
+  {
+    "Id": 82,
+    "Speaker": "Kaito Momota",
+    "Text": "So my room's at the very top!?"
+  },
+  {
+    "Id": 83,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yeah, so what?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The window looks down on the school\nbuilding and courtyard."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing above...\nIt seems this is the top floor."
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's a window...\nI can see the school and the courtyard."
+  },
+  {
+    "Id": 87,
+    "Speaker": "Himiko Yumeno",
+    "Text": "It's pretty high up... But I guess that's \nobvious from how tall that staircase is."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Maki Harukawa",
+    "Text": "Looks like this is the top floor."
+  },
+  {
+    "Id": 89,
+    "Speaker": "Kaito Momota",
+    "Text": "So my room's at the very top!?"
+  },
+  {
+    "Id": 90,
+    "Speaker": "Maki Harukawa",
+    "Text": "Yeah, so what?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The window looks down on the school\nbuilding and courtyard."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's nothing above...\nIt seems this is the top floor."
+  },
+  {
+    "Id": 93,
+    "Speaker": "???",
+    "Text": "Ah! There you are, Shuichi!"
+  },
+  {
+    "Id": 94,
+    "Speaker": "K1-B0",
+    "Text": "Can you come to the dining hall?\nTsumugi wants us all to meet her there."
+  },
+  {
+    "Id": 95,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Tsumugi?"
+  },
+  {
+    "Id": 96,
+    "Speaker": "K1-B0",
+    "Text": "She said she found something. I assume\nshe has found a <CLT=cltSTRONG>Flashback Light<CLT=cltNORMAL>."
+  },
+  {
+    "Id": 97,
+    "Speaker": "K1-B0",
+    "Text": "At any rate, please hurry!\nI shall go on ahead!"
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>So we finally found it..."
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The next <CLT=cltSTRONG>Flashback Light<CLT=cltMIND>.\nWhat will we remember this time?"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I should head to the dining hall."
+  }
+]

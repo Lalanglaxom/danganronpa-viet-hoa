@@ -1,0 +1,563 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This doesn't look like a normal school pool...\nmore like a pool at a resort."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There isn't that much water in it...\nAren't pools usually filled up more?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Whoooa! I've always dreamed of swimming\nin a fancy pool like some big-shot celebrity!"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Too bad I don't know how to swim."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Then I suppose that dream\nis pretty far away."
+  },
+  {
+    "Id": 5,
+    "Speaker": "K1-B0",
+    "Text": "It's not necessarily a dream of mine... But\nswimming with everyone does sound fun."
+  },
+  {
+    "Id": 6,
+    "Speaker": "K1-B0",
+    "Text": "If I tried to swim, I would just sink."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...And that one is even farther."
+  },
+  {
+    "Id": 8,
+    "Speaker": "K1-B0",
+    "Text": "I wonder if the day will ever come when\nI can swim with everyone..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Keebo! I was wondering..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tenko Chabashira",
+    "Text": "If you fell off a boat and sank to the\nbottom..."
+  },
+  {
+    "Id": 11,
+    "Speaker": "Tenko Chabashira",
+    "Text": "...would you be stuck living under the sea,\nbeneath a rock or in a pineapple!?"
+  },
+  {
+    "Id": 12,
+    "Speaker": "K1-B0",
+    "Text": "What...?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, I believe that before you'd get too deep,\nyour body would be crushed by the pressure..."
+  },
+  {
+    "Id": 14,
+    "Speaker": "K1-B0",
+    "Text": "Please don't say such scary things, both\nof you! Or I'll never set foot on a boat!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "K1-B0",
+    "Text": "..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "K1-B0",
+    "Text": "If I ever get the chance to ride a boat, I will\nwear a state-of-the-art floatation device."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Tenko Chabashira",
+    "Text": "If there's a fancy pool here, then there must\nbe swimsuits here, too!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? Are you positive?"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Of course! There'd be no point having\nthis pool here otherwise!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, I suppose that's true, but..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Tenko Chabashira",
+    "Text": "So where are the swimsuits? I only saw\nextra school uniforms back at the dorm."
+  },
+  {
+    "Id": 22,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's true, all the closets seem\nto contain is spare uniforms..."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Shuichi Saihara",
+    "Text": "If there were any swimsuits...\nI suppose they'd be in the warehouse."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tenko Chabashira",
+    "Text": "H-How scandalous! They're in a place that\ndegenerate males have easy access to!"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't really think that's a problem..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, I get it!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Degenerates only care about used swimsuits,\nor ones that girls are wearing, don't they!?"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Tenko Chabashira",
+    "Text": "If that's the case, then the swimsuits in the\nwarehouse are definitely safe!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "..."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I wonder if they are in the warehouse though.\nI should look for them later."
+  },
+  {
+    "Id": 31,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But, Tenko...you can't swim..."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still something bothering me..."
+  },
+  {
+    "Id": 33,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 34,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 35,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 36,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There's still something bothering me..."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This doesn't look like a normal school pool...\nmore like a pool at a resort."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There isn't that much water in it...\n"
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This doesn't look like a normal school pool...\nmore like a pool at a resort."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is deep, but it isn't filled\nup all the way. Still, plenty of water to swim in."
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "This looks like...a storage room?"
+  },
+  {
+    "Id": 45,
+    "Speaker": "K1-B0",
+    "Text": "I peeked inside and discovered all manner\nof pool supplies in here."
+  },
+  {
+    "Id": 46,
+    "Speaker": "K1-B0",
+    "Text": "It is fully stocked with kickboards, water polo\nballs, and even sturdy rubber inner tubes."
+  },
+  {
+    "Id": 47,
+    "Speaker": "K1-B0",
+    "Text": "Perhaps I can float in water if I inflate them\nand attach them all over my body."
+  },
+  {
+    "Id": 48,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I think you would look like that\ntire company's mascot..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is a storage room.\nThere's a bunch of pool equipment inside..."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That window must be the gym's window.\nIt looks like the one that was in the gym."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose that means the gym\nand the pool area are connected."
+  },
+  {
+    "Id": 52,
+    "Speaker": "Tenko Chabashira",
+    "Text": "It's pretty standard for a school to have the\ngym and the pool area near each other."
+  },
+  {
+    "Id": 53,
+    "Speaker": "Tenko Chabashira",
+    "Text": "But I think the pool can be moved to a much\nlarger area!"
+  },
+  {
+    "Id": 54,
+    "Speaker": "Tenko Chabashira",
+    "Text": "There's plenty of land in the courtyard!\nWhat about there!?"
+  },
+  {
+    "Id": 55,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I...don't know?"
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That window must be the gym's window.\nIt looks like the one that was in the gym."
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose that means the gym\nand the pool area are connected."
+  },
+  {
+    "Id": 58,
+    "Speaker": "Tenko Chabashira",
+    "Text": "There's so much unused land in the\ncourtyard..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Why did they build the pool here!?\nWhat's up with that!?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Uh, I...still don't know?"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...must be one\nof the school building's."
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remember all of the windows being\nsealed off, but..."
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window in particular looks like a\nnormal window. What room does it belong to?"
+  },
+  {
+    "Id": 64,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Grrrrr! Anyone could peep through that\nwindow!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Peep? Who would do that?"
+  },
+  {
+    "Id": 66,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I heard degenerate males get more turned on by\ngirls in swimsuits than by girls who are naked!"
+  },
+  {
+    "Id": 67,
+    "Speaker": "Tenko Chabashira",
+    "Text": "And they go bonkers over the bloomers we wear\nover our panties that we wear over our privates!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What are girls supposed to do against the\nfilthy desires of degenerate males!?"
+  },
+  {
+    "Id": 69,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I think you may be...overreacting a little..."
+  },
+  {
+    "Id": 70,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oh, Keebo! Are you a degenerate male or a girl!?\nWhich is it!?"
+  },
+  {
+    "Id": 71,
+    "Speaker": "K1-B0",
+    "Text": "Good question... I've honestly never thought\nabout it before."
+  },
+  {
+    "Id": 72,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Really? How interesting..."
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I suppose I did just assume he\nwas a...he. But Keebo is a robot, so..."
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window...must be one\nof the school building's."
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I remember all of the windows being\nsealed off, but..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This window in particular looks like a\nnormal window. What room does it belong to?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Grrrrr! You look pretty eager to check\nthe window..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You're thinking about peeping, aren't you!?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-No! I would never do anything like that!"
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a large diving board."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>This is also something you would\nfind at a resort..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some pool rules are posted here.\nThere's one that I find peculiar..."
+  },
+  {
+    "Id": 83,
+    "Speaker": "Shuichi Saihara",
+    "Text": "So swimming is prohibited at nighttime...?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "Monosuke",
+    "Text": "That's right. No one's allowed to swim\nduring nighttime."
+  },
+  {
+    "Id": 85,
+    "Speaker": "Monophanie",
+    "Text": "It'd be terrible if someone died due to an\nunfortunate nighttime swimming accident."
+  },
+  {
+    "Id": 86,
+    "Speaker": "Monosuke",
+    "Text": "We need youse to die in the killing game!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "Monotaro",
+    "Text": "You can visit the pool at nighttime, but even\ntouching the water is against the rules."
+  },
+  {
+    "Id": 88,
+    "Speaker": "Monotaro",
+    "Text": "Oh...I guess I'll add it to the existing\nregulations, just in case."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>School regulations have been updated."
+  },
+  {
+    "Id": 90,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, anyway, why is the pool's water level\nso low? It's barely enough to swim—"
+  },
+  {
+    "Id": 91,
+    "Speaker": "Monosuke",
+    "Text": "What the hell are you sayin'!? Ya got gapin'\nholes instead of eyes or somethin'!?"
+  },
+  {
+    "Id": 92,
+    "Speaker": "Monophanie",
+    "Text": "There's enough water to swim. It only looks\nshallow because the pool is so deep."
+  },
+  {
+    "Id": 93,
+    "Speaker": "Monotaro",
+    "Text": "And someone would be more likely to\ndrown if we filled it up all the way."
+  },
+  {
+    "Id": 94,
+    "Speaker": "Monosuke",
+    "Text": "So that's that!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...They put a lot of thought\ninto some strange things."
+  },
+  {
+    "Id": 96,
+    "Speaker": "Monodam",
+    "Text": "...WONDERFUL-EXPLANATION-EVERYONE."
+  },
+  {
+    "Id": 97,
+    "Speaker": "Monophanie",
+    "Text": "...What? Really? Oh I'm so happy to hear\nyou say that."
+  },
+  {
+    "Id": 98,
+    "Speaker": "Monosuke",
+    "Text": "Did you forget that he killed Monokid!\nYou should hate his guts!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "Monophanie",
+    "Text": "Screw Monokid! I always hated him!"
+  },
+  {
+    "Id": 100,
+    "Speaker": "Monotaro",
+    "Text": "He was violent, vulgar, rude to shop clerks,\nand had a soft spot for abandoned kitties!"
+  },
+  {
+    "Id": 101,
+    "Speaker": "Monosuke",
+    "Text": "Why'd that sound like praise near the end?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...Anyway, no swimming at nighttime.\nThat's okay, I wasn't planning on swimming..."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are also some specifications\nwritten here..."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is 82 feet in length\nand is 39 feet wide..."
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The poolside is 13 feet on each end,\nand the left and right sides are 8 feet each..."
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Some pool rules are posted here.\nThere's one that I find peculiar..."
+  },
+  {
+    "Id": 107,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Swimming is prohibited during nighttime.\nWell, I don't really want to swim anyway."
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>There are also some specifications\nwritten here..."
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The pool is 82 feet in length\nand is 39 feet wide..."
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>The poolside is 13 feet on each end,\nand the left and right sides are 8 feet each..."
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I wish I had such detailed answers\nto my more important questions..."
+  }
+]

@@ -1,0 +1,708 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaito Momota",
+    "Text": "Alright, let's get started."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "A-Are we really gonna be okay?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Wh-Wh-What are you afraid of?\nOf course it's gonna be okay...right?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "You seem anxious, too, Himiko..."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaito Momota",
+    "Text": "Heh, there's no need to worry! Of course \nit's gonna be a little dangerous, but..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "Kaito Momota",
+    "Text": "We've got all these <CLT=cltSTRONG>Ultimates<CLT=typeNORMAL> here! If we all\nwork together, everything will be all right!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Those words..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaito Momota",
+    "Text": "Yeah...we can finally fulfill Kaede's wish."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "So let's all work hard to escape this place\ntogether!"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "And once we get out of here and make it\nto the outside world..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Why don't we all stay friends?"
+  },
+  {
+    "Id": 11,
+    "Speaker": "K1-B0",
+    "Text": "Yes...we made a promise together."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Kaito Momota",
+    "Text": "Our promise to work together to get out\nof here...and become friends..."
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Now is the time to fulfill that promise."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Himiko Yumeno",
+    "Text": "I'll cheer for you guys!"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Maki Harukawa",
+    "Text": "You need to do it, too."
+  },
+  {
+    "Id": 16,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>That's right... That's exactly right.\nTo keep the promise I made to Kaede..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I will never give up!\nI can't give up!"
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaito Momota",
+    "Text": "We don't have time to talk...\nLet's go."
+  },
+  {
+    "Id": 19,
+    "Speaker": "K1-B0",
+    "Text": "No matter what, let's keep our promise to\nKaede."
+  },
+  {
+    "Id": 20,
+    "Speaker": "K1-B0",
+    "Text": "Let's keep our promise...so we can mourn\nour fallen friends."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Himiko Yumeno",
+    "Text": "Leave the cheering to me! Now's the time to\nfinally pull magical pom poms out of my mouth!"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Maki Harukawa",
+    "Text": "All we can do is move forward."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Maki Harukawa",
+    "Text": "We won't know if this hammer is Kokichi's\ntrap or the real thing until we use it."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "If the one who made these hammers \nwas really Miu...and if they really work..."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "Then that's also the power of an <CLT=cltSTRONG>Ultimate<CLT=typeNORMAL>."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "I don't know what help a cosplayer can be,\nbut...I want to fulfill my promise to Kaede."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tsumugi Shirogane",
+    "Text": "That's why I've decided! I'm ready to \nmove forward!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>To keep the promise I made to Kaede, I have\nto get through that underground passageway!"
+  },
+  {
+    "Id": 29,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 30,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 31,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 32,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I've come this far...\nI have no choice but to believe."
+  },
+  {
+    "Id": 34,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>With the hammer that Miu invented...\nI know we can do it."
+  },
+  {
+    "Id": 35,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>...I have to believe that."
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I kept repeating that to myself\nas I stepped into the tunnel."
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>To keep the promise I made to Kaede, I have\nto get through that underground passageway!"
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>To keep the promise I made to Kaede, I have\nto get through that underground passageway!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "Dammit... This is it for me..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "Where is the exit...?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's try it."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone, be careful!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "[EMPTY]",
+    "Text": "DAMN IT!!!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's get pumped!"
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's do it!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me!"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "Still...got a ways to go..."
+  },
+  {
+    "Id": 52,
+    "Speaker": "[EMPTY]",
+    "Text": "Follow me."
+  },
+  {
+    "Id": 53,
+    "Speaker": "[EMPTY]",
+    "Text": "Be careful."
+  },
+  {
+    "Id": 54,
+    "Speaker": "[EMPTY]",
+    "Text": "It's not over yet!"
+  },
+  {
+    "Id": 55,
+    "Speaker": "[EMPTY]",
+    "Text": "I guess I'm up..."
+  },
+  {
+    "Id": 56,
+    "Speaker": "[EMPTY]",
+    "Text": "Hm!"
+  },
+  {
+    "Id": 57,
+    "Speaker": "[EMPTY]",
+    "Text": "Looks like it's no good..."
+  },
+  {
+    "Id": 58,
+    "Speaker": "[EMPTY]",
+    "Text": "I wonder where the exit is..."
+  },
+  {
+    "Id": 59,
+    "Speaker": "[EMPTY]",
+    "Text": "Are you okay?"
+  },
+  {
+    "Id": 60,
+    "Speaker": "[EMPTY]",
+    "Text": "You guys are incredible!"
+  },
+  {
+    "Id": 61,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's go!"
+  },
+  {
+    "Id": 62,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 63,
+    "Speaker": "[EMPTY]",
+    "Text": "Sorry...everyone..."
+  },
+  {
+    "Id": 64,
+    "Speaker": "[EMPTY]",
+    "Text": "Gentleman no lose!"
+  },
+  {
+    "Id": 65,
+    "Speaker": "[EMPTY]",
+    "Text": "Gonta handle this!"
+  },
+  {
+    "Id": 66,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone okay?"
+  },
+  {
+    "Id": 67,
+    "Speaker": "[EMPTY]",
+    "Text": "Gonta do his best!"
+  },
+  {
+    "Id": 68,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 69,
+    "Speaker": "[EMPTY]",
+    "Text": "Ah-haha...I'm not gonna make it."
+  },
+  {
+    "Id": 70,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's have more fun!"
+  },
+  {
+    "Id": 71,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's do this!"
+  },
+  {
+    "Id": 72,
+    "Speaker": "[EMPTY]",
+    "Text": "Are you guys still alive?"
+  },
+  {
+    "Id": 73,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's have fun with this!"
+  },
+  {
+    "Id": 74,
+    "Speaker": "[EMPTY]",
+    "Text": "Alley-oop!"
+  },
+  {
+    "Id": 75,
+    "Speaker": "[EMPTY]",
+    "Text": "So this is the end..."
+  },
+  {
+    "Id": 76,
+    "Speaker": "[EMPTY]",
+    "Text": "How do you fare?"
+  },
+  {
+    "Id": 77,
+    "Speaker": "[EMPTY]",
+    "Text": "This may prove difficult..."
+  },
+  {
+    "Id": 78,
+    "Speaker": "[EMPTY]",
+    "Text": "Where, I wonder, is the exit?"
+  },
+  {
+    "Id": 79,
+    "Speaker": "[EMPTY]",
+    "Text": "I shall go..."
+  },
+  {
+    "Id": 80,
+    "Speaker": "[EMPTY]",
+    "Text": "Hah..."
+  },
+  {
+    "Id": 81,
+    "Speaker": "[EMPTY]",
+    "Text": "I miscalculated..."
+  },
+  {
+    "Id": 82,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's find the exit!"
+  },
+  {
+    "Id": 83,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone alright!?"
+  },
+  {
+    "Id": 84,
+    "Speaker": "[EMPTY]",
+    "Text": "We have to do this."
+  },
+  {
+    "Id": 85,
+    "Speaker": "[EMPTY]",
+    "Text": "Leave it to me, everyone!"
+  },
+  {
+    "Id": 86,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 87,
+    "Speaker": "[EMPTY]",
+    "Text": "I am a failure...as a maid..."
+  },
+  {
+    "Id": 88,
+    "Speaker": "[EMPTY]",
+    "Text": "I will do my best."
+  },
+  {
+    "Id": 89,
+    "Speaker": "[EMPTY]",
+    "Text": "I will do it for everyone's sake."
+  },
+  {
+    "Id": 90,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone alright?"
+  },
+  {
+    "Id": 91,
+    "Speaker": "[EMPTY]",
+    "Text": "Let us proceed."
+  },
+  {
+    "Id": 92,
+    "Speaker": "[EMPTY]",
+    "Text": "Ha!"
+  },
+  {
+    "Id": 93,
+    "Speaker": "[EMPTY]",
+    "Text": "I couldn't do it..."
+  },
+  {
+    "Id": 94,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do it...with magic!"
+  },
+  {
+    "Id": 95,
+    "Speaker": "[EMPTY]",
+    "Text": "Gotta do my best!"
+  },
+  {
+    "Id": 96,
+    "Speaker": "[EMPTY]",
+    "Text": "Where's the exit?"
+  },
+  {
+    "Id": 97,
+    "Speaker": "[EMPTY]",
+    "Text": "I guess I'll go..."
+  },
+  {
+    "Id": 98,
+    "Speaker": "[EMPTY]",
+    "Text": "Nyeh!"
+  },
+  {
+    "Id": 99,
+    "Speaker": "[EMPTY]",
+    "Text": "Tsk..."
+  },
+  {
+    "Id": 100,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's get it over with..."
+  },
+  {
+    "Id": 101,
+    "Speaker": "[EMPTY]",
+    "Text": "Where's the exit?"
+  },
+  {
+    "Id": 102,
+    "Speaker": "[EMPTY]",
+    "Text": "This place is trouble."
+  },
+  {
+    "Id": 103,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's go."
+  },
+  {
+    "Id": 104,
+    "Speaker": "[EMPTY]",
+    "Text": "Fu!"
+  },
+  {
+    "Id": 105,
+    "Speaker": "[EMPTY]",
+    "Text": "I'm sorry! I couldn't do it!"
+  },
+  {
+    "Id": 106,
+    "Speaker": "[EMPTY]",
+    "Text": "HAAAIYAAAAAAAHHH!!!!!"
+  },
+  {
+    "Id": 107,
+    "Speaker": "[EMPTY]",
+    "Text": "Sneak attack!"
+  },
+  {
+    "Id": 108,
+    "Speaker": "[EMPTY]",
+    "Text": "I will protect you!"
+  },
+  {
+    "Id": 109,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do it!"
+  },
+  {
+    "Id": 110,
+    "Speaker": "[EMPTY]",
+    "Text": "Ha!"
+  },
+  {
+    "Id": 111,
+    "Speaker": "[EMPTY]",
+    "Text": "Nooooooooooooooo!"
+  },
+  {
+    "Id": 112,
+    "Speaker": "[EMPTY]",
+    "Text": "I'm gonna try my best!"
+  },
+  {
+    "Id": 113,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 114,
+    "Speaker": "[EMPTY]",
+    "Text": "I wonder where the exit is."
+  },
+  {
+    "Id": 115,
+    "Speaker": "[EMPTY]",
+    "Text": "Time to do my best!"
+  },
+  {
+    "Id": 116,
+    "Speaker": "[EMPTY]",
+    "Text": "Umph!"
+  },
+  {
+    "Id": 117,
+    "Speaker": "[EMPTY]",
+    "Text": "Nyahahaha! Bye-onara!"
+  },
+  {
+    "Id": 118,
+    "Speaker": "[EMPTY]",
+    "Text": "Gimme strength!"
+  },
+  {
+    "Id": 119,
+    "Speaker": "[EMPTY]",
+    "Text": "Ohhhh!"
+  },
+  {
+    "Id": 120,
+    "Speaker": "[EMPTY]",
+    "Text": "How divine!"
+  },
+  {
+    "Id": 121,
+    "Speaker": "[EMPTY]",
+    "Text": "Atua's on my side."
+  },
+  {
+    "Id": 122,
+    "Speaker": "[EMPTY]",
+    "Text": "Hi-yup!"
+  },
+  {
+    "Id": 123,
+    "Speaker": "[EMPTY]",
+    "Text": "Ahhhhhh!"
+  },
+  {
+    "Id": 124,
+    "Speaker": "[EMPTY]",
+    "Text": "I fuckin' ruuuuule!"
+  },
+  {
+    "Id": 125,
+    "Speaker": "[EMPTY]",
+    "Text": "You shitheads still alive!?"
+  },
+  {
+    "Id": 126,
+    "Speaker": "[EMPTY]",
+    "Text": "Bring it on!"
+  },
+  {
+    "Id": 127,
+    "Speaker": "[EMPTY]",
+    "Text": "Fine. I'll fuckin' do it."
+  },
+  {
+    "Id": 128,
+    "Speaker": "[EMPTY]",
+    "Text": "Yup!"
+  },
+  {
+    "Id": 129,
+    "Speaker": "[EMPTY]",
+    "Text": "I can't...lose here..."
+  },
+  {
+    "Id": 130,
+    "Speaker": "[EMPTY]",
+    "Text": "Good job, everyone!"
+  },
+  {
+    "Id": 131,
+    "Speaker": "[EMPTY]",
+    "Text": "Follow me!"
+  },
+  {
+    "Id": 132,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll do my best!"
+  },
+  {
+    "Id": 133,
+    "Speaker": "[EMPTY]",
+    "Text": "I'll get us out of here!"
+  },
+  {
+    "Id": 134,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  },
+  {
+    "Id": 135,
+    "Speaker": "[EMPTY]",
+    "Text": "Dammit... This is it for me..."
+  },
+  {
+    "Id": 136,
+    "Speaker": "[EMPTY]",
+    "Text": "Is everyone okay?"
+  },
+  {
+    "Id": 137,
+    "Speaker": "[EMPTY]",
+    "Text": "Where is the exit...?"
+  },
+  {
+    "Id": 138,
+    "Speaker": "[EMPTY]",
+    "Text": "Let's try it."
+  },
+  {
+    "Id": 139,
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone, be careful!"
+  },
+  {
+    "Id": 140,
+    "Speaker": "[EMPTY]",
+    "Text": "Hup!"
+  }
+]

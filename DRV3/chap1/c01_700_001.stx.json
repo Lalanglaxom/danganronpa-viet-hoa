@@ -1,0 +1,263 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, Shuichi. What does an <CLT=cltSTRONG>Ultimate Detective<CLT=cltNORMAL>\nlike you do most of the time?"
+  },
+  {
+    "Id": 1,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Huh? What do I do?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Do you wear a cap, smoke a pipe, and use a\nmagnifying glass to investigate crime scenes?"
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Do you say stuff like, \"Indeed, most intriguing!\""
+  },
+  {
+    "Id": 4,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Y'know, that sorta thing?"
+  },
+  {
+    "Id": 5,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Um, I'm not old enough to smoke a pipe..."
+  },
+  {
+    "Id": 6,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hahaha, I guess that classic old-fashioned\ndetective look is pretty outdated, huh..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah...I don't do much investigating either..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Really? Then what kind of cases do you get?\nDo you spend most of your time doing nothing?"
+  },
+  {
+    "Id": 9,
+    "Speaker": "Shuichi Saihara",
+    "Text": "No, actually..."
+  },
+  {
+    "Id": 10,
+    "Speaker": "Shuichi Saihara",
+    "Text": "My uncle's detective office is actually fairly\npopular, so we receive lots of cases..."
+  },
+  {
+    "Id": 11,
+    "Choice": "0",
+    "Text": "Sounds pretty routine"
+  },
+  {
+    "Id": 12,
+    "Choice": "1",
+    "Text": "Infidelity cases sound intense..."
+  },
+  {
+    "Id": 13,
+    "Choice": "2",
+    "Text": "Sounds boring, but you still work hard"
+  },
+  {
+    "Id": 14,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 15,
+    "Choice": "Question",
+    "Speaker": "Shuichi Saihara",
+    "Text": "A lot of those cases are small jobs...\nInfidelity cases, background checks..."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Sounds pretty routine."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You only see flashy detectives in movies and\nnovels... It's actually better that way."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, I guess it'd be bad if flashy murder cases\nkept happening around you!"
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "People might think you're the male version of\nJessica Fletcher or something!"
+  },
+  {
+    "Id": 20,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ahaha..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Infidelity cases sound intense..."
+  },
+  {
+    "Id": 22,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Yeah... Honestly, there are times when it gets\npretty hard."
+  },
+  {
+    "Id": 23,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Yeah...I'm sure he's seen some pretty\nrough things."
+  },
+  {
+    "Id": 24,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Are you alright, Shuichi? You're not weirded\nout by romance or women, right?"
+  },
+  {
+    "Id": 25,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah...no?"
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh! And just because you see it happen a lot,\nthat doesn't mean cheating is okay!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "N-Never! I would never do something\nso dishonest!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Shuichi's frantically shaking his head. Yeah, he\ndoesn't seem like the type who would do that."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Sounds boring, but you still work hard."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, well...I'm pretty good at doing boring\nresearch..."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oooh, I see. You would be good at that stuff.\nI can tell by your eyes."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Shuichi Saihara",
+    "Text": "You can tell...by my eyes?"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I'm kidding, but...you do come across as someone\nwho dives into the deep-end of their work."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "I think that's pretty impressive."
+  },
+  {
+    "Id": 35,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Y-You really think so?\nThank you..."
+  },
+  {
+    "Id": 36,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "What other cases do you get?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "Shuichi Saihara",
+    "Text": "The other cases are just stuff like...finding\nrunaways and stuff."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Ooh! That could be part of an even bigger\ncase!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah, I'm sorry to disappoint you, but those\ncases are rarely connected to crimes..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's my job to find them before it comes to that.\nAnd it's after they're found that's the hard part."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "After they're found?"
+  },
+  {
+    "Id": 42,
+    "Speaker": "Shuichi Saihara",
+    "Text": "It's necessary to follow up with both the client\nand the runaway, to make sure all is well..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Detectives have to follow up with them, too?"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Well, perhaps not all detectives do that...\nbut it was my uncle's policy."
+  },
+  {
+    "Id": 45,
+    "Speaker": "Shuichi Saihara",
+    "Text": "And it's a policy I agree with."
+  },
+  {
+    "Id": 46,
+    "Speaker": "Shuichi Saihara",
+    "Text": "People have reasons for running away...so the\ncase is only closed when all parties are happy."
+  },
+  {
+    "Id": 47,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's true..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>If you don't take care of the problem, they'll\nobviously try to run away again..."
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't know detectives were so considerate.\nOr is Shuichi just a special case?"
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Shuichi's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with him."
+  },
+  {
+    "Id": 51,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Shuichi, I returned\nto my room."
+  }
+]

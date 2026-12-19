@@ -1,0 +1,258 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Hey, Tenko. I've been wanting to ask you\nsomething..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You seem to really adore Himiko.\nWhy is that?"
+  },
+  {
+    "Id": 2,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Eeehh!? U-Um, well..."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Oh, was that rude of me to ask?\nIf you don't wanna tell me, that's fine."
+  },
+  {
+    "Id": 4,
+    "Speaker": "Tenko Chabashira",
+    "Text": "N-No! It's not a secret or anything...\nIt's just..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Wow, Tenko's normally so energetic, but\nnow she's being all fidgety!"
+  },
+  {
+    "Id": 6,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Um...I would prefer that you not share this\nwith Himiko..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Yeah, of course I won't tell her!"
+  },
+  {
+    "Id": 8,
+    "Speaker": "Tenko Chabashira",
+    "Text": "W-Well then... Um, I...I admire..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Her magic tricks!?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Wha—!? No! Himiko doesn't do magic tricks,\nshe casts spells like a mage!"
+  },
+  {
+    "Id": 11,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "O-Oh, yeah! Hm, I see...so you wanna\nbe a mage like Himiko!"
+  },
+  {
+    "Id": 12,
+    "Speaker": "Tenko Chabashira",
+    "Text": "No, that's not it! That's not it at all!"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Tenko Chabashira",
+    "Text": "It's just...I really like...and really admire...\nperformers."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Okay...and what does that have to do with\nHimiko?"
+  },
+  {
+    "Id": 15,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Because my dream is to be a cute magical\ngirl like Himiko and perform for people!"
+  },
+  {
+    "Id": 16,
+    "Speaker": "Tenko Chabashira",
+    "Text": "That's the reason... Hehehehehe..."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Uh-huh, I see..."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Tenko Chabashira",
+    "Text": "B-But I can't cast spells like Himiko, and\nI'm not cute like her either..."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Huh? Seriously? I know I've said this before,\nbut I think you're cute, Tenko."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Tenko Chabashira",
+    "Text": "N-N-N-No I'm not! When I sneeze, my face\ngets all scrunched and wrinkled!"
+  },
+  {
+    "Id": 21,
+    "Choice": "0",
+    "Text": "Your smile is charming"
+  },
+  {
+    "Id": 22,
+    "Choice": "1",
+    "Text": "Your passion is your secret weapon"
+  },
+  {
+    "Id": 23,
+    "Choice": "2",
+    "Text": "You have a great body"
+  },
+  {
+    "Id": 24,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 25,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "Everyone's face does that.\nBut in your case, I think..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Your smile is charming."
+  },
+  {
+    "Id": 27,
+    "Speaker": "Tenko Chabashira",
+    "Text": "My smile is crude and vulgar! And when I\nlaugh, my mouth takes up my whole face!"
+  },
+  {
+    "Id": 28,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You're not crude or vulgar!"
+  },
+  {
+    "Id": 29,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You smile like you're having loads of fun,\nand that makes me smile, too."
+  },
+  {
+    "Id": 30,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You...think so?"
+  },
+  {
+    "Id": 31,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Your passion is your secret weapon."
+  },
+  {
+    "Id": 32,
+    "Speaker": "Tenko Chabashira",
+    "Text": "My weapon is <CLT=cltSTRONG>Neo-Aikido<CLT=cltNORMAL>!\nAnd it's no secret!"
+  },
+  {
+    "Id": 33,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's not what I mean... I meant, your\npassionate energy is the weapon."
+  },
+  {
+    "Id": 34,
+    "Speaker": "Tenko Chabashira",
+    "Text": "My passionate energy, huh? I *have* been\ntold that it gives people headaches!"
+  },
+  {
+    "Id": 35,
+    "Speaker": "Tenko Chabashira",
+    "Text": "I thought I was being mocked! But it turns\nout, I was being praised the whole time!"
+  },
+  {
+    "Id": 36,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>U-Um...I think we should stop this\nconversation now."
+  },
+  {
+    "Id": 37,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "You have a great body."
+  },
+  {
+    "Id": 38,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What are you talking about!? I've got stubby\nlimbs and a long torso like a weiner dog!"
+  },
+  {
+    "Id": 39,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "...Someone who hears that might think you're\nbeing sarcastic, and get offended..."
+  },
+  {
+    "Id": 40,
+    "Speaker": "Tenko Chabashira",
+    "Text": "What!? I don't mean to offend anyone!\nGeez, words are scary sometimes..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Anyway, I think you're a really charming girl..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "Maybe you could do your own thing as an\nAikido performer? I'm sure you could do it!"
+  },
+  {
+    "Id": 43,
+    "Speaker": "Tenko Chabashira",
+    "Text": "Oooohhh!!! An Aikido performer!\nI never even considered that!"
+  },
+  {
+    "Id": 44,
+    "Speaker": "Tenko Chabashira",
+    "Text": "That sounds awesome! I could use my talent\nto help <CLT=cltSTRONG>Neo-Aikido<CLT=cltNORMAL> get more exposure!"
+  },
+  {
+    "Id": 45,
+    "Speaker": "Kaede Akamatsu",
+    "Text": "That's right! And who knows, you might end\nup becoming really popular and strike it rich!"
+  },
+  {
+    "Id": 46,
+    "Speaker": "Tenko Chabashira",
+    "Text": "You've given me a whole new perspective!\nI'm so touched! Thank you, Kaede!"
+  },
+  {
+    "Id": 47,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Tenko performing her Neo-Aikido in front\nof an audience..."
+  },
+  {
+    "Id": 48,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Once we escape, she can take hold of that\ndream...and we can all take hold of ours!"
+  },
+  {
+    "Id": 49,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Tenko's <CLT=cltSTRONG>Report Card<CLT=cltSYSTEM> has been updated\nbased on your experience with her."
+  },
+  {
+    "Id": 50,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>After parting ways with Tenko, I returned\nto my room."
+  }
+]

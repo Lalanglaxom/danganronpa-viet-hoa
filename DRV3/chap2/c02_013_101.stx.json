@@ -1,0 +1,228 @@
+[
+  {
+    "Id": 0,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ahhh...I'm so tired..."
+  },
+  {
+    "Id": 1,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I worked out for the first time in\na long while... I'm completely exhausted."
+  },
+  {
+    "Id": 2,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>But...it's a good kind of exhausted."
+  },
+  {
+    "Id": 3,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Alright, for now...sleep."
+  },
+  {
+    "Id": 4,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I didn't have any intrusive thoughts that night.\nAs soon as my head hit the pillow..."
+  },
+  {
+    "Id": 5,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>I fell into a deep, relaxing sleep."
+  },
+  {
+    "Id": 6,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>At the time, I didn't yet realize..."
+  },
+  {
+    "Id": 7,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Just how horrific it can be to\ntrust someone in this place..."
+  },
+  {
+    "Id": 8,
+    "Speaker": "Monokuma",
+    "Text": "..."
+  },
+  {
+    "Id": 9,
+    "Speaker": "Monokuma",
+    "Text": "What are you looking at?\nWho...are you guys?"
+  },
+  {
+    "Id": 10,
+    "Speaker": "Monokuma",
+    "Text": "You're probably thinking, \"This killing game is\ntaking forever. Someone just die already.\""
+  },
+  {
+    "Id": 11,
+    "Speaker": "Monokuma",
+    "Text": "That is what you're thinking, right?\nMan, you guys are messed up."
+  },
+  {
+    "Id": 12,
+    "Speaker": "Monokuma",
+    "Text": "But I feel the same way, too.\nGeez, why won't someone just die?"
+  },
+  {
+    "Id": 13,
+    "Speaker": "Monokuma",
+    "Text": "Watching people live and die is really the\nbest entertainment."
+  },
+  {
+    "Id": 14,
+    "Speaker": "Monokuma",
+    "Text": "Some people say, \"What do you think life\nis?\" Honestly, life is worthless."
+  },
+  {
+    "Id": 15,
+    "Speaker": "Monokuma",
+    "Text": "When you die, you are quickly forgotten cuz\nthere's tons of replacements out there."
+  },
+  {
+    "Id": 16,
+    "Speaker": "Monokuma",
+    "Text": "But if you die in a death game, everyone knows\nwho you are. That itself is a form of happiness."
+  },
+  {
+    "Id": 17,
+    "Speaker": "Monokuma",
+    "Text": "Puhuhu... Who will find happiness next?\nMy heart's pounding with excitement."
+  },
+  {
+    "Id": 18,
+    "Speaker": "Monokubs",
+    "Text": "...Rise and shine, ursine."
+  },
+  {
+    "Id": 19,
+    "Speaker": "Monophanie",
+    "Text": "Nyum, nyum... This is an official announcement\nfrom the Ultimate Academy..."
+  },
+  {
+    "Id": 20,
+    "Speaker": "Monotaro",
+    "Text": "Nom, nom... It is now 8 a.m.\nTime to wake up...nyum, nyum..."
+  },
+  {
+    "Id": 21,
+    "Speaker": "Monosuke",
+    "Text": "What are you eating!?"
+  },
+  {
+    "Id": 22,
+    "Speaker": "Monodam",
+    "Text": "...IT-IS-OKAY."
+  },
+  {
+    "Id": 23,
+    "Speaker": "Monosuke",
+    "Text": "What's okay!?"
+  },
+  {
+    "Id": 24,
+    "Speaker": "Monodam",
+    "Text": "IT-IS-NOW-8 A.M... EVERYBODY-WAKE-UP.\nUNLESS-YOU-ARE-DEAD, THEN-DISREGARD."
+  },
+  {
+    "Id": 25,
+    "Speaker": "Monodam",
+    "Text": "LET-US-ALL-BE-POSITIVE-AND-EXCITED-\nTODAY..."
+  },
+  {
+    "Id": 26,
+    "Speaker": "Monokubs",
+    "Text": "So long! Bear-well!"
+  },
+  {
+    "Id": 27,
+    "Speaker": "Shuichi Saihara",
+    "Text": "Ah... My body hurts..."
+  },
+  {
+    "Id": 28,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My muscles were still sore from\nworking out. But because of that..."
+  },
+  {
+    "Id": 29,
+    "Speaker": "Shuichi Saihara",
+    "Text": "I had a good night's sleep...\nfor the first time in a while."
+  },
+  {
+    "Id": 30,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Perhaps even the first full night's sleep since\nI got here. So the soreness was nice, in a way."
+  },
+  {
+    "Id": 31,
+    "Speaker": "Shuichi Saihara",
+    "Text": "...Alright. Breakfast."
+  },
+  {
+    "Id": 32,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Eating a good breakfast became part\nof my daily routine."
+  },
+  {
+    "Id": 33,
+    "Choice": "0",
+    "Text": "Yes"
+  },
+  {
+    "Id": 34,
+    "Choice": "1",
+    "Text": "No"
+  },
+  {
+    "Id": 35,
+    "Choice": "Timeout",
+    "Text": "Are you unsure of something?"
+  },
+  {
+    "Id": 36,
+    "Choice": "Question",
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltSYSTEM>Would you like to leave?"
+  },
+  {
+    "Id": 37,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a monitor for communicating with us."
+  },
+  {
+    "Id": 38,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's so clunky...\nI wonder if that's just what Monokuma likes."
+  },
+  {
+    "Id": 39,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a normal bed.\nIt was pretty comfortable."
+  },
+  {
+    "Id": 40,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>It's a pretty big light.\nIt lights the room well..."
+  },
+  {
+    "Id": 41,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>My closet is filled with\nuniforms exactly like mine..."
+  },
+  {
+    "Id": 42,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Why is it all the same uniform?\nThey could put casual clothes in here too..."
+  },
+  {
+    "Id": 43,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>Kaito's <CLT=cltSTRONG>motive video<CLT=cltMIND> is on here, but..."
+  },
+  {
+    "Id": 44,
+    "Speaker": "[EMPTY]",
+    "Text": "<CLT=cltMIND>We made a promise to not tell \nwho has whose <CLT=cltSTRONG>motive<CLT=cltMIND>."
+  }
+]
